@@ -3,7 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Default location of the workspace](#default-location-of-the-workspace)
-  - [Folders](#folders)
+  - [Folders inside DBeaverData](#folders-inside-dbeaverdata)
 - [Custom location](#custom-location)
 - [Old default workspace location](#old-default-workspace-location)
 - [Ancient default workspace location](#ancient-default-workspace-location)
@@ -22,12 +22,15 @@ By default, DBeaver stores all its files (configurations, scripts, diagrams, etc
 | MacOS   | `~/Library/DBeaverData/`                                                    |
 | Linux   | `$XDG_DATA_HOME/DBeaverData/` ($XDG_DATA_HOME=`~/.local/share` if not set)  |
 
-### Folders
+### Folders inside DBeaverData
 
 | Folder        | Location                              |
 |---------------|---------------------------------------|
-| `workspace6`  | Workspace files for DBeaver.           |
+| `workspace6`  | Workspace files for DBeaver (Community, Lite, Enterprise and Ultimate).           |
 | `drivers`     | Auto downloaded database drivers.      |
+| `install-data` | Runtime files used by different versions ofr product.   |
+| `secure`      | Global credentials (encrypted with master password). |
+| `settings`    | Global settings (e.g. user interface language). |
 
 ## Custom location
 

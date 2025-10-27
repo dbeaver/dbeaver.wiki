@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn how to connect DBeaver to AWS DocumentDB with easy SSH tunneling, custom configuration, and query execution." -->
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

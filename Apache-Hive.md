@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to set up an Apache Hive connection with DBeaver. Easily connect using the Apache Hive database driver." keywords="apache hive" headline="DBeaver Documentation | Apache Hive" -->
+<!-- frontmatter client=Desktop description="Connect DBeaver to Apache Hive database using correct driver & authentication for full HiveQL support. Set up guidance & query documentation." keywords="apache hive" headline="DBeaver Documentation | Apache Hive" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

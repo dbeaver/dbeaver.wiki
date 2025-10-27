@@ -387,8 +387,9 @@ See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
 
 | Shortcut for Windows&Linux          | Shortcut for macOS | Action                                                                                               |
 |-------------------------------------|--------------------|------------------------------------------------------------------------------------------------------|
-| Ctrl+Shift+C                        | ⌃⇧C                | Advanced Copy                                                                                        |
-| Ctrl+Shift+V                        | ⌃⇧V                | Paste with extra settings                                                                            |
+| Ctrl+Shift+C                        | ⌃⇧C                | [Advanced Copy](Data-Viewing-and-Editing#advanced-copy)                                           |
+| Ctrl+Alt+Shift+C                    | ⌃⌥⇧C               | Copy data with settings in advanced copy                                                             |
+| Ctrl+Shift+V                        | ⌃⇧V                | [Advanced paste](Data-Viewing-and-Editing#advanced-paste)                                         |
 | CTRL+ALT+PAGE_UP CTRL+ALT+PAGE_DOWN |                    | Switch between tabs in database object Properties view                                               |
 | Alt+Insert                          | ⌘+N                | Create Object<br/> It is available both in the **Database Navigator** and the **Properties Editor**. |
 

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn how to connect DBeaver with AWS SSO authentication. Step-by-step guide covers AWS CLI setup and DBeaver SSO connection configuration." -->
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

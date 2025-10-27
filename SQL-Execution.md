@@ -230,5 +230,5 @@ Upon every execution of the parameterized query, DBeaver brings up the **Bind pa
 > the script.
 
 ## Miscellaneous
-* To select the current query row count, press <kbd>Ctrl+Alt+Shift+C</kbd>.
-* To open the definition of the database object currently in focus (under cursor) in a viewer/editor, press <kbd>F4</kbd>.  
+
+- To open the definition of the database object currently in focus (under cursor) in a viewer/editor, press <kbd>F4</kbd>.  

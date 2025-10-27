@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn how to format SQL text and manage comments in the CloudBeaver SQL editor." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
 To format an SQL text, select it and press <kbd>Ctrl+Shift+F</kbd> or right-click the selected text and click **Format -> Format SQL** on the context menu.

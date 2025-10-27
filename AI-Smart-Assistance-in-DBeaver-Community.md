@@ -4,7 +4,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [AI features in DBeaver Community](#ai-features-in-dbeaver-community)
-  - [AI smart completion](#ai-smart-completion)
+  - [AI SQL Generation](#ai-sql-generation)
     - [Define the scope](#define-the-scope)
     - [History](#history)
   - [AI command](#ai-command)
@@ -21,7 +21,7 @@
 - [Disable AI Assistant](#disable-ai-assistant)
 - [Data privacy](#data-privacy)
 <!-- END doctoc -->
-DBeaver Community Edition provides **AI smart completion** and **AI command** to help you write SQL queries in natural language.  
+DBeaver Community Edition provides **AI SQL Generation** and **AI command** to help you write SQL queries in natural language.  
 Type a request in plain text, and the AI will generate the corresponding SQL.  
 
 Supported providers:
@@ -31,17 +31,17 @@ Supported providers:
 
 ## AI features in DBeaver Community
 
-### AI smart completion
+### AI SQL Generation
 
-To use the **AI smart completion**:
+To use the **AI SQL Generation**:
 
 1. Launch the **SQL Editor**.
-2. Click on the **AI smart completion** icon ![](images/ai/ai-smart-completion-button.png) located in the left toolbar
+2. Click on the **AI Assistant** icon ![](images/ai/ai-smart-completion-button.png) located in the left toolbar
    of the **SQL Editor**.
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
-3. Input your natural language request in the **AI smart completion** window.
+3. Input your natural language request in the **AI SQL Generation** window.
 4. Click **Translate** to get the SQL query.
 
     ![](images/ai/ai_smart_assistance_2.png)
@@ -53,7 +53,7 @@ To use the **AI smart completion**:
 To enhance the precision of AI-assisted SQL queries, especially in extensive database schemas, setting the scope is key.
 This action narrows down the AI's focus, ensuring it generates more relevant queries.
 
-1. In the **AI smart completion** interface, navigate to the **Scope** field.
+1. In the **AI SQL Generation** interface, navigate to the **Scope** field.
 
     ![](images/ai/ai_smart_assistance_3.png)
 
@@ -126,7 +126,7 @@ using:
 
 For configuring engine configuration, navigate to **Window -> Preferences -> General -> AI**.
 
-![](images/ai/ai-token-settings.png)
+![](images/ai/ce-ai-token-settings.png)
 
 | Setting                           | Description                                                                                                                                            |
 |-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
