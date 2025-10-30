@@ -49,13 +49,14 @@ DBeaver configuration file.
 This section outlines the parameters that can be configured either through the Windows Registry or directly in the
 `dbeaver.ini`.
 
-| Registry key/Variable Name               | Type              | Default value | Allowed values          | Description                                                                 |
-|------------------------------------------|-------------------|---------------|-------------------------|-----------------------------------------------------------------------------|
-| `policy.data.export.disabled`            | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to export data from databases.                            |
-| `policy.data.copy.disabled`              | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to copy data from databases.                              |
-| `policy.software.install.disabled`       | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace.  |
-| `policy.software.update.disabled`        | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                     |
-| `connection.credentials.save.restricted` | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the ability to save database credentials across all user profiles. |
+| Registry key/Variable Name                     | Type              | Default value | Allowed values          | Description                                                                 |
+|------------------------------------------------|-------------------|---------------|-------------------------|-----------------------------------------------------------------------------|
+| `policy.data.export.disabled`                  | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to export data from databases.                            |
+| `policy.data.copy.disabled`                    | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to copy data from databases.                              |
+| `policy.software.install.disabled`             | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace.  |
+| `policy.software.update.disabled`              | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                     |
+| `connection.credentials.save.restricted`       | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the ability to save database credentials across all user profiles. |
+| `policy.wd.check.disabled` ![](images/commercial.png)   | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the Windows Defender SmartScreen check at startup.                 |
 
 #### Configuration file parameters
 

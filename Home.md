@@ -253,9 +253,7 @@ Focused on usability, DBeaver offers:
   - [Database debugger (PostgreSQL)](PGDebugger) ![](images/commercial.png)
   - [Session Manager](Session-Manager-Guide)
   - [Lock Manager](Lock-Manager)
-  - [Optional extensions](Optional-extensions)
-  - [Eclipse extensions](Eclipse-extensions)
-  - [Extension Office](Extension-Office)
+  - [Eclipse extensions](Optional-extensions)
 - ## Tutorials
   - ### [Table creation](New-Table-Creation)
     - [New table creation](New-Table-Creation)

@@ -6,17 +6,18 @@
 - [Importing and Exporting workspace configuration](#importing-and-exporting-workspace-configuration)
 - [Reading and modifying preference files](#reading-and-modifying-preference-files)
 - [Preferences](#preferences)
-- [Default navigator view for new connections](#default-navigator-view-for-new-connections)
-- [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
-- [Default transaction settings](#default-transaction-settings)
-- [Metadata settings](#metadata-settings)
-- [Query manager settings](#query-manager-settings)
-- [Database Navigator settings](#database-navigator-settings)
-- [Error Logs settings](#error-logs-settings)
-- [User Interface settings](#user-interface-settings)
-- [SQL Editor settings](#sql-editor-settings)
-- [Data Editor settings](#data-editor-settings)
-- [Drivers settings](#drivers-settings)
+  - [Default navigator view for new connections](#default-navigator-view-for-new-connections)
+  - [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
+  - [Default transaction settings](#default-transaction-settings)
+  - [Metadata settings](#metadata-settings)
+  - [Query manager settings](#query-manager-settings)
+  - [Database Navigator settings](#database-navigator-settings)
+  - [Error Logs settings](#error-logs-settings)
+  - [User Interface settings](#user-interface-settings)
+  - [SQL Editor settings](#sql-editor-settings)
+  - [Data Editor settings](#data-editor-settings)
+  - [Drivers settings](#drivers-settings)
+- [Disable Windows Defender pop-up](#disable-windows-defender-pop-up)
 <!-- END doctoc -->
 
 
@@ -60,7 +61,7 @@ some.other.key=value2
 
 You can place the following preferences in the `org.jkiss.dbeaver.core.prefs` file:  
 
-## Default navigator view for new connections
+### Default navigator view for new connections
 
 | Name                                          | Type    | Default Value | Allowed Values       | Description                                                                                                                       |
 |-----------------------------------------------|---------|---------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -72,7 +73,7 @@ You can place the following preferences in the `org.jkiss.dbeaver.core.prefs` fi
 
 For more information, please see [Simple and Advanced View](Simple-and-Advanced-View).
 
-## Miscellaneous navigator settings
+### Miscellaneous navigator settings
 
 | Name                                         | Type    | Default Value      | Allowed Values            | Description                                                                                                       |
 |----------------------------------------------|---------|--------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -81,7 +82,7 @@ For more information, please see [Simple and Advanced View](Simple-and-Advanced-
 | navigator.sort.case.insensitive              | boolean | `true`             | `true`, `false`           | Sorts items in case-insensitive mode.                                                                             |
 | navigator.sort.forlers.first                 | boolean | `true`             | `true`, `false`           | Shows folders first.                                                                                              |
 
-## Default transaction settings
+### Default transaction settings
 
 Name|Type|Default Value|Allowed Values|Description
 ----|----|-------------|--------------|-----------
@@ -91,7 +92,7 @@ transaction.auto.close.enabled | boolean | `false` | `true`, `false` | Automatic
 transaction.auto.close.ttl | integer | `900` | integer value | Timeout before transaction close.
 transaction.show.notifications | boolean | `true` | `true`, `false` | Shows transaction and notification.
 
-## Metadata settings
+### Metadata settings
 
  Name                              | Type    | Default Value | Allowed Values    | Description                                                                                                                               
 -----------------------------------|---------|---------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------
@@ -100,7 +101,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  database.props.expensive          | boolean | `true`          | `true`, `false`   | Enables display of row count for tables.                                                                                                  
  database.meta.server.side.filters | boolean | `true`          | `true`, `false`   | Enables filtering on the server side.                                                                                                                                                  
 
-## Query manager settings
+### Query manager settings
 
  Name            | Type    | Default Value | Allowed Values                                                     | Description                                           
 -----------------|---------|---------------|--------------------------------------------------------------------|-------------------------------------------------------
@@ -113,7 +114,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
 
 > For more details on Query Manager, see [our article](Query-Manager).
 
-## Database Navigator settings
+### Database Navigator settings
 
  Name                                  | Type    | Default Value   | Allowed Values                                                                                                                       | Description                                                    
 ---------------------------------------|---------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------
@@ -136,7 +137,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  navigator.long.list.fetch.size        | integer | `5000`            | integer values                                                                                                                       | Determines nodes limit for Navigator tree.                              
  navigator.restore.state.depth         | integer | `0`               | integer values                                                                                                                       | Restores the navigator expanded state up to a certain depth. 
 
-## Error Logs settings
+### Error Logs settings
 
  Name                       | Type    | Default Value                              | Allowed Values  | Description                                 
 ----------------------------|---------|--------------------------------------------|-----------------|---------------------------------------------
@@ -145,7 +146,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  logs.files.output.maxSize  | integer | `10485760`                                   | integer values  | Maximum log file size (KB).     
  logs.files.output.maxCount | integer | `3`                                          | integer values  | Maximum backup log files count. 
 
-## User Interface settings
+### User Interface settings
 
  Name                     | Type    | Default Value | Allowed Values                                                                    | Description                                     
 --------------------------|---------|---------------|-----------------------------------------------------------------------------------|-------------------------------------------------
@@ -155,7 +156,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  notifications.enabled    | boolean | `true`          | `true`, `false`                                                                   | Determines whether notification popups are allowed to appear.                     
  notifications.closeDelay | integer | `3000`          | integer values                                                                    | Defines the timeout (in ms) before a notification will disappear. 
 
-## SQL Editor settings
+### SQL Editor settings
 
  Name                                                  | Type    | Default Value | Allowed Values                         | Description                                                                    
 -------------------------------------------------------|---------|---------------|----------------------------------------|--------------------------------------------------------------------------------
@@ -187,7 +188,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  script.auto.folders                                   | boolean | `false`         | `true`, `false`                        | Creates script folder for each connection.                      
  com.dbeaver.ee.vqb.disabled                           | boolean | `false`         | `true`, `false`                        | Disables the Visual Query Builder in the SQL Editor.             
 
-## Data Editor settings
+### Data Editor settings
 
 | Name                                       | Type    | Default Value                 | Allowed Values                                                                                   | Description                                                                                                                                                                                                                                                                   |
 |--------------------------------------------|---------|-------------------------------|--------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -282,7 +283,7 @@ The preferences of **GIS Viewer** from **Data Editor** you can find in the `org.
 | gis.view.maxObjectsRender | integer | `10000`       | integer values | Determines the maximum number of objects that can be displayed. |
 | gis.view.defaultSRID      | integer | `4326`        | integer values | Determines the default Spatial Reference Identifier (SRID).     |
 
-## Drivers settings
+### Drivers settings
 
 | Name                        | Type    | Default Value                    | Allowed Values | Description                                                               |
 |-----------------------------|---------|----------------------------------|----------------|---------------------------------------------------------------------------|
@@ -294,3 +295,13 @@ The preferences of **GIS Viewer** from **Data Editor** you can find in the `org.
 | ui.drivers.sources          | string  | `https://dbeaver.io/files/jdbc/` | string values  | Provides the URL where driver files can be downloaded.                    |
 | ui.drivers.global.libraries | string  | ``                               | string values  | Defines the global classpath from which global libraries can be loaded.   |
 | ui.drivers.version.update  | boolean | `false`                          | `true`, `false`    | Determines whether the system checks for new driver versions.|
+
+## Disable Windows Defender pop-up
+
+| Name                                   | Type    | Default Value | Allowed Values  | Description                                               |
+|----------------------------------------|---------|---------------|-----------------|-----------------------------------------------------------|
+| `windows.defender.startup.check.skip`  | boolean | `false`       | `true`, `false` | Skips the Windows Defender SmartScreen check at startup.  |
+
+> **Tip**: Add this preference to
+`DBeaverData/workspace6/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.prefs` in
+> your [workspace](Workspace-Location).

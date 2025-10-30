@@ -2,50 +2,46 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-  - [DBeaver specific extensions](#dbeaver-specific-extensions)
-  - [Popular 3rd party extensions for Eclipse and DBeaver](#popular-3rd-party-extensions-for-eclipse-and-dbeaver)
-- [Install Process](#install-process)
-  - [Extension installation in CE version](#extension-installation-in-ce-version)
+- [Install process](#install-process)
+- [Extensions](#extensions)
 <!-- END doctoc -->
 
 
-You can install a lot of optional extensions (plugins) in DBeaver.
-Most of the extensions can be found on the [Eclipse Marketplace](https://marketplace.eclipse.org/) website.
+Built on Eclipse, DBeaver lets you install additional extensions (plugins), including those developed specifically for
+DBeaver.
 
-## DBeaver specific extensions
-- [Office formats support (XLSX)](https://marketplace.eclipse.org/content/dbeaver-office-integration)
-- [Git support](https://marketplace.eclipse.org/content/dbeaver-git-support) - Git version control integration
-- [SQL debugger](https://marketplace.eclipse.org/content/dbeaver-sql-debugger)
+## Install process
 
-## Popular 3rd party extensions for Eclipse and DBeaver
-
-- [Darkest Dark theme](https://marketplace.eclipse.org/content/darkest-dark-theme-devstyle) - the best Dark theme for DBeaver
-- [Eclipse Color Theme](https://marketplace.eclipse.org/content/eclipse-color-theme) - if for some reason you do not like the Darkest Dark theme, you can use this one
-- [Subversion support](https://marketplace.eclipse.org/content/subclipse) - Subversion integration
-- [Embedded Shell](https://marketplace.eclipse.org/content/easyshell) - Allows you to run shell commands directly from DBeaver
-- [Editor vertical indents](https://marketplace.eclipse.org/content/indent-guide) - Adds vertical indents to all text editors
-- [CodeTogether](https://www.codetogether.com/download/) - Allows you to share the IDE and collaborate
-
-
-# Install Process
-
-In DBeaver EE you can use drag-n-drop from the Marketplace web site (see button `Install`) in the DBeaver main window. This will launch the Marketplace installation wizard automatically.
-
-> **Tip**: You can also install Eclipse extensions from the command line using the built-in p2 Director Application.
+> **Tip**: You can also install Eclipse extensions from the command line using the built-in p2 Director Application.  
 > For details, see [Install Eclipse extensions from the command line](Command-Line#install-eclipse-extensions).
 
-In the DBeaver Community or other DBeaver-based products which do not include marketplace clients, you can use the following instructions:
+1. Open `Help -> Install New Software`
+2. Choose the extension from the dropdown or paste the extension P2 repository URL into the **Work with** field and
+   press <kbd>Enter</kbd>
 
-## Extension installation in CE version
+    ![](images/choose-the-extension.png)
 
-1. Copy URL of extension update site:
-![](images/marketplace/copy-p2-url.png)
-1. In the DBeaver main menu open `Help -> Install New Software`
-1. Paste update site URL into `Work with` field and press <kbd>Enter</kbd>
-1. Check items you wish to install (in most cases just all items)
-![](images/marketplace/install-new-software.png)
-1. Click Next. You may need to accept the extension license before installing
-![](images/marketplace/accept-license.png)
-1. Some extensions may contain unsigned bundles. Only install such extensions if you really trust the author.
-![](images/marketplace/unisgned-bundles.png)
-1. Click Next->Finish. The installation will take some time. Restart DBeaver.
+3. Select the extensions you want to install
+
+    ![](images/darkest-dark-extension.png)
+
+4. Click **Next -> Finish**, then restart DBeaver
+
+> **Important**: Installation may fail if DBeaver is in a write-protected folder (like `Program Files`, `/Applications`,
+> or `/usr/`). Run DBeaver from a writable folder or as Administrator/root.
+
+## Extensions
+
+You can extend DBeaver with official and third-party Eclipse plugins. Some popular options:
+
+| Extension                   | Description                                                                                                     | Download link                                                                             |
+|-----------------------------|-----------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| **Office integration**      | Export data in Office formats (`XLS`/`XLSX`). Works with MS Office, LibreOffice, OpenOffice, and macOS Numbers. | [Office](https://marketplace.eclipse.org/content/dbeaver-office-integration)              |
+| **SQL debugger**            | Adds SQL debugging support for PostgreSQL. [Learn more](PGDebugger)                                          | [PGDebugger](https://marketplace.eclipse.org/content/dbeaver-sql-debugger)                |
+| **Git integration**         | Adds Git version control integration. [Learn more](Project-team-work)                                        | [GIT support](https://marketplace.eclipse.org/content/dbeaver-git-support)                |
+| **Darkest Dark theme**      | Popular dark theme for Eclipse/DBeaver.                                                                         | [Darkest Dark theme](https://marketplace.eclipse.org/content/darkest-dark-theme-devstyle) |
+| **Eclipse Color Theme**     | Alternative theme set.                                                                                          | [Eclipse Color Theme](https://marketplace.eclipse.org/content/eclipse-color-theme)        |
+| **Subversion (SVN)**        | Version control integration.                                                                                    | [Subclipse](https://marketplace.eclipse.org/content/subclipse)                            |
+| **Embedded Shell**          | Run shell commands directly from DBeaver.                                                                       | [EasyShell](https://marketplace.eclipse.org/content/easyshell)                            |
+| **Editor vertical indents** | Adds vertical indent lines in editors.                                                                          | [Indent Guide](https://marketplace.eclipse.org/content/indent-guide)                      |
+| **CodeTogether**            | Collaborative coding and IDE sharing.                                                                           | [CodeTogether](https://marketplace.eclipse.org/content/codetogether-cloud)                |

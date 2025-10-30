@@ -274,6 +274,7 @@ nav:
     - Database debugger (PostgreSQL): PGDebugger.md
     - Session Manager: Session-Manager-Guide.md
     - Lock Manager: Lock-Manager.md
+    - Eclipse extensions: Eclipse-extensions.md
   - Tutorials:
     - Table Creation:
       - New table creation: New-Table-Creation.md
