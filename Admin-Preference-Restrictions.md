@@ -25,7 +25,7 @@ Follow the appropriate steps based on your operating system and preference.
 2. Use a text editor to open the configuration file.
 3. Locate the `-vmargs` line within the file.
 4. Add the desired settings from the [Configuration options](#configuration-options), ensuring each setting is preceded
-   by `-D` (for instance `-Dpolicy.data.export.disabled = true`) and placed below the `-vmargs` line.
+   by `-D` (for instance `-Dpolicy.wd.check.disabled=true`) and placed below the `-vmargs` line.
 5. Save the edited file.
 6. Restart DBeaver to apply changes.
 
@@ -52,7 +52,10 @@ This section outlines the parameters that can be configured either through the W
 | Registry key/Variable Name                     | Type              | Default value | Allowed values          | Description                                                                 |
 |------------------------------------------------|-------------------|---------------|-------------------------|-----------------------------------------------------------------------------|
 | `policy.data.export.disabled`                  | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to export data from databases.                            |
+| `policy.data.import.disabled`                  | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to import data to databases.                              |
 | `policy.data.copy.disabled`                    | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to copy data from databases.                              |
+| `policy.data.edit.disabled`                    | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to edit data in databases.                                |
+| `policy.sql.execution.disabled`                | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to execute SQL scripts.                                   |
 | `policy.software.install.disabled`             | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace.  |
 | `policy.software.update.disabled`              | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                     |
 | `connection.credentials.save.restricted`       | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the ability to save database credentials across all user profiles. |

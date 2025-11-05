@@ -40,6 +40,8 @@ data export tasks into a composite task, making managing and running them togeth
 
 3. After setting up the tasks, click **Proceed** to save and start the composite task.
 
+> **Tip**: You can set a [timeout](Task-Management#set-task-timeout) for each task to avoid blocking others.
+
 ## Editing a Composite task
 
 To edit a composite task, go to **Database -> Tasks -> Database Tasks**. Here, you can edit, delete, or rearrange tasks

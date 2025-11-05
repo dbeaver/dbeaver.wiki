@@ -51,8 +51,9 @@ Some functionalities are directly accessible within the **Cloud Storage** interf
 | **Save resource(s) to local disk**   | Save selected resource(s) from the cloud to the local disk. Select the file(s) or folder(s) in **Cloud Storage** you wish to download, then choose the **Save resource(s) to local disk** option ![](images/ug/Save-to-local-disk-button.png) available both in the top toolbar of **Cloud Storage** and the context menu.                                                                                                                                                                                                                 |
 | **Load resource(s) from local disk** | Upload resource(s) from the local disk to the cloud. Select the target folder in **Cloud Storage** where you want to upload files, then choose the **Load resource(s) from local disk** option ![](images/ug/Load-from-file-button.png) which can be found in the top toolbar of **Cloud Storage** as well as the context menu.                                                                                                                                                                                                            |
 
-> **Tip**: In addition to the **Save to Local Disk** and **Load from Local Disk** features, you can also copy files
-> using the drag-and-drop mechanism.
+> **Tip**: In addition to the **Save to local disk** and **Load from local disk** features, you can also copy files
+> using the drag-and-drop mechanism. You can drag files between **Cloud Storage** and your **local disk**, or between
+> **Cloud Storage** and [Project Explorer](Project-Explorer).
 
 ### Additional interactions via other features
 

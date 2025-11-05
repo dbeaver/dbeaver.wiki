@@ -14,6 +14,7 @@
     - [Run tasks from the command line](#run-tasks-from-the-command-line)
   - [Adjusting task configurations](#adjusting-task-configurations)
   - [Scheduling tasks](#scheduling-tasks)
+  - [Set task timeout](#set-task-timeout)
 - [Customize the Database Tasks view](#customize-the-database-tasks-view)
   - [Group tasks](#group-tasks)
   - [Configure columns](#configure-columns)
@@ -184,6 +185,19 @@ configuration wizard.
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 You can schedule tasks for later/regular execution. See the [Task Scheduler](Task-Scheduler) article.
+
+### Set task timeout
+
+You can set how long a task can run before it stops automatically. This helps avoid cases where one long or stuck task prevents the next ones from running.
+
+To configure it:
+
+1. In the [Database Tasks](#database-tasks-view) view, select or create a task.
+2. Click the **Timeout** button (![](images/ug/tools/task_manager/timeout-button.png)).
+
+    > **Note**: The **Timeout** button is enabled after you finish setting up the task.
+
+3. Choose a preset duration (1 min, 5 min, 30 min, 1 hour) or set a custom time.
 
 ## Customize the Database Tasks view
 

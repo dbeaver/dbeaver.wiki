@@ -12,6 +12,7 @@
     - [VM parameters](#vm-parameters)
     - [Connection parameters](#connection-parameters)
   - [Install Eclipse extensions](#install-eclipse-extensions)
+- [Exit codes](#exit-codes)
 <!-- END doctoc -->
 
 
@@ -61,22 +62,28 @@ file, with each parameter on its own line.
 
 ### DBeaver control
 
-| Name                         | Value                                                                                                                           | Example                                                   |
-|------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
-| `-help`                      | Prints help message.                                                                                                            |
-| `-stop`                      | Quits DBeaver.                                                                                                         |
-| `-dump`                      | Prints DBeaver thread dump. [Learn more about Thread Dump](Making-a-thread-dump)                                    |
-| `-f`                         | Opens the file in DBeaver UI, if the command has [`-con` argument](#connection-parameters), connects it to datasource. | `-f c:\some-path\some-file.sql`                           |
-| `-con`                       | Opens database connection in DBeaver UI. [Learn more](#connection-parameters)                                          | See [connection parameters table](#connection-parameters) |
-| `-closeTabs`                 | Closes all open editor tabs.                                                                                                    |
-| `-disconnectAll`             | Closes all open connections.                                                                                                    |
-| `-reuseWorkspace`            | Forces reuse of single workspace by multiple DBeaver instances.                                                        |
-| `-newInstance`               | Forces new DBeaver instance creation (do not try to reuse already running one).                                        |
-| `-bringToFront`              | Brings the DBeaver window on top of other applications.                                                                |
-| `-runTask` ![](images/commercial.png) | Executes specified task. [Learn more](Task-Management#run-tasks-from-the-command-line)                                       | `-runTask "@projectName:taskName"`.                       |
-| `-var` ![](images/commercial.png)     | Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with `-var`. Used right before `-runTask`. Example: `-var variableName=variableValue`. | `-var film=sakila.film`<br/>`-var actor=sakila.actor`<br/>`-runTask "exportFromSakila"`<br/>PRO versions only.                             |
-| `-vars`                      | Path to a property file with variables.                                                                                                                                                                                                                                                                | `-vars c:\path\to\file.properties`<br>For more information see [the main article](Admin-Variables#declare-external-variables-in-a-file) |
-| `-license` ![](images/commercial.png) | Path to the license file.                                                                                                                                                                                                                                                                              | `-license "/etc/licenses/dbeaver.txt"`.<br/>PRO versions only.                                                                             |
+| Name                         | Value                                                                                                                                                             | Example                                                   |
+|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| `-help`                      | Prints help message.                                                                                                                                              |
+| `-stop`                      | Quits DBeaver.                                                                                                                                           |
+| `-dump`                      | Prints DBeaver thread dump. [Learn more about Thread Dump](Making-a-thread-dump)                                                                      |
+| `-f`                         | Opens the file in DBeaver UI, if the command has [`-con` argument](#connection-parameters), connects it to datasource.                                   | `-f c:\some-path\some-file.sql`                           |
+| `-connect`                   | Opens database connection in DBeaver UI. [Learn more](#connection-parameters)                                                                            | See [connection parameters table](#connection-parameters) |
+| `-closeTabs`                 | Closes all open editor tabs.                                                                                                                                      |
+| `-disconnectAll`             | Closes all open connections.                                                                                                                                      |
+| `-reuseWorkspace`            | Forces reuse of single workspace by multiple DBeaver instances.                                                                                          |
+| `-newInstance`               | Forces new DBeaver instance creation (do not try to reuse already running one).                                                                          |
+| `-bringToFront`              | Brings the DBeaver window on top of other applications.                                                                                                  |
+| `-runTask` ![](images/commercial.png) | Executes specified [task](Task-Management#run-tasks-from-the-command-line). The command returns an [exit code](#exit-codes) that indicates success or failure. | `-runTask @projectName:taskName`.                         |
+| `-var` ![](images/commercial.png)     | Customs variables for runTask. You can change existing variables in the task. You cannot add new task variables with this parameter. You can add several parameters at once to the command line, each starting with `-var`. Used right after `-runTask`. Example: `-var variableName=variableValue`. | `-runTask exportFromSakila`<br/>`-var film=sakila.film`<br/>`-var actor=sakila.actor`                            |
+| `-vars`                      | Path to a property file with variables.                                                                                                                                                                                                                                                                | `-vars c:\path\to\file.properties`<br>For more information, see [Declare external variables in a file](Admin-Variables#declare-external-variables-in-a-file) |
+| `-license`                   | Path to the license file.                                                                                                                                                                                                                                                                              | `-license "/etc/licenses/dbeaver.txt"`.                                                                             |
+
+> **Important**: Place task variables (`-var`) after the `-runTask` command. Example:
+>
+> ```sh
+> -runTask @General:export -var test=123
+> ```
 
 ### System parameters
 
@@ -86,7 +93,7 @@ file, with each parameter on its own line.
 | `-data`     | Workspace path.                                                                                                                                            | `-data "c:\ProgramData\MyWorkspace"`      |
 | `-nosplash` | Omits splash screen.                                                                                                                                       |                                           |
 | `-clean`    | Clears all Eclipse caches. Use it if DBeaver fails to start after it upgrades.                                                                    |                                           |
-| `-vmargs`   | Passes VM parameters. [Learn more](#vm-parameters)                                                                                                         | See [VM arguments table](#vm-parameters)  |
+| `-vmargs`   | Passes VM parameters.                                                                                                                                      | See [VM arguments table](#vm-parameters)  |
 
 > **Important**: The `-data` parameter only affects the **workspace** location. Other folders are created in
 > the [default location](Workspace-Location#default-location-of-the-workspace).
@@ -153,3 +160,14 @@ This method doesn’t require the graphical interface.
 | `-application` | Defines which Eclipse application to run. Use `org.eclipse.equinox.p2.director` to install extensions via the built-in Eclipse P2 Director. | `-application org.eclipse.equinox.p2.director -repository https://wakatime.com/eclipse/update-site/ -repository https://download.eclipse.org/releases/2025-06/ -installIU com.wakatime.eclipse.feature.feature.group -followReferences` |
 
 > For details on Eclipse P2 Director syntax and available arguments, see the [official Eclipse documentation](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.isv/guide/p2_director.html?cp=2_0_20_2)
+
+## Exit codes
+
+When DBeaver finishes executing a command, it returns an **exit code** to indicate the result.
+
+| Code | Name                          | Description                                                                                            |
+|------|-------------------------------|--------------------------------------------------------------------------------------------------------|
+| `-1` | `EXIT_CODE_CONTINUE`          | Indicates that the process continues running. You won’t normally see this code when running commands.  |
+| `0`  | `EXIT_CODE_OK`                | Command executed successfully.                                                                         |
+| `1`  | `EXIT_CODE_ERROR`             | A general error occurred during execution.                                                             |
+| `2`  | `EXIT_CODE_ILLEGAL_ARGUMENTS` | Invalid command line arguments were provided.                                                          |
