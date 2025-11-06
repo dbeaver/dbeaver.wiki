@@ -191,4 +191,4 @@ To turn off AI Assistant temporary:
 We protect your data and privacy with strict safeguards. AI Assistant works with the minimum information required, and
 all processing follows provider privacy policies.
 
-> Learn more in [Data privacy](AI-assistance-and-data-privacy).
+> Learn more in [Data privacy](AI-Assistance-and-Data-Privacy).

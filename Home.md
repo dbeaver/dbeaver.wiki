@@ -230,7 +230,7 @@ Focused on usability, DBeaver offers:
       - [Google Cloud credentials](GCP-Credentials) ![](images/commercial.png)
 - ## AI
   - [AI Assistant](AI-Smart-Assistance-in-DBeaver-Community)
-  - [Data privacy](AI-assistance-and-data-privacy)
+  - [Data privacy](AI-Assistance-and-Data-Privacy)
 - ## Data transfer and schema compare
   - ### [Data transfer](Data-transfer)
     - [Data import](Data-import)

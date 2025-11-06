@@ -226,7 +226,7 @@ nav:
             - Google Cloud credentials: GCP-Credentials.md
   - AI:
     - AI Assistant: AI-Smart-Assistance.md
-    - Data privacy: AI-assistance-and-data-privacy.md
+    - Data privacy: AI-Assistance-and-Data-Privacy.md
     - Features:
       - AI Chat:
         - AI Chat: AI-chat.md
@@ -239,7 +239,7 @@ nav:
       - Work with objects:
         - Describe object with AI: AI-smart-metadata-description.md
     - Tutorials:
-      - Quick start with AI: Quick-start-with-AI-assistance.md
+      - Quick start with AI: Quick-start-with-AI-Assistance.md
     - Settings:
       - AI Assistant settings: AI-Assistance-settings.md
       - Providers:

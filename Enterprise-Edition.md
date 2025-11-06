@@ -145,6 +145,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **DuckDB**                                                                           |                                -                                |
 | **EDB**                                                                              |                                ✓                                |
 | **Exasol**                                                                           |                                ✓                                |
+| **FerretDB**                                                                         |               Not available in Community Edition                |
 | **Firebird**                                                                         |                                ✓                                |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |
 | **GaussDB**                                                                          |                                -                                |
