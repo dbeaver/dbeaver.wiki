@@ -105,7 +105,7 @@ To create an additional setup, click the **New** button
 ### Microsoft Azure
 
 There are several environment variables available for Microsoft Entra ID. For detailed information on Entra ID
-authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID#application-credentials).
+authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
 
 > **Tip**: For more details, see [how to connect Azure database using Cloud Explorer](Azure-Cloud-Explorer).
 

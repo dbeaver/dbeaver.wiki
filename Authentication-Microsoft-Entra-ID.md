@@ -3,12 +3,17 @@
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Pre-requisites for connecting to Azure](#pre-requisites-for-connecting-to-azure)
-- [Application credentials](#application-credentials)
-- [Set environment variables for authentication](#set-environment-variables-for-authentication)
-  - [On macOS](#on-macos)
-  - [On Linux](#on-linux)
-  - [On Windows](#on-windows)
+- [Prerequisites](#prerequisites)
+  - [Microsoft Entra ID configuration](#microsoft-entra-id-configuration)
+- [Configure an authentication type](#configure-an-authentication-type)
+  - [Default credentials](#default-credentials)
+    - [Environment variables](#environment-variables)
+      - [macOS](#macos)
+      - [Linux](#linux)
+      - [Windows](#windows)
+  - [Enterprise application](#enterprise-application)
+  - [Client secret](#client-secret)
+  - [Client certificate](#client-certificate)
 - [Troubleshooting](#troubleshooting)
   - [Authentication fails](#authentication-fails)
   - [Group-based authentication fails](#group-based-authentication-fails)
@@ -19,69 +24,199 @@ allowing secure access to your databases.
 
 > The official [Entra documentation](https://learn.microsoft.com/en-us/entra/).
 
-![](images/auth_methods/Entra_ID/entra-id-authentication-configuration.png)
+## Prerequisites
 
-## Pre-requisites for connecting to Azure
+Make sure you have:
 
-- To initiate a connection with Azure, you need to obtain your application credentials.
-- Ensure your Azure account is assigned the right roles and permissions. Properly setting up
-  permissions on the Azure portal can help avoid potential access issues during the connection process.
+- an active Azure account with the appropriate permissions
+- a Microsoft Entra ID application is registered and configured by your administrator.
 
-    > See our [Azure permissions](Azure-Permissions) article for more details.
+> For more details on permissions, see [Azure permissions](Azure-Permissions).
 
-## Application credentials
+### Microsoft Entra ID configuration
 
-DBeaver supports the following variables:
+To enable authorization with the Microsoft platform, you need a registered application in Azure. If one doesn't
+exist, create and configure it as follows:
 
-| Authentication Type        | Description                                                                        | Required credentials                                                                                                                      | Additional links                                                                                                                                                                                                   |
-|----------------------------|------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Default credentials**    | Attempt to authenticate through several methods (env vars, CLI, managed identity). | Optionally set:<br> - `AZURE_CLIENT_ID` <br> - `AZURE_TENANT_ID` <br> - `AZURE_CLIENT_SECRET` <br> - or certificate-related vars          | [DefaultAzureCredential](https://learn.microsoft.com/en-us/azure/developer/java/sdk/authentication/credential-chains#defaultazurecredential-overview)                                                              |
-| **Enterprise application** | Use credentials from your Azure Application.                                       | - `AZURE_CLIENT_ID` <br> - `AZURE_TENANT_ID`                                                                                              | [Register an app](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app)                                                                                                               |
-| **Client secret**          | Provide specific credentials from your Azure Application.                          | - `AZURE_CLIENT_ID` <br> - `AZURE_TENANT_ID` <br> - `AZURE_CLIENT_SECRET`                                                                 | [Use client secret](https://learn.microsoft.com/en-us/azure/industry/training-services/microsoft-community-training/public-preview-version/frequently-asked-questions/generate-new-clientsecret-link-to-key-vault) |
-| **Client certificate**     | Utilize certificate-based authentication with your Azure Application.              | - `AZURE_CLIENT_ID` <br> - `AZURE_TENANT_ID` <br> - `AZURE_CLIENT_CERTIFICATE_PATH` <br> - `AZURE_CLIENT_CERTIFICATE_PASSWORD` (optional) | [Use client certificate](https://learn.microsoft.com/en-us/entra/identity-platform/certificate-credentials)                                                                                                        |
+1. **Register an application**  
+   Create a new enterprise application in Microsoft Entra by following the steps in
+   the [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app?tabs=certificate#register-an-application).
 
-> **Note**: If you belong to an Azure Entra ID Group, you must add the **AD Group** name to your Connection
-> configuration. To do this, right-click your database in the **Database Navigator**, then select **Edit Connection**.
-> In the dialog that opens, go to the **Connection Settings** tab and enter your **AD group** name in the required field.
+2. **Configure application secrets**
+   DBeaver uses the OpenID Connect protocol for authorization with Microsoft Entra ID. To enable this, configure 
+   application secrets. Detailed instructions are available in the [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/security-best-practices-for-app-registration).  
 
-## Set environment variables for authentication
+    > **Important:** Record the value of the client secret immediately after creating it. It can only be viewed once. If
+    > you miss this step, you’ll need to create a new secret.
 
-To use the credentials listed above, you need to set them as environment variables in your system.
+## Configure an authentication type
 
-### On macOS
+### Default credentials
 
-1. Open a terminal.
-2. Run:
-   ```bash
-   launchctl setenv AZURE_CLIENT_ID VALUE
-   launchctl setenv AZURE_TENANT_ID VALUE
-   launchctl setenv AZURE_CLIENT_SECRET VALUE
-   ```
-3. Restart DBeaver.
+Use this when you do not want to store secrets in DBeaver.
 
-### On Linux
+![](images/auth_methods/Entra_ID/entra-id-authentication-default-credentials.png)
 
-1. Open a terminal.
-2. Add the following lines to your shell profile (`~/.bashrc`, `~/.zshrc`, or similar):
-   ```bash
-   export AZURE_CLIENT_ID=VALUE
-   export AZURE_TENANT_ID=VALUE
-   export AZURE_CLIENT_SECRET=VALUE
-   ```
-3. Apply the changes:
-   ```bash
-   source ~/.bashrc
-   ```
-4. Restart DBeaver.
+1. Open **Edit connection**.
+2. On **Connection settings**, set **Credentials** to **Default credentials**.
+3. (Optional) If database access is granted through an Entra ID group, enter the **AD Group name**.
+4. (Optional) Review **Use legacy token permissions**.
 
-### On Windows
+    - keep it unchecked in almost all cases
+    - enable it only if your DBA or admin specifically instructs you
 
-1. Open **System Properties -> Environment Variables**.
-2. Add user or system variables:
-     - `AZURE_CLIENT_ID`
-     - `AZURE_TENANT_ID`
-     - `AZURE_CLIENT_SECRET`
-3. Restart DBeaver.
+    > This option forces the connection to use older token scopes and claim formats for backward compatibility with databases or drivers that don’t fully support modern Microsoft Entra ID permissions.
+
+5. Click **Test connection**, then **Save**.
+
+> **Tip**: To see how DefaultAzureCredential picks a provider,
+> see [DefaultAzureCredential overview](https://learn.microsoft.com/en-us/azure/developer/java/sdk/authentication/credential-chains#defaultazurecredential-overview).
+
+#### Environment variables
+
+Set these **before** starting DBeaver if you want to guide how the SDK gets a token.
+
+- **If you use the environment-variable credential**
+
+    - `AZURE_CLIENT_ID` — your app’s client ID  
+    - `AZURE_TENANT_ID` — your Microsoft Entra directory (tenant) ID  
+    - then either:
+        - `AZURE_CLIENT_SECRET`, or  
+        - `AZURE_CLIENT_CERTIFICATE_PATH` and `AZURE_CLIENT_CERTIFICATE_PASSWORD` (optional, for `.pfx`)
+
+- **If you use managed identity**
+
+    - for a **user-assigned** identity: `AZURE_CLIENT_ID`
+    - for a **system-assigned** identity: no variables are required  
+    - *(available only in Azure environments like VM, App Service, or Function App)*
+
+##### macOS
+
+```bash
+launchctl setenv AZURE_CLIENT_ID <value>
+launchctl setenv AZURE_TENANT_ID <value>
+# optional
+launchctl setenv AZURE_CLIENT_SECRET <value>
+launchctl setenv AZURE_CLIENT_CERTIFICATE_PATH /path/to/cert.pfx
+launchctl setenv AZURE_CLIENT_CERTIFICATE_PASSWORD <value>
+```
+
+> **Tip**: Restart DBeaver (or log out and back in) after running these commands.
+> Variables set with `launchctl` are visible only to new GUI apps.
+
+##### Linux
+
+```bash
+export AZURE_CLIENT_ID=<value>
+export AZURE_TENANT_ID=<value>
+# optional
+export AZURE_CLIENT_SECRET=<value>
+export AZURE_CLIENT_CERTIFICATE_PATH=/path/to/cert.pfx
+export AZURE_CLIENT_CERTIFICATE_PASSWORD=<value>
+```
+
+> **Tip**: These variables work only in the current terminal session.
+> Add them to `~/.bashrc` or `~/.profile` to make them persistent when  is launched from the desktop.
+
+##### Windows
+
+Set [variables](#environment-variables) as **User variables** in **System Properties - Environment Variables**,
+then restart DBeaver.
+
+Or set them from PowerShell:
+
+```powershell
+setx AZURE_CLIENT_ID "<value>"
+setx AZURE_TENANT_ID "<value>"
+# optional
+setx AZURE_CLIENT_SECRET "<value>"
+setx AZURE_CLIENT_CERTIFICATE_PATH "C:\path\to\cert.pfx"
+setx AZURE_CLIENT_CERTIFICATE_PASSWORD "<value>"
+```
+
+### Enterprise application
+
+Use this for user sign-in without storing a secret in DBeaver.
+
+![](images/auth_methods/Entra_ID/entra-id-authentication-enterprise-application.png)
+
+1. Open **Edit connection**.
+2. Set **Credentials** to **Enterprise application**.
+3. Enter the values below:
+
+    | Field in DBeaver    | What to enter                                                   | Where to find in the Azure portal                                    | Reference                                                                                                                                                  |
+    |------------------------------|-----------------------------------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Client ID**                | Your application’s **Application (client) ID**                  | Microsoft Entra ID - App registrations - **Your app** - **Overview** | [Copy the application ID (client ID)](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app#copy-the-application-id-client-id) |
+    | **Tenant ID**                | Your **Directory (tenant) ID**                                  | Microsoft Entra ID - **Overview** - **Tenant ID**                    | [Find your tenant ID](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant)                                                             |
+    | **AD Group name** (Optional) | The exact Entra **group name** that was granted database access | Microsoft Entra ID - **Groups** - **Your group** - **Overview**      | [Create a group and add members](https://learn.microsoft.com/en-us/entra/fundamentals/quickstart-create-group-add-members)                                 |
+
+4. (Optional) Review **Use legacy token permissions**.
+
+    - keep it unchecked in almost all cases
+    - enable it only if your DBA or admin specifically instructs you
+
+    > This option forces the connection to use older token scopes and claim formats for backward compatibility with databases or drivers that don’t fully support modern Microsoft Entra ID permissions.
+
+5. Click **Test connection**, then **Save**.
+
+> For information on creating the application in Azure, see [Register an app](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app).
+
+### Client secret
+
+Use this for service connections where an app authenticates with a secret.
+
+![](images/auth_methods/Entra_ID/entra-id-authentication-client-secret.png)
+
+1. Open **Edit connection**.
+2. Set **Credentials** to **Client secret**.
+3. Enter the values below:
+
+    | Field in DBeaver    | What to enter                                                    | Where to find in the Azure portal                                        | Reference                                                                                                                                 |
+    |------------------------------|------------------------------------------------------------------|--------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Client ID**                | Your app’s **Application (client) ID**                           | Microsoft Entra ID - **App registrations** - **Your app** - **Overview** | [Copy the client ID](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app#copy-the-application-id-client-id) |
+    | **Tenant ID**                | Your **Directory (tenant) ID**                                   | Microsoft Entra ID - **Overview** - **Tenant ID**                        | [Find your tenant ID](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant)                                            |
+    | **Client secret**            | The secret **Value** (not the Secret ID)                         | **Your app** - **Certificates & secrets** - **Client secrets**           | [Add a client secret](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials?tabs=client-secret)                |
+    | **AD Group name** (Optional) | The exact Entra **group name** that was granted database access  | Microsoft Entra ID - **Groups** - **Your group** - **Overview**          | [Create a group and add members](https://learn.microsoft.com/en-us/entra/fundamentals/quickstart-create-group-add-members)                |
+     
+4. (Optional) Review **Use legacy token permissions**.
+
+    - keep it unchecked in almost all cases
+    - enable it only if your DBA or admin specifically instructs you
+   
+    > This option forces the connection to use older token scopes and claim formats for backward compatibility with databases or drivers that don’t fully support modern Microsoft Entra ID permissions.
+   
+5. Click **Test connection**, then **Save**.
+
+> For information on creating the secret in Azure, see [Add a client secret](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials?tabs=client-secret).
+
+### Client certificate
+
+Use this when your org prefers certificates to secrets.
+
+![](images/auth_methods/Entra_ID/entra-id-authentication-client-certificate.png)
+
+1. Open **Edit connection**.
+2. Set **Credentials** to **Client certificate**.
+3. Enter the values below:
+
+    | Field in DBeaver                  | What to enter                                  | Where to find in the Azure portal                                                                                            | Reference                                                                                                                                 |
+    |--------------------------------------------|------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Client ID**                              | Your app’s **Application (client) ID**         | Microsoft Entra ID - **App registrations** - **Your app** - **Overview**                                                     | [Copy the client ID](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app#copy-the-application-id-client-id) |
+    | **Tenant ID**                              | Your **Directory (tenant) ID**                 | Microsoft Entra ID - **Overview** - **Tenant ID**                                                                            | [Find your tenant ID](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant)                                            |
+    | **Client certificate path**                | Local path to the private-key file             | You generate the cert locally and upload the **public** cert to **Your app** - **Certificates & secrets** - **Certificates** | [Certificate credentials](https://learn.microsoft.com/en-us/entra/identity-platform/certificate-credentials)                              |
+    | **Client certificate password** (Optional) | Password for the `.pfx`, if set when exporting | Set during export of the `.pfx` on your machine                                                                              | [Certificate credentials](https://learn.microsoft.com/en-us/entra/identity-platform/certificate-credentials)                              |
+    | **AD Group name** (Optional)               | Exact **group name** that has database access  | Microsoft Entra ID - **Groups** - **Your group** - **Overview**                                                              | [Create a group and add members](https://learn.microsoft.com/en-us/entra/fundamentals/quickstart-create-group-add-members)                |
+ 
+4. (Optional) Review **Use legacy token permissions**.
+
+    - keep it unchecked in almost all cases
+    - enable it only if your DBA or admin specifically instructs you
+   
+    > This option forces the connection to use older token scopes and claim formats for backward compatibility with databases or drivers that don’t fully support modern Microsoft Entra ID permissions.
+   
+5. Click **Test connection**, then **Save**.
+
+> For information on certificate credentials in Azure, see [Certificate credentials](https://learn.microsoft.com/en-us/entra/identity-platform/certificate-credentials).
 
 ## Troubleshooting
 
@@ -108,4 +243,4 @@ Check the following:
 - You’re using an authentication method that supports Entra ID tokens (like **Default credentials** or **Enterprise application**).
 - The access token includes group claims, and
   the [required API permissions were granted by an admin](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent).
-- Enter the group name in the **Azure AD Group** field of the connection settings in DBeaver.
+- Enter the group name in the **AD Group name** field of the connection settings in DBeaver.

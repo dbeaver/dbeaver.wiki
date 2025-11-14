@@ -18,7 +18,7 @@ to an Azure database using DBeaver.
    navigate to **Database** -> **Cloud Explorer** in the menu.
 
 2. Navigate to the **Microsoft Azure** section, choose the authentication type and enter your credentials. For detailed
-   information on authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID#application-credentials).
+   information on authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
 
     ![](images/ug/cloud-explorer/azure-cloud-configuration.png)
 
