@@ -168,12 +168,21 @@ nav:
         - Data viewing and editing: Data-Viewing-and-Editing.md
         - Data refresh: Data-Refresh.md
         - Result set navigation: Navigation.md
-        - Panels: Panels.md
+        - Panels:
+          - Panels: Panels.md
+          - Value Panel: Value-Panel.md
+          - References Panel: References-Panel.md
+          - Metadata Panel: Metadata-Panel.md
+          - Grouping Panel: Grouping-Panel.md
+          - Calc Panel: Calc-Panel.md
+          - Result details Panel: Result-Details-Panel.md
+          - Query trace Panel: Query-Trace-Panel.md
         - Managing charts: Managing-Charts.md
         - Mock data: Mock-Data-Generation-in-DBeaver.md
         - Dashboards: Dashboards.md
-    - Working with XML and JSON: Working-with-XML-and-JSON.md
-    - Spatial geographic information system (GIS) data: Working-with-Spatial-GIS-data.md
+    - XML and JSON data: Working-with-XML-and-JSON.md
+    - Dictionary data: Working-with-Dictionary-Data.md
+    - Spatial GIS data: Working-with-Spatial-GIS-data.md
     - Virtual entities:
       - Virtual columns: Virtual-column-expressions.md
       - Virtual keys: Virtual-Keys.md

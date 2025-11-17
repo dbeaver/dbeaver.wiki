@@ -97,7 +97,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 ## Powering Salesforce with DBeaver
 
 At the current version of DBeaver, the Salesforce database driver allows read-only access to its data, enabling
-you to execute `SELECT` queries to view data. This includes the ability to use [filters](Data-Filters), [groupings](Panels#grouping-panel),
+you to execute `SELECT` queries to view data. This includes the ability to use [filters](Data-Filters), [groupings](Grouping-Panel),
 [data export](Data-export), [Diagrams](ER-Diagrams) and other functionalities of DBeaver for viewing and analyzing the data.
 
 ### Salesforce database objects

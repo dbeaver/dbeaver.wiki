@@ -5,6 +5,7 @@
 - [Connection](#connection)
 - [Result Set](#result-set)
 - [Result Set (Additional shortcuts for DBeaver Keyboard Only key scheme)](#result-set-(additional-shortcuts-for-dbeaver-keyboard-only-key-scheme))
+- [Panels](#panels)
 - [Data Editor](#data-editor)
 - [Text Editor](#text-editor)
 - [SQL Editor](#sql-editor)
@@ -85,7 +86,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Backspace        | ⌃⌫                 | Set cell to default value                                |
 | Ctrl+\`               | ⌃\`                | Switch results presentation                              |
 | Tab                   | Tab                | Toggle results Grid/Record view                          |
-| F7                    | F7                 | Toggle extra result panels                               |
+| F7                    | F7                 | Toggle result panels                                     |
 | Ctrl+2                | ⌃2                 | Toggle results sort order (ascending/descending/default) |
 | Ctrl+Alt+C            |                    | Select column(s)                                         |
 | Ctrl+Alt+R            |                    | Select row(s)                                            |
@@ -104,11 +105,17 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 |Alt+Shift+H||Hide columns|
 |Alt+Shift+T||Show hidden columns|
 |Alt+Shift+F||Open filters settings|
-|Ctrl+Alt+F6||Show/hide results panel (Calc)|
-|Ctrl+Alt+F5||Show/hide results panel (Grouping)|
-|Ctrl+Alt+F4||Show/hide results panel (Metadata)|
-|Ctrl+Alt+F3||Show/hide results panel (References)|
-|Ctrl+Alt+F2||Show/hide results panel (Value)|
+
+## Panels
+
+| Shortcut for Windows/Linux | Shortcut for macOS | Action                               |
+|----------------------------|--------------------|--------------------------------------|
+| F7                         | F7                 | Toggle results panels                |
+| Ctrl+Alt+F6                | ⌃+⌥+F6             | Show/hide results panel (Calc)       |
+| Ctrl+Alt+F5                | ⌃+⌥+F5             | Show/hide results panel (Grouping)   |
+| Ctrl+Alt+F4                | ⌃+⌥+F4             | Show/hide results panel (Metadata)   |
+| Ctrl+Alt+F3                | ⌃+⌥+F3             | Show/hide results panel (References) |
+| Ctrl+Alt+F2                | ⌃+⌥+F2             | Show/hide results panel (Value)      |
 
 ## Data Editor
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|

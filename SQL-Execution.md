@@ -203,8 +203,7 @@ SELECT * FROM public.actor WHERE first_name = '${actor_name}';
 
 > For advanced SQL execution, DBeaver extends functionality with context variables that come from:
 > 
-> - **CLI**: Command-line interface variables, which offer a hands-off approach for setting up environments. See
->   the [Command-line guide](Command-Line#dbeaver-control) for usage details.
+> - **CLI**: Command-line interface variables, which offer a hands-off approach for setting up environments. See the [Command-line guide](Command-Line#dbeaver-control) for usage details.
 > - **Auth properties**: Authentication-related variables that enhance security for credential handling, detailed in
 >   the [Authentication properties documentation](Admin-Variables).
 

@@ -151,7 +151,7 @@ Additional features compatible with MongoDB, but not exclusive to it:
 #### Browsing MongoDB collections
 
 You can view or edit MongoDB collection content as standard relational tables (in grid/plain text presentations/chart) or as
-[JSON documents](Working-with-XML-and-JSON). You can switch between these presentations using the [toolbar](Data-Editor#left-side-bar) of the Data Editor.
+[JSON documents](Working-with-XML-and-JSON). You can switch between these presentations using the [toolbar](Data-Editor#left-sidebar) of the Data Editor.
 
 ![](images/database/mongodb/mongodb-data-json.png)
 

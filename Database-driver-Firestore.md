@@ -116,7 +116,7 @@ The process for managing Firestore collections mirrors the familiar experience o
 To work with Firestore subcollections, follow these instructions:
 
 1. Open the collection in [Data Editor](Data-Editor) and click the Subcollections button ![](images/ug/subcollections-button.png)
-   located in the [right sidebar](Data-Editor#right-side-bar) to access the management interface for Firestore's subcollections.
+   located in the [right sidebar](Data-Editor#right-sidebar) to access the management interface for Firestore's subcollections.
 2. In the Subcollections window, you will find options to create new subcollections, delete the existing ones, or refresh the list
    to view the latest data.
 3. To add a Subcollection, click the **Create collection**
@@ -135,7 +135,7 @@ To view subcollections:
 
 ![](images/database/firestore/subcollection-button-location.png)
 
-> **Tip**: To view data in `JSON` format, click the corresponding button in the [left sidebar](Data-Editor#left-side-bar).
+> **Tip**: To view data in `JSON` format, click the corresponding button in the [left sidebar](Data-Editor#left-sidebar).
 
 ## Firestore features in DBeaver
 

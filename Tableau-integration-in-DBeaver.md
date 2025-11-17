@@ -123,7 +123,7 @@ This is how you can edit custom SQL queries using DBeaver:
    choose **Open Custom SQL**, or press the shortcut <kbd>F4</kbd>.
 
 2. The [SQL Editor](SQL-Editor) will open, where you can work with the query just like any other query in DBeaver. You can make
-   necessary changes, utilize [grouping](Panels#grouping-panel), [filters](Data-Filters), and other
+   necessary changes, utilize [grouping](Grouping-Panel), [filters](Data-Filters), and other
    functionalities, and save and execute the query to see the changes reflected in Tableau.
 
 > **Note**: It is essential to save the query in DBeaver to ensure that the changes are also reflected and saved in Tableau.

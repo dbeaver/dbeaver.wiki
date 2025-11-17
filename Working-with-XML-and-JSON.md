@@ -44,7 +44,7 @@ saving, and switching formats.
 
 > **Note**: The Value panel isn't available when working in the **XML** tab.
 
-> For more details, see [Panels](Panels#value-viewer).
+> For more details, see [Value Viewer](Value-Panel).
 
 ### Formatting options
 

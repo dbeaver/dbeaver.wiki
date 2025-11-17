@@ -19,7 +19,7 @@
 The default grid view of query results may look unremarkable. Use DBeaver's Charts feature to transform your `SELECT`
 queries into colorized charts. You can visualize data in **Bar**, **Line**, or **Pie** formats.
 
-Create a chart directly in the [SQL Editor](SQL-Editor), [Data Editor](Data-Editor) or [Grouping Panel](Panels#grouping-panel).
+Create a chart directly in the [SQL Editor](SQL-Editor), [Data Editor](Data-Editor) or [Grouping Panel](Grouping-Panel).
 It's a quick and simple way to bring your data to life.
 
 ## Creating Charts In SQL Editor

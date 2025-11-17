@@ -3,8 +3,8 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Top toolbar](#top-toolbar)
-- [Left side bar](#left-side-bar)
-- [Right side bar](#right-side-bar)
+- [Left sidebar](#left-sidebar)
+- [Right sidebar](#right-sidebar)
 - [Bottom toolbar](#bottom-toolbar)
 - [Table status indicators](#table-status-indicators)
 - [Column context menu](#column-context-menu)
@@ -20,7 +20,7 @@ The Data editor appears:
 * as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
 
 The Data editor allows to view and edit data of a database table or view.
-The central part of the Data editor is the data grid. The editor also provides [top toolbar](#top-toolbar), [bottom toolbar](#bottom-toolbar), [left side bar](#left-side-bar), [right side bar](#right-side-bar) and a filter field:
+The central part of the Data editor is the data grid. The editor also provides [top toolbar](#top-toolbar), [bottom toolbar](#bottom-toolbar), [left sidebar](#left-sidebar), [right sidebar](#right-sidebar) and a filter field:
 
 > To configure how data is displayed and edited, see [Data Editor preferences](Data-Editor-preferences).
 
@@ -39,8 +39,9 @@ The top toolbar contains the following buttons:
 | ![](images/filters/data_filters/Save-filter-settings-for-current-object.png) | **Save filter settings**                           | See [Save filter settings](Data-Filters#save-filter-settings) for more details.                                                                                         |
 | ![](images/ug/History-navigation.png)                                        | Forward and backward -  history navigation buttons | Navigate forward and backward in the Data Editor history, see the [history section](Navigation#history) of our article for more information.                            |
 
-## Left side bar
-The left side bar contains the following tabs:
+## Left sidebar
+
+The left sidebar contains the following tabs:
 
 |  Button                           | Name        | Description                                                                                                                                                                                                                                                                           |
 |-----------------------------------|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -50,12 +51,13 @@ The left side bar contains the following tabs:
 | ![](images/ug/Chart_button.png)   | **Chart**   | Switches to the  chart view. For more details on charts, see the [Managing Charts](Managing-Charts) article.                                                                                                                                                                       |
 | ![](images/ug/Record-button.png)  | **Record**  | - Same as pressing <kbd>Tab</kbd><br/>- Switches the positions of rows and columns so that the columns appear as rows, and the rows hide in one **Value** column. See details in the [Table vs. Record Views section](Data-View-and-Format#table-and-record-views) of our article. |
 
-## Right side bar
-The right side bar contains the following tabs (see the [Panels](Panels) for more information):
+## Right sidebar
+
+The right sidebar contains the following tabs (see the [Panels](Panels) for more information):
 
 | Button                                   | Name                               | Description                                                              |
 |------------------------------------------|------------------------------------|--------------------------------------------------------------------------|
-| ![](images/ug/Panels-button.png)         | **Panels**                         | Opens panels on the right side of the Data Editor.                       |
+| ![](images/ug/panels-button.png)         | **Panels**                         | Opens panels on the right side of the Data Editor.                       |
 | ![](images/ug/Calc-button.png)           | **Calc**                           | Opens the result cells calculation panel (`SUM`, `MAX`, `AVG`, etc.).    |
 | ![](images/ug/Grouping-button.png)       | **Grouping**                       | Opens grouping panel window tools.                                       |
 | ![](images/ug/Metadata-button.png)       | **Metadata**                       | Opens Metadata panel.                                                    |
@@ -65,9 +67,10 @@ The right side bar contains the following tabs (see the [Panels](Panels) for mor
 
 > **Note**: The **Result Details** panel is compatible with specific databases such
 > as [BigQuery](Database-driver-BigQuery), while the **Query Trace** panel is available for [Cassandra](Cassandra)
-> and Yugabyte CQL. For guidance on enabling **Query Trace**, see [Panels article](Panels#query-trace-panel).
+> and Yugabyte CQL. For guidance on enabling **Query Trace**, see [Query Trace Panel article](Query-Trace-Panel).
 
 ## Bottom toolbar
+
 The bottom toolbar provides the following buttons:
 
 | Button                                                | Name                                          | Description                                                                                                                                                                                          |
@@ -111,6 +114,7 @@ is a guide to understanding what each icon means and how it can help you:
 > **Tip**: In addition to table status indicators, you can highlight column headers. See [Hints](Data-View-and-Format#hints) for details.
 
 ## Column context menu
+
 Each column has a context menu, accessed by clicking the downward arrow button ![](images/ug/downward-arrow.png), providing different filter options.
 
 ![](images/ug/column-submenu.png)
@@ -137,7 +141,7 @@ following items:
 | **Generate Mock Data**  | Opens Mock Data Generator. See the [Mock Data Generation in DBeaver](Mock-Data-Generation-in-DBeaver) article.                                                                                                                                                                                                                                                                                                                                              |
 | **Logical structure**   | Opens a submenu allowing you to write virtual column expressions, including use of functions, namespaces, and special variables like `row` and `table`. See the article about [Virtual column expressions](Virtual-column-expressions).                                                                                                                                                                                                                              |
 | **Open with**           | Opens the data in external applications like Excel or a web browser.                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Toggle result panel** | Opens Value Viewer panel on the right side of the Data Editor.                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Toggle result panel** | Opens Value panel on the right side of the Data Editor.                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Refresh**             | Refreshes the whole results set including all items that are not visible on the screen.                                                                                                                                                                                                                                                                                                                                                                                 |
 
 ## Additional features
