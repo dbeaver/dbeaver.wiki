@@ -92,6 +92,8 @@ The results panel displays tabs with results in various formats. The tabs result
 instances of the [Data Editor](Data-Editor). You can create, edit and execute SQL scripts in the script panel and
 then see the results in the result tabs.
 
+> **Tip**: You can also visualize query results as charts to explore data patterns. For details, see [Charts](Managing-Charts).
+
 #### Multiple results in one tab
 
 You can view and manage multiple query results within a single tab.
