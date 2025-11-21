@@ -16,6 +16,8 @@ Here are the steps to configure Salesforce authentication:
 
 1. From the **Authentication** dropdown menu, select the **Salesforce password authentication** method.
 
+    ![](images/auth_methods/Salesforce/salesforce-password-authentication-configuration.png)
+
 2. Enter the username, password and security token that are associated with your Salesforce database in the **Username**,
     **Password** and  **Security token** fields respectively.
 
@@ -29,19 +31,25 @@ Here are the steps to configure Salesforce authentication:
     > **Tip**: If you check the **Save credentials locally** option, you will not be asked to input your credentials
     every time you connect.
 
-![](images/auth_methods/Salesforce/salesforce-password-authentication-configuration.png)
-
 ## OAuth authentication
 
 Follow these steps to configure Salesforce OAuth authentication:
 
 1. From the **Authentication** dropdown menu, select **Salesforce OAuth authentication**.
 
+    ![](images/auth_methods/Salesforce/salesforce-oauth-authentication-configuration.png)
+
 2. Enter the **Client ID** and **Client Secret** associated with your Salesforce application in their respective fields.
 
     > **Tip**: The **Client Secret** field is optional, but entering it will allow a more secure connection to your Salesforce account.
 
-3. Click the **Test Connection** button to verify your settings. If configured correctly, DBeaver will
-   establish a connection using the Salesforce OAuth authentication method. 
+3. In the **OAuth flow type** field, choose the authorization flow:
 
-![](images/auth_methods/Salesforce/salesforce-oauth-authentication-configuration.png)
+    - **Web Server Flow** - uses a browser-based login and authorization prompt for user-level access.
+    - **Client Credentials Flow** - uses application-level credentials for server-to-server authentication (no user
+      interaction required).
+   
+        > For setup steps, see [Salesforce Client Credentials Flow documentation](https://help.salesforce.com/s/articleView?id=xcloud.remoteaccess_oauth_client_credentials_flow.htm&type=5).
+
+4. Click the **Test Connection** button to verify your settings. If configured correctly, DBeaver will
+   establish a connection using the Salesforce OAuth authentication method. 

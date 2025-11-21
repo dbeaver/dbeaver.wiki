@@ -1,36 +1,57 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [UE, TE] -->
+<!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Default credentials](#default-credentials)
-- [Access key file](#access-key-file)
-- [Web browser or Single Sign On](#web-browser-or-single-sign-on)
+- [Key file](#key-file)
+- [Web browser](#web-browser)
+- [OAuth (Pregenerated)](#oauth-(pregenerated))
 <!-- END doctoc -->
 
 
-DBeaver is integrated with Google Cloud IAM authentication.  
-Thus it provides the possibility to authenticate in GCP to access your cloud databases. 
+DBeaver supports Google Cloud IAM authentication. 
+
+![](images/database/bigquery/bigquery-connection-main.png)
+
+Depending on how you authenticate in Google Cloud, choose one of the following credential types.:
 
 ## Default credentials
 
-When you use Default Credentials, Google Cloud will then try to determine credentials by using the standard credential providers chain:
+Use **Default credentials** to let Google Cloud find your credentials automatically. It looks through the following
+sources in order:
 
-1. Environment variables (GOOGLE_APPLICATION_CREDENTIALS)
-1. Identity token from GCP CLI
-1. The shared user or service credentials and config files (usually application_default_credentials.json in AppData)
-1. Google Compute Engine
+1. Environment variable `GOOGLE_APPLICATION_CREDENTIALS`
+2. Active GCP CLI session
+3. Shared user or service credentials file (for example, `application_default_credentials.json` in AppData)
+4. Google Compute Engine metadata
 
-Using default credentials is essentially the simplest way to integrate with various SSO providers and web identity providers as they usually provide credentials through config files.
+This is the easiest option if you already use GCP CLI or your system is configured with SSO or web identity credentials.
 
-Please read the [GCP authentication documentation](https://cloud.google.com/docs/authentication) for a detailed explanation.  
+> For details, see the [GCP authentication guide](https://cloud.google.com/docs/authentication/provide-credentials-adc).
 
-## Access key file
+## Key file
 
-You can provide the path to your service credentials or user credentials file in the "Configuration" field.
+Select **Key file** to manually provide a path to your credentials JSON file. This file contains private keys and
+authentication details for a user or service account.
 
-You can read more about User and Service authentication [here](https://cloud.google.com/docs/authentication#principals)
+> You can create or download a key file in the [Google Cloud Console](https://console.cloud.google.com/iam-admin/serviceaccounts).
+> For details, see [Create and manage service account keys](https://cloud.google.com/iam/docs/keys-create-delete).
 
-## Web browser or Single Sign On
+## Web browser
 
-Google Cloud Shell will be used for authentication.
-If your GCP account has a configured SSO portal, you can use a web-based SSO authorization.
+Select **Web browser** if your GCP account uses a web-based or SSO login. You’ll be redirected to the Google
+authorization page to sign in and grant access.
+
+> This option uses the
+> standard [OAuth 2.0 web server flow](https://developers.google.com/identity/protocols/oauth2/web-server) to authenticate
+> and obtain access tokens.
+
+## OAuth (Pregenerated)
+
+Use **OAuth (Pregenerated)** when you already have an existing OAuth setup. Enter the following values:
+
+- **Client ID** – the OAuth client identifier 
+- **Client Secret** – the client secret associated with your OAuth client
+- **Refresh Token** – a token that allows the product to refresh access automatically
+
+> For more details, see [OAuth application integration](https://cloud.google.com/iam/docs/workforce-oauth-app).

@@ -97,7 +97,7 @@ nav:
           - Redis: Redis.md
           - Salesforce:
               - Salesforce: Database-driver-Salesforce.md
-              - Salesforce native authentication: Authentication-Salesforce.md
+              - Salesforce authentication: Authentication-Salesforce.md
           - Teradata:
               - Teradata: Database-driver-Teradata.md
               - LDAP authentication in Teradata: Authentication-LDAP-Mechanism.md
@@ -298,12 +298,12 @@ nav:
   - Administration:
     - Admin preferences:
       - Admin manage preferences: Admin-Manage-Preferences.md
-      - Admin manage connections: Admin-Manage-Connections.md
       - Admin manage drivers: Admin-Manage-Drivers.md
       - Admin preference restrictions: Admin-Preference-Restrictions.md
       - Admin variables: Admin-Variables.md
     - General configuration:
       - Configuration files: Configuration-files-in-DBeaver.md
+      - Pre-configured database connections: Admin-Manage-Connections.md
       - Pre-configured variables: Pre-configured-Variables.md
       - How to set a variable if dbeaver.ini is read only: How-to-set-a-variable-if-dbeaver-ini-is-read-only.md
       - Command line: Command-Line.md
