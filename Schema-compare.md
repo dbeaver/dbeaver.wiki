@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to compare databases or schemas using DBeaver’s Schema Compare feature. Generate DDL scripts and migration reports." keywords="dbeaver compare two databases, dbeaver schema compare" headline="DBeaver Documentation | Schema Compare" -->
+<!-- frontmatter client=Desktop te_description="Compare database schema in Team Edition. Postgres schema compare with DDL scripts, migration reports, and Liquibase changelog support." description="Learn how to compare databases or schemas using DBeaver’s Schema Compare feature. Generate DDL scripts and migration reports." keywords="dbeaver compare two databases, dbeaver schema compare" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
@@ -7,7 +7,7 @@
 - [How it works](#how-it-works)
 - [What is possible to compare](#what-is-possible-to-compare)
 - [How to use schema compare](#how-to-use-schema-compare)
-  - [Step1. Select two entities to compare](#step1.-select-two-entities-to-compare)
+  - [Step 1. Select two entities to compare](#step-1.-select-two-entities-to-compare)
   - [Step 2. Check the selected entities](#step-2.-check-the-selected-entities)
   - [Step 3. Specify compare settings](#step-3.-specify-compare-settings)
   - [Step 4. Look at the comparison results and save the report](#step-4.-look-at-the-comparison-results-and-save-the-report)
@@ -52,9 +52,12 @@ Usually, you can compare the following database objects: **columns, primary keys
 
 ## How to use schema compare
 
-### Step1. Select two entities to compare
+### Step 1. Select two entities to compare
 
 1. Select the two objects (schemas, databases, or tables) you want to compare in the **Database Navigator**.
+
+    > **Tip**: You can start the compare through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+
 2. Open the context menu.
 3. Open the sub-menu **Compare/Migrate** and click the **Compare/Migrate Schema**. You'll see the comparison window.
 

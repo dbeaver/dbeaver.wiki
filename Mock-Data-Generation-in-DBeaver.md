@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Create sample data using a mock data generator. Use fake data to test databases. DBeaver supports all major RDBMS and customizable datasets." -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Learn basic database operations in DBeaver. Connect to databases, run queries, view data, and manage your database objects." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

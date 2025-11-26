@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Liquibase support in DBeaver: create and manage changelogs, use Schema Compare to track, manage, and apply database changes." -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

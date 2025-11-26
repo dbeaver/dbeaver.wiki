@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to set up SSL configuration, import an SSL certificate, and troubleshoot issues." keywords="dbeaver ssl, dbeaver ssl certificate, dbeaver ssl connection" headline="DBeaver Documentation | SSL Configuration" search.boost=4 -->
+<!-- frontmatter client=Desktop te_description="Configure SSL connections in DBeaver Team Edition. Set up secure database access, import certificates, and test encrypted connections." description="Learn how to set up SSL configuration, import an SSL certificate, and troubleshoot issues." keywords="dbeaver ssl, dbeaver ssl certificate, dbeaver ssl connection" headline="DBeaver Documentation | SSL Configuration" search.boost=4 -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

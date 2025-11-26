@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop te_description="Connect to Greenplum databases in DBeaver Team Edition. Setup guide for JDBC/ODBC drivers, SSH/SSL security, and connection configuration." description="Configure Greenplum drivers in DBeaver using JDBC/ODBC connections with SSH, SSL, and proxy support for secure database access." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

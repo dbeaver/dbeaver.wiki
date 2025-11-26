@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Manage AWS Keyspaces in DBeaver. Browse schemas, execute CQL queries, view data, and use administrative tools for Cassandra databases." -->
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

@@ -9,7 +9,7 @@
 - [Editing Chart Settings](#editing-chart-settings)
   - [Setting Axis X](#setting-axis-x)
   - [Setting Axis Y](#setting-axis-y)
-  - [Setting Other Options](#setting-other-options)
+  - [Options](#options)
     - [Copying to clipboard](#copying-to-clipboard)
     - [Exporting Charts](#exporting-charts)
     - [Printing Charts](#printing-charts)
@@ -44,7 +44,7 @@ in the left vertical toolbar. A chart based on your structured data will be crea
 
 ![](images/charts/chart_data_editor_generated.png)
 
-**Note**: By default, the data for Y-axis is taken from the first column of the table containing numeric values.
+> **Note**: By default, the data for Y-axis is taken from the first column of the table containing numeric values.
 
 ## Creating Charts In Grouping Panel
 
@@ -68,43 +68,48 @@ The following chart settings can be adjusted:
 
 ### Setting Axis X
 
-* In the **Column** drop down list of available columns select a column whose data will be used on X-axis of the bar
-   chart. Make sure you choose unique columns for X-axis.
-* Define a user-friendly axis name in the **Label** text field.
+- choose a column for the X-axis from the **Column** dropdown
+
+    > **Tip**: Make sure you choose unique columns for X-axis.
+
+- name the X-axis in the **Label** field
+- optionally, use **Order** to sort X-axis values in Ascending or Descending order
+
+    > **Note**: If both X and Y sorting are enabled, the Y-axis sorting takes precedence over the X-axis sorting.
 
 ### Setting Axis Y
 
-* In the **Column** drop down list of available columns, select a column whose data will be used on Y-axis of the bar
-   chart.<br> **Note**, that only numeric and string columns can be used for Y-axis.
-* Define a user-friendly axis name in the **Label** text field.
-* For advanced customization, you can use the **Parse value with regex** option. Regular expressions (regex) allow you to
+- choose a column for the Y-axis from the **Column** dropdown
+
+    > **Note**: Only numeric and string columns can be used for Y-axis.
+
+- label the Y-axis in the **Label** field
+- for advanced customization, you can use the **Parse value with regex** option. Regular expressions (regex) allow you to
    filter, match, or manipulate the column values according to specific patterns or criteria. This functionality offers
    precise control over the data displayed on the Y-axis, enabling you to create more refined visual representations. If
    you're unfamiliar with regular expressions, the [Regular Expressions Tutorial](https://www.regular-expressions.info/tutorial.html) 
    provides comprehensive guidance and examples.
+- optionally, use **Order** to sort Y-axis values in Ascending or Descending order
 
-### Setting Other Options
+    > **Note**: If both X and Y sorting are enabled, the Y-axis sorting takes precedence over the X-axis sorting.
+
+### Options
 
 You can also set the following chart options:
 
-* **Sample count** - maximum number of columns used for building a chart.
-* **Row count** - maximum number of rows used for building a chart.
-* **Chart Type** - you can choose how the data will be visualized in **Bar**, **Line**, or **Pie** formats.
-* **Sample function** - an aggregate function where the values of multiple rows are grouped together to form a single
-  summary value displayed on Y-axis.
-
-The following sample functions are supported:
-
- Name      | Description               
------------|---------------------------
- **AVG**   | Average value             
- **SUM**   | The sum of all values     
- **FIRST** | The first value           
- **LAST**  | The last value            
- **COUNT** | Total count of all values 
- **MIN**   | The minimum value         
- **MAX**   | The maximum value         
-
+| **Setting**         | **Description**                                                             |
+|---------------------|-----------------------------------------------------------------------------|
+| **Sample count**    | Maximum number of columns used to build the chart                           |
+| **Row count**       | Maximum number of rows used to build the chart                              |
+| **Sample function** | Aggregate multiple rows into a single summary value displayed on the Y axis |
+|                     | `AVG` - Average value                                                       |
+|                     | `SUM` - Sum of all values                                                   |
+|                     | `FIRST` - First value                                                       |
+|                     | `LAST` - Last value                                                         |
+|                     | `COUNT` - Total count of values                                             |
+|                     | `MIN` - Minimum value                                                       |
+|                     | `MAX` - Maximum value                                                       |
+| **Chart type**      | Choose how to visualize the data: **Bar**, **Line**, or **Pie**             |
 
 #### Copying to clipboard
 
@@ -121,8 +126,8 @@ You can print a chart by selecting the **Print...** option in the chart's contex
 #### Zooming and Viewing Options
 In the chart's context menu, you will find additional options for interacting with the chart:
 
-* **Zoom in**: Enlarge the view of the chart.
-* **Zoom out**: Reduce the view of the chart.
-* **Zoom Reset**: Return to the default zoom level.
-* **View as**: Change the visualization format of the chart. A submenu will appear, allowing you to select between
+- **Zoom in**: Enlarge the view of the chart.
+- **Zoom out**: Reduce the view of the chart.
+- **Zoom Reset**: Return to the default zoom level.
+- **View as**: Change the visualization format of the chart. A submenu will appear, allowing you to select between
 **Bar**, **Line**, or **Pie** formats.

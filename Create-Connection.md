@@ -30,7 +30,9 @@ one of the following:
 - Click the **New Connection Wizard** button ![](images/ug/new-connection-wizard-button.png) in the [**Toolbar**](Application-Window-Overview#toolbar) or in
   the [**Database Navigator**](Database-Navigator) view toolbar.
 
-![](images/ug/Wizard-select-connection.png)  
+![](images/ug/Wizard-select-connection.png)
+
+> **Tip**: You can start creating a connection through AI with a short request in AI chat. See [View and editor actions](View-and-Editor-Actions) for supported commands.
 
 To quickly find the needed driver for your database connection, you can:
 

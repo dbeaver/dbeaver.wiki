@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop te_description="Switch between light and dark themes in DBeaver Team Edition. Customize colors and adjust UI appearance settings to match your preferences." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -19,9 +19,9 @@ components. By default, DBeaver is configured to use the **Light** theme.
 
 2. Select from the following available themes:
 
-   - **Light**
-   - **Dark**
-   - **Classic**
+    - **Light**
+    - **Dark**
+    - **Classic**
 
 > **Note**: To fully apply the selected theme, you must restart DBeaver.
 

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Complete IBM DB2 documentation for DBeaver: JDBC driver setup, database objects, security settings, and DB2 features." keywords="dbeaver db2 driver download" headline="DBeaver Documentation | Connect to IBM DB2 with DBeaver" -->
+<!-- frontmatter client=Desktop te_description="DBeaver Team Edition IBM Db2 guide: connect to Db2 LUW, z/OS, and IBM i databases. Configure drivers, trace settings, and connections." description="Complete IBM DB2 documentation for DBeaver: JDBC driver setup, database objects, security settings, and DB2 features." keywords="dbeaver db2 driver download" headline="DBeaver Documentation | Connect to IBM DB2 with DBeaver" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

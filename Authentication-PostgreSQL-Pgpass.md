@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Connect to PostgreSQL with DBeaver using the PgPass method. Securely store your password in a .pgpass file and easily manage connections." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

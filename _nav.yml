@@ -3,18 +3,18 @@ nav:
       - Welcome: index.md
       - First steps: Getting-started.md
       - Installation: Installation.md
-      - Application overview: Application-Window-Overview.md
+      - Application window overview: Application-Window-Overview.md
       - Basic operations: Basic-operations.md
   - DBeaver configuration:
-      - User Interface: User-Interface-Themes.md
-      - Languages: UI-Language.md
+      - User interface: User-Interface-Themes.md
+      - Interface language: UI-Language.md
       - Accessibility: Accessibility-Guide.md
       - Toolbar customization: Toolbar-Customization.md
-      - Database Object Editor: Database-Object-Editor.md
+      - Database object editor: Database-Object-Editor.md
       - Reset UI settings: Reset-UI-settings.md
       - Shortcuts: Shortcuts.md
   - Security:
-      - Security in DBeaver PRO: Security-in-DBeaver-PRO.md
+      - Database security features: Security-in-DBeaver-PRO.md
       - Password secure storage:
           - Secure storage: Security.md
           - Master password: Managing-Master-Password.md
@@ -61,7 +61,7 @@ nav:
           - Kerberos: Kerberos-Authentication.md
       - Driver settings:
           - Driver manager: Driver-Manager.md
-          - ODBC JDBC driver: ODBC-JDBC-Driver.md
+          - ODBC & JDBC driver: ODBC-JDBC-Driver.md
           - File-based driver properties: File-based-driver-properties.md
           - How to add additional artifacts to the driver: How-to-add-additional-artifacts-to-the-driver.md
           - JDBC time zones: JDBC-Time-Zones.md
@@ -81,18 +81,18 @@ nav:
           - MariaDB: Database-driver-MariaDB.md
           - MongoDB:
               - MongoDB: MongoDB.md
-              - MongoDB native authentication: Authentication-MongoDB.md
+              - MongoDB authentication: Authentication-MongoDB.md
           - MySQL:
               - MySQL: Database-driver-MySQL.md
               - Two-factor authentication: Authentication-MySQL-Two-factor.md
           - Netezza: Database-driver-Netezza.md
           - Oracle:
               - Oracle: Oracle.md
-              - Oracle native authentication: Connecting-to-Oracle-databases.md
+              - Oracle authentication: Connecting-to-Oracle-databases.md
               - JDBC OCI driver: Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
           - PostgreSQL:
               - PostgreSQL: Database-driver-PostgreSQL.md
-              - pgpass: Authentication-PostgreSQL-Pgpass.md
+              - PgPass authentication: Authentication-PostgreSQL-Pgpass.md
               - SSPI (Windows SSO): Authentication-PostgreSQL-SSPI.md
           - Redis: Redis.md
           - Salesforce:
@@ -129,7 +129,7 @@ nav:
               - Databricks authentication: Authentication-Databricks.md
           - Snowflake:
               - Snowflake: Snowflake.md
-              - Snowflake native authentication: Authentication-Snowflake.md
+              - Snowflake authentication: Authentication-Snowflake.md
       - Embedded:
           - SQLite: Database-driver-SQLite.md
       - File drivers:
@@ -142,8 +142,8 @@ nav:
       - Graph:
           - Neo4j: Database-driver-Neo4j.md
   - Navigation:
-    - Database navigator:
-        - Database navigator: Database-Navigator.md
+    - Database Navigator:
+        - Database Navigator: Database-Navigator.md
         - Simple and advanced view: Simple-and-Advanced-View.md
         - Configuring filters: Configure-Filters.md
         - Filter database objects: Filter-Database-Objects.md
@@ -156,8 +156,8 @@ nav:
     - Search:
         - Search: Search-Tool.md
         - Data search: Data-Search.md
-        - Database full text search: DB-Full-Text-Search.md
-        - Database metadata search: DB-Metadata-Search.md
+        - Full-text search satabase: DB-Full-Text-Search.md
+        - Metadata search: DB-Metadata-Search.md
         - File search: File-Search.md
   - Properties Editor: Properties-Editor.md
   - Data Editor:
@@ -178,7 +178,7 @@ nav:
           - Result details Panel: Result-Details-Panel.md
           - Query trace Panel: Query-Trace-Panel.md
         - Managing charts: Managing-Charts.md
-        - Mock data: Mock-Data-Generation-in-DBeaver.md
+        - Mock data generation: Mock-Data-Generation-in-DBeaver.md
         - Dashboards: Dashboards.md
     - XML and JSON data: Working-with-XML-and-JSON.md
     - Dictionary data: Working-with-Dictionary-Data.md
@@ -198,7 +198,7 @@ nav:
     - Query development and assistance:
         - SQL Assist and Auto Complete: SQL-Assist-and-Auto-Complete.md
         - SQL templates: SQL-Templates.md
-        - SQL formatting: SQL-Formatting.md
+        - SQL query formatter: SQL-Formatting.md
         - Variables panel: Variables-panel.md
         - Spelling: Spelling.md
     - SQL generation: SQL-Generation.md
@@ -237,9 +237,14 @@ nav:
     - AI Assistant: AI-Smart-Assistance.md
     - Data privacy: AI-Assistance-and-Data-Privacy.md
     - Features:
-      - AI Chat:
-        - AI Chat: AI-chat.md
+      - AI chat:
+        - AI chat: AI-chat.md
         - Speech recognition: AI-speech-recognition.md
+      - AI functions:
+        - AI functions: AI-Functions.md
+        - Data transfer actions: Data-Transfer-Actions.md
+        - Advanced metadata actions: Advanced-Metadata-Read-Actions.md
+        - View and editor actions: View-and-Editor-Actions.md
       - Work with SQL:
         - Query suggestion: AI-query-suggestion.md
         - Explain query: AI-query-explanation.md
@@ -272,7 +277,7 @@ nav:
     - Backup and restore: Backup-Restore.md
     - Schema compare:
         - Schema compare: Schema-compare.md
-        - Using Liquibase in DBeaver: Using-Liquibase-in-DBeaver.md
+        - Liquibase support: Using-Liquibase-in-DBeaver.md
   - Tasks:
     - Task management: Task-Management.md
     - Task scheduler: Task-Scheduler.md

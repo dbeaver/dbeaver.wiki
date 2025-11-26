@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Install DBeaver Enterprise Edition for AI-powered SQL development, NoSQL support, advanced security, and enhanced database management tools." -->
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents

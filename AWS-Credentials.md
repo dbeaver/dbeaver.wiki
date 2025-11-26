@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to configure AWS credentials. This guide covers IAM authentication, access keys, AWS profiles, and Secrets Manager integration." keywords="dbeaver iam authentication" headline="DBeaver Documentation | AWS Credentials" -->
+<!-- frontmatter client=Desktop te_description="DBeaver Team Edition AWS credentials: configure IAM authentication for RDS databases using access keys, profiles, or Secrets Manager." description="Learn how to configure AWS credentials. This guide covers IAM authentication, access keys, AWS profiles, and Secrets Manager integration." keywords="dbeaver iam authentication" headline="DBeaver Documentation | AWS Credentials" -->
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

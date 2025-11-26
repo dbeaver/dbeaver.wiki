@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn to install and manage PostgreSQL extensions in DBeaver. This guide covers extension setup, usage, and removal with real SQL examples." -->
+<!-- frontmatter client=Desktop te_description="Learn about PostgreSQL extensions in DBeaver Team Edition. Discover tools for customizing and extending your database’s functionality." description="Learn to install and manage PostgreSQL extensions in DBeaver. This guide covers extension setup, usage, and removal with real SQL examples." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

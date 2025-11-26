@@ -1,0 +1,49 @@
+<!-- frontmatter client=Desktop status=new search.boost=1 -->
+<!-- META products: [LE, EE, UE, TE] -->
+<!-- version 25.3 -->
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+
+AI functions extend what the [AI Assistant](AI-Smart-Assistance) can do inside DBeaver. With them, the
+assistant can export or compare data, read sample rows for context, or open and manage views and editors just like you
+would through the UI. 
+
+> Functions work in [AI chat](AI-chat) and through the [ai command](AI-command). AI functions
+> never run actions silently. Each operation opens the corresponding wizard or view, so you stay in charge at every step.
+> By default, all functions are turned off. To use them, enable the checkboxes for the functions you need in the [AI settings](AI-Assistance-settings#functions).
+
+## Supported providers
+
+AI functions are available only with providers that support function calling (tools):
+
+- [OpenAI](AI-integration-with-OpenAI)
+- [Google Gemini](AI-integration-with-Google-Gemini)
+- [Anthropic Claude](AI-integration-with-Anthropic-Claude)
+- [Ollama](AI-integration-with-Ollama)
+
+> If your provider doesn’t support function calling, AI Assistant will continue to respond with text or SQL
+> suggestions as usual. Make sure the model you select supports tool calling.
+
+## Enable AI functions
+
+Before adjusting functions, make sure AI Assistant is enabled. For setup steps,
+see [AI Assistant settings](AI-Assistance-settings#ai-assistant-setup).
+
+1. Open **Window -> Preferences -> General -> AI -> Functions**
+2. Expand a category to see the available functions
+3. Select or clear the checkboxes to control what AI can access. 
+
+    > For detailed descriptions of each setting, see [Functions settings](AI-Assistance-settings#functions).
+
+    ![](images/ai/ai-functions-settings.png)
+
+> **Note**: If a functions isn’t enabled, the assistant falls back to a normal chat response.
+
+### Available functions
+
+AI functions are organized by category.
+
+| Category                                                            | Description                                                                            |
+|---------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| [Data transfer actions](Data-Transfer-Actions)                   | Import, export, and compare data or schemas using DBeaver’s transfer wizards. |
+| [Advanced metadata read actions](Advanced-Metadata-Read-Actions) | Read sample data or metadata for improved context and more accurate suggestions.       |
+| [View and editor actions](View-and-Editor-Actions)               | Open, close, or manage editors, views, and connections in the workspace.               |

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Configure MariaDB JDBC driver and MariaDB connection settings in DBeaver. Set up secure connections, ODBC drivers, and database features." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

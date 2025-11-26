@@ -3,10 +3,10 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Data migration process](#data-migration-process)
-- [Step 1 Define the data source](#step-1-define-the-data-source)
-- [Step 2 Define data transfer target type](#step-2-define-data-transfer-target-type)
-- [Step 3 Tables mapping](#step-3-tables-mapping)
-  - [Available options](#available-options)
+  - [Step 1 Define the data source](#step-1-define-the-data-source)
+  - [Step 2 Define data transfer target type](#step-2-define-data-transfer-target-type)
+  - [Step 3 Tables mapping](#step-3-tables-mapping)
+    - [Available options](#available-options)
     - [Target container and target table](#target-container-and-target-table)
     - [Specify target container](#specify-target-container)
     - [Define a target table](#define-a-target-table)
@@ -18,10 +18,10 @@
     - [Target DDL](#target-ddl)
     - [Mapping Rules](#mapping-rules)
   - [Keyboard Shortcuts](#keyboard-shortcuts)
-- [Step 4 Extraction settings](#step-4-extraction-settings)
-- [Step 5 Data load settings](#step-5-data-load-settings)
-- [Step 6 Confirm](#step-6-confirm)
-- [Step 7 Export completion notification](#step-7-export-completion-notification)
+  - [Step 4 Extraction settings](#step-4-extraction-settings)
+  - [Step 5 Data load settings](#step-5-data-load-settings)
+  - [Step 6 Confirm](#step-6-confirm)
+  - [Step 7 Export completion notification](#step-7-export-completion-notification)
 <!-- END doctoc -->
 
 > **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
@@ -31,7 +31,7 @@ within the same database.
 
 ## Data migration process
 
-## Step 1 Define the data source
+### Step 1 Define the data source
 
 To initiate the data migration, you need to select your data source. Follow the steps below:
 
@@ -42,17 +42,19 @@ To initiate the data migration, you need to select your data source. Follow the 
 
 ![](images/dt/dt_migration/database-navigator-export_menu.png)
 
-> **Tip**: You can export data from a custom SQL query. Execute the query and then choose **Export Data** from the results
-> context menu.
+Alternatively, you can export data from a custom SQL query. Execute the query and then choose **Export Data** from the results
+context menu.
 
-## Step 2 Define data transfer target type
+> **Tip**: You can start the migration through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+
+### Step 2 Define data transfer target type
 
 After selecting the data source, the next step is to specify the type of destination for the data transfer. Choose 
 **Database** type as the data transfer target and press **Next**. 
 
 ![](images/dt/dt_migration/data-transfer-export-target.png)
 
-## Step 3 Tables mapping
+### Step 3 Tables mapping
 
 Once you have chosen **Database** as the transfer target type, the next step involves mapping data. This process
 includes specifying options, selecting the target container, and setting other configurations. 
@@ -60,7 +62,7 @@ Configure your data mapping settings and press **Next** to proceed to the next s
 
 ![](images/dt/dt_migration/data-transfer-tables-mapping.png)
 
-### Available options
+#### Available options
 
 Buttons:
 
@@ -219,7 +221,7 @@ supported:
 | <kbd>Space</kbd> | Auto-assigns the target.               |
 | <kbd>Del</kbd>   | Sets mapping type to skip.             |
 
-## Step 4 Extraction settings
+### Step 4 Extraction settings
 
 After setting up your table mappings, the next step is to define how the data will be extracted from the source. The 
 **Extraction settings** tab offers various options to optimize this process. Configure these settings to suit your
@@ -235,7 +237,7 @@ specific data transfer requirements and press **Next**.
 | **Select row count**       | Enables a progress bar to display data migration status.                                                                                              |
 | **Fetch size**             | Indicates the number of rows fetched per server round trip, affecting extraction performance.                                                         |
 
-## Step 5 Data load settings
+### Step 5 Data load settings
 
 ![](images/dt/dt_migration/data-transfer-data-load-settings.png)
 
@@ -264,7 +266,7 @@ according to your needs and then press **Next**.
 | **Show finish message**                                      | If selected, a notification message will be shown when the transfer is finished.                                                                                                                                                                                     |
 | **Send results by E-Mail**                                   | Sends data transfer results by E-Mail on finish. Read our guide to [using email to transfer data](Data-transfer-email) to learn more.                                                                                                                             |
 
-## Step 6 Confirm
+### Step 6 Confirm
 
 ![](images/dt/dt_migration/data-transfer-confirm.png)
 
@@ -290,7 +292,7 @@ start the data transfer.
 
 Upon clicking **Proceed**, the data transfer process will initiate.
 
-## Step 7 Export completion notification
+### Step 7 Export completion notification
 
 If there are no errors, you will see a notification window indicating the successful completion of
 the export task. You can continue working with your database during the export process, as it will be performed in the

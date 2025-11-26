@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Execute Oracle SQLPlus scripts in DBeaver. Run scripts with SQLPlus commands, variables, and statements directly from your workspace." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

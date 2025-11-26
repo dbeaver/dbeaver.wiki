@@ -92,7 +92,7 @@ these steps to update your remote repository:
     ![](images/ug/git/commit-changes.png)
 
 2. In the **Git Staging** tab at the bottom, you will see **Unstaged Changes**. Use the **Add Selected files to the
-   index** ![](images/ug/git/add-selected-files-to-the-index-button.png) or **Add all files to the index ** ![](images/ug/git/add-all-files-to-the-index-button.png) button to stage the changes you want to commit. Enter a
+   index** ![](images/ug/git/add-selected-files-to-the-index-button.png) or **Add all files to the index** ![](images/ug/git/add-all-files-to-the-index-button.png) button to stage the changes you want to commit. Enter a
    commit message and then execute the commit using the **Commit** button or <kbd>Ctrl+Enter</kbd>. The commit will then
    be visible in the **History** tab (**Window -> Show view -> Other -> Version Control(Team) -> History**).
 

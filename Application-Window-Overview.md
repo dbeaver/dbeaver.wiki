@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Get a walkthrough of the DBeaver application window, which contains the menu bar, toolbar, workspace, and more." keywords="dbeaver split screen, dbeaver close split editor," headline="DBeaver Documentation | Application Window Overview" -->
+<!-- frontmatter client=Desktop description="DBeaver overview: explore the interface, workspace views, editors, and how to customize your database management environment." keywords="dbeaver split screen, dbeaver close split editor," -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

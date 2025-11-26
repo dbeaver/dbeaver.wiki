@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="How to install DBeaver: run the installer on Windows/macOS or use package managers on Linux. Includes OpenJDK—no Java license needed." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

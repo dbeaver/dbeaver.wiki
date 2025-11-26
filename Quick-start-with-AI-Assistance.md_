@@ -85,6 +85,19 @@ Prefer autocomplete-style help? Let AI suggest a full statement as ghost text ba
 
 See [AI query suggestion](AI-query-suggestion) for more details.
 
+## Use functions
+
+Run actions through plain language. AI can open tools, compare data, read a few sample rows, or export tables without
+you clicking through menus.
+
+> **Examples**:
+>
+> - compare stage.Album schema with prod.Album schema
+> - export these results as CSV
+> - import a CSV into stage.Album
+
+For details, see [AI functions](Data-Transfer-Actions).
+
 ## Fix an error when the query fails
 
 If the SQL fails, use AI to explain and repair it in one pass.

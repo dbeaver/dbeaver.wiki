@@ -25,3 +25,5 @@ To use Google Gemini as an AI provider in DBeaver, configure it as follows:
 | **Model**                             | Choose the AI model. Models are loaded dynamically and can be refreshed using the **Refresh models** button next to the field. You can also type a model name manually. |          |
 | **Temperature**                       | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                      | `0.0`    |
 | **Write Gemini queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                     | disabled |
+
+> **Tip**: If you use Gemini with a model that supports tool calling, [AI functions](AI-Functions) are available.

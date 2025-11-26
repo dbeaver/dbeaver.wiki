@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="DBeaver Cloud Explorer: browse and connect to AWS, GCP, and Azure databases. Centralized authentication—no manual configuration needed." -->
 <!-- META products: [UE, TE] -->
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href="/docs/cloudbeaver">CloudBeaver Enterprise</a>.
 <!-- START doctoc -->
@@ -98,7 +98,7 @@ To create an additional setup, click the **New** button
 |----------------------------|-----------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
 | **Default Credentials**    | Allows GCP to determine credentials using the standard credential providers.                                          | [GCP Default credentials](GCP-Credentials#default-credentials) |
 | **Web browser** or **SSO** | Allows you to authorize your connection through your Google account without needing a service or user-based key file. | [GCP SSO](GCP-SSO)                                             |
-| **Access key file**        | Allows you to provide the path to your service or user credentials files.                                             | [GCP Access key](GCP-Credentials#access-key-file)              |
+| **Access key file**        | Allows you to provide the path to your service or user credentials files.                                             | [GCP Access key](GCP-Credentials#key-file)                     |
 
 > **Tip**: For more details, see [how to connect Google database using Cloud Explorer](Google-Cloud-Explorer). 
 

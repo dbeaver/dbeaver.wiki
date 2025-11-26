@@ -12,9 +12,9 @@
 Data transfer is a crucial feature that enables you to export and import data in various formats as well as moving data
 between tables in the same or to different databases.
 
-> **Note**: The data transfer operation runs in the background, allowing you to continue working with your database
-> during the export or import process. However, try to avoid changing data in the tables that have been selected for
-> export or import until the process is complete.
+The data transfer operation runs in the background, allowing you to continue working with your database
+during the export or import process. However, try to avoid changing data in the tables that have been selected for
+export or import until the process is complete.
 
 ## Supported formats
 

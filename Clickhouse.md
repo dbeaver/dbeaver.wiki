@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop te_description="Connect to ClickHouse databases in Team Edition desktop. Configure connections, run queries, and manage your ClickHouse data sources." description="Learn how to set up ClickHouse using ODBC or JDBC driver in DBeaver, configure authentication, and connect securely to your database." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

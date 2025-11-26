@@ -1,7 +1,4 @@
----
-tags:
-  - Desktop client
----
+<!-- frontmatter client=Desktop te_description="Connect to Trino in Team Edition with the built-in Trino driver. Query data across sources with SSH, security, and SQL capabilities." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

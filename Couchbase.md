@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop te_description="DBeaver Team Edition Couchbase guide: connect, query with N1QL, view and edit JSON documents, and configure secure connections." description="Connect to Couchbase databases in DBeaver. Learn setup steps, driver configuration, authentication, and N1QL query execution for Couchbase." -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

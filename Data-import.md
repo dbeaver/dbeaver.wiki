@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Import CSV files to DBeaver tables with column mapping and data type settings. Also supports Excel, XML, and database-to-database transfers." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -22,6 +22,8 @@ DBeaver enables you to import data into tables. This guide explains the import p
    the **Database Navigator** section and then clicking on **Import Data**.
 
     ![](images/dt/xlsx/dt-xlsx-import-files.png)
+
+    > **Tip**: You can start the import through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
 
 2. In the window that appears, choose `XLSX` and click **Next**.
 

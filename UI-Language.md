@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop te_description="Change the UI language in Team Edition desktop. Set your preferred interface language for menus, dialogs, and all application elements." description="How to change DBeaver language: select your preferred interface language in preferences or edit the configuration file." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

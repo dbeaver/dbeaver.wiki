@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Connect to the Netezza database using DBeaver. Built-in Netezza connector supports JDBC/ODBC driver, SSH tunneling, SSL & proxy connections." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

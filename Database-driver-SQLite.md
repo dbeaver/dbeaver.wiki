@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop te_description="Connect to SQLite with ODBC driver support in DBeaver Team Edition. Configure native ODBC/JDBC drivers and manage your database connections." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

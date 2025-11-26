@@ -27,3 +27,5 @@ You will need the host address where Ollama is installed to proceed.
 | **Context size**                      | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. | `3000`                 |
 | **Temperature**                       | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                         | `0.0`                  |
 | **Write Ollama queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                        | disabled               |
+
+> **Tip**: If you use Ollama with a model that supports tool calling, [AI functions](AI-Functions) are available.

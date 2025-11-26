@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to backup and restore your database in DBeaver. See supported databases for these features." keywords="dbeaver backup, dbeaver restore, database backup and restore, sql server backup and restore" headline="DBeaver Documentation |  Backup and Restore Your Databases" -->
+<!-- frontmatter client=Desktop te_description="DBeaver Team Edition backup and restore guide: use native tools to dump and restore databases efficiently." description="Learn how to backup and restore your database in DBeaver. See supported databases for these features." keywords="dbeaver backup, dbeaver restore, database backup and restore, sql server backup and restore" headline="DBeaver Documentation |  Backup and Restore Your Databases" -->
 <!-- META products: [CE, EE, UE, TE] -->
 > **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop search.boost=4 -->
+<!-- frontmatter client=Desktop description="View and edit database tables in DBeaver's Data Editor. Fetch all rows, delete rows, copy with row numbers, and manage data easily." search.boost=4 -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

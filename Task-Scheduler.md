@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to use Task Scheduler, a feature that lets you schedule and automate routine tasks." keywords="dbeaver task scheduler, dbeaver schedule tasks" headline="DBeaver Documentation | Task Scheduler" -->
+<!-- frontmatter client=Desktop description="Automate database operations with task scheduler. Set up queries, backups, and data exports to run automatically for Postgres, MySQL, more." -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
@@ -48,8 +48,8 @@ To schedule a task:
     - task frequency (hourly, daily, weekly, etc.)
     - recurrence pattern
     - start time
-   
-    ![](images/ug/tools/task_scheduler/task-schedule-settings.png)
+    
+     ![](images/ug/tools/task_scheduler/task-schedule-settings.png)
 
       > **Note**: macOS and GNU/Linux has some [limitations](#unix-limitations).
 

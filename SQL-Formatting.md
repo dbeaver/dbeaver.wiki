@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Format SQL instantly in DBeaver. SQL query formatter with shortcuts: auto-format, change case, add comments, trim spaces. Right-click menu." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 
 To format an SQL text, select it and press <kbd>Ctrl+Shift+F</kbd> or right-click the selected text and click **Format -> Format SQL** on the context menu.

@@ -28,8 +28,9 @@ DBeaver allows you to export query results or tables. This guide explains the ex
 
     ![](images/dt/dt-export_menu.png)   
 
-    > **Note**: you can also export data from custom SQL query results. To do that, choose **Export data** in the results
-    > context menu.
+    Alternatively, you can also export data from custom SQL query results. To do that, choose **Export data** in the results context menu.
+
+    > **Tip**: You can start the export through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
 
 2. In the window that appears, choose `CSV` and click **Next**.  
 

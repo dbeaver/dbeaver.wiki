@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to configure a local database client for use with DBeaver, which is necessary for features like native backup and restore." keywords="dbeaver local client is not specified for connection, dbeaver mysql local client" headline="DBeaver Documentation | Local Client Configuration" -->
+<!-- frontmatter client=Desktop description="Configure local database clients in DBeaver for backup and restore. Step-by-step setup for Windows, Mac, and Linux with MySQL and PostgreSQL." keywords="dbeaver local client is not specified for connection, dbeaver mysql local client" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

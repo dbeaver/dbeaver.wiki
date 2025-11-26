@@ -24,6 +24,8 @@ differences in datasets that appear almost identical. This capability is essenti
 
 First, select the tables you wish to compare from the [Database Navigator](Database-Navigator).
 
+> **Tip**: You can start the compare through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+
 ![](images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
 
 ### Choose a comparison type

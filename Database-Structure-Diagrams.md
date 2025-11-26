@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to view a database schema in the standard ERD (Entity-Relationship Diagram) form and relations between tables inside the schema." headline="DBeaver Documentation | Database Structure Diagram" -->
+<!-- frontmatter client=Desktop te_description="View database schema diagrams in Team Edition. Visualize ER diagrams with table relationships, multiple notations, and export options." description="Learn how to view a database schema in the standard ERD (Entity-Relationship Diagram) form and relations between tables inside the schema." headline="DBeaver Documentation | Database Structure Diagram" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
