@@ -111,6 +111,9 @@ By default, all columns (`*`) from the tables you add are selected. To customize
 
 ![](images/visual_query_builder/selecting-columns-in-the-workspace.png)
 
+> **Tip**: Click **Hide unused columns** button (![](images/visual_query_builder/hide-unused-columns.png)) in the
+> toolbar to collapse columns you’re not using. Keys stay visible even when this option is on.
+
 #### Using the Columns tab in the Query settings
 
 - Select the **Columns** tab in the **Query settings**. In this tab, you can specify details related to the columns:

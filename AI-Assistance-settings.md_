@@ -78,6 +78,7 @@ confirmation prompt, or disable autocommit so changes must be committed manually
 | **Send unique and primary keys information** | Sends unique and primary key metadata to the AI provider. Improves the quality of query generation, especially for joins and constraints, but uses more tokens. | Off     |
 
 ### Scope settings
+<!-- version 25.3 -->
 
 | Setting                               | Description                                                                                                                                                                                                                                                                                                                                                              | Default |
 |---------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|

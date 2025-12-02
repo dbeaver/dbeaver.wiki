@@ -36,3 +36,4 @@ In addition to these general principles, each AI provider applies its own privac
 | **Google Gemini**    | Data is handled according to [Gemini privacy measures](https://ai.google.dev/terms).                                                                                        |
 | **Ollama**           | Ollama follows a local-first design: all AI processing happens on your machine or a self-hosted/company server, and prompts, code, or documents never leave your computer.  |
 | **Anthropic Claude** | Requests are processed according to [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). Review their terms to understand how your data is handled.       |
+| **Amazon Bedrock**   | Requests are processed under the [AWS privacy notice](https://aws.amazon.com/privacy/).                                                                                     |

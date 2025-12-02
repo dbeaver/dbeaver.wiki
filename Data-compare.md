@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="See how to compare table data or query results in DBeaver. Identify differences, export changes, and generate SQL scripts to sync your data." keywords="compare two tables, data compare, dbeaver compare two databases, dbeaver compare" headline="DBeaver Documentation | Data Compare" -->
+<!-- frontmatter client=Desktop description="See how to compare table data or query results in DBeaver. Identify differences, export changes, and generate SQL scripts to sync your data." keywords="compare two tables, data compare, dbeaver compare two databases, dbeaver compare" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
@@ -17,8 +17,8 @@
 DBeaver provides functionality to compare two tables or query results, which is useful when you need to identify minor
 differences in datasets that appear almost identical. This capability is essential for tasks such as:
 
-- Quickly visualizing and navigating differences.
-- Exporting data that differs between sources.
+- quickly visualizing and navigating differences
+- exporting data that differs between sources
 
 ## Steps for comparing data
 
@@ -32,15 +32,15 @@ First, select the tables you wish to compare from the [Database Navigator](Datab
 
 Select what you will compare by choosing the appropriate tab in the **Source** / **Target** windows.
 
-- **Tables**: Compare two tables.
+- **Tables**: compare two tables
 
     ![](images/ug/tools/data-compare/choose-tables.png)
 
-- **Table to Query**: Compare a table with the result of an SQL query.
+- **Table to Query**: compare a table with the result of an SQL query
 
     ![](images/ug/tools/data-compare/choose-query-and-table.png)
 
-- **Queries**: Compare the results of two SQL queries.
+- **Queries**: compare the results of two SQL queries
   When comparing the results of two SQL queries, you have two methods to perform this operation:
 
   - **Use Source/Target Query tabs**
@@ -95,13 +95,17 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 |------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Open viewer on finish**          | Opens the compare viewer for a visual overview of the differences once the comparison is complete.                                                                                                                            |
 | **Export compare results to file** | Exports the SQL script diff to a file. You can choose the output format and specify the output file path.                                                                                                                     |
+| **Apply changes to**               | Chooses which table the exported script updates. Pick **Source table** or **Target table** to define where the `diff` is applied.                                                                                             |
+| **Output order**                   | Controls how changes are sorted in the exported result. **Default** keeps the comparison order. **By type** groups inserts, updates, then deletes.                                                                            | 
+| **Output format**                  | Chooses how the results are written to the file. You can export an **SQL script** or an **HTML table**.                                                                                                                       | 
+| **Output file**                    | Sets the path and file name where DBeaver will save the exported diff.                                                                                                                                                        | 
 | **Limit compared rows to**         | Limits how many rows must be compared against each other before ending the comparison.                                                                                                                                        | 
 | **Limit different rows to**        | Limits how many rows must be differ between each other before ending the comparison.                                                                                                                                          | 
 | **Limit fetch size to**            | Determines how many rows should be fetched at once, which helps manage memory and performance during comparison.                                                                                                              | 
 | **Show modified rows**             | Determines whether modified rows should be included in the diff or not, allowing you to track changes in the data.                                                                                                            | 
 | **Show deleted rows**              | Determines whether deleted rows should be included in the diff or not, providing insight into data that has been removed from the database.                                                                                   |
 | **Show inserted rows**             | Determines whether newly inserted rows should be included in the diff or not, allowing you to see additions to the database.                                                                                                  |
-| **Store results in memory**        | Stores results in memory for further processing. Note that DBeaver might run out of memory when comparing large tables if this option is enabled. When disabled, results will be stored in a temporary database.              |
+| **Store results in memory**        | Stores results in memory for further processing. Note that DBeaver might run out of memory when comparing large tables if this option is enabled. When disabled, results will be stored in a temporary database.     |
 | **Open new connections**           | Opens new physical connections for data reading, which can help manage resources and ensure the stability of data comparison operations.                                                                                      |
 | **Query rows count**               | Queries row count before performing compare. This lets you track the progress of the comparison but may cause performance faults in some cases.                                                                               |
 | **Save task**                      | Opens the [**Save Task window**](Task-Management) to assist in creating a task during the compare process. This window provides options and settings for creating and configuring a task related to the compare operation. |                                                                                                                                                                                                                               
@@ -120,9 +124,9 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 Once you have configured all settings and clicked **Proceed**, the Data Compare wizard will perform the comparison
 operation:
 
-- An **Execution Log** window will display the progress and outcome of the comparison process.
-- Simultaneously, a separate window will open showing the comparison results. This window provides a detailed view
-  of differences between the datasets based on the specified settings.
+- an **Execution Log** window will display the progress and outcome of the comparison process.
+- simultaneously, a separate window will open showing the comparison results. This window provides a detailed view
+  of differences between the datasets based on the specified settings
 
 ![](images/ug/tools/data-compare/execution-log.png)
 

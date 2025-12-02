@@ -19,6 +19,7 @@ AI Assistant in DBeaver works with several AI providers.
 - [Google Gemini](AI-integration-with-Google-Gemini)
 - [Ollama](AI-integration-with-Ollama)
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
+- [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
 
 DBeaver isn’t affiliated with these providers. Integration with AI
 assistance is achieved through the public APIs. To use AI Assistant, sign up with a provider and [activate it](AI-Assistance-settings#ai-assistant-setup) in DBeaver.

@@ -39,4 +39,4 @@ Go to **Window -> Preferences -> General -> AI**.
 | **Transcript model**      | Selects the AI model used for converting speech to text  |
 | **Language**              | Sets the language for recognition and responses          |
 
-> **Tip**: See the full list of [AI settings](AI-Assistance-settings#ai-configuration).
+> **Tip**: See the full list of [AI settings](AI-Assistance-settings).

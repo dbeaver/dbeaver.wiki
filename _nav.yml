@@ -156,7 +156,7 @@ nav:
     - Search:
         - Search: Search-Tool.md
         - Data search: Data-Search.md
-        - Full-text search satabase: DB-Full-Text-Search.md
+        - Full-text search database: DB-Full-Text-Search.md
         - Metadata search: DB-Metadata-Search.md
         - File search: File-Search.md
   - Properties Editor: Properties-Editor.md
@@ -263,6 +263,7 @@ nav:
         - Google Gemini: AI-integration-with-Google-Gemini.md
         - Ollama: AI-integration-with-Ollama.md
         - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
+        - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
       - Disable AI Assistant: Disable-AI-assistance.md
   - Data transfer and schema compare:
     - Data transfer:

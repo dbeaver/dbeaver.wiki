@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to execute a query, explore result tabs, export results, and evaluate SQL expressions." keywords="query execution, sql execution, run sql queries, " headline="DBeaver Documentation | SQL Execution" -->
+<!-- frontmatter client=Desktop description="Learn how to execute a query, explore result tabs, export results, and evaluate SQL expressions." keywords="query execution, sql execution, run sql queries" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -22,18 +22,18 @@
 
 You can execute one query, a highlighted portion of a script, or a whole script. You can execute them using the following:
 
-* Shortcut key combinations (see details further in this article)
-* Tools in the main toolbar:
+- shortcut key combinations (see details further in this article)
+- tools in the main toolbar:
 
    ![](images/ug/Execute-buttons.png)
 
-> **Note**: toolbar is customizable. See [Toolbar Customization](Toolbar-Customization#sql-editor-toolbar-customization)
+> **Note**: Toolbar is customizable. See [Toolbar Customization](Toolbar-Customization#sql-editor-toolbar-customization)
 
-* Context menu (right-click the query):
+- context menu (right-click the query):
 
   ![](images/ug/execute-context-menu.png)
 
-* DBeaver main menu:
+- DBeaver main menu:
 
   ![](images/ug/Execute-main-menu.png)
 
@@ -70,9 +70,9 @@ Each script query is executed in a separate thread (that is, all queries are exe
 
 A single query may generate several result sets represented by tabs. These tabs are linked to the query they are executed from.
 
-* To close an individual tab, press <kbd>CTRL+Shift+&bsol;</kbd> or middle-click on a tab header.
-* To close all tabs expect current, click **Close all result tabs except this** on the context menu of this tab.
-* To close all tabs of the desired query, click **Close all result tabs of same query** on the context menu of this tab.
+- to close an individual tab, press <kbd>CTRL+Shift+&bsol;</kbd> or middle-click on a tab header
+- to close all tabs expect current, click **Close all result tabs except this** on the context menu of this tab
+- to close all tabs of the desired query, click **Close all result tabs of same query** on the context menu of this tab
 
 ### Naming
 
@@ -97,8 +97,8 @@ SELECT * FROM Album;
 
 In other cases, tabs are named in the form of <kbd>Results &lt;**A**&gt; (&lt;**B**&gt;)</kbd>, where:
 
-* **A** is _an index of query_
-* **B** is _an index of the result set of this query_
+- **A** is _an index of query_
+- **B** is _an index of the result set of this query_
 
 ### Pinning
 
@@ -113,17 +113,20 @@ Additionally, you can detach it from the application window using **Detach** fou
 After the tab is detached, it's still synchronized with the SQL editor, meaning you can edit and refresh data as long as the SQL editor that produced that tab is open. Once you close it, tabs become read-only.
 
 ## SQL Expression Evaluation
+
 To evaluate an SQL expression, right-click the expression and click **Execute -> Evaluate SQL expression** on the context menu. This command performs a query of **SELECT [expression] FROM DUAL** type:
 
 ![](images/ug/Evaluate-SQL-expression.png)
 
 ## Row Count
+
 If you want to know how many rows an SQL query will produce, you need to apply the Row Count feature – highlight and right-click the SQL text and then click **Execute** -> **Select row count** on the context menu:
 
 ![](images/ug/Row-Count.png)
 
 ## Query Export
-It might be useful to export a query if you have a long-running query and you do not need to see its results in the results panel. You can directly export the current query results to a file/table by right-clicking the query and then clicking **Execute** -> **Export From Query** on the context menu:
+
+It might be useful to export a query if you have a long-running query, and you do not need to see its results in the results panel. You can directly export the current query results to a file/table by right-clicking the query and then clicking **Execute** -> **Export From Query** on the context menu:
 
 ![](images/ug/Export-from-Query.png)
 
@@ -230,4 +233,4 @@ Upon every execution of the parameterized query, DBeaver brings up the **Bind pa
 
 ## Miscellaneous
 
-- To open the definition of the database object currently in focus (under cursor) in a viewer/editor, press <kbd>F4</kbd>.  
+To open the definition of the database object currently in focus (under cursor) in a viewer/editor, press <kbd>F4</kbd>.  
