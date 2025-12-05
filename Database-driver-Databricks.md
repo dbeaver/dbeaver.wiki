@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Select driver](#select-driver)
 - [Databricks specialty](#databricks-specialty)
 - [Setting up](#setting-up)
 - [Databricks connection settings](#databricks-connection-settings)
@@ -21,13 +20,6 @@ This guide provides instructions on how to set up and use Databricks with DBeave
 Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
 selecting the `Databricks` option to connect to the Databricks database. If you have not yet created a
 connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
-
-## Select driver
-
-DBeaver supports two Databricks drivers:
-
-- **Databricks OSS** (`1.0.9-oss` and higher versions) – recommended for latest features, open source compliance, and long-term support  
-- **Databricks** (`2.7.4`) – use only if you rely on specific legacy features
 
 ![](images/database/databricks/databricks-drivers.png)
 

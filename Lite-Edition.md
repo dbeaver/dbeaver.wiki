@@ -95,7 +95,6 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **CrateDB**                                                                          |                                -                                |
 | **CrateDB (Legacy)**                                                                 |                                -                                |
 | [**Databricks**](Database-driver-Databricks)                                      |                                ✓                                |
-| [**Databricks OSS**](Database-driver-Databricks)                                  |                                ✓                                |
 | **Dameng**                                                                           |                                -                                |
 | [**Db2 for IBM i**](Database-driver-IBM-Db2)                                      |                                ✓                                |
 | [**Db2 for LUW**](Database-driver-IBM-Db2)                                        |                                -                                |
