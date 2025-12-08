@@ -14,7 +14,7 @@ nav:
       - Reset UI settings: Reset-UI-settings.md
       - Shortcuts: Shortcuts.md
   - Security:
-      - Database security features: Security-in-DBeaver-PRO.md
+      - Security in DBeaver PRO: Security-in-DBeaver-PRO.md
       - Password secure storage:
           - Secure storage: Security.md
           - Master password: Managing-Master-Password.md

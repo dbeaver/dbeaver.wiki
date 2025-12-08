@@ -81,6 +81,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Apache Arrow**                                                                     |               Not available in Community Edition                |
 | **Apache Calcite Avatica**                                                           |                                ✓                                |
 | **Apache Kylin**                                                                     |                                -                                |
+| **Aurora DSQL**                                                                      |               Not available in Community Edition                |
 | **Azure SQL Server**                                                                 |                                ✓                                |
 | **Babelfish via TDS (beta)**                                                         |                                ✓                                |
 | **CUBRID**                                                                           |                                ✓                                |
@@ -108,11 +109,13 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Exasol**                                                                           |                                ✓                                |
 | **FerretDB**                                                                         |               Not available in Community Edition                |
 | **Firebird**                                                                         |                                ✓                                |
+| [**Firestore**](Database-driver-Firestore)                                        |               Not available in Community Edition                |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |
 | **GaussDB**                                                                          |                                -                                |
 | [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |
 | **Google Cloud Spanner**                                                             |                                ✓                                |
 | [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |
+| **Greengage**                                                                        |               Not available in Community Edition                |
 | **H2 Embedded**                                                                      |                                ✓                                |
 | **H2 Embedded V.2**                                                                  |                                -                                |
 | **H2 Server**                                                                        |                                ✓                                |
@@ -196,9 +199,11 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [**CSV**](Database-driver-CSV)                                            |                                +                                |
 | **DBF**                                                                      |                                -                                |
 | [**DocumentDB**](AWS-DocumentDB)                                          |               Not available in Community Edition                |
+| [**DynamoDB**](AWS-DynamoDB)                                              |               Not available in Community Edition                |
 | **Elasticsearch**                                                            |                                ✓                                |
 | **Gemfire XD**                                                               |                                -                                |
 | [**Google BigQuery**](Database-driver-BigQuery)                           |                                ✓                                |
+| [**Google Cloud Bigtable**](Google-Bigtable)                              |               Not available in Community Edition                |
 | [**InfluxDB**](InfluxDB)                                                  |               Not available in Community Edition                |
 | [**InfluxDB 2**](InfluxDB)                                                |               Not available in Community Edition                |
 | [**InfluxDB 3**](InfluxDB)                                                |               Not available in Community Edition                |

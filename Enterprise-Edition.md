@@ -119,6 +119,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | **Apache Arrow**                                                                     |               Not available in Community Edition                |
 | **Apache Calcite Avatica**                                                           |                                ✓                                |
 | **Apache Kylin**                                                                     |                                -                                |
+| **Aurora DSQL**                                                                      |               Not available in Community Edition                |
 | **Azure SQL Server**                                                                 |                                ✓                                |
 | **Babelfish via TDS (beta)**                                                         |                                ✓                                |
 | **CUBRID**                                                                           |                                ✓                                |
@@ -151,6 +152,7 @@ specifying whether the Enterprise Edition offers enhanced features compared to t
 | [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |
 | **Google Cloud Spanner**                                                             |                                ✓                                |
 | [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |
+| **Greengage**                                                                        |               Not available in Community Edition                |                -                 |
 | **H2 Embedded**                                                                      |                                ✓                                |
 | **H2 Embedded V.2**                                                                  |                                -                                |
 | **H2 Server**                                                                        |                                ✓                                |

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [EE, UE, TE] -->
-> **Note**: This driver is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- META products: [LE, EE, UE, TE] -->
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Firestore specialty](#firestore-specialty)
