@@ -47,10 +47,12 @@ driver must be selected:
 <!-- PRO versions: [UE, TE] start -->
 <!--
 
-> **Tip**: DBeaver can connect to the AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+> DBeaver can connect to the AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+> 
+> ![](images/ug/cloud-explorer/aws-cloud-services.png)
 
 -->
-<!-- PRO versions: [UE] end -->
+<!-- PRO versions: [UE, TE] end -->
 
 ## Redshift specialty
 

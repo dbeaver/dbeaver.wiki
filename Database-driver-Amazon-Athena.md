@@ -21,15 +21,16 @@ our [Creating a Connection](Create-Connection) article provides detailed guidanc
 
 ![](images/database/athena/athena-drivers.png)
 
-<!-- PRO versions: [UE] start -->
+<!-- PRO versions: [UE, TE] start -->
 <!--
 
 
-> **Tip**: DBeaver can connect to the AWS Athena databases using the [Cloud Explorer](AWS-Cloud-Explorer).
-
+> DBeaver can connect to the AWS Athena databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+> 
+> ![](images/ug/cloud-explorer/aws-cloud-services.png)
 
 -->
-<!-- PRO versions: [UE] end -->
+<!-- PRO versions: [UE, TE] end -->
 
 ## Athena specialty
 

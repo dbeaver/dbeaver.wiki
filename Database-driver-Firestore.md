@@ -27,10 +27,10 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 <!-- PRO versions: [UE, TE] start -->
 <!--
 
-> **Tip**: DBeaver can connect to the Firestore databases using the [Cloud Explorer](AWS-Cloud-Explorer).
+> DBeaver can connect to the Firestore databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 
 -->
-<!-- PRO versions: [UE] end -->
+<!-- PRO versions: [UE, TE] end -->
 
 ## Firestore specialty
 

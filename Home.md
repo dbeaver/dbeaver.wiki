@@ -120,6 +120,7 @@ Focused on usability, DBeaver offers:
   - ### Cloud
     - #### AWS
       - [Athena](Database-driver-Amazon-Athena)
+      - [Aurora DSQL](Database-driver-Aurora-DSQL) ![](images/commercial.png)
       - [DocumentDB](AWS-DocumentDB) ![](images/commercial.png)
       - [DynamoDB](AWS-DynamoDB) ![](images/commercial.png)
       - [Keyspaces](AWS-Keyspaces) ![](images/commercial.png)

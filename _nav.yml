@@ -106,6 +106,7 @@ nav:
       - Cloud:
           - AWS:
               - Athena: Database-driver-Amazon-Athena.md
+              - Aurora DSQL: Database-driver-Aurora-DSQL.md
               - DocumentDB: AWS-DocumentDB.md
               - DynamoDB: AWS-DynamoDB.md
               - Keyspaces: AWS-Keyspaces.md

@@ -33,10 +33,11 @@ Windows environment. If this process is unsuccessful, manual path configuration 
 On macOS, DBeaver actively tries to find local database tools automatically, covering a range of installations without
 requiring specific configurations from the user.
 
-> Tips:
-> * **For PostgreSQL on macOS**: Installing the `libpq` package may help DBeaver automatically detect the client.
+> **Tip**:
+> 
+> - **For PostgreSQL on macOS**: Installing the `libpq` package may help DBeaver automatically detect the client.
     Use `brew install libpq` in your terminal.
-> * **For MySQL Users on macOS**: To facilitate automatic client detection by DBeaver, consider adding
+> - **For MySQL Users on macOS**: To facilitate automatic client detection by DBeaver, consider adding
     the `mysql-client` package. This can be done using the command `brew install mysql-client` in the terminal.
 
 If you encounter any issues with automatic detection, or if you're on a Linux system, follow the subsequent manual
