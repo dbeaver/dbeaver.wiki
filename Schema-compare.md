@@ -3,179 +3,138 @@
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Databases supporting schema comparison](#databases-supporting-schema-comparison)
-- [How it works](#how-it-works)
-- [What is possible to compare](#what-is-possible-to-compare)
-- [How to use schema compare](#how-to-use-schema-compare)
-  - [Step 1. Select two entities to compare](#step-1.-select-two-entities-to-compare)
-  - [Step 2. Check the selected entities](#step-2.-check-the-selected-entities)
-  - [Step 3. Specify compare settings](#step-3.-specify-compare-settings)
-  - [Step 4. Look at the comparison results and save the report](#step-4.-look-at-the-comparison-results-and-save-the-report)
-  - [Step 4. Comparison results](#step-4.-comparison-results)
-- [Quote objects names in the report](#quote-objects-names-in-the-report)
-- [Compare logs](#compare-logs)
-- [Liquibase Changelog generation](#liquibase-changelog-generation)
-- [Save operation as a task](#save-operation-as-a-task)
-- [Using schema compare with Liquibase PRO key](#using-schema-compare-with-liquibase-pro-key)
+- [Schema Compare process](#schema-compare-process)
+  - [Select two entities to compare](#select-two-entities-to-compare)
+  - [Specify objects for comparison](#specify-objects-for-comparison)
+  - [Schema Compare settings](#schema-compare-settings)
+  - [Results view](#results-view)
+    - [Save operation as a task](#save-operation-as-a-task)
+- [Schema Compare global preferences](#schema-compare-global-preferences)
+- [Troubleshooting](#troubleshooting)
 <!-- END doctoc -->
 
-## Databases supporting schema comparison
+DBeaver lets you compare two database structures and see how they differ. You can compare schemas or full
+databases, view the changes in a clean diff, and generate scripts to bring one side in sync with the other. Under the
+hood, DBeaver uses Liquibase snapshots to read metadata from both sides and highlight the differences between
+them.
 
-| ----------------------- | ----------------------- |
-|-------------------------|-------------------------|
-| 	Cockroach	             | 	Oracle		               |
-| 	Databricks	            | 	PostgreSQL	            |
-| 	DB2		                  | 	Redshift	              |
-| 	Derby	                 | 		SAP HANA	             |
-| 	EnterpriseDB	          | 	Snowflake	             |
-| 	Firebird	              | 	SQLite		               |
-| 	Greenplum	             | 	SQLServer	             |
-| 	Informix	              | 	Teradata	              |
-| 	MySQL/MariaDB	         | 	Vertica		              |	
-| 	Netezza		              | 	YugabyteDB	            |
-| 	DB2i		                 | 	         	             |
+> Schema Compare works with most major [databases](Structure-and-Data-Compare#supported-databases) and
+> structural [objects](Structure-and-Data-Compare#objects-included-in-comparison) supported by your database.
 
-## How it works
+## Schema Compare process
 
-You can compare two schema/database structures and generate a report in the following formats:
+### Select two entities to compare
 
-- DDL script (series of create/alter/drop statements)
-- Diff diagram (sort of [Diagram](ER-Diagrams))
-- Liquibase changelog
-- Liquibase change report (JSON, YAML, or plaintext)
+1. In the **Database Navigator**, select two objects you want to compare - schemas or databases, depending on what your
+   database supports
 
-## What is possible to compare
+    > **Tip**: You can also start a compare through AI by sending a short request in AI chat. For supported commands,
+    see [Data transfer actions](Data-Transfer-Actions).
 
-In most cases, you can compare **schemas, databases, or tables**. However, some databases (such as SQLite and Firebird) do not have catalogs and schemes that can be compared. In this case (and only for these databases), it is possible to compare the entire **datasources**.
+2. Open the context menu
+3. Choose **Compare/Migrate** -> **Compare/Migrate Schema** to open the comparison window
 
-Usually, you can compare the following database objects: **columns, primary keys, foreign keys, indexes**, and so on (it depends on your database). If you want to compare more objects, such as **check constraints, procedures, functions, triggers**, you need to enable [Liquibase PRO](#using-schema-compare-with-liquibase-pro-key).
+    ![](images/ug/tools/schema_compare/schema-compare-navigator.png)
 
-## How to use schema compare
+### Specify objects for comparison
 
-### Step 1. Select two entities to compare
+1. Make sure you selected the correct objects
 
-1. Select the two objects (schemas, databases, or tables) you want to compare in the **Database Navigator**.
+    > **Tip**: If needed, switch source and target using **Swap sources**.
 
-    > **Tip**: You can start the compare through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+    ![](images/ug/tools/schema_compare/schema-compare-settings.png)
 
-2. Open the context menu.
-3. Open the sub-menu **Compare/Migrate** and click the **Compare/Migrate Schema**. You'll see the comparison window.
+    Select only containers that actually hold tables:
 
-![](images/ug/tools/schema_compare/schema_compare_navigator.png)
+    - **Schemas** - when the database supports schemas
+    - **Databases** - when the database uses catalogs but not schemas
+    - **Individual objects** - such as tables or views, when supported by the driver
+    - **Datasources** - when the database doesn’t support schemas or catalogs
 
-### Step 2. Check the selected entities
+    > **Tip**: Use [Preferencies](#schema-compare-global-preferences) to adjust additional Schema Compare options.
 
-Re-validate that you have chosen the correct objects to compare. You can change target and source containers by clicking the **Swap sources**. 
+2. If everything looks right, click **Next** to continue to comparison settings
 
-![](images/ug/tools/schema_compare/schema_compare_settings.png)
+### Schema Compare settings
 
-> **Note**: You must select only those schemas/directories/containers that contain tables:
+1. Review and adjust the settings you want to use
 
-- Schemas – if the database supports schemas. 
-- Databases – if the database supports catalogs and does not support schemas. 
+     ![](images/ug/tools/schema_compare/schema-compare-settings-types.png)
 
+    | Setting                       | Description                                                                                                                                                                                                                     |
+    |-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Export result to the file** | Additionally saves the generated diff to a file.                                                                                                                                                                                |
+    | **Output folder**             | Folder where the generated file will be saved. Enabled only when **Export result to the file** is turned on.                                                                                                                    |
+    | **Output file pattern**       | Lets you use variables such as database name or timestamp to build the file name. Enabled only when **Export result to the file** is turned on. See more details about [Pre-configured variables](Pre-configured-Variables). |
+    | **Report Engine**             | Selects the output format: **DDL**, **Change Log**, **JSON**, **YAML**, or **Plain text**. Enabled only when **Export result to the file** is turned on.                                                                        |
+    | **Object types**              | Chooses which structural objects to include in comparison (tables, columns, keys, views, etc.). With Liquibase PRO, you can work with extended metadata. For details, see the [Liquibase PRO guide](Liquibase-PRO).          |
+    | **Create missing objects**    | Enables generation of `CREATE` statements for objects missing on target.                                                                                                                                                        |
+    | **Alter existing objects**    | Enables generation of `ALTER` statements for changed objects.                                                                                                                                                                   |
+    | **Drop unexpected objects**   | Enables generation of `DROP` statements for objects missing on source.                                                                                                                                                          |
+    | **Case insensitive compare**  | Ignores case differences in object names (`test` vs `TesT`).                                                                                                                                                                    |
 
-![](images/ug/tools/schema_compare/schema_compare_container_error.png)
-
-- Datasources – if there is no support for schemas or catalogs.
-
-![](images/ug/tools/schema_compare/schema_compare_schemaless.png)
-
-If everything is correct, click **Next**. You'll see the comparison settings.
-
-### Step 3. Specify compare settings
-
-1. If you want to export the comparison result in a file, select **Export result to the file** option, then specify the folder and file name. You can use variables in the file name. Click on the field with a file name to see a list of available variables.  
-
-2. Select the report format in the **Report Engine** field. 
-
-    ![](images/ug/tools/schema_compare/schema_compare_change_engine.png)
-
-3. You can simply exclude specific types of objects from comparison.  
-For example, it is possible not to show sequences, views, or external keys in the final comparison result.
-
-4. You can also specify which changes should be processed: create, drop, or alter. By default, all kinds of changes are enabled. If you do not want to compare objects with equal names but in different cases (like "test" and "TesT"), enable the **Case insensitive compare**.
-(Note: This settings section is unavailable for the generation changelog process.)
-
-![](images/ug/tools/schema_compare/schema_compare_settings_types.png)
+2. Click **Proceed** to generate the diff report
 
 <!-- PRO versions: [UE] start -->
 <!--
 
-> **Tip**: You can export the results of a schema compare operation to a remote file system
+> **Tip**: You can export the results of a Schema Compare operation to a remote file system
 > via [Cloud Storage](Cloud-Storage) using the **Browser remote file system**
 > button ![](images/dt/Browser-remote-file-system-button.png).
 
 -->
 <!-- PRO versions: [UE] end -->
 
-### Step 4. Look at the comparison results and save the report
+### Results view
 
-Click **Proceed** to generate a diff report.  
+By default, you get a **DDL** diff. It shows the `CREATE`, `ALTER`, and `DROP` statements you need to run to make the
+target schema match the source schema.
 
-### Step 4. Comparison results
+![](images/ug/tools/schema_compare/schema-compare-result-ddl.png)
 
-By default, DDL diff is generated. It contains a series of creating, altering, and/or dropping statements that will
-modify the schema on the right side. Thus, it will make it identical to the schema on the left side.
+Use the action panel to manage the results:
 
-![](images/ug/tools/schema_compare/schema_compare_result_ddl.png)
+| Button/Option      | Description                                                                                                              |
+|--------------------|--------------------------------------------------------------------------------------------------------------------------|
+| **All**            | Enables all changes in the changes tree.                                                                                 |
+| **None**           | Disables all changes in the changes tree.                                                                                |
+| **Refresh Report** | Updates the comparison report to reflect any changes made to the selection or schema.                                    |
+| **Show log**       | Opens the Schema Compare log. You can control the log detail level in [Preferences](#schema-compare-global-preferences). |
+| **Export**         | Exports the current diff report to a `.txt` file.                                                                        |
+| **Save**           | Saves the current state of the report.                                                                                   |
+| **Copy**           | Copies the generated SQL or report text to the clipboard.                                                                |
+| **Open in Editor** | Opens the current diff report in the [SQL Editor](SQL-Editor).                                                        |
+| **Migrate**        | Executes the generated SQL statements on the target database, applying all selected changes.                             |
 
-This comparison interface provides a suite of options to manage your results effectively:
+> **Warning**: Migration can’t be undone automatically. Make sure you have a [backup or can restore](Backup-Restore)
+> the target database before applying changes.
 
-| Button/Option      | Description                                                                                  |
-|--------------------|----------------------------------------------------------------------------------------------|
-| **All**            | Enables all changes in the changes tree on the left side of the diff page.                   |
-| **None**           | Disables all changes in the changes tree on the left side of the diff page.                  |
-| **Refresh Report** | Updates the comparison report to reflect any changes made to the selection or schema.        |
-| **Show log**       | For detailed information about logs, refer to the section [Compare logs](#compare-logs).     |
-| **Export**         | Exports the current diff report to a `.txt` file.                                            |
-| **Save**           | Saves the current state of the report.                                                       |
-| **Copy**           | Copies the generated SQL or report text to the clipboard for easy pasting elsewhere.         |
-| **Open in Editor** | Opens the current diff report in the SQL Editor for further editing or review.               |
-| **Migrate**        | Executes the generated SQL statements on the target database, applying all selected changes. |
+#### Save operation as a task
 
-## Quote objects names in the report
+If you run Schema Compare regularly, save it as a task. You can execute the task at any time or
+add it to a [schedule](Task-Scheduler).
 
-For the objects in the report to be dressed in quotation marks, select the `Quote all objects names` option in Preferences.
+You can also include Schema Compare in a [composite task](Composite-Tasks). For example, if you export the result
+as a script, the next step in the composite task can run that script automatically.
 
-![](images/ug/tools/schema_compare/schema_compare_preferences.png)
+## Schema Compare global preferences
 
-## Compare logs
+Go to **Preferences -> Editors -> Schema Compare** to configure global Schema Compare settings.
 
-To get acquainted with the comparison logs, you first specify the logging level on the **Preferences-> Editors-> Schema Compare** preference page. Specify one of the logging levels and click on **Apply**. By default, the logging level is the OFF level. To get complete information, you can choose the DEBUG level.
+| Setting                                    | Description                                                                                                                                                                         |
+|--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Create missing objects**                 | Include `CREATE` statements for objects that exist only on the source side.                                                                                                         |
+| **Alter existing objects**                 | Include `ALTER` statements for objects that differ between sides.                                                                                                                   |
+| **Drop unexpected objects**                | Include `DROP` statements for objects that exist only on the target side.                                                                                                           |
+| **Case insensitive compare**               | Ignore case differences in object names when comparing structures. The exact behavior depends on the database.                                                                      |
+| **Quote all objects names in the DDL log** | Define how object names are quoted in the generated DDL log. When enabled, all object names are quoted. Otherwise, only reserved words or names with special characters are quoted. |
+| **Log Level**                              | Set how much detail appears in the log: **OFF**, **SEVERE**, **WARNING**, **INFO**, **DEBUG**.                                                                                      |
+| **Import Liquibase Pro Key**               | Import a Liquibase PRO license key. For details, see [Liquibase PRO](Liquibase-PRO).                                                                                             |
 
-![](images/ug/tools/schema_compare/schema_compare_log_levels.png)
+## Troubleshooting
 
-After comparing operations, click the `Show log` button. A log will be open in the Editor, and the content of this log will depend on the logging level you choose in the settings. Log level changes from preferences will not be applied to the comparison wizard if it is already open in another window. Close and open the schema compare wizard in this case.
+If a comparison fails or produces unexpected results, try reducing the set of objects you compare. Some databases
+supported by Liquibase may expose metadata differently through JDBC.
 
-![](images/ug/tools/schema_compare/schema_compare_show_logs.png)
-
-## Liquibase Changelog generation
-
-Suppose you want to create a report about the objects in your table container (similar to the metadata dump operation).
-In that case, you can select in the navigator tree on your container **Compare/Migrate** -> **Liquibase changelog** command.
-
-![](images/ug/tools/schema_compare/schema_changelog_input.png)
-
-One or several table containers can be chosen. The report will contain creation statements of
-tables/views/keys/sequences - metadata from the table containers. But without data from tables/views. You can use this
-report in the future to restore the structure of your database.
-
-![](images/ug/tools/schema_compare/schema_changelog_result.png)
-
-## Save operation as a task
-
-If you plan to constantly use the comparison or generation changelog/schema comparison, exporting the result as a file, you can save this as a task. The task can be completed anytime and put on the [schedule](Task-Scheduler). 
-
-![](images/ug/tools/schema_compare/schema_compare_as_task.png)
-
-Also, generating a changelog or schema comparison can be part of the [composite task](Composite-Tasks). For example, if you keep the log as a script with a certain name, then the implementation of this script can be set by the second operation of the composite task.
-
-![](images/ug/tools/schema_compare/schema_compare_as_composite_task.png)
-
-## Using schema compare with Liquibase PRO key
-
-With a Liquibase Pro key, you can unlock advanced schema comparison features in DBeaver, including support for
-functions, procedures, and extended [Pro objects](Using-Liquibase-in-DBeaver#object-types-being-compared-by-liquibasepro).
-
-> For steps to set up Liquibase, see the [Liquibase setup guide](Using-Liquibase-in-DBeaver).
+[Turn off specific object types](#schema-compare-settings) - such as sequences or views - and
+run the comparison again. This often helps when a driver returns incomplete or unusual metadata.

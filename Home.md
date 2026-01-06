@@ -239,7 +239,7 @@ Focused on usability, DBeaver offers:
 - ## AI
   - [AI Assistant](AI-Smart-Assistance-in-DBeaver-Community)
   - [Data privacy](AI-Assistance-and-Data-Privacy)
-- ## Data transfer and schema compare
+- ## Data transfer and compare
   - ### [Data transfer](Data-transfer)
     - [Data import](Data-import)
       - [Data import and replace](Data-Import-and-Replace)
@@ -247,15 +247,17 @@ Focused on usability, DBeaver offers:
     - [Data transfer external storage](Data-transfer-external-storage) ![](images/commercial.png)
     - [Data migration](Data-migration)
     - [Data transfer via email](Data-transfer-email) ![](images/commercial.png)
-  - [Data compare](Data-compare) ![](images/commercial.png)
-  - [Backup and restore](Backup-Restore)
-  - ### Schema compare
+  - ### [Compare and migrate tools](Structure-and-Data-Compare)
     - [Schema compare](Schema-compare) ![](images/commercial.png)
-    - [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver) ![](images/commercial.png)
+    - [Liquibase changelog](Liquibase-Changelog) ![](images/commercial.png)
+    - [Liquibase PRO](Liquibase-PRO) ![](images/commercial.png)
+    - [Data compare](Data-compare) ![](images/commercial.png)
+    - [Simple structure compare](Simple-Structure-Compare)
 - ## [Task management](Task-Management)
   - [Task scheduler](Task-Scheduler) ![](images/commercial.png)
   - [Composite tasks](Composite-Tasks) ![](images/commercial.png)
 - ## Integrated tools
+  - [Backup and restore](Backup-Restore)
   - [GIT integration](Project-team-work) ![](images/commercial.png)
   - [Tableau integration](Tableau-integration-in-DBeaver) ![](images/commercial.png)
   - [Database debugger (PostgreSQL)](PGDebugger) ![](images/commercial.png)

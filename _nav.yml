@@ -266,25 +266,27 @@ nav:
         - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
         - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
       - Disable AI Assistant: Disable-AI-assistance.md
-  - Data transfer and schema compare:
-    - Data transfer:
-        - Data transfer: Data-transfer.md
-        - Data import: Data-import.md
-        - Data import and replace: Data-Import-and-Replace.md
-        - Data export: Data-export.md
-        - Data transfer external storage: Data-transfer-external-storage.md
-        - Data migration: Data-migration.md
-        - Data transfer via email: Data-transfer-email.md
-    - Data compare: Data-compare.md
-    - Backup and restore: Backup-Restore.md
-    - Schema compare:
-        - Schema compare: Schema-compare.md
-        - Liquibase support: Using-Liquibase-in-DBeaver.md
+  - Data transfer:
+      - Data transfer: Data-transfer.md
+      - Data import: Data-import.md
+      - Data import and replace: Data-Import-and-Replace.md
+      - Data export: Data-export.md
+      - Data transfer external storage: Data-transfer-external-storage.md
+      - Data migration: Data-migration.md
+      - Data transfer via email: Data-transfer-email.md
+  - Structure and data compare:
+      - Structure and data compare: Structure-and-Data-Compare.md
+      - Data compare: Data-compare.md
+      - Schema compare: Schema-compare.md
+      - Liquibase changelog: Liquibase-Changelog.md
+      - Liquibase PRO: Liquibase-PRO.md
+      - Simple structure compare: Simple-Structure-Compare.md
   - Tasks:
     - Task management: Task-Management.md
     - Task scheduler: Task-Scheduler.md
     - Composite tasks: Composite-Tasks.md
   - Integrated tools:
+    - Backup and restore: Backup-Restore.md
     - GIT integration: Project-team-work.md
     - Tableau integration: Tableau-integration-in-DBeaver.md
     - Database debugger (PostgreSQL): PGDebugger.md
