@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="View and manage database object properties in DBeaver. Edit table structures, modify columns, configure constraints, and save changes." te_description="View and manage database object properties in DBeaver Team Edition. Edit table structures, modify columns, configure constraints, and save changes." keywords="properties editor" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

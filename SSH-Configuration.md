@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Configure SSH tunnels in DBeaver for secure database access with authentication and port forwarding." te_description="Configure SSH tunnels in DBeaver Team Edition for secure database access with authentication and port forwarding." keywords="dbeaver ssh tunnel" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

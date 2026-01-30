@@ -29,11 +29,11 @@ In DBeaver you can customize how your data is displayed to suit your needs.
 
 You can switch between data presentations based on your needs.
 
-| **Button**                                 | **View**                  | **Description**                            |
-|--------------------------------------------|---------------------------|--------------------------------------------|
-| ![Grid button](images/ug/Grid-button.png)  | **Grid**                  | Displays data in a grid, similar to Excel. |
-| ![Text button](images/ug/Text-button.png)  | **Text**                  | Shows data in plain text format.           |
-| ![XML button](images/ug/xml-button.png)    | **XML** ![](images/commercial.png) | Shows XML data (for XML tables only).      |  
+| **Button**                                | **View**                  | **Description**                            |
+|-------------------------------------------|---------------------------|--------------------------------------------|
+| ![Grid button](images/ug/Grid-button.png) | **Grid**                  | Displays data in a grid, similar to Excel. |
+| ![Text button](images/ug/Text-button.png) | **Text**                  | Shows data in plain text format.           |
+| ![XML button](images/ug/XML-button.png)   | **XML** ![](images/commercial.png) | Shows XML data (for XML tables only).      |  
 
 > **Tip**: Use <kbd>CTRL+~</kbd> to toggle between views.
 

@@ -111,6 +111,12 @@ If you need to work with columns using the keyboard, you can select an entire co
 
 ### Diagrams
 
-[**Diagrams**](ER-Diagrams) are fully accessible with the keyboard and the NVDA screen reader. You can move inside the table, move or resize it, and listen to the screen reader pronounce the table name and column names inside that table.
+[**Diagrams**](ER-Diagrams) are fully accessible with the keyboard and the NVDA screen reader.
 
-[Learn more about Diagram shortcuts](ER-Diagrams#bindings)
+- Use arrow keys to move between tables.
+- Press <kbd>Spacebar</kbd> to select the current table.
+- Press <kbd>.</kbd> to enter move or resize mode.
+- Use arrow keys to move or resize the table, then press <kbd>Enter</kbd> to confirm.
+- While a table is focused, the screen reader announces the table name and its columns.
+
+> For the full list of shortcuts, see [Diagram shortcuts](Shortcuts#diagrams).

@@ -78,5 +78,5 @@ Follow these steps to configure Databricks Personal Access Token authentication:
 
 Besides OAuth and Personal Access Token, you can also use:
 
-- [Native Database authentication](Authentication-Database-Native)  
+- [Username/password](Authentication-Database-Native)  
 - [DBeaver Profile authentication](Authentication-DBeaver-profile)

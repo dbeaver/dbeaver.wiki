@@ -2,7 +2,7 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Database native authentication](#database-native-authentication)
+- [Database username/password authentication](#database-username/password-authentication)
 - [SSO authentication](#sso-authentication)
 - [Private key authentication](#private-key-authentication)
 <!-- END doctoc -->
@@ -11,11 +11,11 @@ DBeaver supports Snowflake's password, SSO ![](images/commercial.png), and priva
 
 > For more details on Snowflake authentication, see [Snowflake documentation](https://docs.snowflake.com/en/user-guide).
 
-## Database native authentication
+## Database username/password authentication
 
 To connect using your Snowflake username and password:
 
-1. In the **Authentication** list, select **Database native**.
+1. In the **Authentication** list, select **Username/Password**.
 2. Enter your Snowflake **Username** and **Password**.
 3. (Optional) Enter a **Role** if you use role-based access control (RBAC).
 4. (Optional) In **Authenticator**, choose the authenticator name (default is `snowflake`).

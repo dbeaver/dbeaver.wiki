@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Track and manage SQL query history in DBeaver. Filter queries, configure automatic cleanup, and view execution statistics." te_description="Track and manage SQL query history in Team Edition desktop. Filter queries, configure automatic cleanup, and view execution statistics." keywords="sql query history, query logging" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

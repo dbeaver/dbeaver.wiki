@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Set DBeaver variables when dbeaver.ini is read-only. Use config.ini for Flatpak or Snap installations to configure system properties." te_description="Set DBeaver Team Edition variables when dbeaver.ini is read-only. Use config.ini for Flatpak or Snap installations to configure system properties." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

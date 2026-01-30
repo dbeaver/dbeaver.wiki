@@ -2,49 +2,66 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Editing XML and JSON data](#editing-xml-and-json-data)
-  - [Editing JSON data](#editing-json-data)
-  - [Editing XML data](#editing-xml-data)
-- [Working with XML and JSON data in the Value panel](#working-with-xml-and-json-data-in-the-value-panel)
+- [From the Data Editor cell](#from-the-data-editor-cell)
+- [From the Value panel](#from-the-value-panel)
   - [Formatting options](#formatting-options)
 <!-- END doctoc -->
 
 
 DBeaver supports XML and JSON column types (in relational databases) by using standard JDBC interfaces. This feature was added in JDBC4 so you will need JDBC4 compliant driver for your database.
 
-## Editing XML and JSON data
+You can view and edit XML and JSON data in different ways:
 
-You can interact with XML/JSON data directly in the **Data Editor**.
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
 
-### Editing JSON data
 
-You can edit JSON data directly in the cell. For more complex or large JSON datasets, use the full-size editor:
+## From the XML and JSON tabs in the Data Editor
 
-1. Click a cell containing JSON data.
+In document-oriented databases such as MongoDB, and in some relational databases, you can edit XML and JSON data using a
+dedicated **XML** and **JSON** tabs in the [Data Editor left sidebar](Data-Editor#left-sidebar).
+
+This editor supports advanced navigation features, including code folding, and is intended for working with structured
+and large values.
+
+To edit data:
+
+1. Open the **Data Editor**.
+2. Switch to the **XML** or **JSON** tab on the left sidebar.
+
+You can edit the content directly in this tab.
+
+![](images/ug/XML-tab-in-Data-Editor.png)
+
+> **Note**: Availability of the XML and JSON tabs depends on the database type and driver capabilities.
+
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
+
+## From the Data Editor cell
+
+You can edit XML and JSON values directly from a [Data Editor](Data-Editor) cell.
+
+For small values, edit the content directly in the cell.
+
+For large or complex values, open the full-size editor:
+
+1. Click a cell containing data.
 2. Press <kbd>Shift+Enter</kbd> to open the full-size editor in a new tab.
 
 ![](images/ug/JSON_editor.png)
 
-> **Tip**: Use **Auto Format** to adjust spacing and indentation for better readability. Shortcut: <kbd>
-> Ctrl+Shift+F</kbd>.
+> **Tip**: Use **Auto Format** to adjust spacing and indentation for better readability. Shortcut: <kbd>Ctrl+Shift+F</kbd>.
 
-### Editing XML data
+## From the Value panel
 
-To work with XML data, switch to the **XML** tab available on the left side of the **Data Editor**. You can edit XML
-content directly within this tab.
-
-![](images/ug/XML-tab-in-Data-Editor.png)
-
-## Working with XML and JSON data in the Value panel
-
-You can also interact with XML/JSON data using the **Value panel**, which provides tools for formatting, uploading,
+You can interact with XML and JSON data using the [Value panel](Value-Panel), which provides tools for formatting, uploading,
 saving, and switching formats.
 
+> **Note**: The Value panel isn't available when working in the [Data Editor left sidebar](Data-Editor#left-sidebar).
+
 ![](images/ug/XML-in-Value-panel.png)
-
-> **Note**: The Value panel isn't available when working in the **XML** tab.
-
-> For more details, see [Value Viewer](Value-Panel).
 
 ### Formatting options
 

@@ -76,7 +76,7 @@ Focused on usability, DBeaver offers:
     - [Pending transactions](Pending-Transactions)
     - [Auto and manual commit modes](Auto-and-Manual-Commit-Modes)
   - ### Database authentication models
-    - [Database native](Authentication-Database-Native)
+    - [Username/password](Authentication-Database-Native)
     - [DBeaver profile](Authentication-DBeaver-profile) ![](images/commercial.png)
     - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png)
     - [Kerberos](Kerberos-Authentication) ![](images/commercial.png)
@@ -217,9 +217,9 @@ Focused on usability, DBeaver offers:
   - [PostgreSQL Arrays](PostgreSQL-Arrays)
   - [PostgreSQL Extensions](PostgreSQL-Extensions)
 - ## [Entity relation diagrams](ER-Diagrams)
-  - [Database structure diagrams](Database-Structure-Diagrams)
+  - [How to use diagrams](How-to-use-Diagrams)
   - [Custom diagrams](Custom-Diagrams)
-  - [Edit mode for diagrams](Edit-mode) ![](images/commercial.png)
+  - [Edit mode](Edit-mode) ![](images/commercial.png)
 - ## Cloud services
   - ### [Cloud explorer](Cloud-Explorer) ![](images/commercial.png)
     - [AWS cloud explorer](AWS-Cloud-Explorer) ![](images/commercial.png)

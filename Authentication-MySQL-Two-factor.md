@@ -8,7 +8,7 @@
 
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
-In addition to Database Native authentication, DBeaver also provides an option for Two-Factor Authentication (2FA). This
+In addition to username/password authentication, DBeaver also provides an option for Two-Factor Authentication (2FA). This
 feature requires a secondary password, offering enhanced security for database connections.
 
 ![](images/auth_methods/Two_factor/mysql-twofactor-authentication-configuration.png)

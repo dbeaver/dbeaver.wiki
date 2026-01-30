@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how DBeaver connects with Tableau data for easier management of underlying database connections and custom SQL queries." -->
+<!-- frontmatter client=Desktop description="Learn how DBeaver connects with Tableau data for easier management of underlying database connections and custom SQL queries." te_description="Connect Team Edition to Tableau databases, edit custom SQL queries, and view Tableau charts directly in DBeaver's interface." keywords="tableau integration" -->
 <!-- META products: [EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

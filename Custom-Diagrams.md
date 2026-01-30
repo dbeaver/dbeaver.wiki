@@ -3,36 +3,80 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Create a custom diagram](#create-a-custom-diagram)
+  - [From the Menu Bar](#from-the-menu-bar)
+  - [From the Project Explorer](#from-the-project-explorer)
+  - [Create Diagram wizard](#create-diagram-wizard)
+- [Work with a custom diagram](#work-with-a-custom-diagram)
+  - [Combine tables from different connections](#combine-tables-from-different-connections)
+  - [Create custom relationships](#create-custom-relationships)
 <!-- END doctoc -->
 
 
-You can create custom Diagrams that can contain any tables, relations and notes.  
-However, even custom diagrams may contain only real existing database entities (tables). 
+Custom diagrams let you work with database structure in a separate visual workspace. You can combine tables,
+relationships, and notes in a single diagram without modifying the database schema. 
 
-![](images/ug/Custom-diagram.png)
+> **Important**: Even in custom diagrams, you can use only existing database objects.
+
+![](images/erd/Custom-diagram.png)
 
 ## Create a custom diagram
 
-You can create a custom diagram in one of the ways:
+You can create a custom diagram in two ways.
 
-1. On the DBeaver main menu, click **File -> New**. Then in the new diagram wizard, click **DBeaver -> ER Diagram**, and then **Next**:  
+### From the Menu Bar
 
-    ![](images/ug/ERD-Wizard.png)  
-   
-2. In the [Project Explorer](Project-Explorer) view, right-click the **Diagrams** node and then click **Create New Diagram** on the context menu.
+1. In the [Menu Bar](Application-Window-Overview#menu-bar), click **File -> New**.
+2. In the wizard, select **DBeaver -> ER Diagram** and click **Next**.
 
-    ![](images/ug/ERD-Create-from-Project-Explorer.png)
+### From the Project Explorer
 
-In both cases, in the Diagram Create Wizard, specify the diagram name and (optional) choose the initial diagram contents (set of tables):  
+1. In the [Project Explorer](Project-Explorer), right-click the **Diagrams** node.
+2. Choose **Create New Diagram**.
 
-![](images/ug/ERD-Create-custom-diagram.png)
+### Create Diagram wizard
 
-The new diagram appears in a separate editor. Now you can drag-n-drop any number of tables into it. You can add tables from different connections as well as from different database types (for example, combine Oracle and MySQL tables in one and the same diagram).
+In both cases, the **Create Diagram** wizard opens. Specify the diagram name and optionally select initial tables to add
+to the diagram.
 
-You can also add notes and custom relations (associations) using the ERD palette on the left side of diagram tab - see details in the [Diagrams](ER-Diagrams) article. For example, to create a diagram similar to the one shown at the beginning of this article, you need to:
+## Work with a custom diagram
 
-1. Add required tables and relationships between them and move them around to create a well-shaped structure (see _Structure Adjustment_ section of the [Diagrams](ER-Diagrams) article).
-2. Add notes (see the _Notes_ section of the [Diagrams](ER-Diagrams) article).
-3. Stretch the notes to cover the intended tables, then send the notes to the back, and then set a color to the tables and notes (see the _View Adjustment_ section of the [Diagrams](ER-Diagrams) article).
+The diagram opens in a separate editor. You can drag and drop any number of tables into it, including tables from
+different connections and database types, such as combining Oracle and MySQL tables in a single diagram.
 
-Undo/redo functions are fully supported in diagram editing.
+In a custom diagram, you can:
+
+- combine tables from different connections and database types
+- add notes to document structure or decisions
+- create custom relationships for analysis
+
+    > **Note**: Relationships created in custom diagrams are stored as [virtual foreign keys](Virtual-Keys).
+
+All changes affect only the diagram and don’t modify the database. To create, modify, or delete database objects,
+use [Edit mode](Edit-mode).
+
+> For details on working with diagram elements, layout, styles, notation, and export options,
+> see [How to use Diagrams](How-to-use-Diagrams).
+
+### Combine tables from different connections
+
+To add tables to a custom diagram, drag database objects from the [Database Navigator](Database-Navigator) and drop
+them onto the diagram canvas.
+
+You can add tables from different connections and even from different database types, for example, combine Oracle and
+MySQL tables in a single diagram.
+
+### Create custom relationships
+
+Custom relationships are used for analysis and documentation purposes. To create a relationship:
+
+1. Select **Connection** from the **Palette** panel.
+2. Click the source table, then the target table.
+
+    ![](images/erd/erd-custom-relationships.png)
+
+3. Select the columns to define the relationship.
+
+    ![](images/erd/erd-virtual-foreign-key.png)
+
+     > **Note**: Relationships created in custom diagrams are stored as [virtual foreign keys](Virtual-Keys) and don’t affect the
+     database.

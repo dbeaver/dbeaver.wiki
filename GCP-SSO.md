@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Authenticate to GCP databases using Google Cloud SSO in DBeaver. Install GCP CLI and connect through browser-based login without key files." te_description="Authenticate to GCP databases using Google Cloud SSO in DBeaver Team Edition. Install GCP CLI and connect through browser-based login without key files." keywords="gcp sso, gcloud auth add account" -->
 <!-- META products: [UE, TE] -->
 > **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

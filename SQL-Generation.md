@@ -3,8 +3,9 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Generate SQL Scripts](#generate-sql-scripts)
-  - [From Data Editor](#from-data-editor)
-  - [From Database Navigator](#from-database-navigator)
+  - [Generate SQL in the Data Editor](#generate-sql-in-the-data-editor)
+  - [Generate SQL in the Database Navigator](#generate-sql-in-the-database-navigator)
+- [Generate SQL in the Diagrams](#generate-sql-in-the-diagrams)
   - [Additional Settings](#additional-settings)
 - [Read Data in SQL Console](#read-data-in-sql-console)
   - [Save Your Scripts](#save-your-scripts)
@@ -16,7 +17,8 @@ feature is accessible from two main areas within the application: the [Data Edit
 the [Database Navigator](Database-Navigator).
 
 ## Generate SQL Scripts
-### From Data Editor
+
+### Generate SQL in the Data Editor
 
 You can automatically generate SQL statements based on the selected database object in the Data Editor. To do this:
 
@@ -30,7 +32,7 @@ You can automatically generate SQL statements based on the selected database obj
 
 ![](images/ug/Generate-SQL-from-Data-Editor.png)
 
-### From Database Navigator
+### Generate SQL in the Database Navigator
 You can also generate SQL scripts directly from the Database Navigator. To do this:
 
 1. Right-click on a database object in the Database Navigator.
@@ -42,6 +44,20 @@ You can also generate SQL scripts directly from the Database Navigator. To do th
 4. The generated SQL statement will appear in a new window for you to review and copy.
 
 ![](images/ug/Generate-SQL-from-Database-Navigator.png)
+
+## Generate SQL in the Diagrams
+
+You can automatically generate SQL statements from selected tables in a [Diagram](ER-Diagrams).
+
+To generate SQL from a diagram:
+
+1. Select one or more tables in the diagram
+2. Right-click the selected tables
+3. Click **Generate SQL**
+4. Choose the SQL command you want to generate
+5. The generated statement will appear in a new window for you to review and copy
+
+> **Tip**: To generate a `JOIN`, select multiple tables before opening the context menu.
 
 ### Additional Settings
 

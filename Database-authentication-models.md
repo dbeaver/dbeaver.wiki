@@ -6,7 +6,7 @@
 - [Kerberos](#kerberos)
 - [Oracle Wallet](#oracle-wallet)
 - [Oracle OS auth](#oracle-os-auth)
-- [Oracle native database auth](#oracle-native-database-auth)
+- [Oracle username/password auth](#oracle-username/password-auth)
 - [AWS IAM auth](#aws-iam-auth)
 <!-- END doctoc -->
 
@@ -55,9 +55,9 @@ Parameter | Description
 ---|---
 Model ID | oracle_os
 
-## Oracle native database auth
+## Oracle username/password auth
 
-Oracle native database authentication
+Oracle username/password authentication
 
 Parameter | Description
 ---|---

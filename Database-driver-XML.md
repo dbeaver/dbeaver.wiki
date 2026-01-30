@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Run SQL to XML queries in DBeaver with the XML driver. Execute complex queries with WHERE, JOIN, and GROUP BY on XML data sources." te_description="Run SQL to XML queries in DBeaver Team Edition with the XML driver. Execute complex queries with WHERE, JOIN, and GROUP BY on XML data sources." keywords="sql to xml query, xml jdbc" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

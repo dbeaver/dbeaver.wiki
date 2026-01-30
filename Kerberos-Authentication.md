@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to configure Kerberos authentication on the client machine where DBeaver is installed. See the list of supported databases." keywords="dbeaver kerberos authentication, kerberos authentication for oracle, kerberos authentication for postgresql" headline="DBeaver Documentation | Kerberos Authentication" -->
+<!-- frontmatter client=Desktop description="Set up Kerberos authentication in DBeaver. Configure principals, realms, keytab files, and kinit for secure connections." te_description="Set up Kerberos authentication in Team Edition desktop. Configure principals, realms, keytab files, and kinit for secure connections." keywords="dbeaver kerberos authentication, kerberos authentication for oracle, kerberos authentication for postgresql" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

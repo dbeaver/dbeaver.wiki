@@ -26,6 +26,8 @@ DBeaver's support of spatial data covers the following databases:
 - [Greenplum](Database-driver-Greenplum)
 - [Redshift](Database-driver-Amazon-Redshift)
 - CockroachDB
+- [Clickhouse](Clickhouse)
+- [Databricks](Database-driver-Databricks) ![](images/commercial.png)
 - [MySQL](Database-driver-MySQL)
 - [MariaDB](Database-driver-MariaDB)
 - [SQLite (GeoPackage)](Database-driver-SQLite)

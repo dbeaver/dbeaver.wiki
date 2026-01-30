@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Set up SSL for DBeaver Oracle connections. Create wallets, configure network files, convert to JKS, and adjust connection settings." te_description="Set up SSL for Team Edition Oracle connections. Create wallets, configure network files, convert to JKS, and adjust connection settings." keywords="dbeaver oracle" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

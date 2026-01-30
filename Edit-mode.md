@@ -3,16 +3,63 @@
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Edit mode](#edit-mode)
+- [Create and modify objects](#create-and-modify-objects)
+  - [Create tables](#create-tables)
+  - [Create relationships](#create-relationships)
+  - [Save or revert changes](#save-or-revert-changes)
 <!-- END doctoc -->
 
-## Edit mode
+Diagrams are read-only by default. You can use **Edit mode** to create and modify database objects directly from a
+diagram and apply those changes to the database.
 
-Edit mode for Diagrams is a special feature that lets you create database objects while using the visual presentation of ER Diagrams. It can be accessed on the ERD tab of any database object that supports it. Changes made to a diagram in edit mode will generate an SQL script that can be executed to persist all the changes made.
-You can enable Edit mode by either choosing it from the context menu or by clicking a button on the bottom toolbar.
+![](images/erd/erd-edit-mode.png)
 
-To create an object you need to right-click on the diagram and select an object that you want to create. Foreign keys are created similarly to virtual foreign keys in custom diagrams. Just drag a column from a table for which the foreign key is being added and drop it in the referenced table. This will open a window that lets you choose a unique key in the referenced column.
+To enable **Edit mode**, use the diagram [context menu](ER-Diagrams#context-menu) or click the
+**Edit mode** button on the [toolbar](ER-Diagrams#toolbar).
 
-![](images/Edit_mode-create.png)
+## Create and modify objects
 
-Saving changes to a database is performed by clicking a save button. This will show you a preview of a generated script that you then can execute or cancel. The revert button will cancel all the changes that you did to a diagram after the last save.
+In **Edit mode**, you can:
+
+- create new tables
+- add or modify columns
+- define foreign keys
+- create indexes
+- adjust relationships between tables
+
+> **Important**: When **Edit mode** is enabled, diagram actions are converted into an SQL script. Review the script before
+> [saving](#save-or-revert-changes) the changes.
+
+### Create tables
+
+To create a new table, right-click an empty area of the diagram canvas and choose **Create New Table**.
+
+The table is added to the diagram and opened for configuration, where you can define columns, keys, and other
+properties.
+
+After saving changes, click **Refresh** to update the diagram and reflect the new table structure.
+
+### Create relationships
+
+Relationships in **Edit mode** are created as real database constraints.
+
+To create a relationship, right-click a table and choose **Create -> Foreign Key**, then configure the foreign key in
+the table properties.
+
+> Alternatively, select a column in the diagram and create a foreign key from
+> the [context menu](ER-Diagrams#context-menu).
+
+Once changes are saved, the diagram updates to display the new relationship between tables.
+
+> **Tip**: You can also create an index for a column from the context menu using **New Index from Selection**.
+
+### Save or revert changes
+
+In **Edit mode**, changes aren’t applied automatically.
+
+- Click **Save** to review the generated SQL script and apply the changes to the database.
+- Click **Revert** to discard all changes made since the last save.
+
+Before applying changes, you can review the SQL script and decide whether to proceed.
+
+![](images/erd/erd-edit-mode-changes.png)

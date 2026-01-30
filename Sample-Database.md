@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Create a sample database in DBeaver to explore features. Get started with example SQLite database creation." keywords="sample database creation, example database, sample database sql, examples of databases, sql database sample data" -->
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents

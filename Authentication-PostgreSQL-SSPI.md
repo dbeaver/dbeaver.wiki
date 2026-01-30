@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Enable PostgreSQL SSO in DBeaver with SSPI authentication. Connect using Windows credentials for secure single sign-on access." te_description="Enable PostgreSQL SSO in DBeaver Team Edition with SSPI authentication. Connect using Windows credentials for secure single sign-on access." keywords="postgresql sso" -->
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

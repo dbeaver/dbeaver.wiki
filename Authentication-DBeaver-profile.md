@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Create reusable authentication profiles in DBeaver to manage database credentials efficiently across multiple connections." te_description="Create reusable authentication profiles in DBeaver Team Edition to manage database credentials efficiently across multiple connections." keywords="dbeaver profile" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

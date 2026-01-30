@@ -55,7 +55,7 @@ nav:
           - Pending transactions: Pending-Transactions.md
           - Auto and manual commit modes: Auto-and-Manual-Commit-Modes.md
       - Database authentication models:
-          - Database native: Authentication-Database-Native.md
+          - Database username/password: Authentication-Database-Native.md
           - DBeaver profile: Authentication-DBeaver-profile.md
           - Microsoft Entra ID: Authentication-Microsoft-Entra-ID.md
           - Kerberos: Kerberos-Authentication.md
@@ -213,10 +213,10 @@ nav:
     - PostgreSQL Arrays: PostgreSQL-Arrays.md
     - PostgreSQL Extensions: PostgreSQL-Extensions.md
   - Entity relation diagrams:
-      - ER Diagrams: ER-Diagrams.md
-      - Database structure diagrams: Database-Structure-Diagrams.md
+      - Diagrams: ER-Diagrams.md
+      - How to use diagrams: How-to-use-Diagrams.md
       - Custom diagrams: Custom-Diagrams.md
-      - Edit mode for diagrams: Edit-mode.md
+      - Edit mode: Edit-mode.md
   - Cloud services:
     - Cloud explorer:
         - Cloud explorer: Cloud-Explorer.md
@@ -271,7 +271,7 @@ nav:
       - Data import: Data-import.md
       - Data import and replace: Data-Import-and-Replace.md
       - Data export: Data-export.md
-      - Data transfer external storage: Data-transfer-external-storage.md
+      - Transfer data to external storage: Data-transfer-external-storage.md
       - Data migration: Data-migration.md
       - Data transfer via email: Data-transfer-email.md
   - Structure and data compare:
@@ -301,7 +301,7 @@ nav:
       - Creating indexes: Creating-Indexes.md
       - Implementing constraints: Implementing-Constraints.md
       - Utilizing foreign keys: Utilizing-Foreign-Keys.md
-    - Sample database: Sample-Database.md
+    - Create sample database: Sample-Database.md
     - Database partitions: How-to-work-with-database-Partitions.md
     - Import connections from external tools: How-to-import-Connections-from-External-Tools.md
   - Administration:

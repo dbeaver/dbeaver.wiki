@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Learn how to transfer data between tables in the same or different databases using Data Migration in DBeaver." keywords="dbeaver export database, dbeaver migrate database, copy table from one database to another, dbeaver copy database" headline="DBeaver Documentation | Data Migration" -->
+<!-- frontmatter client=Desktop te_description="Easily migrate data in DBeaver Team Edition: import and export between databases or tables, with step-by-step guidance for any database type." description="Easily migrate data in DBeaver: import and export between databases or tables, with step-by-step guidance for any database type." keywords="dbeaver export database, dbeaver migrate database" -->
 <!-- META products: [CE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents

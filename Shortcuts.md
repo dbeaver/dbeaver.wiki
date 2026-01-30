@@ -10,6 +10,7 @@
 - [Text Editor](#text-editor)
 - [SQL Editor](#sql-editor)
 - [Diagrams](#diagrams)
+  - [Additional association focus shortcuts](#additional-association-focus-shortcuts)
 - [Visual Query Builder](#visual-query-builder)
 - [Search](#search)
 - [Data viewer](#data-viewer)
@@ -226,7 +227,33 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 
 ## Diagrams
 
-See [Diagrams documentation](ER-Diagrams#bindings) for a list of shortcuts.
+| Shortcut for Windows/Linux | Shortcut for macOS    | Action                          |
+|----------------------------|-----------------------|---------------------------------|
+| Arrows                     | Arrows                | Navigate between tables         |
+| Shift + Arrows             | ⇧ + Arrows            | Select multiple tables          |
+| Ctrl + Arrows + Spacebar   | ⌃ + Arrows + Spacebar | Add tables to selection         |
+| Spacebar                   | Spacebar              | Select current table            |
+| `.` then Arrows + Enter    | `.` then Arrows + ↩   | Move or resize tables           |
+| Enter                      | ↩                     | Focus on attributes             |
+| BACKSPACE                  | ⌫                     | Leave focus                     |
+| Alt + 1                    | ⌥/Fn + 1              | Focus on the diagram            |
+| Alt + 2                    | ⌥/Fn + 2              | Focus on the palette            |
+| Alt + 3                    | ⌥/Fn + 3              | Focus/open the outline          |
+| Alt + 4                    | ⌥/Fn + 4              | Focus on the parameter view     |
+| Ctrl + Shift + Enter       | ⌃ + Shift + ↩         | Open the selected table diagram |
+| Ctrl+P                     | ⌘ + P                 | Print diagram                   |
+
+### Additional association focus shortcuts
+
+Use these shortcuts to navigate between relationship lines of the currently selected table:
+
+- `|` – focus the next association
+- `?` – focus the previous association
+- `\` – cycle through all associations of the selected table
+
+
+> **Note**: On macOS, using move/resize mode (`.`) may require enabling Accessibility permissions in
+> **System Preferences -> Security & Privacy -> Accessibility**.
 
 ## Visual Query Builder
 
