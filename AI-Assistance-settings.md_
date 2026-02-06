@@ -84,7 +84,7 @@ confirmation prompt, or disable autocommit so changes must be committed manually
 |---------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | **Send only relevant objects to AI**  | This option enables Retrieval-Augmented Generation behavior (RAG). When it’s on, DBeaver looks at your request and sends only the tables, columns, or other objects that are actually needed for the answer. This keeps responses faster, reduces token usage, and helps the assistant build replies based on real, relevant data instead of your full schema.  | Off     |
 
-> **Note**: RAG works only with the [OpenAI](AI-integration-with-OpenAI) provider.
+> **Note**: RAG works only with the [OpenAI](AI-integration-with-OpenAI), [Azure OpenAI](AI-integration-with-Azure-OpenAI) and [GitHub Copilot](AI-integration-with-GitHub-Copilot) providers.
 
 ### Automatic prompt reduction
 
