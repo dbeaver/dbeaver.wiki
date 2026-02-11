@@ -27,6 +27,7 @@ Use tasks to save and reuse configurations for database tools like data transfer
 automate routine actions and run them with one click. You can create tasks from tool wizards or from the main menu,
 group them in folders, and manage them in a dedicated view.
 
+
 ## Database Tasks view
 
 All your tasks are stored in the **Database Tasks** view. Use it to review, organize, and run tasks when you need them.
@@ -141,6 +142,7 @@ Available actions:
 | **Delete** | Select a task, then right-click and choose **Delete**                                                                                                                                                                      |
 
 > **Warning**: Deleted tasks can’t be restored.
+
 
 ### Run a task
 

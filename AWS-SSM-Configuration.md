@@ -47,14 +47,11 @@ To configure AWS SSM, follow these steps:
 
 4. In the **AWS SSM** tab, enter the necessary configuration details:
 
-    | Field                      | Description                                                                                                                                                                              |
-    |----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Instance ID**            | Enter the ID of the EC2 instance you want to connect to.                                                                                                                                 |
-    | **Region**                 | Specify the AWS region where your EC2 instance is located.                                                                                                                               |
-    | **Credentials**            | Select the type of credentials you want to use. You can choose from `Default credentials`, `AWS profile`, or `Access/secret keys`. [Read more about AWS Credentials](AWS-Credentials) |
-    | **Role Name** (Optional)   | Enter the name or ARN of the AWS IAM role if you want to assume a role for this connection.                                                                                              |
-    | **Enable SSO**             | Check this box to enable Single Sign-On (SSO) authentication. [Learn more about AWS SSO](AWS-SSO)                                                                                     |
-    | **3rd party account**      | Check this box if you are using a third-party AWS account for this connection.                                                                                                           |
+    | Field                    | Description                                                                                                                                                                                                               |
+    |--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **EC 2 instance ID**     | Enter the ID of the EC2 instance you want to connect to.                                                                                                                                                                  |
+    | **EC 2 instance region** | Specify the AWS region where your EC2 instance is located.                                                                                                                                                                |
+    | **Credentials**          | Select how to authenticate with AWS:<br><br>- [Access/secret keys](AWS-Credentials#access-keys)<br>- [AWS profile](AWS-Credentials#aws-profiles)<br>- [Default credentials](AWS-Credentials#default-credentials) |
 
 5. After configuring settings, click on **Test configuration** button to test whether all parameters are valid.
 

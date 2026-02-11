@@ -28,22 +28,21 @@ following pre-requisites:
 
 1. Click on the Cloud Explorer button ![Cloud Explorer Button](images/ug/cloud-explorer/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.
-
 2. Proceed to the **Google Cloud Platform** section within Cloud Explorer.
 
     ![](images/ug/cloud-explorer/gcp-cloud-configuration.png)  
 
 3. Select one of the available authentication methods in DBeaver.
 
-    > **Tip**: For detailed information about the authentication methods supported by DBeaver for GCP connections, see
-    > the [Cloud Explorer documentation](Cloud-Explorer#google-cloud-platform). If your connection requires SSH, fill in
-    > the necessary credentials in the [**Tunnels**](SSH-Configuration) tab.
+4. Enter your [credentials](GCP-Credentials). 
 
-4. Verify the correctness of your credentials by clicking on the **Test Connection** button. Then click on **Apply and
+    > If your connection requires SSH, fill in the necessary credentials in the [**Tunnels**](SSH-Configuration) tab.
+
+5. Verify the correctness of your credentials by clicking on the **Test Connection** button. Then click on **Apply and
    Close** to save your settings and close the settings window.
 
-5. After completing the steps, the **GCP configuration** will appear in your configuration list.
+6. After completing the steps, the **GCP configuration** will appear in your configuration list.
 
-6. Select the desired database from the drop-down menu to start connecting it to DBeaver.
+7. Select the desired database from the drop-down menu to start connecting it to DBeaver.
 
     ![](images/ug/cloud-explorer/gcp-cloud-services.png)

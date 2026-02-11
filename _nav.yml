@@ -226,9 +226,9 @@ nav:
     - Cloud storage: Cloud-Storage.md
     - Cloud connection settings:
         - AWS:
-            - AWS permissions: AWS-Permissions.md
-            - AWS SSO: AWS-SSO.md
             - AWS credentials: AWS-Credentials.md
+            - AWS SSO: AWS-SSO.md
+            - AWS permissions: AWS-Permissions.md
         - Azure:
             - Azure permissions: Azure-Permissions.md
         - Google Cloud:

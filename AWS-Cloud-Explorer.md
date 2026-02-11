@@ -19,18 +19,20 @@ an AWS database using DBeaver.
 Before initiating a connection to an AWS database using Cloud Explorer, ensure that you meet the
 following pre-requisites:
 
-* **Existing AWS account**: An active AWS account is required. Ensure it
+- **Existing AWS account**: An active AWS account is required. Ensure it
   is [properly configured](https://docs.aws.amazon.com/pdfs/SetUp/latest/UserGuide/setup-guide.pdf) following the setup
-  guide provided by AWS. If you do not have an account, sign up at the [Amazon website](https://aws.amazon.com/).
+  guide provided by AWS.
 
-* **Security credentials**: Ensure you have at least one of the following security credentials for your AWS account:
-   - **AWS Access/Secret keys**.
-   - **Default credentials**.
-   - **AWS profile**.
+- **Security credentials**: Ensure you have at least one of the following security credentials for your AWS account:
+
+    - **AWS Access/Secret keys**
+    - **Default credentials**
+    - **AWS profile**
 
 ### Setting up AWS permissions
 
 Before you initiate a connection, ensure your AWS account is configured with the correct roles and permissions.
+For details on required permissions, see [AWS Permissions](AWS-Permissions).
 
 * **IAM User Permissions**: Your IAM (Identity and Access Management) user needs to have policies attached that grant
   the necessary permissions for accessing the database.
@@ -39,8 +41,8 @@ Before you initiate a connection, ensure your AWS account is configured with the
 * **Security Group Configuration**: The security group associated with your database instance should be configured to
   allow inbound traffic from your IP address on the database port.
 
-For detailed instructions on roles and permissions setup, consult
-the official [AWS roles guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html).
+> For detailed instructions on roles and permissions setup, consult
+> the official [AWS roles guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html).
 
 ## Connection setup
 
@@ -52,16 +54,16 @@ the official [AWS roles guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/
     ![](images/ug/cloud-explorer/aws-cloud-configuration.png)  
 
 3. Select one of the available authentication methods in DBeaver.
+4. Enter your [credentials](AWS-Credentials).
 
-    > **Tip**: For detailed information about the authentication methods supported by DBeaver for AWS connections, see
-    > the [Cloud Explorer documentation](Cloud-Explorer#amazon-web-services). If your connection requires SSH, fill in
-    > the necessary credentials in the [**Tunnels**](SSH-Configuration) tab.
+    > If your setup requires additional configuration:
+    >
+    > - For SSH-based connections, enter the required credentials in the [**Tunnels**](SSH-Configuration) tab.
+    > - For a custom S3 endpoint used with [Cloud Storage](Cloud-Storage), provide the required settings in the **S3** tab.
 
-4. Verify the correctness of your credentials by clicking on the **Test Connection** button. Then click on **Apply and
+5. Verify the correctness of your credentials by clicking on the **Test Connection** button. Then click on **Apply and
    Close** to save your settings and close the settings window.
-
-5. After completing the steps, the **AWS configuration** will appear in your configuration list.
-
-6. Select the desired database from the drop-down menu to connect via DBeaver.
+6. After completing the steps, the **AWS configuration** will appear in your configuration list.
+7. Select the desired database from the drop-down menu to connect via DBeaver.
 
     ![](images/ug/cloud-explorer/aws-cloud-services.png)

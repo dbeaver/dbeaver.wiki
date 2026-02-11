@@ -228,9 +228,9 @@ Focused on usability, DBeaver offers:
   - [Cloud storage](Cloud-Storage) ![](images/commercial.png)
   - ### Cloud connection settings
     - #### AWS
-      - [AWS permissions](AWS-Permissions) ![](images/commercial.png)
-      - [AWS SSO](AWS-SSO) ![](images/commercial.png)
       - [AWS credentials](AWS-Credentials) ![](images/commercial.png)
+      - [AWS SSO](AWS-SSO) ![](images/commercial.png)
+      - [AWS permissions](AWS-Permissions) ![](images/commercial.png)
     - #### Azure
       - [Azure permissions](Azure-Permissions) ![](images/commercial.png)
     - #### Google Cloud

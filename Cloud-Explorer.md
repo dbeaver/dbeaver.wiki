@@ -7,9 +7,9 @@
 - [Cloud configuration](#cloud-configuration)
   - [First-time setup](#first-time-setup)
   - [Add a new configuration](#add-a-new-configuration)
-  - [Amazon Web Services](#amazon-web-services)
-  - [Google Cloud Platform](#google-cloud-platform)
-  - [Microsoft Azure](#microsoft-azure)
+    - [Amazon Web Services](#amazon-web-services)
+    - [Google Cloud Platform](#google-cloud-platform)
+    - [Microsoft Azure](#microsoft-azure)
   - [Configuring SSH Tunnels](#configuring-ssh-tunnels)
 - [Explorer](#explorer)
 - [Database cloud information](#database-cloud-information)
@@ -81,38 +81,47 @@ Once completed, **Cloud Explorer** will display your cloud databases.
 To create an additional setup, click the **New** button
 ![](images/plus-button.png) in the **Cloud Explorer** dialog.
 
-### Amazon Web Services
+#### Amazon Web Services
 
-| Name                     | Description                                                                                                                                                                                            | Additional article                                                |
-|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
-| **Default Credentials**  | Allows AWS to determine credentials using the standard credential providers.                                                                                                                           | [AWS Default credentials](AWS-Credentials#default-credentials) |
-| **AWS Profile**          | Allows you to choose which credentials profile you want to use.                                                                                                                                        | [AWS Profile](AWS-Credentials#aws-profiles)                    |
-| **Access/Secret Key**    | Allows you to choose which credentials profile you want to use. If you have an [AWS Secret](AWS-Credentials#aws-secrets-manager) set up, enter it in the [Connection settings](Edit-Connection). | [AWS Access/Secret Key](AWS-Credentials#access-keys)           |
-| **Single Sign-On (SSO)** | Allows access to AWS resources without explicitly specifying user credentials in DBeaver connections configuration.                                                                           | [AWS SSO guide](AWS-SSO)                                       |                                             
+Amazon Web Services supports the following authentication methods for cloud connections:
 
-> **Tip**: For more details, see [how to connect an AWS database using Cloud Explorer](AWS-Cloud-Explorer). About permissions, read [AWS managed policies](AWS-Permissions) article. 
+| Name                     | Description                                                                                                                                           |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Default Credentials**  | Allows AWS to determine credentials using the standard credential providers.                                                                          |
+| **AWS Profile**          | Allows you to choose which credentials profile you want to use.                                                                                       |
+| **Access/Secret Key**    | Allows you to choose which credentials profile you want to use.                                                                                       |
+| **Single Sign-On (SSO)** | Allows access to AWS resources without explicitly specifying user credentials in DBeaver connections configuration. [Learn more](AWS-SSO) |                                             
 
-### Google Cloud Platform
+> For step-by-step connection instructions, see
+> [AWS database connection via Cloud Explorer](AWS-Cloud-Explorer#connection-setup).
+<div></div>
 
-| Name                       | Description                                                                                                           | Additional article                                                |
-|----------------------------|-----------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
-| **Default Credentials**    | Allows GCP to determine credentials using the standard credential providers.                                          | [GCP Default credentials](GCP-Credentials#default-credentials) |
-| **Web browser** or **SSO** | Allows you to authorize your connection through your Google account without needing a service or user-based key file. | [GCP SSO](GCP-SSO)                                             |
-| **Access key file**        | Allows you to provide the path to your service or user credentials files.                                             | [GCP Access key](GCP-Credentials#key-file)                     |
+> About permissions, read [AWS managed policies](AWS-Permissions) article. 
 
-> **Tip**: For more details, see [how to connect Google database using Cloud Explorer](Google-Cloud-Explorer). 
+#### Google Cloud Platform
 
-### Microsoft Azure
+Google Cloud Platform supports the following authentication methods for cloud connections:
+
+| Name                       | Description                                                                                                                                    |
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Default Credentials**    | Allows GCP to determine credentials using the standard credential providers.                                                                   |
+| **Web browser** or **SSO** | Allows you to authorize your connection through your Google account without needing a service or user-based key file. [Learn more](GCP-SSO) |
+| **Access key file**        | Allows you to provide the path to your service or user credentials files.                                                                      |
+
+> For step-by-step connection instructions, see [Google database connection via Cloud Explorer](Google-Cloud-Explorer#connection-setup). 
+
+#### Microsoft Azure
 
 There are several environment variables available for Microsoft Entra ID. For detailed information on Entra ID
 authentication, see [Authentication Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
 
-> **Tip**: For more details, see [how to connect Azure database using Cloud Explorer](Azure-Cloud-Explorer).
+> For step-by-step connection instructions, see [Microsoft Azure database via Cloud Explorer](Azure-Cloud-Explorer#connection-setup).
 
 ### Configuring SSH Tunnels
 
-DBeaver supports SSH tunnel connections for enhanced security when accessing cloud databases. Detailed instructions for
-setting up SSH tunnels in DBeaver are available in the [SSH Tunnel Configuration](SSH-Configuration#configuring-cloud-ssh-tunnels) article.
+DBeaver supports SSH tunnel connections for enhanced security when accessing cloud databases. 
+
+> To set up SSH tunnels for cloud databases, see [SSH Tunnel Configuration](SSH-Configuration#configuring-cloud-ssh-tunnels).
 
 ## Explorer
 

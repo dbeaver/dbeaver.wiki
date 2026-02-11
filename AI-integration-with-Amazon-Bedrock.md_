@@ -18,13 +18,11 @@ To use Amazon Bedrock as an AI provider in DBeaver, set it up like this:
 
 ## Engine settings
 
-| Setting                                    | Description                                                                                                                                        | default |
-|--------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| **Access key**                             | Your AWS access key with permissions to call Amazon Bedrock.                                                                                       |         |
-| **Secret key**                             | Your AWS secret key.                                                                                                                               |         |
-| **Region**                                 | AWS region where Bedrock is enabled for your account, such as `us-east-1` or `eu-central-1`.                                                       |         |
-| **Model/Inference**                        | Choose the AI model. Use Load model list to refresh the available models. You can also type a model name manually.                                 |         |
-| **Show available inferences**              | Fetches and displays the models available to your AWS account in the selected region.                                                              | false   |
-| **Context size**                           | A larger number allows the AI to use more data for better answers but may slow down response time.                                                 | `20000` |
-| **Temperature**                            | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. | `0.0`   |
-| **Write AWS Bedrock queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                | false   |
+| Setting                                    | Description                                                                                                                                                                                                               | default |
+|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| **Credentials**                            | Select how to authenticate with AWS:<br><br>- [Access/secret keys](AWS-Credentials#access-keys)<br>- [AWS profile](AWS-Credentials#aws-profiles)<br>- [Default credentials](AWS-Credentials#default-credentials) |         |
+| **Model/Inference**                        | Choose the AI model. Use Load model list to refresh the available models. You can also type a model name manually.                                                                                                        |         |
+| **Show available inferences**              | Fetches and displays the models available to your AWS account in the selected region.                                                                                                                                     | false   |
+| **Context size**                           | A larger number allows the AI to use more data for better answers but may slow down response time.                                                                                                                        | `20000` |
+| **Temperature**                            | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                                        | `0.0`   |
+| **Write AWS Bedrock queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                                       | false   |
