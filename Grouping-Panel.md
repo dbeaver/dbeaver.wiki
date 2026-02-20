@@ -13,6 +13,7 @@
 - [Additional settings](#additional-settings)
   - [Default sorting](#default-sorting)
   - [Show duplicates only](#show-duplicates-only)
+  - [Show percent of total rows](#show-percent-of-total-rows)
 <!-- END doctoc -->
 
 
@@ -117,5 +118,13 @@ Select the desired option to apply the corresponding sorting criteria to the gro
 
 ### Show duplicates only
 
-Click the **Show duplicates only (COUNT > 1)** button ![](images/ug/Show-duplicates-only-button.png) to filter the
+Click the **Show duplicates only (COUNT > 1)** button (![](images/ug/Show-duplicates-only-button.png)) to filter the
 results and display only those rows where the `COUNT` is greater than 1.
+
+### Show percent of total rows
+
+Click the **Show percent of total rows** button (![](images/ug/show-percent-of-total-rows-button.png)) to add a column
+that shows how much each row contributes to the total result set.
+
+> By default, percentages are calculated from the full result set. If you filter data in the grouping panel, they’re
+> calculated only from the rows shown there.

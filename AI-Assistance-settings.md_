@@ -139,11 +139,11 @@ This function lets AI Assistant read a small amount of sample data or metadata t
 
 These functions let AI Assistant interact with the interface, open and close views, and manage editors or connections.
 
-| Function                        | Description                                              |
-|---------------------------------|----------------------------------------------------------|
-| **Close editor**                | Closes the selected editor tab.                          |
-| **Close view**                  | Closes the selected view panel.                          |
-| **Create new connection**       | Opens the [New Connection](Create-Connection) wizard. |
-| **Open database object editor** | Opens an editor for a supported database object.         |
-| **Open SQL Editor**             | Opens a new SQL Editor tab.                              |
-| **Open view**                   | Opens a specific view by its identifier.                 |
+| Function                        | Description                                                                       |
+|---------------------------------|-----------------------------------------------------------------------------------|
+| **Close editor**                | Closes the selected editor tab.                                                   |
+| **Close view**                  | Closes the selected view panel.                                                   |
+| **Create new connection**       | Opens the [New Connection](Create-Connection) wizard.                          |
+| **Open database object editor** | Opens an editor for a supported database object.                                  |
+| **Open SQL Editor**             | Opens a new SQL Editor tab.                                                       |
+| **Open view**                   | Opens a specific view by its identifier (For example, [Bookmarks](Bookmarks)). |

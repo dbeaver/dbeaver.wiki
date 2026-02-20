@@ -2,22 +2,63 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Pending transactions](#pending-transactions)
+- [View pending transactions](#view-pending-transactions)
+  - [Connections list](#connections-list)
+  - [Transactions list](#transactions-list)
+    - [Commit or roll back transactions](#commit-or-roll-back-transactions)
 <!-- END doctoc -->
 
 
-## Pending transactions
+Pending Transactions shows all currently open transactions in the active DBeaver session. It helps you identify
+uncommitted changes that may lock database objects or block other sessions. Use this window to review active
+transactions and commit or roll them back.
 
-It might be useful to check your pending transactions because they might lock your database. To see your pending transactions, click the arrow next to the **Transaction Log** button in the toolbar and then click **Pending Transactions** on the dropdown menu:
+## View pending transactions
 
-![](images/ug/Pending-transactions-open.png)
- 
-The upper table of the Pending transactions window shows currently active connections and the number of their transactions. The bottom table shows query details of the connection that is currently in focus in the upper table:
+To see pending transactions:
 
-![](images/ug/Pending-transactions-window.png)
+1. While working in the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor), click the arrow next to the **Transaction Log** button (![](images/ug/Transaction-log-button.png)) in the [toolbar](Application-Window-Overview#toolbar) and choose **Pending transactions**.
 
-When the Pending transactions window opens, the upper table shows only those connections that have pending transactions. If no connections have pending transactions, the table is empty. To see all connections that are currently active (connected), select the **Show all connections** checkbox.
+    ![](images/ug/Pending-transactions-open.png)
 
-You can commit or roll back transactions right from the Pending transactions window: in the upper table, click the row with the required uncommitted transactions and then click the **Commit** or **Rollback** button, depending on your purpose. If a transaction is committed/rolled back successfully, both buttons are disabled. If the operation is unsuccessful, the system displays an error message.
+2. The Pending window consists of the **Connections list** and **Transactions list** tables.
 
-To see all previous transactions made during the current session, select the **Show previous transactions** checkbox. To see all queries including non-transactional ones, select the **Show all queries** checkbox. The green rows are committed transactions, the orange (or red) ones are rolled back, rows without a special color are non-transactional or pending transactions.
+    ![](images/ug/Pending-transactions-window.png)
+
+    > The Transactions list uses color indicators:
+    >    
+    > - no color - in progress or pending  
+    > - green - committed: ![](images/ug/Transaction-status-green.png)  
+    > - soft yellow - rolled back: ![](images/ug/Transaction-status-yellow.png)  
+    > - red - execution failed: ![](images/ug/Transaction-status-red.png)  
+
+### Connections list
+
+The **Connections list** shows active connections and their transaction counters.
+
+The counter is shown as **pending / total** and includes **all queries executed inside the open transaction**, both user
+queries and internal queries executed by DBeaver.
+
+> **Tip**: The counter may increase even if you run a single `UPDATE`. Internal `SELECT` queries are counted while the
+> transaction is open.
+
+When the window opens, only connections with pending transactions are shown. If there are none, the table is empty.
+
+To display all active connections, select **Show all connections**.
+
+### Transactions list
+
+The **Transactions list** shows queries for the selected connection.
+
+- to see all previous transactions during the current session, select the **Show previous transactions** checkbox
+- to see all queries including non-transactional ones, select the **Show all queries** checkbox
+
+#### Commit or roll back transactions
+
+You can commit or roll back transactions directly from this window:
+
+1. Select the connection with uncommitted transactions
+2. Click **Commit** (![](images/ug/transaction-mode/Commit-button.png)) or
+   **Rollback** (![](images/ug/transaction-mode/Rollback-button.png)), depending on your goal.
+
+If the operation succeeds, both buttons are disabled. If it fails, the system shows an error message.

@@ -3,7 +3,6 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Locating preference files](#locating-preference-files)
-- [Importing and Exporting workspace configuration](#importing-and-exporting-workspace-configuration)
 - [Reading and modifying preference files](#reading-and-modifying-preference-files)
 - [Preferences](#preferences)
   - [Default navigator view for new connections](#default-navigator-view-for-new-connections)
@@ -18,6 +17,7 @@
   - [Data Editor settings](#data-editor-settings)
   - [Drivers settings](#drivers-settings)
 - [Disable Windows Defender pop-up](#disable-windows-defender-pop-up)
+- [Exporting and importing preferences](#exporting-and-importing-preferences)
 <!-- END doctoc -->
 
 
@@ -30,22 +30,6 @@ following path:
 `.metadata/.plugins/org.eclipse.core.runtime/.settings`
 
 You might not find a preference file you are interested in, if it has not been created yet. In this case, you will need to create one yourself. See the examples below to figure out which preference file you need.
-
-## Importing and Exporting workspace configuration
-
-You can easily import and export your workspace configuration. Follow the steps below to perform these actions:
-
-1. Go to **File** -> **Import** (for importing) or **Export** (for exporting).
-
-2. In the opened window, select **DBeaver**, then choose **Preferences** from the nested menu.
-
-3. In the new window:
-
-   - For importing, navigate to the location where the configuration file is stored, select the file, and click **Finish**.
-   - For exporting, choose the destination where you want to save the configuration file, and click **Finish**.
-
-4. If you are importing, DBeaver will prompt you to restart the application to apply the changes. Confirm the restart to
-  complete the import process.
 
 ## Reading and modifying preference files
 
@@ -308,3 +292,16 @@ The preferences of **GIS Viewer** from **Data Editor** you can find in the `org.
 > **Tip**: Add this preference to
 `DBeaverData/workspace6/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.prefs` in
 > your [workspace](Workspace-Location).
+
+## Exporting and importing preferences
+
+You can easily import and export DBeaver preferences. Follow the steps below to perform these actions:
+
+1. Go to **File** -> **Import** (for importing) or **Export** (for exporting)
+2. In the opened window, select **DBeaver**, then choose **Preferences** from the nested menu
+3. In the new window:
+
+   - for importing, navigate to the location where the configuration file is stored, select the file, and click **Finish**
+   - for exporting, choose the destination where you want to save the configuration file, and click **Finish**
+
+4. If prompted, restart DBeaver to apply the imported preferences.

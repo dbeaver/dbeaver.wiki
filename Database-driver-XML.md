@@ -22,6 +22,17 @@ Before you start, you need to create a connection in DBeaver and select the appr
 haven’t done this, see our [Database Connection](Create-Connection) article.
 
 ![](images/database/xml/xml-drivers.png)
+
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!--
+
+> **Tip**: DBeaver can create a connection directly from [AI Chat](AI-chat#import-files).  
+> 
+> Upload one or more **XML** files in AI Chat and click **Open as table**.
+
+-->
+<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 <!-- PRO versions: [UE, TE] start -->
 <!--
 
@@ -29,9 +40,8 @@ You can open and work with XML files stored in your [Cloud Storage](Cloud-Storag
 create a temporary connection. Files opened during a session appear in the **File databases** folder in [Database
 Navigator](Database-Navigator). These temporary connections are removed when you close DBeaver.
 
-
 -->
-<!-- PRO versions: [UE] end -->
+<!-- PRO versions: [UE, TE] end -->
 
 ## XML Files driver connection settings
 

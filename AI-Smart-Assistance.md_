@@ -53,6 +53,11 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 - [Describe object with AI](AI-smart-metadata-description). Let AI describe the purpose
   of a table, view, or other object.
 
+### Work with files
+
+- [Open file as a table with AI](AI-chat#import-files). Upload files in AI Chat to import data into an existing
+  connection or open the file as a table.
+
 ### Assist data transfer
 
 - [Map with AI](Data-migration#mapping-rules). Automatically map source tables and columns to

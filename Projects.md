@@ -6,8 +6,6 @@
 - [Creating a project](#creating-a-project)
 - [Deleting Project](#deleting-project)
 - [Exporting and importing projects](#exporting-and-importing-projects)
-- [Export](#export)
-- [Import](#import)
 <!-- END doctoc -->
 
 
@@ -54,19 +52,16 @@ confirmation dialog:
 > **Note**: If you have deleted a project and then re-create it with the same name, the new project picks up all the database connections of the deleted project.
 ## Exporting and importing projects
 
-To transfer projects between environments, you can use export and import functionality.
+Transfer projects between environments using the built-in import and export tools.
 
-## Export
+1. Go to **File** -> **Import** (to import) or **Export** (to export)
+2. In the opened window, select **DBeaver**, then choose **Projects**
+3. In the next step:
 
-1. Go to **File -> Export -> DBeaver**.
-2. Select the **Projects**.
-3. Follow the steps in the export wizard to save the Project.
+    - for importing, select the location that contains the exported projects, then click **Finish**
+    - for exporting, choose where to save the projects, then click **Finish**
 
-## Import
+4. If prompted, restart DBeaver to apply the imported projects.
 
-1. On the target machine, go to **File -> Import -> DBeaver**.
-2. Choose the **Projects**.
-3. Follow the steps in the import wizard.
-
-> **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without migrating the
-> entire workspace.
+> **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without [migrating the
+> entire workspace](Workspace-Location#migrating-workspace).

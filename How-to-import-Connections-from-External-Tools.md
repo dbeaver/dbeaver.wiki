@@ -19,9 +19,11 @@ recreate each connection.
 You can import connection settings from the following tools:
 
 - DBVisualizer
-- JetBrains IDE
+- MySQL Workbench
+- DataGrip and JetBrains IDE
 - Navicat
 - Oracle SQL Developer
+- pgAdmin 4
 - SQL Squirrel
 - Toad
 

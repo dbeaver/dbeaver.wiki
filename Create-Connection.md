@@ -15,7 +15,6 @@
 - [Advanced Settings](#advanced-settings)
   - [Network Settings](#network-settings)
   - [Connection Details](#connection-details)
-  - [Additional options](#additional-options)
 - [Driver Properties](#driver-properties)
 <!-- END doctoc -->
 
@@ -150,29 +149,18 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 
 ![](images/ug/Connection-details.png)
 
-| Setting               | Description                                                                                                                                                                                                                                   |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Connection name**   | Assign a specific name to the connection for easier identification. You can use variables in [SQL Editor](SQL-Editor), all connection parameters and in the driver properties.                                                             |
-| **Connection type**   | Use [connection types](Connection-Types) to reflect environments like **Development**, **Test**, or **Production**. **Development** is the default type for new connections. You can also create your own with custom behavior and colors. |
-| **Descriptions**      | Add descriptions for your connection for better understanding.                                                                                                                                                                                |
-| **Navigator view**    | Customize the [navigator view settings](Database-Navigator#simple-and-advanced-view).                                                                                                                                                      |
-| **Connection folder** | [Organize](Database-Navigator#group-database-objects-in-folders) your connections by placing them in specific folders.                                                                                                                     |
-
-> **Tip**: Read more about variables in our [article](Pre-configured-Variables)
-
-### Additional options
-
-| Setting                                | Description                                                                                                                                               |
-|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Security**                           | See the [Security restrictions article](Managing-security-restrictions-for-database-connection) for more details.                                      |
-| **Filters**                            | Configure filters for your connection. See the [Filters article](Configure-Filters) for more details.                                                  |
-| **Virtual Model Editor**               | Reset virtual model settings, including:<br/> - All virtual constraints and foreign keys.<br/> - All column transformers.<br/> - All table row colorings. |
-| **Connection Initialization Settings** | Customize the initialization settings for your connection. See our [article](Configure-Connection-Initialization-Settings) for more details.           |
-| **Shell Commands**                     | Configure shell commands for your connection. See the [Shell Commands article](Working-with-Shell-Commands-in-DBeaver) for more details.               |
-
-These advanced settings allow you to tailor the connection to fit specific requirements and preferences. Be sure to
-consult your database documentation or system administrator if you need guidance on the appropriate settings for your
-particular database and use case.
+| Setting                                | Description                                                                                                                                                                                                                                                                                                    |
+|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Connection name**                    | Assign a specific name to the connection for easier identification. You can use variables in [SQL Editor](SQL-Editor), all connection parameters and in the driver properties.                                                                                                                              |
+| **Connection type**                    | Use [connection types](Connection-Types) to reflect environments like **Development**, **Test**, or **Production**. **Development** is the default type for new connections. You can also create your own with custom behavior and colors.                                                                  |
+| **Descriptions**                       | Add descriptions for your connection for better understanding.                                                                                                                                                                                                                                                 |
+| **Navigator view**                     | Customize the [navigator view settings](Database-Navigator#simple-and-advanced-view).                                                                                                                                                                                                                       |
+| **Connection folder**                  | [Organize](Database-Navigator#group-database-objects-in-folders) your connections by placing them in specific folders.                                                                                                                                                                                      |
+| **Security**                           | Control what the connection is allowed to do. You can make the connection read-only, restrict data edits, block structural changes, disable script execution, and prevent data imports. Useful for production and shared environments. [Learn more](Managing-security-restrictions-for-database-connection) |
+| **Filters**                            | Limit which database objects are visible. You can include or exclude schemas, tables, views, or other objects using name patterns. Filters can be local to one object or global for all objects of the same type. [Learn more](Configure-Filters)                                                           |
+| **Virtual Model Editor**               | Reset virtual model settings, including:<br/> - All virtual constraints and foreign keys.<br/> - All column transformers.<br/> - All table row colorings. [Learn more](Virtual-Keys)                                                                                                                        |
+| **Connection initialization settings** | Define session-level behavior applied on every connect. You can set auto-commit mode, transaction isolation level, default database and schema, keep-alive and idle timeout values, and bootstrap SQL queries. [Learn more](Configure-Connection-Initialization-Settings)                                   |
+| **Shell commands**                     | Automate external actions on connection events. You can run shell commands before or after connect or disconnect, configure execution timing, working directory, wait time, and process handling. [Learn more](Working-with-Shell-Commands-in-DBeaver)                                                      |
 
 ## Driver Properties
 

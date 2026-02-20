@@ -71,10 +71,11 @@ or use **Git integration** to manage and sync your work:
 To transfer specific items like **Projects**, **Scripts**, or **Preferences**, use DBeaver's export and import
 functionality.
 
-For detailed steps, see:
+For detailed steps on exporting and importing, see:
 
-- Exporting and importing [projects](Projects#exporting-and-importing-projects) and [scripts](Script-Management#exporting-and-importing-scripts). 
-- [Importing and Exporting workspace configuration](Admin-Manage-Preferences#importing-and-exporting-workspace-configuration).
+- [Projects](Projects#exporting-and-importing-projects)
+- [Scripts](Script-Management#exporting-and-importing-scripts)
+- [Preferences](Admin-Manage-Preferences#exporting-and-importing-preferences)
 
 ### Git integration
 

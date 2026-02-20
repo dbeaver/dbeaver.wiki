@@ -1,57 +1,173 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop search.boost=2 -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Auto-Commit Mode](#auto-commit-mode)
-- [Manual Commit Mode](#manual-commit-mode)
-- [Smart Commit Mode](#smart-commit-mode)
-- [Transaction Isolation Level](#transaction-isolation-level)
+- [Control the transaction mode](#control-the-transaction-mode)
+  - [Manual commit mode](#manual-commit-mode)
+    - [Executing statements](#executing-statements)
+    - [Apply or discard changes](#apply-or-discard-changes)
+    - [Pending transactions](#pending-transactions)
+    - [Transaction log](#transaction-log)
+  - [Auto-commit mode](#auto-commit-mode)
+    - [Executing statements](#executing-statements)
+    - [Smart commit mode](#smart-commit-mode)
+    - [Transaction isolation level](#transaction-isolation-level)
+  - [Default transaction mode](#default-transaction-mode)
+- [Configure default transaction behavior](#configure-default-transaction-behavior)
 <!-- END doctoc -->
 
 
-DBeaver supports two modes for committing changes to the database:
+Transaction modes define how DBeaver manages database changes while you work with SQL. They control when
+transactions are finalized and when changes become visible to other users.
 
-- **Auto-commit** transfers all changes that you make immediately to the database.
-- **Manual commit** requires your confirmation before committing a change to the database or rolling it back.
+DBeaver supports two transaction modes: **Auto-commit** and **Manual commit**.
 
-Though available in many cases, the two modes are actionable only in [SQL Editor](SQL-Editor). See the next sections for details of using the modes.
+- In **Manual commit** mode, data-changing statements remain in an open transaction. You decide when to finish it. Click
+  **Commit** to apply all pending changes or **Rollback** to discard them.
+- In **Auto-commit** mode, each statement is committed immediately after execution. Changes are saved automatically and
+  can’t be rolled back.
 
-To switch between the modes, use the mode selection button that appears in one of the two views: ![](images/ug/Auto-commit-button.png) or ![](images/ug/Manual-commit-button.png).
+## Control the transaction mode
 
-## Auto-Commit Mode
-Auto-commit mode is the default one for the Development and Test connection types, see [Connection Types](Connection-Types). Auto-commit mode is on if you can see the auto-commit view of the mode selection button (![](images/ug/Auto-commit-button.png)) in the application toolbar. If you see the manual commit view (![](images/ug/Manual-commit-button.png)), then in order to switch to auto-commit mode, click the mode selection button – it changes to auto-commit. At the same time, this disables the two manual commit buttons in the toolbar: **Commit** and **Rollback** – these are available only in manual commit mode.
+You can control the transaction mode in two ways:
 
-The statistics field next to the mode selection button always shows **Auto** in auto-commit mode: ![](images/ug/Auto-statements.png).
+- **Switch the transaction mode manually**
+- **Select the default transaction mode for the connection**
 
-Clicking the statistics field opens the [Transaction Log](Transaction-Log).
+> **Important**: By default, the transaction mode depends on the selected [Connection type](Connection-Types):
+> 
+> - **Production** connections use **Manual commit**
+> - **Development** and **Test** connections use **Auto-commit**
 
-## Manual Commit Mode
-Manual commit is intended to protect your database from inadvertent changes and that is why it is the default mode for Production connection type, see [Connection Types](Connection-Types).
+### Manual commit mode
 
-Manual commit mode is on if you can see the Manual commit view of the mode selection button (![](images/ug/Manual-commit-button.png)) in the application toolbar. If you see the auto-commit view (![](images/ug/Auto-commit-button.png)), then in order to switch to manual commit mode, click the auto-commit button – it changes to manual commit. At the same time, this enables the two manual commit buttons in the toolbar: **Commit** (![](images/ug/Commit-button.png)) and **Rollback** (![](images/ug/Rollback-button.png)).
+To enable manual commit while working in the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor), click the **Manual commit**
+button (![](images/ug/transaction-mode/Switch-to-auto-commit-mode-button.png)) on the [toolbar](Application-Window-Overview#toolbar).
 
-In manual commit mode, when you execute SQL statements (<kbd>Ctrl+Enter</kbd>), the number of database modifying statements that pend commitment to the database appears in the statistics field next to the mode selection button: ![](images/ug/Pending-transactions-button.png).
+> Use **Manual commit** when you want full control over applying changes.
 
-If you hover your mouse over the field, you can see the statistics of your SQL statements:
+#### Executing statements
 
-![](images/ug/Statements-statistics.png)
+When you run SQL statements, DBeaver tracks all data-modifying operations inside the current transaction.
 
-To commit statements to the database, click the **Commit** button in the toolbar. To discard them, click **Rollback**.
+| Indicator state                                                 | Meaning                            |
+|-----------------------------------------------------------------|------------------------------------|
+| ![](images/ug/transaction-mode/Pending-transactions-button.png) | Pending modifying statements exist |
+| ![](images/ug/transaction-mode/None-statements.png)             | No pending changes                 |
 
-If no modifying statements have been made, the statistics field shows **None**: ![](images/ug/None-statements.png)
- 
-Clicking the statistics field opens the [Transaction Log](Transaction-Log).
+#### Apply or discard changes
 
-## Smart Commit Mode
+Use action buttons to choose what happens with current transaction:
 
-When smart commit is enabled and you are in auto-commit mode, which allows DBeaver to monitor your activity.  
-When you try to execute any data modifying query (UPDATE, INSERT, DELETE, UPSERT, MERGE, etc) DBeaver will switch to manual commit mode before executing your query. Also if you edit any table data and save your changes - DBeaver will also switch to manual mode before the actual data modification.
+| Action        | Button                                              | What it does                 |
+|---------------|-----------------------------------------------------|------------------------------|
+| **Commit**    | ![](images/ug/transaction-mode/Commit-button.png)   | Applies all pending changes  |
+| **Rollback**  | ![](images/ug/transaction-mode/Rollback-button.png) | Discards all pending changes |
 
-If the option "Return to auto-commit on transaction end" is on, then DBeaver will switch back to auto-commit mode once you have executed Commit or Rollback command (using the main toolbar or the main menu actions).
+To review all active transactions before applying or discarding them, use **Pending transactions**.
 
-Smart commit mode is very useful if you work mostly in the read-only mode. It does not lock tables when you perform SELECT queries. The transaction will only be started when you start to modify your data.
+#### Pending transactions
 
-## Transaction Isolation Level
-For both, Auto and Manual commit modes, you can select the transaction isolation level. To do so, click the arrow next to the mode icon and then click the required option in the dropdown list:
+This window shows all active transactions for the current session, including those from multiple connections.
 
-![](images/ug/Transaction-isolation-level.png)
+To open the [Pending transactions](Pending-Transactions), click the arrow next to the **Transaction Log**
+button (![](images/ug/Transaction-log-button.png)) in the toolbar and choose **Pending transactions**.
+
+![](images/ug/Pending-transactions-window.png)
+
+#### Transaction log
+
+Use the **Transaction log** to review operations executed in the current session.
+
+To open the [Transaction log](Transaction-Log) and review executed operations, click the **Transaction log**
+button (![](images/ug/Transaction-log-button.png)) in the toolbar.
+
+![](images/ug/Transaction-Log.png)
+
+> Alternatively, hover over the transaction indicator to see detailed statistics for executed statements:
+> 
+> ![](images/ug/transaction-mode/Statements-statistics.png)
+
+### Auto-commit mode
+
+> **Important**: Changes committed in **Auto-commit** mode applied immediately and can’t be rolled back.
+
+To enable **Auto-commit** while working in the SQL Editor or Data Editor, click the **Auto-commit**
+button (![](images/ug/transaction-mode/Switch-to-manual-commit-mode-button.png)) on the [toolbar](Application-Window-Overview#toolbar).
+
+#### Executing statements
+
+DBeaver commits each SQL statement automatically.
+
+| Indicator state                                      | Meaning                    |
+|------------------------------------------------------|----------------------------|
+| ![](images/ug/transaction-mode/Auto-statements.png)  | Auto-commit mode is active |
+
+#### Smart commit mode
+
+Use Smart commit for safer **Auto-commit** behavior. Smart commit reduces the risk of accidental data changes while keeping
+**Auto-commit** enabled.
+
+When Smart commit is enabled and **Auto-commit** mode is active:
+
+- `SELECT` queries run without starting a transaction
+- When you execute a data-modifying statement (`UPDATE`, `INSERT`, `DELETE`, `UPSERT`, `MERGE`, etc), DBeaver
+  switches to **Manual commit** before execution
+- The same applies when you edit table data and save changes
+
+> **Tip**: If **Return to Auto-commit on transaction end** is enabled in [connection types preferences](Connection-Types#connection-types-preferences), DBeaver
+> switches back to **Auto-commit** mode after **Commit** or **Rollback**.
+
+#### Transaction isolation level
+
+You can set the transaction [isolation level](https://en.wikipedia.org/wiki/Isolation_(database_systems)) for both
+**Auto-commit** and **Manual commit** modes.
+
+Use the arrow next to the Transaction mode icon to select the required isolation level:
+
+![](images/ug/transaction-mode/Transaction-isolation-level.png)
+
+| Setting              | Description                                                                                              |
+|----------------------|----------------------------------------------------------------------------------------------------------|
+| **Read uncommitted** | Allows a transaction to read data that has not yet been committed by other transactions.                 |
+| **Read committed**   | Ensures a transaction only reads data that has been committed at the time the transaction began.         |
+| **Repeatable read**  | Guarantees if a row is read twice in the same transaction, the result will be the same.                  |
+| **Serializable**     | Ensures transactions occur in a completely isolated fashion, equivalent to serial transaction execution. |
+
+### Default transaction mode
+
+To configure the default transaction mode:
+
+1. Select the required connection in the [Database Navigator](Database-Navigator), then open its context menu and
+   choose **Edit Connection**
+2. Go to **Connection settings -> [Initialization](Configure-Connection-Initialization-Settings)**
+
+    ![](images/ug/transaction-mode/default-transaction-mode.png)
+
+3. On the **Initialization** page, choose how the transaction mode is applied:
+
+    - **Default**
+    - **Auto-commit**
+    - **Manual commit**
+
+    > The **Default** option follows the **Auto-commit by default** setting defined in the Connection type. To edit
+    it, [edit the connection type](Connection-Types#edit-connection-type).
+
+## Configure default transaction behavior
+
+To configure default transaction behavior:
+
+1. Select the required connection in the [Database Navigator](Database-Navigator)
+2. Right-click the connection and choose **Edit Connection**
+3. Open **Connection settings -> Initialization -> Transactions**.
+
+![](images/ug/transaction-mode/transactions-properties.png)
+
+| Setting                                                | Description                                                                                                                               |
+|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| **Smart commit mode**                                  | Enables safer **Auto-commit** behavior. Before executing a data-modifying statement, DBeaver switches to **Manual commit** mode. |
+| **Return to auto-commit on transaction end**           | Switches back to **Auto-commit** after a transaction ends with **Commit** or **Rollback**. Works only with Smart commit mode enabled.     |
+| **Automatically end long idle transactions (seconds)** | Closes transactions after the specified idle time. No user activity is required before the transaction ends.                              |
+| **Show transaction end notification**                  | Shows a notification when a transaction ends with commit or rollback.                                                                     |
+
+> If you want different default behavior across multiple connections, configure it using [Connection Types](Connection-Types#connection-types-preferences).

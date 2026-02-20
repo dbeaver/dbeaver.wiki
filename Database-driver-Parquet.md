@@ -23,6 +23,17 @@ Before you start, you need to create a connection in DBeaver and select the appr
 haven’t done this, see our [Database Connection](Create-Connection) article.
 
 ![](images/database/parquet/parquet-driver.png)
+
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!--
+
+> **Tip**: DBeaver can create a connection directly from [AI Chat](AI-chat#import-files).  
+> 
+> Upload one or more **Parquet** files in AI Chat and click **Open as table**.
+
+-->
+<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 <!-- PRO versions: [UE, TE] start -->
 <!--
 
@@ -32,7 +43,7 @@ Navigator](Database-Navigator). These temporary connections are removed when you
 
 
 -->
-<!-- PRO versions: [UE] end -->
+<!-- PRO versions: [UE, TE] end -->
 
 ## Parquet Files driver connection settings
 

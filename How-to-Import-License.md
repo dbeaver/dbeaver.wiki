@@ -6,6 +6,7 @@
 - [Import from the personal account](#import-from-the-personal-account)
 - [Import on startup](#import-on-startup)
 - [Activate license](#activate-license)
+  - [First-time activation on startup](#first-time-activation-on-startup)
   - [Insert the license key into the License Manager](#insert-the-license-key-into-the-license-manager)
   - [License Manager](#license-manager)
 - [Troubleshooting](#troubleshooting)
@@ -78,28 +79,42 @@ you can place the license file in a predefined location before the first launch.
 
 ## Activate license
 
+Activate your license either during the first startup or when you need to add or replace a license key in an already
+activated installation. The steps differ depending on whether a license is already present.
+
+### First-time activation on startup
+
+Use this option when you start DBeaver for the first time and no license is installed yet.
+
+1. Start DBeaver. The **No license found** dialog opens automatically.
+2. Select **Import license**.
+3. Insert your license key:
+
+    - If you copied the license key to the clipboard, press the **Paste** button and then **Import**. 
+    - If you downloaded a `.txt` file with the license key, press the **Load** button and then select the file from Downloads. The license key will be pasted automatically.
+
+4. Click **Import**.
+
+> **Tip**: This flow is intended for initial activation. For renewals or replacing an existing license, use the License
+> Manager described below.
+
 ### Insert the license key into the License Manager
 
-1. Go to **Help -> DBeaver License Info -> License Manager** in DBeaver.
-
-    ![](images/license/help-info.png)
-
-    The License information window can look different depending on whether you already have a valid license or not.
+1. Go to **Help -> DBeaver License Info** in DBeaver.
+2. Open the License Manager.
 
     ![](images/license/information.png)
 
-2. Open the License Manager and press the **Import** button to paste your license key.
+3. Press the **Import** button to paste your license key.
 
     ![](images/license/lic-import.png)
 
     - If you copied the license key to the clipboard, press the Paste button and then Import. 
     - If you downloaded a `.txt` file with the license key, press the Load button and then select the file from Downloads. The license key will be pasted automatically.
 
-3. Press the Import button and your license will be added to the License Manager.
+4. Press the Import button and your license will be added to the License Manager.
 
     ![](images/license/manager.png)
-
-4. Now you can close the License Manager and start using DBeaver.  
 
 ### License Manager
 

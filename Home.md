@@ -26,6 +26,7 @@ Focused on usability, DBeaver offers:
 
 - ## [Getting started](Getting-started)
   - [Installation](Installation)
+  - [Migrate from CE to PRO](Migration-from-DBeaver-CE-to-DBeaver-PRO)
   - [Application overview](Application-Window-Overview)
   - [Basic operations](Basic-operations)
 - ## DBeaver configuration
@@ -244,7 +245,7 @@ Focused on usability, DBeaver offers:
     - [Data import](Data-import)
       - [Data import and replace](Data-Import-and-Replace)
     - [Data export](Data-export)
-    - [Data transfer external storage](Data-transfer-external-storage) ![](images/commercial.png)
+    - [Data transfer external storage](Data-transfer-external-storage)
     - [Data migration](Data-migration)
     - [Data transfer via email](Data-transfer-email) ![](images/commercial.png)
   - ### [Compare and migrate tools](Structure-and-Data-Compare)
@@ -256,6 +257,7 @@ Focused on usability, DBeaver offers:
 - ## [Task management](Task-Management)
   - [Task scheduler](Task-Scheduler) ![](images/commercial.png)
   - [Composite tasks](Composite-Tasks) ![](images/commercial.png)
+  - [SQL Script tasks](SQL-Script-Task)
 - ## Integrated tools
   - [Backup and restore](Backup-Restore)
   - [GIT integration](Project-team-work) ![](images/commercial.png)

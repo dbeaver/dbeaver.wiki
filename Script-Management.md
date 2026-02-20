@@ -10,8 +10,6 @@
 - [Adding external directory](#adding-external-directory)
 - [SQL Console](#sql-console)
 - [Exporting and importing scripts](#exporting-and-importing-scripts)
-  - [Export](#export)
-  - [Import](#import)
 <!-- END doctoc -->
 
 
@@ -67,19 +65,16 @@ In some cases you might want to execute a query and not save it in a script. For
 SQL console does not have an associated .sql file. Its contents will be lost when you close it.
 ## Exporting and importing scripts
 
-To transfer scripts between environments, you can use export and import functionality.
+Transfer scripts between environments using the built-in import and export tools.
 
-### Export
+1. Go to **File** -> **Import** (to import) or **Export** (to export)
+2. In the opened window, select **DBeaver**, then choose **Scripts**
+3. In the next step:
 
-1. Go to **File -> Export -> DBeaver**.
-2. Select the **Scripts**.
-3. Follow the steps in the export wizard to save the Scripts.
+    - for importing, select the location that contains the exported scripts, then click **Finish**
+    - for exporting, choose where to save the scripts, then click **Finish**
 
-### Import
+4. If prompted, restart DBeaver to apply the imported scripts.
 
-1. On the target machine, go to **File -> Import -> DBeaver**.
-2. Choose the **Scripts**.
-3. Follow the steps in the import wizard.
-
-> **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without migrating the
-> entire workspace.
+> **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without [migrating the
+> entire workspace](Workspace-Location#migrating-workspace).

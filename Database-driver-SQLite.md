@@ -29,6 +29,16 @@ You can also create a sample database in DBeaver. See our [Creating a Sample Dat
 more information.
 ![](images/database/sqlite/sqlite-drivers.png)
 
+<!-- PRO versions: [LE, EE, UE, TE] start -->
+<!--
+
+> **Tip**: DBeaver can create a connection directly from [AI Chat](AI-chat#import-files).  
+> 
+> Upload **SQLite** file in AI Chat and click **Open as table**.
+
+-->
+<!-- PRO versions: [LE, EE, UE, TE] end -->
+
 ## Setting Up
 
 This section provides an overview of DBeaver's settings for establishing a direct connection and the

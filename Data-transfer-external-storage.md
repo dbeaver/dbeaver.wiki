@@ -1,20 +1,41 @@
 <!-- frontmatter client=Desktop description="Import and export data from DBeaver directly to Google Drive for automatic cloud storage and backup." te_description="Import and export data from DBeaver Team Edition directly to Google Drive for automatic cloud storage and backup." -->
-<!-- META products: [EE, UE, TE] -->
-> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Exporting files to Google Drive](#exporting-files-to-google-drive)
-- [Exporting automatically](#exporting-automatically)
+- [Save to external storage](#save-to-external-storage)
 <!-- END doctoc -->
-Using [Data export](Data-export), you can export files to external storage, such as Google Drive.
 
-## Exporting files to Google Drive
 
-1. Download and install Google Drive for desktop [here](https://www.google.com/drive/download/)
-1. Configure Drive for streaming mode according to [this article](https://support.google.com/drive/answer/10838124)
+DBeaver supports [data export](Data-export) to external and remote storage, configured in the data transfer wizard.
 
-After that, in the data transfer wizard, change the output directory to the Drive directory.
+![](images/dt/dt-options-output.png)
 
-## Exporting automatically
+## Save to external storage
 
-It can be achieved by using [Task Scheduler](Task-Scheduler).
+You can export data to external storage that’s available as a local directory on your system.
+
+Typical examples include cloud-synced folders such as Google Drive, Dropbox, or OneDrive.
+
+To use it:
+
+1. Install and configure the external storage client on your system.
+2. Ensure the storage is available as a local folder.
+3. In the output step, click **Browse** (![](images/dt/browse-button.png)) and select the target directory.
+
+> Files are written locally and synced automatically by the storage client.
+
+<!-- PRO versions: [UE, TE] start -->
+<!--
+
+## Save to remote file system via Cloud Storage
+
+You can export data directly to a remote file system using [Cloud Storage](Cloud-Storage).
+
+To use it:
+
+1. [Configure](Cloud-Explorer#cloud-configuration) Cloud Storage in DBeaver
+2. In the output step, click **Browser remote file system** button (![](images/dt/Browser-remote-file-system-button.png)).
+3. Select the target directory in the remote storage.
+
+-->
+<!-- PRO versions: [UE, TE] end -->

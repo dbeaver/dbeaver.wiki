@@ -23,7 +23,10 @@ DBeaver enables you to import data into tables. This guide explains the import p
 
     ![](images/dt/xlsx/dt-xlsx-import-files.png)
 
-    > **Tip**: You can start the import through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+    > **Tip**: You can also start the import through AI:
+    >
+    > - by uploading files in [AI Chat](AI-chat#import-files)
+    > - by using [Data transfer actions](Data-Transfer-Actions) commands
 
 2. In the window that appears, choose `XLSX` and click **Next**.
 

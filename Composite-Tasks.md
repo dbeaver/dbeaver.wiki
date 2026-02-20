@@ -10,6 +10,8 @@
 DBeaver allows you to create composite tasks that incorporate multiple other tasks. For example, you can group various
 data export tasks into a composite task, making managing and running them together at a set time simpler.
 
+> For more details on creating and running tasks, see [Task management](Task-Management).
+
 ## Creating a Composite task
 
 1. To start creating a composite task, open the **Create a task** dialog. You can do this by:

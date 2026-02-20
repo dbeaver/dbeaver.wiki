@@ -3,6 +3,7 @@ nav:
       - Welcome: index.md
       - First steps: Getting-started.md
       - Installation: Installation.md
+      - Migrate from Community to PRO: Migration-from-DBeaver-CE-to-DBeaver-PRO.md
       - Application window overview: Application-Window-Overview.md
       - Basic operations: Basic-operations.md
   - DBeaver configuration:
@@ -51,9 +52,9 @@ nav:
             - AWS SSM configuration: AWS-SSM-Configuration.md
           - Network profiles: Network-profiles.md
       - Transaction mode:
-          - Transaction log: Transaction-Log.md
+          - Transaction mode: Auto-and-Manual-Commit-Modes.md
           - Pending transactions: Pending-Transactions.md
-          - Auto and manual commit modes: Auto-and-Manual-Commit-Modes.md
+          - Transaction log: Transaction-Log.md
       - Database authentication models:
           - Database username/password: Authentication-Database-Native.md
           - DBeaver profile: Authentication-DBeaver-profile.md
@@ -285,6 +286,7 @@ nav:
     - Task management: Task-Management.md
     - Task scheduler: Task-Scheduler.md
     - Composite tasks: Composite-Tasks.md
+    - SQL Script tasks: SQL-Script-Task.md
   - Integrated tools:
     - Backup and restore: Backup-Restore.md
     - GIT integration: Project-team-work.md

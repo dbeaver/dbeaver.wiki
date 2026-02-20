@@ -2,20 +2,34 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Transaction Log](#transaction-log)
+- [View transaction log](#view-transaction-log)
+- [Transaction states](#transaction-states)
 <!-- END doctoc -->
 
 
-## Transaction Log
+Transaction Log shows all transactions executed during the current DBeaver session. It helps you track
+data-changing queries, and review their execution status.
 
-The Transaction Log shows all transactions (queries of ‘transaction’ type such as INSERT/DELETE/UPDATE and others) made during the current DBeaver session. To open the Transaction Log, click the **Transaction log** button (![](images/ug/Transaction-log-button.png)) in the toolbar or the statistics field to the left of it.
+## View transaction log
 
-![](images/ug/Transaction-Log.png)
+To open the Transaction Log:
 
-The Transaction Log window shows transactions that are:
+1. While working in the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor), click the **Transaction Log**
+   button (![](images/ug/Transaction-log-button.png)) in the [toolbar](Application-Window-Overview#toolbar), or click
+   the statistics field to the left of it
+2. The Transaction Log window opens and displays transactions executed in the current session.
 
-* In progress or pending - shown without any special color
-* Successfully committed – in green: ![](images/ug/Transaction-status-green.png)
-* Rolled back – in orange or red: ![](images/ug/Transaction-status-red.png)
+    ![](images/ug/Transaction-Log.png)
 
-To see all previous transactions during the current session, select the **Show previous transactions** checkbox. To see all queries including non-transactional ones, select the **Show all queries** checkbox.
+## Transaction states
+
+The Transaction Log uses color indicators:
+
+- no color - in progress or pending  
+- green - committed: ![](images/ug/Transaction-status-green.png)  
+- soft yellow - rolled back: ![](images/ug/Transaction-status-yellow.png)  
+- red - execution failed: ![](images/ug/Transaction-status-red.png)  
+
+> To see all previous transactions during the current session, select the **Show previous transactions** checkbox.
+> 
+> To see all queries including non-transactional ones, select the **Show all queries** checkbox.

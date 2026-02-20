@@ -90,9 +90,8 @@ and launched automatically upon completion.
 
 ## Activate license
 
-After installation, activate DBeaver to use commercial features.  
+After installation, [activate](How-to-Import-License#activate-license) DBeaver to use commercial features.  
 
-> For details, see [Import license](How-to-Import-License).
 
 -->
 <!-- PRO versions: [LE, EE, UE] end -->

@@ -9,6 +9,7 @@
   - [Delete connection type](#delete-connection-type)
   - [Default connection types](#default-connection-types)
     - [Comparison of default types](#comparison-of-default-types)
+  - [Connection types preferences](#connection-types-preferences)
 <!-- END doctoc -->
 
 
@@ -21,9 +22,13 @@ Connection types control how DBeaver behaves when working with a database. They 
 
 You can assign a connection type when creating or editing a connection. You can also define your own types with custom
 settings and colors. Connection type colors appear in the [Database Navigator](Database-Navigator), all related
-editors and tabs:
+editors and tabs.
 
 ![](images/ug/Colored_connections.png)
+
+> **Important**: Connection types define the **default behavior** for all connections that use them.  
+> In particular, the transaction commit mode is inherited from the connection type unless you explicitly override it in
+> [connection types preferences](#connection-types-preferences).
 
 ## Manage connection types
 
@@ -51,35 +56,15 @@ custom settings.
     ![](images/ug/Properties-for-connection-types_window.png)
 
 2. Click the **New** button (![](images/ug/New-connection-type.png)) to add a connection type
-
-3. Configure the settings for the new type:
-
-    | Setting                         | Description                                                                                                                    |
-    |---------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-    | **Identifier**                  | Unique ID for the type (used internally)                                                                                       |
-    | **Name**                        | Display name shown in the UI                                                                                                   |
-    | **Description**                 | Short explanation of what this connection type is for                                                                          |
-    | **Color**                       | Visual indicator used to highlight connections of this type                                                                    |
-    | **Confirm SQL execution**       | Show a confirmation dialog before running `INSERT`, `UPDATE`, or `DELETE` queries                                              |
-    | **Confirm data changes**        | Ask for confirmation before saving changes to the database                                                                     |
-    | **Auto-commit by default**      | Enable autocommit mode as the default behavior. [Learn more](Auto-and-Manual-Commit-Modes#auto-commit-mode)                 |
-    | **Smart commit mode**           | Start transactions automatically for data-changing statements. [Learn more](Auto-and-Manual-Commit-Modes#smart-commit-mode) |
-    | **Return to auto-commit**       | Re-enable autocommit after commit or rollback (only with smart commit)                                                         |
-    | **End idle transactions (sec)** | Roll back and close transactions after being idle for the specified time                                                       |
-    | **Close idle connection (sec)** | Disconnect after inactivity. Set to `0` to disable automatic disconnection                                                     |
-
-     > **Tip**: For embedded databases, **Close idle connection** is always ignored - they stay connected indefinitely.
-
+3. Configure the [preferences](#connection-types-preferences) for the new type
 4. Click **Apply** to save your changes, or **Apply and Close** to save and exit. Use **Restore Defaults** to undo all edits.
 
 ### Edit connection type
 
 1. Open the **connection properties** (<kbd>F4</kbd> or right-click the connection and select **Edit connection**)
 2. On the **General** page, click **Edit** next to the **Connection type** field
-3. Select a connection type and update its settings as described in [Create connection type](#create-connection-type)
+3. Select a connection type and update its [preferences](#connection-types-preferences)
 4. Click **Apply** or **Apply and Close** to save changes. Use **Restore Defaults** to reset the type.
-
-> **Note**: The [default connection types](#default-connection-types) can't be edited.
 
 ### Delete connection type
 
@@ -121,3 +106,27 @@ and [edit](#edit-connection-type) or [delete](#delete-connection-type) existing 
 > transactional queries like `INSERT`, `UPDATE`, or `DELETE`.
 > 
 > ![](images/ug/Confirm-query-execution-dialog.png)
+
+### Connection types preferences
+
+To configure connection type preferences:
+
+1. Navigate to **Window -> Preferences -> Connections -> Connections types**
+2. Select a connection type from the list or [create a new one](#create-connection-type)
+3. Adjust the settings as needed
+
+| Setting                         | Description                                                                                                                    |
+|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Identifier**                  | Unique ID for the type (used internally)                                                                                       |
+| **Name**                        | Display name shown in the UI                                                                                                   |
+| **Description**                 | Short explanation of what this connection type is for                                                                          |
+| **Color**                       | Visual indicator used to highlight connections of this type                                                                    |
+| **Confirm SQL execution**       | Show a confirmation dialog before running `INSERT`, `UPDATE`, or `DELETE` queries                                              |
+| **Confirm data changes**        | Ask for confirmation before saving changes to the database                                                                     |
+| **Auto-commit by default**      | Enable autocommit mode as the default behavior. [Learn more](Auto-and-Manual-Commit-Modes#auto-commit-mode)                 |
+| **Smart commit mode**           | Start transactions automatically for data-changing statements. [Learn more](Auto-and-Manual-Commit-Modes#smart-commit-mode) |
+| **Return to auto-commit**       | Re-enable autocommit after commit or rollback (only with smart commit)                                                         |
+| **End idle transactions (sec)** | Roll back and close transactions after being idle for the specified time                                                       |
+| **Close idle connection (sec)** | Disconnect after inactivity. Set to `0` to disable automatic disconnection                                                     |
+
+> **Tip**: For embedded databases, **Close idle connection** is always ignored - they stay connected indefinitely.

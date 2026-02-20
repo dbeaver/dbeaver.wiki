@@ -8,6 +8,7 @@
   - [Context menu actions](#context-menu-actions)
 - [Create tasks](#create-tasks)
   - [Task setup](#task-setup)
+  - [Available tasks](#available-tasks)
 - [Manage tasks](#manage-tasks)
   - [Add, edit, or delete tasks](#add-edit-or-delete-tasks)
   - [Run a task](#run-a-task)
@@ -106,22 +107,43 @@ Just configure the tool, click **Save task**, fill in the task details, and save
 
 2. Fill in the task properties and choose the tool you want to automate:
     
-    | Field                               | Description                                                                   |
-    |-------------------------------------|-------------------------------------------------------------------------------|
-    | **Name**                            | Enter a unique name for the task.                                             |
-    | **Description**                     | (Optional) Add a short description to help identify the task later.           |
-    | **Task folder**                     | (Optional) Select a [folder](#folders) to organize tasks.                     |
-    | **Task type**                       | Choose the tool you want to automate. Select from the list of task types:<br> |
-    |                                     | **Common**: Available for any database type.                                  |
-    |                                     | **Database-specific**: Available only for supported database types.           |
-    | **Max execution time (in seconds)** | (Optional) Set a time limit for task execution. Default is `300`.             |
+    | Field                               | Description                                                                                       |
+    |-------------------------------------|---------------------------------------------------------------------------------------------------|
+    | **Name**                            | Enter a unique name for the task.                                                                 |
+    | **Description**                     | (Optional) Add a short description to help identify the task later.                               |
+    | **Task folder**                     | (Optional) Select a [folder](#folders) to organize tasks.                                         |
+    | **Task type**                       | Choose the tool you want to automate. Select from the [list of task types](#available-tasks):<br> |
+    |                                     | **Common**: Available for any database type.                                                      |
+    |                                     | **Database-specific**: Available only for supported database types.                               |
 
      > **Note**: The list of available task types depends on the databases listed in **Database Navigator**.
-     > Database-specific tasks only appear if their corresponding database (like PostgreSQL, MySQL, etc.) is present.
 
 3. Click **Next**.
 4. Complete the task-specific configuration wizard.
 5. Save the task when you're done.
+
+### Available tasks
+
+Some databases provide their own task sets. For example, MySQL, Oracle, or Exasol add tools like table maintenance,
+statistics collection, or trigger control. These tasks appear under the corresponding database node and are available
+only for that database type.
+
+> **Note**: Database-specific tasks appear only if at least one connection of that database type exists.
+
+Alongside that, DBeaver provides **Common** tasks. They work with any supported database and cover typical
+cross-database workflows:
+
+| Task                 | Description                                             | Reference                                                       |
+|----------------------|---------------------------------------------------------|-----------------------------------------------------------------|
+| **Composite task**   | Run multiple tasks as a single workflow.                | [Composite tasks](Composite-Tasks)                           |
+| **Data compare**     | Compare data between sources and review differences.    | [Data compare](Data-compare)                                 |
+| **Data export**      | Export data to files or external targets.               | [Data export](Data-export)                                   |
+| **Data import**      | Import data from files.                                 | [Data import](Data-import)                                   |
+| **Mock data**        | Generate test data.                                     | [Mock data generation](Mock-Data-Generation-in-DBeaver)      |
+| **SQL Script**       | Execute one or more SQL scripts automatically.          | [SQL Script task](SQL-Script-Task)                           |
+| **Schema changelog** | Create a changelog for selected data containers.        | [Schema changelog](Liquibase-Changelog)                      |
+| **Schema compare**   | Compare database metadata between schemas or databases. | [Schema compare](Schema-compare)                             |
+| **Shell command**    | Run a shell command as part of a task.                  | [Shell command task](Working-with-Shell-Commands-in-DBeaver) |
 
 ## Manage tasks
 

@@ -2,7 +2,6 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Select driver](#select-driver)
 - [Redshift specialty](#redshift-specialty)
 - [Setting up](#setting-up)
 - [Redshift connection settings](#redshift-connection-settings)
@@ -25,22 +24,7 @@ the [AWS Redshift documentation](https://aws.amazon.com/redshift/features/).
 Before you start, you must create a connection in DBeaver and select Redshift. If you have not done this, please refer to
 our [Database Connection](Create-Connection) article.
 
-## Select driver
-
-DBeaver interacts with the AWS Redshift server using a specific driver. It supports all versions of AWS Redshift, but the correct
-driver must be selected:
-
-- **Redshift** – Recommended for most use cases.
-- **Redshift Serverless** – Use only if connecting to Redshift Serverless. This driver has known issues with
-  multithreading and handling large result sets.
-
-> **Important**: Starting with version `25.0`, **Redshift Serverless** uses a separate driver.  
-> The default **Redshift** driver still works for standard clusters.  
-> If your Serverless connection broke after the update, follow this steps:
-> 
-> 1. Choose connection in the [Database Navigator](Database-Navigator).
-> 2. Navigate to **Database** in the [Menu bar](Application-Window-Overview#menu-bar).
-> 3. Click **Change Connection(s) driver** and choose **Redshift Serverless**.
+DBeaver interacts with the AWS Redshift server using a specific driver. It supports all Amazon Redshift versions, including both provisioned clusters and serverless.
 
 ![](images/database/redshift/redshift-drivers.png)
 

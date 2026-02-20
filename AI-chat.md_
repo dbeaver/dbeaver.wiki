@@ -84,6 +84,26 @@ specific database objects.
     | **All objects**       | AI can access metadata for all available connections, databases, and schemas        |
     | **Custom**            | Lets you define a more specific scope, such as a particular table or set of objects |
 
+#### Import files
+
+You can upload files directly in **AI Chat** and use AI to import data or open files as tables.
+
+![](images/ai/import-files-in-AI-chat.png)
+
+To add files, do one of the following:
+
+- drag and drop file(s) into the AI Chat input area
+- click the **Attach a file** button (![](images/ai/attach-a-file-button.png)) in the chat input and select file(s) manually
+
+File handling in AI Chat is limited to the formats listed below:
+
+| Workflow              | Supported formats / drivers                                                                                                                                                                                                                |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Open as table         | - [CSV](Database-driver-CSV)</br> - [JSON](Database-driver-JSON)</br> - [Parquet](Database-driver-Parquet)</br> - [XML](Database-driver-XML)</br> - [XLSX](Database-driver-XLSX)</br> - [SQLite](Database-driver-SQLite) |
+| Import data from file | Supports all file [formats](Data-transfer#supported-formats) available for data import.                                                                                                                                                 |
+
+> When importing data, you can upload multiple files of the same format and import them together.
+
 ### AI Chat settings
 
 You can adjust a few key options to make **AI Chat** work the way you prefer.

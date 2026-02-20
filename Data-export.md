@@ -73,13 +73,13 @@ DBeaver allows you to export query results or tables. This guide explains the ex
     > **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
     > format selected for export.
 
-5. Set options for output files or clipboards.
+5. Set options for output files.
 
     ![](images/dt/dt-options-output.png)
 
-    > **Tip**: You can export files to a remote file system via [Cloud Storage](Cloud-Storage) using the **Browser
-    > remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This feature is exclusively
-    > available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
+    Choose where the exported data will be saved - local files (![](images/dt/browse-button.png)), or external storage.
+
+    > For details on exporting data to external storage, see [Data transfer to external storage](Data-transfer-external-storage).
 
 6. Review what you want to format and which format you will export. You can also save all your settings as a
    task in this step or change the task variables:
