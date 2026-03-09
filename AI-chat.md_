@@ -86,6 +86,8 @@ specific database objects.
 
 #### Import files
 
+<!-- version 26.0 -->
+
 You can upload files directly in **AI Chat** and use AI to import data or open files as tables.
 
 ![](images/ai/import-files-in-AI-chat.png)
@@ -104,15 +106,25 @@ File handling in AI Chat is limited to the formats listed below:
 
 > When importing data, you can upload multiple files of the same format and import them together.
 
+#### Message statistics and token usage
+
+<!-- version 26.0 -->
+
+You can show per-message statistics in **AI Chat**, including message time, time spent, and token usage.
+
+1. In the **AI Chat** toolbar, click the arrow next to the **Settings**
+   button (![](images/ug/Configure-columns-visibility-icon.png)) to open the dropdown menu.
+2. Enable the stats you want to see:
+
+    - **Show message time**
+    - **Show time spent**
+    - **Show tokens spent**
+    - **Show total tokens spent**
+
 ### AI Chat settings
 
-You can adjust a few key options to make **AI Chat** work the way you prefer.
+Adjust chat options to make **AI Chat** work the way you prefer.
+
 Go to **Window -> Preferences -> General -> AI -> AI Chat**.
 
-| Setting                       | Description                                                                    |
-|-------------------------------|--------------------------------------------------------------------------------|
-| **Send previous answers**     | Passes earlier replies back to the AI to improve context, but uses more tokens |
-| **Days to keep chats**        | Sets how long your chat history is stored locally                              |
-| **Use experimental renderer** | Switches to a faster web-based view of AI Chat (still in development)          |
-
-> **Tip**: See the full list of [AI settings](AI-Assistance-settings#ai-configuration).
+> For the full list of AI Chat options, see [AI Chat configuration](AI-Assistance-settings#ai-chat-configuration).

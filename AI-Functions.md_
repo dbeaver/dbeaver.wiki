@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop status=new search.boost=2 -->
+<!-- frontmatter client=Desktop search.boost=2 -->
 <!-- META products: [LE, EE, UE, TE] -->
 <!-- version 25.3 -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
@@ -29,8 +29,9 @@ Before adjusting functions, make sure AI Assistant is enabled. For setup steps,
 see [AI Assistant settings](AI-Assistance-settings#ai-assistant-setup).
 
 1. Open **Window -> Preferences -> General -> AI -> Functions**
-2. Expand a category to see the available functions
-3. Select or clear the checkboxes to control what AI can access. 
+2. To enable or disable all functions at once, use **Enable AI functions (tools)** at the top of the page.
+3. Expand a category to see the available functions.
+4. Select or clear the checkboxes to control what AI can access. 
 
     > For detailed descriptions of each setting, see [Functions settings](AI-Assistance-settings#functions).
 

@@ -63,6 +63,11 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 - [Map with AI](Data-migration#mapping-rules). Automatically map source tables and columns to
   target names and types. AI analyzes sample data and schema structure, then suggests mappings.
 
+### Customize prompts
+
+- [AI prompts](AI-Assistance-settings#prompts). Tune the instructions used for chat, SQL generation, and
+  other AI features.
+
 ### Best practices for prompt formulation
 
 Follow these guidelines to get the most accurate results from AI:

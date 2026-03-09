@@ -77,6 +77,19 @@ confirmation prompt, or disable autocommit so changes must be committed manually
 | **Send foreign keys information**            | Helps AI understand table relationships.                                                                                                                        | Off     |
 | **Send unique and primary keys information** | Sends unique and primary key metadata to the AI provider. Improves the quality of query generation, especially for joins and constraints, but uses more tokens. | Off     |
 
+### Read sample data
+
+Use these settings to control how many rows DBeaver can read from a table when you use metadata read actions
+that fetch real values. These limits apply only when the **Read table sample rows** action is enabled in **Window -
+Preferences - General - AI - Functions** and the assistant triggers it in AI Chat.
+
+| Setting                       | Description                                                                                                                                                 | Default |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| **Default sample rows count** | Sets how many rows DBeaver reads from a table when the assistant uses Read table sample rows. More rows can improve results, but uses more tokens. | `10`    |
+| **Max sample rows count**     | Limits the maximum number of rows the assistant can read per request.                                                                                       | `200`   |
+
+> **Important**: Sample rows may contain sensitive data. If you can’t share real values, [disable **Read table sample rows** function](#advanced-metadata-read), or lower these limits.
+
 ### Scope settings
 <!-- version 25.3 -->
 
@@ -105,14 +118,12 @@ opening editors, or navigating the interface.
 
 ![](images/ai/ai-functions-settings.png)
 
-> **Tip**: For information on enabling AI Assistant, see *AI Assistant settings*.
-
 ### Available functions
 
 Enable or disable individual functions within each category. Disabled functions are ignored even if your prompt matches
 the action.
 
-## Data transfer actions
+### Data transfer actions
 
 These functions let AI Assistant work with data movement, comparison, and export.
 
@@ -125,17 +136,17 @@ These functions let AI Assistant work with data movement, comparison, and export
 | **Import data**                    | Opens the **Data Transfer** wizard to import data from external files into selected tables. |
 | **Transfer data between tables**   | Copies data from one table to another using the **Data Transfer** wizard.                   |
 
-## Advanced metadata read
+### Advanced metadata read
 
-This function lets AI Assistant read a small amount of sample data or metadata to improve query generation and mapping.
+This function lets AI Assistant read a small amount of table metadata or sample rows to improve query generation and mapping.
 
-| Function                   | Description                                                                                         |
-|----------------------------|-----------------------------------------------------------------------------------------------------|
-| **Read table sample rows** | Reads several rows from a table to understand its structure and suggest better queries or mappings. |
+| Function                   | Description                                                                                                                   |
+|----------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Read table sample rows** | Reads several rows from a table so the assistant can understand the structure and generate more accurate queries or mappings. |
 
-> **Note**: If you don’t enable these functions, DBeaver won’t send any database data to the AI. To send only structure metadata, see [Send database structure](#send-database-structure).
+> **Note**: If you don’t enable these functions, DBeaver won’t send any table data (sample rows) to the AI. To share only structure metadata (table and column names), see [Send database structure](#send-database-structure).
 
-## View and editor actions
+### View and editor actions
 
 These functions let AI Assistant interact with the interface, open and close views, and manage editors or connections.
 
@@ -147,3 +158,21 @@ These functions let AI Assistant interact with the interface, open and close vie
 | **Open database object editor** | Opens an editor for a supported database object.                                  |
 | **Open SQL Editor**             | Opens a new SQL Editor tab.                                                       |
 | **Open view**                   | Opens a specific view by its identifier (For example, [Bookmarks](Bookmarks)). |
+
+## Prompts
+
+Use this page to customize the built-in instructions that DBeaver sends to the AI provider for specific
+features. These instructions are applied automatically when you use the related AI feature.
+
+Open it in **Window -> Preferences -> General -> AI -> Prompts**.
+
+> **Note**: User-defined instructions are added on top of default instructions. Default instructions can’t be changed.
+
+| Prompt                        | What it affects                                                                                            |
+|-------------------------------|------------------------------------------------------------------------------------------------------------|
+| **Describe database objects** | Returns detailed database object description and its role in the database schema.                          |
+| **Explain SQL queries**       | Explains the structure and business value of the SQL query, including involved entities and relationships. |
+| **Fix SQL query errors**      | Fixes SQL query errors using the query text, the error message, and environment information.               |
+| **Resolve types**             | Maps column data types from source database into the target database SQL dialect.                          |
+| **SQL query completion**      | Performs SQL query completion based on the query, comments, and surrounding queries.                       |
+| **SQL query generation**      | Generates SQL queries from a natural language description.                                                 |
