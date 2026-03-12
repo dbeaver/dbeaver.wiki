@@ -25,6 +25,11 @@ For downloading the product, please visit the appropriate links below:
 - [DBeaver PRO Products](https://dbeaver.com/download/).
 - [DBeaver Community Edition](https://dbeaver.io/download/#requirements).
 
+> If you're using DBeaver Ultimate Edition for AWS, installation is handled through AWS Marketplace. For information on
+> deployment, see [Ultimate Edition for AWS](Ultimate-Edition-for-AWS#installation-and-access).
+
+<div></div>
+
 > You can also install DBeaver as a plugin in Eclipse-based IDEs:
 > 
 > - With **Eclipse Marketplace** - open the Eclipse Marketplace, search for [DBeaver](https://marketplace.eclipse.org/content/dbeaver), then drag the

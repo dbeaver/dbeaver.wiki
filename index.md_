@@ -39,8 +39,11 @@ DBeaver comes in different editions, each tailored to different users and workfl
     <div class="result" markdown>
 
     DBeaver Ultimate offers comprehensive database management with additional cloud integration. It includes all Enterprise features plus tools for managing cloud databases and services like AWS, Google Cloud, and Azure.
+    
+    Available in the following variants:
 
-    [Learn more](Ultimate-Edition)
+    - Standalone desktop use. [Learn more](Ultimate-Edition)
+    - AWS-hosted deployment via Marketplace. [Learn more](Ultimate-Edition-for-AWS)
 
     </div>
 

@@ -161,6 +161,8 @@ These functions let AI Assistant interact with the interface, open and close vie
 
 ## Prompts
 
+<!-- version 26.0 -->
+
 Use this page to customize the built-in instructions that DBeaver sends to the AI provider for specific
 features. These instructions are applied automatically when you use the related AI feature.
 

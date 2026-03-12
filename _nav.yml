@@ -340,9 +340,12 @@ nav:
         - Early Access Program (EAP) license: Early-Access-Program-license.md
   - About DBeaver:
     - Editions:
-      - Enterprise edition: Enterprise-Edition.md
-      - Lite edition: Lite-Edition.md
-      - Ultimate edition: Ultimate-Edition.md
+      - Standalone:
+        - Enterprise edition: Enterprise-Edition.md
+        - Lite edition: Lite-Edition.md
+        - Ultimate edition: Ultimate-Edition.md
+      - Cloud-hosted:
+        - Ultimate edition for AWS: Ultimate-Edition-for-AWS.md
     - Release cycles: DBeaver-release-cycles.md
     - Statistics collection: Statistics-Collection.md
     - Customer technical support: Customer-technical-support-information.md

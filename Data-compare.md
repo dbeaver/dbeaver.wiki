@@ -3,70 +3,153 @@
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Steps for comparing data](#steps-for-comparing-data)
-  - [Choose a comparison type](#choose-a-comparison-type)
-  - [Keys configuration](#keys-configuration)
-    - [Composite keys](#composite-keys)
-  - [Column mapping](#column-mapping)
-  - [Compare settings](#compare-settings)
-  - [Execution log](#execution-log)
+- [How it works](#how-it-works)
+- [Open the Data Compare wizard](#open-the-data-compare-wizard)
+- [Manage compared objects](#manage-compared-objects)
+  - [Add a source and assign a target](#add-a-source-and-assign-a-target)
+  - [Remove a pair](#remove-a-pair)
+  - [Change source or target](#change-source-or-target)
+- [Column mapping](#column-mapping)
+- [Keys configuration](#keys-configuration)
+  - [Composite keys](#composite-keys)
+- [Compare settings](#compare-settings)
+- [Execution log](#execution-log)
 - [Viewing the results](#viewing-the-results)
-  - [Additional tools](#additional-tools)
 <!-- END doctoc -->
 
-DBeaver provides functionality to compare two tables or query results, which is useful when you need to identify minor
-differences in datasets that appear almost identical. This capability is essential for tasks such as:
+DBeaver lets you compare tables and query results to spot differences, track changes, and generate SQL scripts
+to sync your data.
 
-- quickly visualizing and navigating differences
-- exporting data that differs between sources
+You can compare:
 
-## Steps for comparing data
+- **Two tables** - select a pair and compare them directly.
+- **Multiple tables** - select several tables at once and assign each a target to compare against.
+- **Query results** - use a `SELECT` query as a source or target instead of a table.
 
-First, select the tables you wish to compare from the [Database Navigator](Database-Navigator).
+> You can compare objects from the same or different databases, or even between different Relational Database Management
+> Systems (RDBMS), such as PostgreSQL and MySQL.
 
-> **Tip**: You can start the compare through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+## How it works
 
-![](images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
+1. [Open the wizard](#open-the-data-compare-wizard) - select your tables or queries
+2. [Manage compared objects](#manage-compared-objects) - add pairs, assign source and target
+3. [Map columns](#column-mapping) - match columns between source and target
+4. [Configure keys](#keys-configuration) - set which columns identify each row
+5. [Adjust settings](#compare-settings) - set limits, output format, and export options
+6. [View results](#viewing-the-results) - explore differences and export the SQL diff
 
-### Choose a comparison type
+## Open the Data Compare wizard
 
-Select what you will compare by choosing the appropriate tab in the **Source** / **Target** windows.
+1. Select the objects you want to compare:
 
-- **Tables**: compare two tables
+    - from the [Database Navigator](Database-Navigator):
 
-    ![](images/ug/tools/data-compare/choose-tables.png)
+        > **Tip**: You can select more than two objects.
+   
+        1. Open the context menu, navigate to Compare/Migrate
 
-- **Table to Query**: compare a table with the result of an SQL query
+            ![](images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
+   
+        2. Choose an option:   
 
-    ![](images/ug/tools/data-compare/choose-query-and-table.png)
+            - **Data Compare** - opens the wizard with the selected objects added as **source** inputs. You then assign
+              a **target** table or query for each source.
+            - **Data Compare between Selection** - opens the wizard with the two selected objects prefilled as a
+              source-target pair.
 
-- **Queries**: compare the results of two SQL queries
-  When comparing the results of two SQL queries, you have two methods to perform this operation:
+            > **Note**: **Data Compare between Selection** option is available only when exactly two objects are selected.
 
-  - **Use Source/Target Query tabs**
+    - From the [SQL Editor](SQL-Editor):
 
-    Select the **Query** tab in both the **Source** and **Target** windows. Enter your SQL queries directly into these
-    fields to set up the comparison.
+        1. Open the SQL Editor and write a `SELECT` query
 
-  - **Use SQL Editor**
+            ![](images/ug/tools/data-compare/data-compare-from-sql-editor.png)
+      
+        2. Select the query, open the context menu, and choose **Execute -> Data Compare from query**.
 
-    Alternatively, write your SQL queries in the [SQL Editor](SQL-Editor). Highlight the queries and choose **Execute
-    -> Data Compare from query**.
+    > **Tip**: You can also start the compare through AI by sending a short request in AI chat.
+    > See [Data transfer actions](Data-Transfer-Actions) for supported commands.
 
-> **Tip**: You can compare objects from the same or different databases, or even between different Relational Database
-> Management Systems (RDBMS), such as PostgreSQL and MySQL.
+2. The Data Compare wizard opens.
 
-### Keys configuration
+![](images/ug/tools/data-compare/data-compare-wizard.png)
 
-Select one or more columns that will serve as the **unique key** for the comparison. Choosing the wrong **keys** may
-result in invalid comparison results.
+## Manage compared objects
+
+Use the **Compared objects** page to set up what you compare. Here you add and remove pairs, assign **source** and
+**target**, and configure column mapping and key columns for the selected pair.
+
+<div></div>
+
+> **Tip**: The wizard is prefilled based on how you start it. **Data Compare between Selection** prefills the 
+**source** and **target**. **Data Compare** prefills only **source**. You then choose a **target** for each source.
+
+### Add a source and assign a target
+
+1. On the **Compared objects** page, click one of the toolbar buttons:
+
+    - click **Add table(s) as a source** button (![](images/ug/tools/data-compare/add-table-as-a-source-button.png)) to add one or more objects as **source**
+    - click **Add query as a source** button (![](images/ug/tools/data-compare/add-query-as-a-source-button.png)) to add an SQL query result as **source**
+
+2. For each added source, assign a target:
+
+    - Click **Browse...** in the **target** column, then pick a table, or choose a query (depending on what you
+      want to compare)
+
+> **Tip**: If you add multiple source objects, the wizard creates multiple pairs. Assign a target for each source row.
+
+### Remove a pair
+
+Select a row in the list, then click **Remove selected pair** button (![](images/ug/tools/data-compare/remove-selected-pair-button.png)).
+
+### Change source or target
+
+Use the context menu on a cell in the **source** or **target** column:
+
+![](images/ug/tools/data-compare/change-source-or-target.png)
+
+- **Replace with a table**: replace the current side with another table
+- **Replace with a query**: replace the current side with an SQL query result
+- **Swap source and target**: swap the pair
+
+> **Tip**: You can also replace a table or query by double-clicking the **source** or **target** cell.
+
+## Column mapping
+
+Use column mapping to control which columns are compared, and how source columns match target columns. This is useful
+when objects have different column names, order, or structure.
+
+![](images/ug/tools/data-compare/column-mapping.png)
+
+1. In the top list, select the source-target pair you want to configure. The column list below updates for that pair.
+2. In the bottom list, review the mappings:
+
+    - use the **Compare** checkbox to include or exclude a column from comparison
+    - open the **Target** cell dropdown to map the source column to a different target column
+    - if a column has no match on the other side, it’s shown as `<unspecified>`
+
+3. (Optional) click **Auto assign columns** button (![](images/ug/tools/data-compare/auto-assign-columns-button.png)) to match columns automatically.
+
+> **Note**: Key columns are handled separately. They are used to match rows, not as regular mapped columns.
+
+## Keys configuration
+
+Keys are used to match rows between **source** and **target**. Rows are sorted and compared by the selected key columns,
+so keys must uniquely identify each row.
+
+1. In the top list, select the source-target pair you want to configure.
+2. Click **Choose constraints** button (![](images/ug/tools/data-compare/choose-constraints-button.png)). The **Configure constraints** dialog opens.
+3. In the dialog, select one or more key columns for **source** and **target**, then click **OK**.
 
 ![](images/ug/tools/data-compare/keys-configuration.png)
 
-> **Note**: By default, if the table has a unique key, it will be selected automatically during the initial setup.
-> If the table doesn’t have a primary key, you can manually select one or more columns to define a unique key.
+> **Note**: The number of selected key columns must be the same on both sides.
 
-#### Composite keys
+<div></div>
+
+> **Important**: Make sure the selected key columns are unique, or the comparison results may be incorrect.
+
+### Composite keys
 
 When you select multiple columns, they form a **composite key**. Composite keys uniquely identify rows based on a
 combination of values across the selected columns.
@@ -74,18 +157,7 @@ combination of values across the selected columns.
 > **Tip**: Select columns for composite keys that, together, uniquely identify each row. Avoid columns with duplicate or
 > null values, as they may impact comparison accuracy.
 
-### Column mapping
-
-If the objects you are comparing have different ordering, naming, or quantities of columns, you can adjust their
-mappings or skip columns that are not of interest.
-
-You can use the **Auto assign** button to automatically link columns with the same names.
-
-![](images/ug/tools/data-compare/column-mapping.png)
-
-> **Note**: This page will only feature columns that are not used as the primary key configured on the previous page.
-
-### Compare settings
+## Compare settings
 
 On the final page of the **Data Compare** wizard, configure settings to tailor the data comparison to your needs:
 
@@ -119,7 +191,7 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 -->
 <!-- PRO versions: [UE] end -->
 
-### Execution log
+## Execution log
 
 Once you have configured all settings and clicked **Proceed**, the Data Compare wizard will perform the comparison
 operation:
@@ -141,10 +213,8 @@ the datasets in detail, with each row that shows a discrepancy being clearly mar
 > wizard. If launched as part of a task, the visual editor will not open. Instead, only statistics will be recorded in
 > the [execution log](Task-Scheduler#monitoring-task-execution).
 
-### Additional tools
-
 The viewer not only displays the differences but also provides tools to manage and interpret these differences
-effectively. Here's what you can do within the compare viewer:
+effectively.
 
 | Feature            | Button image                                                | Description                                                                                                                                                                                                                                                                                   |
 |--------------------|-------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

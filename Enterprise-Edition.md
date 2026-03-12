@@ -73,10 +73,10 @@ The Enterprise Edition provides specialized tools and features that cater to the
 - **Security**
     - **Database authentication**: Implements database authentication mechanisms to secure access.
     - **Master and Project Password**:
-      - **Master password**: Enables the use of a master password to enhance security across the
-        DBeaver. [Learn more](Managing-Master-Password).
-      - **Project password**: Facilitates the use of project-specific password to secure
-        projects. [Learn more](Project-security).
+        - **Master password**: Enables the use of a master password to enhance security across the
+          DBeaver. [Learn more](Managing-Master-Password).
+        - **Project password**: Facilitates the use of project-specific password to secure
+          projects. [Learn more](Project-security).
 
 - **Automation**
     - **Task manager**: A tool for managing and monitoring database tasks, enhancing productivity and

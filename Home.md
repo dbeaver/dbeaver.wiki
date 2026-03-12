@@ -311,9 +311,12 @@ Focused on usability, DBeaver offers:
     - [Early Access Program license](Early-Access-Program-license) ![](images/commercial.png)
 - ## About DBeaver
   - ### Editions
-    - [Enterprise edition](Enterprise-Edition)
-    - [Lite edition](Lite-Edition)
-    - [Ultimate edition](Ultimate-Edition)
+    - #### Standalone
+      - [Enterprise edition](Enterprise-Edition)
+      - [Lite edition](Lite-Edition)
+      - [Ultimate edition](Ultimate-Edition)
+    - #### Cloud-hosted
+      - [Ultimate edition for AWS](Ultimate-Edition-for-AWS)
   - [Release cycles](DBeaver-release-cycles) ![](images/commercial.png)
   - [Statistics collection](Statistics-Collection)
   - [Customer technical support](Customer-technical-support-information) ![](images/commercial.png)

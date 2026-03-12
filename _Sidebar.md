@@ -107,9 +107,12 @@
   - [Error log](Log-files)
   - [Troubleshooting system issues](Troubleshooting-system-issues)
 - DBeaver Editions
-  - [Enterprise edition](Enterprise-Edition)
-  - [Lite edition](Lite-Edition)
-  - [Ultimate edition](Ultimate-Edition)
+  - Standalone
+    - [Enterprise edition](Enterprise-Edition)
+    - [Lite edition](Lite-Edition)
+    - [Ultimate edition](Ultimate-Edition)
+  - Cloud-hosted
+    - [Ultimate edition for AWS](Ultimate-Edition-for-AWS)
 - [FAQ](FAQ)
 - Development  <!--CMD:SKIP-->
   - [Build from sources](Build-from-sources) <!--CMD:SKIP-->

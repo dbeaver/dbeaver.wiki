@@ -28,9 +28,9 @@ strong emphasis on enhanced cloud integration:
 
 - **Cloud Explorer**: A tool for managing and connecting cloud-hosted databases. [Learn more](Cloud-Explorer) <br> It
   offers integration with various cloud services:
-  - **Amazon Web Services** [Learn more](AWS-Cloud-Explorer)
-  - **Google Cloud Platform** [Learn more](Google-Cloud-Explorer)
-  - **Microsoft Azure** [Learn more](Azure-Cloud-Explorer)
+    - **Amazon Web Services** [Learn more](AWS-Cloud-Explorer)
+    - **Google Cloud Platform** [Learn more](Google-Cloud-Explorer)
+    - **Microsoft Azure** [Learn more](Azure-Cloud-Explorer)
 
 - **Cloud Storage support**: Enables file management within cloud environments of Amazon Web Services and Google
   Cloud Platform. [Learn more](Cloud-Storage)
@@ -93,10 +93,10 @@ Edition, including:
 - **Security**
     - **Database authentication**: Implements database authentication mechanisms to secure access.
     - **Master and Project Password**:
-      - **Master password**: Enables the use of a master password to enhance security across the
-        DBeaver. [Learn more](Managing-Master-Password).
-      - **Project password**: Facilitates the use of project-specific password to secure
-        projects. [Learn more](Project-security).
+        - **Master password**: Enables the use of a master password to enhance security across the
+          DBeaver. [Learn more](Managing-Master-Password).
+        - **Project password**: Facilitates the use of project-specific password to secure
+          projects. [Learn more](Project-security).
 
 - **Automation**
     - **Task manager**: A tool for managing and monitoring database tasks, enhancing productivity and

@@ -35,7 +35,7 @@ Before configuring a secret provider in DBeaver, ensure that:
 
 ### Add a secret provider
 
-1. Open **Window -> Preferences -> Connections -> Secret providers**
+1. Open **Window -> Preferences -> Connections -> Secret Management**
 2. Click **Add** button (![](images/ug/tasks/add-task-button.png))
 3. Select a provider from the dropdown menu and click **OK**
 
