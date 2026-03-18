@@ -34,7 +34,6 @@ To create a new profile:
     4. Configure the selected profile’s network options:
 
         - **[SSH](SSH-Configuration)**  
-        - **[SSL](SSL-Configuration)**  
         - **[Proxy](Proxy-configuration)**  
         - **[Kubernetes](Kubernetes-configuration)**  
         - **[AWS SSM](AWS-SSM-Configuration)**

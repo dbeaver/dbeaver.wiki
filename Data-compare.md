@@ -15,6 +15,9 @@
 - [Compare settings](#compare-settings)
 - [Execution log](#execution-log)
 - [Viewing the results](#viewing-the-results)
+- [Troubleshooting](#troubleshooting)
+  - [No key columns are chosen](#no-key-columns-are-chosen)
+  - [No target specified](#no-target-specified)
 <!-- END doctoc -->
 
 DBeaver lets you compare tables and query results to spot differences, track changes, and generate SQL scripts
@@ -170,7 +173,7 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 | **Apply changes to**               | Chooses which table the exported script updates. Pick **Source table** or **Target table** to define where the `diff` is applied.                                                                                             |
 | **Output order**                   | Controls how changes are sorted in the exported result. **Default** keeps the comparison order. **By type** groups inserts, updates, then deletes.                                                                            | 
 | **Output format**                  | Chooses how the results are written to the file. You can export an **SQL script** or an **HTML table**.                                                                                                                       | 
-| **Output file**                    | Sets the path and file name where DBeaver will save the exported diff.                                                                                                                                                        | 
+| **Output file**                    | Sets the path and file name where DBeaver will save the exported diff.                                                                                                                                               | 
 | **Limit compared rows to**         | Limits how many rows must be compared against each other before ending the comparison.                                                                                                                                        | 
 | **Limit different rows to**        | Limits how many rows must be differ between each other before ending the comparison.                                                                                                                                          | 
 | **Limit fetch size to**            | Determines how many rows should be fetched at once, which helps manage memory and performance during comparison.                                                                                                              | 
@@ -225,3 +228,26 @@ effectively.
 > **Tip**: You can also export the comparison results table through [Export data](Data-transfer) button
 > ![](images/ug/tools/data-compare/export-data-button.png) in the bottom toolbar
 > or [copy](Data-Viewing-and-Editing#copying-and-pasting-cells) rows or individual values that differ.
+
+## Troubleshooting
+
+If the **Next** button is greyed out, there's a configuration error in the **Compared objects** page. Look for a
+warning icon (![](images/ug/tools/data-compare/warning-icon.png)) next to a pair in the source-target list and
+hover over it to see the error details.
+
+### No key columns are chosen
+
+No key columns are configured for the pair. Without keys, DBeaver can't match rows between source and target.
+
+1. Select the affected pair in the top list
+2. Click **Choose constraints** button (![](images/ug/tools/data-compare/choose-constraints-button.png)) and select at least one key
+3. Click **OK** - the warning disappears and **Next** becomes active.
+
+### No target specified
+
+The source was added but no target is assigned yet.
+
+1. Find the row with the warning icon.
+2. Click **Browse...** in the **Target** column and pick a table or query.
+
+> **Tip**: If you added multiple sources at once, each one needs its own target.
