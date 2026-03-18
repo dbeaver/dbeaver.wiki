@@ -62,7 +62,7 @@ The Enterprise Edition provides specialized tools and features that cater to the
     - **Data comparison**: Offers tools for comparing data across databases or within different parts of the same
       database. [Learn more](Schema-compare).
     - **Mock data generator**: Provides tools for generating mock data, useful for testing and development
-      purposes. [Learn more](Mock-Data-Generation-in-DBeaver).
+      purposes. [Learn more](Mock-Data-Generation).
 
 - **Data migration**
     - **Export and Import from files**: Supports data export and import in up to 10 different file

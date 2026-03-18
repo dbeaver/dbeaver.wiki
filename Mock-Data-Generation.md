@@ -76,6 +76,9 @@ projects that require generating thousands of data entities.
 
 3. Click the **Proceed** button to start the generation process.
 
+    > **Tip**: Use **Save** button to open the [task window](Task-Management) and quickly create or configure a data
+    > transfer task.
+
 ## Data generators
 
 Mock data generators provide configurable settings to tailor the generated data according to different

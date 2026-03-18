@@ -186,7 +186,7 @@ Focused on usability, DBeaver offers:
       - [Result details Panel](Result-Details-Panel)
       - [Query trace Panel](Query-Trace-Panel)
     - [Managing charts](Managing-Charts) ![](images/commercial.png)
-    - [Mock data](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png)
+    - [Mock data generation](Mock-Data-Generation) ![](images/commercial.png)
     - [Dashboards](Dashboards)
   - [Working with XML and JSON](Working-with-XML-and-JSON)
   - [Spatial geographic information system (GIS) data](Working-with-Spatial-GIS-data)

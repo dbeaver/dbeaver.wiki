@@ -143,4 +143,4 @@ DBeaver provides additional features compatible with Google Spanner, but not exc
 | Data Transfer      | [Data Import](Data-import)                |
 |                    | [Data Export](Data-export)                |
 | Data Visualization | [ERD Guide](ER-Diagrams)                                |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation) |

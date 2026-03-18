@@ -196,4 +196,4 @@ but not exclusive to it:
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)              |
 |                    | [ERD Guide](ER-Diagrams)                                |
 |                    | [Query Execution plan](Query-Execution-Plan)            |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation) |

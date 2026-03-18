@@ -159,4 +159,4 @@ but not exclusive to it:
 | Schema Management  ![](images/commercial.png) | [Schema Compare](Schema-compare)                                           |
 | Data Visualization                   | [ERD Guide](ER-Diagrams)                                                   |
 |                                      | [Query Execution plan](Query-Execution-Plan) ![](images/commercial.png)             |
-| Data Generation                      | [Mock Data Generation](Mock-Data-Generation-in-DBeaver)  ![](images/commercial.png) |
+| Data Generation                      | [Mock Data Generation](Mock-Data-Generation)  ![](images/commercial.png) |

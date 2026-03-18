@@ -135,4 +135,4 @@ but not exclusive to it:
 |                    | [Data Export](Data-export)                              |
 | Data Visualization | [ERD Guide](ER-Diagrams)                                |
 |                    | [GIS Guide](Working-with-Spatial-GIS-data)              |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation) |

@@ -55,7 +55,7 @@ DBeaver enables you to import data from external sources into your database, mak
 
 > For more details, see [Data Import](Data-import).
 
-![](images/dt/xlsx/dt-xlsx-import-source.png)
+![](images/dt/import/data-transfer-csv-import-source.png)
 
 Depending on the selected format, importing allows you to:
 

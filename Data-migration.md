@@ -64,15 +64,13 @@ Configure your data mapping settings and press **Next** to proceed to the next s
 
 #### Available options
 
-Buttons:
-
 | Icon                                                 | Option            | Description                                                                                                                                                                                                                                                                                |
 |------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ![](images/dt/dt_migration/configure-button.png)     | **Customize**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                                                                                                                                                                           |
 | ![](images/dt/dt_migration/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                                                                                                                                                                             |
 | ![](images/dt/dt_migration/up-button.png)            | **Up**            | Moves the selected mapping closer to the head of the queue.                                                                                                                                                                                                                                |
 | ![](images/dt/dt_migration/down-button.png)          | **Down**          | Moves the selected mapping closer to the tail of the queue.                                                                                                                                                                                                                                |
-| ![](images/dt/dt_migration/mapp-with-ai-button.png)  | **Map with AI**   | Automatically maps source tables and columns to target names and types using AI. It analyzes sample data and schema structure, then suggests how to name the new tables and columns in the target database. In the [Mapping Rules](#mapping-rules), you can choose how AI matches columns. |
+| ![](images/dt/dt_migration/mapp-with-ai-button.png)  | **Smart mapping** | Automatically maps source tables and columns to target names and types using AI. It analyzes sample data and schema structure, then suggests how to name the new tables and columns in the target database. In the [Mapping Rules](#mapping-rules), you can choose how AI matches columns. |
 | ![](images/dt/dt_migration/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section.                                                                                                                                                   |
 
 > **Note**: **Map with AI** button is available only when AI is enabled. For setup instructions, see [AI Assistant setup](AI-Assistance-settings#ai-assistant-setup).
@@ -229,13 +227,14 @@ specific data transfer requirements and press **Next**.
 
 ![](images/dt/dt_migration/data-transfer-extraction-settings.png)
 
-| Option                     | Description                                                                                                                                           |
-|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Maximum threads**        | Defines the number of threads to be used for data transfer.                                                                                           |
-| **Extract type**           | Use **Multiple queries** if database doesn't support resultset scrolling. You can also set the **Segment Size** value when this option is selected.   |
-| **Open new connection(s)** | If checked, a new connection is established, ensuring data transfer does not affect other database operations.                                        |
-| **Select row count**       | Enables a progress bar to display data migration status.                                                                                              |
-| **Fetch size**             | Indicates the number of rows fetched per server round trip, affecting extraction performance.                                                         |
+| Option                     | Description                                                                                                                                         |
+|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Open new connection(s)** | If checked, a new connection is established, ensuring data transfer does not affect other database operations.                                      |
+| **Select row count**       | Enables a progress bar to display data migration status.                                                                                            |
+| **Maximum threads**        | Defines the number of threads to be used for data transfer.                                                                                         |
+| **Fetch size**             | Indicates the number of rows fetched per server round trip, affecting extraction performance.                                                       |
+| **Extract type**           | Use **Multiple queries** if database doesn't support resultset scrolling. You can also set the **Segment Size** value when this option is selected. |
+| **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                            |
 
 ### Step 5 Data load settings
 

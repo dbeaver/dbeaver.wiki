@@ -95,9 +95,9 @@ You can create a new task from:
 - [Database Navigator](Database-Navigator): Right-click a database object, then select **Tools -> Create new task**
 - [Properties editor](Properties-Editor): Right-click a database object, then choose **Tools -> Create new task**
 
-Alternatively, you can save tasks directly from tools
-like [Data Transfer](Data-transfer), [Data Compare](Data-compare), [Back up and Restore](Backup-Restore), [Mock Data generator](Mock-Data-Generation-in-DBeaver).
-Just configure the tool, click **Save task**, fill in the task details, and save.
+Alternatively, you can create tasks directly from tools
+like [Data Transfer](Data-transfer), [Data Compare](Data-compare), [Back up and Restore](Backup-Restore), [Mock Data generator](Mock-Data-Generation).
+Just configure the tool, click **Save** button, fill in the task details, and save.
 
 ### Task setup
 
@@ -139,7 +139,7 @@ cross-database workflows:
 | **Data compare**     | Compare data between sources and review differences.    | [Data compare](Data-compare)                                 |
 | **Data export**      | Export data to files or external targets.               | [Data export](Data-export)                                   |
 | **Data import**      | Import data from files.                                 | [Data import](Data-import)                                   |
-| **Mock data**        | Generate test data.                                     | [Mock data generation](Mock-Data-Generation-in-DBeaver)      |
+| **Mock data**        | Generate test data.                                     | [Mock data generation](Mock-Data-Generation)      |
 | **SQL Script**       | Execute one or more SQL scripts automatically.          | [SQL Script task](SQL-Script-Task)                           |
 | **Schema changelog** | Create a changelog for selected data containers.        | [Schema changelog](Liquibase-Changelog)                      |
 | **Schema compare**   | Compare database metadata between schemas or databases. | [Schema compare](Schema-compare)                             |
@@ -201,8 +201,7 @@ By double-clicking on a task or right-click and choose **Edit task**, the task e
 - Alter the set of objects for data transfer.
 - Adjust any export/import configuration.
 
-After modifying the task settings, click the **Save task** button. This button is located on the left side of the task
-configuration wizard.
+After modifying the task settings, click the **Save** button.
 
 ### Scheduling tasks
 

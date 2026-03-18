@@ -148,7 +148,7 @@ Additional features compatible with ClickHouse, but not exclusive to it:
 | Data Transfer        | [Data Import](Data-import)                                                       |
 |                      | [Data Export](Data-export)                                                       |
 | Schema Management    | [Schema Compare ](Schema-compare) ![](images/commercial.png)                              |
-| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png) |
+| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation) ![](images/commercial.png) |
 | Data Visualization   | [GIS Guide](Working-with-Spatial-GIS-data)                                       |
 |                      | [Query Execution plan](Query-Execution-Plan) ![](images/commercial.png)                   |
 

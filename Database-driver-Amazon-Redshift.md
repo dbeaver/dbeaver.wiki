@@ -207,4 +207,4 @@ DBeaver provides additional features compatible with Redshift, but not exclusive
 |                    | [Query Execution plan](Query-Execution-Plan)                              |
 | Session Management | [Session Manager](Session-Manager-Guide)                                  | 
 | Schema Management  | [Schema Compare](Schema-compare) ![](images/commercial.png)                        |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png) |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation) ![](images/commercial.png) |

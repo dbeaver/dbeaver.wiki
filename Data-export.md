@@ -43,13 +43,12 @@ DBeaver allows you to export query results or tables. This guide explains the ex
 
     | Setting name               | Description                                                                                                                                                                   |
     |----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                                                   |
-    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                                                                 |
-    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                                                      |
     | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process.                                    |
     | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                                                                 |
+    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                                                   |
     | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                                                           |
-    | **Log SELECT queries**     | Records all `SELECT` queries in the [Query Manager](Query-Manager) (disabled by default). This may slow data transfer and increase the size of the Query Manager database. |
+    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                                                                 |
+    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                                                      |
 
     > **Tip**: The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
     the number of threads to match the number of cores in your computer for optimal performance.
@@ -68,7 +67,7 @@ DBeaver allows you to export query results or tables. This guide explains the ex
     | **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
     | **Encoding**             | Sets the character encoding for the exported file.                                                                                                                                                                                                                      |
     | **Value display format** | Chooses the format for displaying values in the export.                                                                                                                                                                                                                 |
-    | **Configure columns**    | Allows you to set which columns to export. Configure the columns to export by clicking **Configure**. In the **Action** column, use the down arrow on a row to toggle between **skip** or **export** for that column/table. <br> ![](images/dt/export-skip-columns.png) |
+    | **Exported columns**     | Allows you to set which columns to export. Configure the columns to export by clicking **Configure**. In the **Action** column, use the down arrow on a row to toggle between **skip** or **export** for that column/table. <br> ![](images/dt/export-skip-columns.png) |
 
     > **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
     > format selected for export.
@@ -85,6 +84,9 @@ DBeaver allows you to export query results or tables. This guide explains the ex
    task in this step or change the task variables:
 
     ![](images/dt/dt-export-final.png)
+
+    > **Tip**: Use **Save** button to open the [task window](Task-Management) and quickly create or configure a data
+    > transfer task.
 
 7. Press finish. See extraction progress. You can keep working with your database during the export process as the
    extraction will be performed in the background.

@@ -180,7 +180,7 @@ nav:
           - Result details Panel: Result-Details-Panel.md
           - Query trace Panel: Query-Trace-Panel.md
         - Managing charts: Managing-Charts.md
-        - Mock data generation: Mock-Data-Generation-in-DBeaver.md
+        - Mock data generation: Mock-Data-Generation.md
         - Dashboards: Dashboards.md
     - XML and JSON data: Working-with-XML-and-JSON.md
     - Dictionary data: Working-with-Dictionary-Data.md

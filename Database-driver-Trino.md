@@ -127,4 +127,4 @@ Additional features compatible with Trino, but not exclusive to it:
 | Data Transfer      | [Data Import](Data-import)                                                |
 |                    | [Data Export](Data-export)                                                |
 | Data Compare       | [Data Compare](Data-compare) ![](images/commercial.png)                            |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation-in-DBeaver) ![](images/commercial.png) |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation) ![](images/commercial.png) |
