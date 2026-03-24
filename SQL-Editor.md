@@ -207,7 +207,7 @@ icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hov
 ![](images/ug/sql-editor-error-highlighting.png)
 
 #### Explain errors with AI
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 You can use AI to explain and fix errors after query execution.
 

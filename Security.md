@@ -1,8 +1,5 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE] -->
-> **Note**: This feature is available in Community, [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
-<!-- START doctoc -->
-<!-- END doctoc -->
 
 DBeaver has three password provider options:
 
@@ -29,7 +26,7 @@ DBeaver has three password provider options:
 
 ## Enabling database secure password storage
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 By default, only global configuration settings are saved in secure storage. Otherwise, database credentials are kept in
 local [configuration files](Configuration-files-in-DBeaver). To store database connection credentials securely:
@@ -40,7 +37,7 @@ local [configuration files](Configuration-files-in-DBeaver). To store database c
 
 ## Advanced mode
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 Use **Advanced mode** to gain full control over secure storage settings, including encryption preferences and management
 of individual secured resources. 

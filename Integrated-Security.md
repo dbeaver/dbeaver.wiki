@@ -1,10 +1,10 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE] -->
-> **Note**: This feature is available in Community, [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md) and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Deleting the password](#deleting-the-password)
 <!-- END doctoc -->
+
 
 Integrated security uses your operating system's built-in keyring to store passwords securely. The provider generates a
 user-specific 'master' password and saves it in the OS keyring. Only users who can log into the operating system account

@@ -5,7 +5,7 @@
 - [Settings](#settings)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 DBeaver comes with SSPI (Security Support Provider Interface) authentication support, allowing secure access to
 [PostgreSQL](Database-driver-PostgreSQL) databases. This authentication type enables Windows Single Sign-On (SSO),

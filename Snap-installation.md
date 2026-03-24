@@ -3,6 +3,9 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Installation](#installation)
+- [Connect interfaces:](#connect-interfaces:)
+  - [Problems with dbeaver-ce snap package:](#problems-with-dbeaver-ce-snap-package:)
+  - [Workaround](#workaround)
 <!-- END doctoc -->
 
 

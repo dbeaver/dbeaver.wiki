@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [EE, UE, TE] -->
-> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Creating a Composite task](#creating-a-composite-task)

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="DBeaver Cloud Explorer: browse and connect to AWS, GCP, and Azure databases. Centralized authentication—no manual configuration needed." -->
 <!-- META products: [UE, TE] -->
-> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions, as well as in <a href="/docs/cloudbeaver">CloudBeaver Enterprise</a>.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) edition only</a>.
 <!-- START doctoc -->
 #### Table of contents
 - [Supported Databases](#supported-databases)

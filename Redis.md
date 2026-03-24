@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop te_description="Connect to Redis database in DBeaver Team Edition. Easily manage strings, hashes, bitmaps, and other data structures with advanced Redis support." description="Connect to Redis database in DBeaver. Easily manage strings, hashes, bitmaps, and other data structures with advanced Redis support." keywords="redis database, redis support" -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Redis specialty](#redis-specialty)

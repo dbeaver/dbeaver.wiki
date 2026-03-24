@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Automate database operations with task scheduler. Set up queries, backups, and data exports to run automatically for Postgres, MySQL, more." -->
 <!-- META products: [EE, UE, TE] -->
-> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Database Tasks view](#database-tasks-view)

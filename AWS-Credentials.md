@@ -11,7 +11,7 @@
 - [Credential settings](#credential-settings)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 DBeaver integrates with AWS authentication to let you securely access AWS-based services and cloud databases
 using IAM-based authentication.

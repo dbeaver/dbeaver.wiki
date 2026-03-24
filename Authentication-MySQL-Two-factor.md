@@ -6,7 +6,7 @@
 - [How to Use](#how-to-use)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 In addition to username/password authentication, DBeaver also provides an option for Two-Factor Authentication (2FA). This
 feature requires a secondary password, offering enhanced security for database connections.

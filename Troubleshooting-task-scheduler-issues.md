@@ -1,15 +1,17 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [EE, UE, TE] -->
-> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
-  - [User Authentication and Corporate Security](#user-authentication-and-corporate-security)
-  - [Windows Task Scheduler](#windows-task-scheduler)
-    - [Excluding legacy Scheduler](#excluding-legacy-scheduler)
-    - [Windows Task Scheduler - incorrect date format](#windows-task-scheduler---incorrect-date-format)
-      - [Applicable to legacy Scheduler](#applicable-to-legacy-scheduler)
-- [You can specify a single password for all projects:](#you-can-specify-a-single-password-for-all-projects:)
-- [Otherwise, you can specify a list of passwords for given projects:](#otherwise-you-can-specify-a-list-of-passwords-for-given-projects:)
+- [User Authentication and Corporate Security](#user-authentication-and-corporate-security)
+- [Windows Task Scheduler](#windows-task-scheduler)
+  - [Excluding legacy Scheduler](#excluding-legacy-scheduler)
+  - [Windows Task Scheduler - incorrect date format](#windows-task-scheduler---incorrect-date-format)
+    - [Applicable to legacy Scheduler](#applicable-to-legacy-scheduler)
+- [MacOS](#macos)
+  - [Unable to read or write to crontab](#unable-to-read-or-write-to-crontab)
+- [Tasks from password protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
+- [Console task execution without password interruptions](#console-task-execution-without-password-interruptions)
 <!-- END doctoc -->
 
 ## User Authentication and Corporate Security

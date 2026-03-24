@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Learn how to connect Amazon Timestream database to DBeaver using JDBC drivers, IAM authentication, and secure connection options." -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Timestream specialty](#timestream-specialty)

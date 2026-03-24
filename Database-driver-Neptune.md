@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Connect AWS Neptune to DBeaver. Set up secure SSH, Proxy, SSM, or Kubernetes and manage graph data effortlessly." -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Neptune specialty](#neptune-specialty)

@@ -15,6 +15,11 @@
   - [Copyright notice](#copyright-notice)
   - [Include changes in the product](#include-changes-in-the-product)
 - [Commit message rules](#commit-message-rules)
+- [Create pull request](#create-pull-request)
+  - [Pull request guidelines](#pull-request-guidelines)
+- [Can I use AI tools](#can-i-use-ai-tools)
+- [Guidelines for tagging reviewers](#guidelines-for-tagging-reviewers)
+- [Contribution rewards](#contribution-rewards)
 <!-- END doctoc -->
 
 
@@ -106,17 +111,17 @@ var result = test
 ### Code Quality and Readability
 - Avoid copy-pasting in all places.
 - Do not use busy waiting - not to have 100% CPU workload.
-- No magic numbers. 
+- No magic numbers.
 - Don't forget `null` checks in all places where you can have a `null` argument.
 - Avoid doing major refactoring within a small task because it will be difficult to find important changes in PR.
 - Use more common type in declarations if possible, ex. `List<Something> name = new ArrayList<Something>()` instead of `ArrayList<Something> name = new ArrayList<Something>()`.
 - Don't use wrapper classes for primitive data types if possible.
 - Don't forget to add localization for strings visible in the UI.
-- Pay attention to IDE hints on try-with-resources blocks. Use auto-closable constructions. Also, usually, we don't put more than one declaration to one try-with-resource 
-- Handle exceptional cases in the UI (throw an exception) when necessary. 
-- Use `CommonUtils` methods for basic Java conditions (ex. `CommonUtils.isNotEmpty()`). 
+- Pay attention to IDE hints on try-with-resources blocks. Use auto-closable constructions. Also, usually, we don't put more than one declaration to one try-with-resource
+- Handle exceptional cases in the UI (throw an exception) when necessary.
+- Use `CommonUtils` methods for basic Java conditions (ex. `CommonUtils.isNotEmpty()`).
 - Use `var` only if you know the argument type. Use it only for simple types like `String` and `int` or for long name complex type. Unless it is not handy for code reading.
-- Use records only for data holders (DTO), which will never have any logic inside. 
+- Use records only for data holders (DTO), which will never have any logic inside.
 - Avoid using `VoidProgressMonitor` if possible.
 - Use static imports only in test classes.
 
@@ -179,6 +184,7 @@ your plugin in the following files:
 - Always capitalize the first word of the commit message.
 - Do not end commit message with a period.
 - Do not force-push, if possible. Especially after the code review started.
+- If your commit is mostly AI-generated (90%+), please include `Assisted by: {toolname}` in your commit message.
 
 ## Create pull request
 Before creating a pull request, you should first create a ticket in our issue tracker if it doesn't exist yet. Leave a comment indicating that
@@ -192,7 +198,7 @@ for this process. Generally, you will need to:
 - Create a fork of the `dbeaver/dbeaver` repository.
 - Create a new branch in your fork.
 - Commit your changes to this branch, following the [commit message rules](Contribute-your-code#commit-message-rules).
-- Create a pull request to the upstream repository. 
+- Create a pull request to the upstream repository.
 > **Important**: When committing changes in your branch, you must include the ticket number in the commit message like
 > this: `dbeaver/dbeaver#issue-number Initial commit for my super-duper feature`. Othervise, your Pull request can't be merged.
 
@@ -204,6 +210,26 @@ You may make any number of commits. We typically perform a squash merge before i
 - Provide a detailed description of the affected functionality.
 - Avoid force-pushing commits in the PR branch, as this makes reading the commit history more difficult.
 - If the UI is affected, it is recommended to provide screenshots or a video demonstrating the changes made.
+
+## Can I use AI tools
+
+You can use AI tools just like any other tools that help you write code. However, you must remain the author of the code and take full responsibility for it. If AI generates code for you, you must fully understand it, review it, and verify it yourself before submitting a pull request.
+
+Please follow these guidelines when using AI:
+- If AI tools were used to generate code, mention it in the PR description. Example: `This PR was generated with AI (GitHub Copilot).`
+- AI-generated contributions must comply with the project’s contribution guidelines, including commit message conventions.
+- Carefully review the code before submitting it to the repository. Treat it the same way you would review code written by a colleague.
+- Test the changes in DBeaver. Make sure they work correctly in the product before submitting the PR.
+- Try to avoid contributions larger than ~300 new lines of code. Large AI-generated changes are difficult to review. With this in mind, large, mostly AI-generated PRs can be rejected without PR review.
+- Consider instructing your AI tool not to perform refactoring, unless it is absolutely necessary for logic-related changes.
+
+If we see that AI is being used without understanding the generated code, we may close such PRs. These contributions are very difficult to review and usually do not bring useful improvements to the product.
+
+## Guidelines for tagging reviewers
+
+- It's okay to tag someone if your ticket hasn’t had any progress for about a week.
+- Please avoid tagging when a PR is ready for re-review, a regular comment is enough.
+- Please don't tag repeatedly (e.g., daily). Reviews will be done as time allows.
 
 ## Contribution rewards
 

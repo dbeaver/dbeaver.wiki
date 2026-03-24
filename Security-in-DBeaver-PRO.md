@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Enterprise database security features in DBeaver PRO. Manage SSO, master passwords, and access control. Secure your data with a free trial." -->
 <!-- META products: [LE, EE, UE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), [Ultimate](Ultimate-Edition.md) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Master password](#master-password)
