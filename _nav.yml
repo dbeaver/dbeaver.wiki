@@ -326,6 +326,7 @@ nav:
     - Troubleshooting:
       - Troubleshooting system issues: Troubleshooting-system-issues.md
       - Troubleshooting task scheduler issues: Troubleshooting-task-scheduler-issues.md
+      - Troubleshooting Windows Defender issues: Troubleshooting-Windows-Defender-issues.md
       - Making a thread dump: Making-a-thread-dump.md
       - Posting issues: Posting-issues.md
     - Windows silent install: Windows-Silent-Install.md

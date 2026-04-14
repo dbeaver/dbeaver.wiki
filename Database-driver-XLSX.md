@@ -60,6 +60,8 @@ requires the following fields:
 | **Driver name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Driver settings**       | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
+For details on driver properties, see [File-based driver properties](File-based-driver-properties).
+
 > **Tip**: When using the **Folder** option, DBeaver scans the directory up to two levels deep for XLSX files. For more
 > information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in schemas
 > based on their directory structure.
@@ -126,6 +128,21 @@ CREATE TABLE sales
 );
 ```
 
+You can also use the `WITH` clause to set a data range - add `sheet`, `firstRow`, and `rowCount` to your `CREATE TABLE` statement:
+
+```ddl
+WITH (sheet = Sheet1, firstRow = 2, rowCount = 100)
+```
+
+- `sheet` - worksheet name to read from
+- `firstRow` - row number to start reading from (default: 1)
+- `rowCount` - maximum number of rows to read
+
+> **Tip**: You can also set `firstRow` and `rowCount` in the [connection properties](File-based-driver-properties).
+> DDL file settings take priority.
+
+<div></div>
+
 > **Important**: If the DDL file contains errors, DBeaver will ignore it. You can still query the file, but column
 > types will be inferred from the data.
 
@@ -185,11 +202,9 @@ time, the **XLSX** driver processes the data by importing it into a temporary in
 
 By default, this internal database stores data temporarily on the disk during your session and is cleared when DBeaver
 restarts. To speed up queries on the same file in future sessions, you can specify the `internalDbFilePath` option in the 
-**Driver properties** tab (e.g., `C:\User\database.db`) to reuse the processed data.
+[**Driver properties** tab](File-based-driver-properties) (e.g., `C:\User\database.db`) to reuse the processed data.
 
 ![](images/database/xlsx/internal-database-settings.png)
-
-> For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
 ### Additional features
 

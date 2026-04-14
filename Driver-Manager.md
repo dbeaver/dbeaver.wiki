@@ -20,6 +20,8 @@
 - [Edit driver](#edit-driver)
   - [Change connection driver](#change-connection-driver)
   - [Update driver manually](#update-driver-manually)
+    - [Update driver via the UI](#update-driver-via-the-ui)
+    - [Update driver through the file system](#update-driver-through-the-file-system)
   - [Update driver automatically](#update-driver-automatically)
 <!-- END doctoc -->
 
@@ -238,8 +240,8 @@ Editing an existing driver can be done through several access points:
 
 You can change the driver version for an existing connection:
 
-1. Select a connection in the [Database Navigator](Database-Navigator).
-2. Go to **Database** in the [Menu bar](Application-Window-Overview#menu-bar).
+1. Select a connection in the [Database Navigator](Database-Navigator)
+2. Go to **Database** in the [Menu bar](Application-Window-Overview#menu-bar)
 3. Click **Change connection(s) driver**, then select a different driver.
 
     ![](images/ug/drivers/change-connection-driver.png)
@@ -249,13 +251,13 @@ You can change the driver version for an existing connection:
 
 ### Update driver manually
 
-To update a driver version manually:
+#### Update driver via the UI
 
-1. In [Database Navigator](Database-Navigator), right-click your connection.
-2. Click **Edit Connection**.
-3. In the window that opens, click **Driver Settings**.
-4. Go to the **Libraries** tab.
-5. Double-click the driver file - this opens its folder.
+1. In [Database Navigator](Database-Navigator), right-click your connection
+2. Click **Edit Connection**
+3. In the window that opens, click **Driver Settings**
+4. Go to the **Libraries** tab
+5. Double-click the driver file - this opens its folder
 
     > If there’s no driver listed (for example, you deleted it), click **Add File** or **Add Folder**, then select the driver file manually.
 
@@ -271,11 +273,23 @@ To update a driver version manually:
 
 7. Click **OK**, then **Test Connection** to verify it works.
 
+
+#### Update driver through the file system
+
+You can update a driver without opening the UI by replacing the `.jar` file directly on disk.
+
+1. Find the driver folder. The location depends on the driver type - for details,
+   see [Driver files](Configuration-files-in-DBeaver#driver-files)
+2. Download the new `.jar` from the vendor’s site, GitHub releases, or [Maven Central](https://search.maven.org)
+3. Replace the old `.jar` with the new one
+4. Restart DBeaver.
+
+
 ### Update driver automatically
 
 You can configure your drivers to update automatically on startup.
 
-1. Go to **Window -> Preferences -> Connections -> Drivers**.
+1. Go to **Window -> Preferences -> Connections -> Drivers**
 
     ![](images/ug/drivers/update-driver-automatically.png)
 

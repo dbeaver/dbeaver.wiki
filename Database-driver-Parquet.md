@@ -6,6 +6,8 @@
 - [Parquet Files driver connection settings](#parquet-files-driver-connection-settings)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
+  - [Structuring Parquet files with a schema](#structuring-parquet-files-with-a-schema)
+    - [How to create a DDL file](#how-to-create-a-ddl-file)
   - [Folder structure](#folder-structure)
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
@@ -59,6 +61,8 @@ requires the following fields:
 | **Driver name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | **Driver settings**       | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
+For details on driver properties, see [File-based driver properties](File-based-driver-properties).
+
 > **Tip**: When using the **Folder** option, DBeaver scans the directory up to two levels deep for Parquet files. For
 > more information, see [folder structure](#folder-structure). If you select a folder, DBeaver organizes files in
 > schemas based on their directory structure.
@@ -73,6 +77,42 @@ The **Parquet** driver supports the full range of SQL queries:
 - **Complex queries** (e.g., using `WHERE`, `JOIN`, `ORDER BY`, `GROUP BY`): When a complex query is executed for the
   first time, the driver imports the entire Parquet file into an [internal database](#internal-database) to enable advanced SQL
   functions. Subsequent queries run faster because the data is already imported into internal database.
+
+### Structuring Parquet files with a schema
+
+To control how DBeaver reads Parquet files, you can define a schema using a DDL (Data Definition Language) file.
+
+#### How to create a DDL file
+
+1. Create a `.ddl` file with the same name as your Parquet file, placing it in the same directory (e.g., `employees.parquet` and
+   `employees.parquet.ddl`).
+2. Write a schema using the `CREATE TABLE` statement:
+
+```ddl
+CREATE TABLE employees
+(
+    id         INTEGER,
+    name       TEXT NOT NULL,
+    age        INTEGER,
+    department TEXT
+);
+```
+
+You can also use the `WITH` clause to set a data range - add `firstRow` and `rowCount` to your `CREATE TABLE` statement:
+
+```ddl
+WITH (firstRow = 2, rowCount = 100)
+```
+
+- `firstRow` - row number to start reading from (default: 1)
+- `rowCount` - maximum number of rows to read
+
+> **Tip**: You can also set `firstRow` and `rowCount` in the [connection properties](File-based-driver-properties).
+> DDL file settings take priority.
+
+<div></div>
+
+> **Important**: If the DDL file contains errors, DBeaver will ignore it.
 
 ### Folder structure
 
@@ -109,11 +149,9 @@ time, the **Parquet** driver processes the data by importing it into a temporary
 
 By default, this internal database stores data temporarily on the disk during your session and is cleared when DBeaver
 restarts. To speed up queries on the same file in future sessions, you can specify the `internalDbFilePath` option in
-the **Driver properties** tab (e.g., `C:\User\database.db`) to reuse the processed data.
+the [**Driver properties** tab](File-based-driver-properties) (e.g., `C:\User\database.db`) to reuse the processed data.
 
 ![](images/database/parquet/internal-database-settings.png)
-
-> For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
 ### Additional features
 

@@ -43,11 +43,11 @@ DBeaver allows you to export data from your database to various formats for use 
 
 Depending on the selected format, exporting allows you to:
 
-- Export query results or entire tables.
-- Adjust data extraction, formatting, and encoding options.
-- Set options for delimiters, character encoding, or `NULL` values.
-- Use advanced features like multi-threading for large exports or adding data to existing files (e.g., Excel).
-- Save export configurations as tasks for repeated use.
+- export query results, fetched rows, or entire tables.
+- adjust data extraction, formatting, and encoding options.
+- set options for delimiters, character encoding, or `NULL` values.
+- use advanced features like multi-threading for large exports or adding data to existing files (e.g., Excel).
+- save export configurations as tasks for repeated use.
 
 ## Import data
 
@@ -59,11 +59,11 @@ DBeaver enables you to import data from external sources into your database, mak
 
 Depending on the selected format, importing allows you to:
 
-- Import data into tables from external files or sources.
-- Map columns from source files to database tables.
-- Adjust file-specific settings like headers, date formats, and `NULL` handling.
-- Use advanced options like multi-sheet imports or specifying a timezone.
-- Save import configurations as tasks for repeated use.
+- import data into tables from external files or sources.
+- map columns from source files to database tables.
+- adjust file-specific settings like headers, date formats, and `NULL` handling.
+- use advanced options like multi-sheet imports or specifying a timezone.
+- save import configurations as tasks for repeated use.
 
 <!-- PRO versions: [CE, EE, UE] start -->
 ## Transfer data between database tables

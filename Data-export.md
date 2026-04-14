@@ -17,42 +17,60 @@
 <!-- END doctoc -->
 
 
-DBeaver allows you to export query results or tables. This guide explains the export process using `CSV` as an example. For details on supported formats, see [Data Transfer](Data-transfer#supported-formats). 
+DBeaver allows you to export query results, tables, or data in the Data Editor. This guide explains
+the export process using `CSV` as an example. For details on supported formats, see [Data Transfer](Data-transfer#supported-formats).
 
 > **Note**: Each format may have [specific configuration settings](#export-parameters) that can be
 > adjusted to meet your needs.
 
 ## Steps to export data
 
-1. Select the table or tables you want to export. In the context menu, choose **Export Data**.  
+1. Start the export:
 
-    ![](images/dt/dt-export_menu.png)   
+    - Database Navigator - right-click a table and choose **Export Data**
 
-    Alternatively, you can also export data from custom SQL query results. To do that, choose **Export data** in the results context menu.
+        ![](images/dt/dt-export_menu.png)
+
+    - SQL script - use **Execute -> Export from Query**
+
+        ![](images/dt/data-export-from-sql.png)
+
+    - query results or Data Editor - right-click the grid and choose **Export data**
+
+        ![](images/dt/data-export-from-grid.png)
 
     > **Tip**: You can start the export through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
 
-2. In the window that appears, choose `CSV` and click **Next**.  
+2. In the window that appears, choose `CSV` and click **Next**.
 
     ![](images/dt/dt-export-format.png)
 
-3. Set your data extraction options (how the data will be read from the tables). This may affect the extraction's
-   performance. And set the export format option. They are specific to the data format you chose in step 2:
+3. Set the data extraction options (how data will be read during export) and the format options for your chosen format. Extraction options may affect performance:
 
     ![](images/dt/dt-options-extract.png)
 
-    | Setting name               | Description                                                                                                                                                                   |
-    |----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process.                                    |
-    | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                                                                 |
-    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                                                   |
-    | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                                                           |
-    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                                                                 |
-    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                                                      |
+    | Setting name               | Description                                                                                                                                |
+    |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Query the database**     | Executes a query during export and reads data directly from the database.                                                                  |
+    | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process. |
+    | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                              |
+    | **Use fetched rows**       | Exports data already loaded in the result set without executing a new query.                                                               |
+    | **Selected rows only**     | Exports only selected rows from the result set.                                                                                            |
+    | **Selected columns only**  | Exports only selected columns from the result set.                                                                                         |
+    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                |
+    | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                        |
+    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                              |
+    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                   |
 
     > **Tip**: The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
     the number of threads to match the number of cores in your computer for optimal performance.
-   
+
+    <div></div>
+
+    > **Note**: **Use fetched rows**, **Selected rows only**, and **Selected columns only** are available only when
+    exporting from query results or the Data Editor. When exporting from the Database Navigator, or SQL script, data is always read
+    directly from the database.
+
 4. Configure the format settings.
 
     At this stage, you configure the format settings for the output file. These settings determine how the data will
@@ -88,7 +106,7 @@ DBeaver allows you to export query results or tables. This guide explains the ex
     > **Tip**: Use **Save** button to open the [task window](Task-Management) and quickly create or configure a data
     > transfer task.
 
-7. Press finish. See extraction progress. You can keep working with your database during the export process as the
+7. Press **Finish**. See extraction progress. You can keep working with your database during the export process as the
    extraction will be performed in the background.
 
     ![](images/dt/dt_message-success.png)
@@ -192,7 +210,7 @@ you to customize the export process according to the requirements of the data fo
 | File extension               | Specifies the file type for output.                                           | `xml`             |
 | Include DOCTYPE declaration  | Specifies whether to include the DOCTYPE declaration in the XML file export.  | `true`/`false`    |
 
-### XLSX 
+### XLSX
 
 | Setting name         | Description                                                                                              | Available options                                                                                                |
 |----------------------|----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|

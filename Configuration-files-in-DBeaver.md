@@ -7,6 +7,9 @@
   - [How to Locate the dbeaver ini](#how-to-locate-the-dbeaver-ini)
 - [Other configuration files](#other-configuration-files)
   - [Location of the other configuration files](#location-of-the-other-configuration-files)
+- [Driver files](#driver-files)
+  - [Bundled drivers](#bundled-drivers)
+  - [Maven-downloaded drivers](#maven-downloaded-drivers)
 <!-- END doctoc -->
 
 
@@ -78,3 +81,28 @@ DBeaver workspace:
 
 > **Tip**: Detailed instructions on finding your workspace are available in [Workspace Location](Workspace-Location)
 > article.
+
+## Driver files
+
+DBeaver stores driver `.jar` files in two locations depending on how the driver was installed:
+
+> **Tip**: To find the exact path for a specific driver, open **Database -> Driver Manager**, select the driver, click 
+> **Edit -> Libraries tab**, then double-click the `.jar` file.
+
+### Bundled drivers
+
+| OS            | Path                                                            |
+|---------------|-----------------------------------------------------------------|
+| **Windows**   | `C:\Program Files\[DBeaver Edition]\drivers\`                   |
+| **macOS**     | `/Applications/[DBeaver Edition].app/Contents/Eclipse/drivers/` |
+| **Linux**     | `/usr/share/dbeaver-[edition]/drivers/`                         |
+
+### Maven-downloaded drivers
+
+| OS            | Path                                                      |
+|---------------|-----------------------------------------------------------|
+| **Windows**   | `%APPDATA%\DBeaverData\drivers\maven\maven-central\`      |
+| **macOS**     | `~/Library/DBeaverData/drivers/maven/maven-central/`      |
+| **Linux**     | `$XDG_DATA_HOME/DBeaverData/drivers/maven/maven-central/` |
+
+> **Tip**: For information on workspace location, see [Workspace Location](Workspace-Location).

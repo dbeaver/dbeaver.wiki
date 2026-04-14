@@ -20,6 +20,8 @@ and processed.
 | Property                    | Description                                                              | Default value |
 |-----------------------------|--------------------------------------------------------------------------|---------------|
 | `defaultSchema`             | Default schema name.                                                     | `default`     |
+| `firstRow`                  | First row to read. Row numbering starts at 1.                            | `1`           |
+| `rowCount`                  | Maximum number of rows to read. `-1` means no limit.                     | `-1`          |
 | `scanSubfolders`            | Scan subfolders for data files.                                          | `true`        |
 | `subfolderNameSeparator`    | Defines the separator used in subfolder names within schema names.       | `__`          |
 | `licensePath`               | Path to the driver's license file (for use outside of DBeaver). |               |
