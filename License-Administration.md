@@ -62,10 +62,12 @@ For a full list of available CLI parameters, see the [Command line](Command-Line
 
 ### Configuration file option
 
-You can also add this parameter to your `dbeaver.ini` file:
+You can specify the path to the license file in your `dbeaver.ini`. Place `-license` before `-vmargs`, and keep the parameter
+and path on separate lines:
 
 ```
--license "C:\licenses\dbeaver-ee-license.dat"
+-license
+C:\licenses\DB-443MSZTO-FJIU.txt
 ```
 
 > **Tip**: For details on locating `dbeaver.ini`, see
