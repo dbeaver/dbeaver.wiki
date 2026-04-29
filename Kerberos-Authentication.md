@@ -13,6 +13,7 @@
 - [Additional settings](#additional-settings)
 - [Troubleshooting](#troubleshooting)
   - [Oracle JDBC driver and Kerberos authentication](#oracle-jdbc-driver-and-kerberos-authentication)
+  - [Kerberos ticket cache mismatch](#kerberos-ticket-cache-mismatch)
 <!-- END doctoc -->
 
 DBeaver includes support for Kerberos authentication, enabling secure connections to your databases.
@@ -68,12 +69,12 @@ access control.
 
 Below are additional Kerberos authentication settings for advanced configuration:
 
-| Extra configuration           | Description                                                                                                                                                                                                                                                                                                                                                         |
-|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Use kinit**                 | When selected, it indicates the use of the `kinit` tool on your machine, which obtains and caches an initial ticket-granting ticket. Generally, you only need to provide your Kerberos username when this option is selected. Selecting this option makes the **Password** field inactive because authentication is managed through the ticket obtained by `kinit`. |
-| **Use keytab**                | A checkbox option for those who prefer to use a keytab file instead of manually entering a password. Selecting this option also makes the **Password** field inactive because the keytab file contains encrypted keys that the Kerberos system uses for authentication.                                                                                             |
-| **Custom krb5.conf**          | Allows you to specify the path to your local Kerberos configuration file. This file contains settings that define the Kerberos realms, KDCs, and other parameters for your environment.                                                                                                                                                                             |
-| **Debug Kerberos Connection** | A checkbox that, when selected, enables the logging of detailed Kerberos connection information in your [log files](Log-files).                                                                                                                                                                                                                                  |
+| Extra configuration           | Description                                                                                                                                                                                                                                                                   |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Use kinit**                 | Uses an existing Kerberos ticket created with `kinit`. DBeaver reads credentials from the ticket cache (ccache). Make sure the cache contains a valid ticket and that its location matches what you configured. The `kinit` command is not run by DBeaver.  |
+| **Use keytab**                | A checkbox option for those who prefer to use a keytab file instead of manually entering a password. Selecting this option also makes the **Password** field inactive because the keytab file contains encrypted keys that the Kerberos system uses for authentication.       |
+| **Custom krb5.conf**          | Allows you to specify the path to your local Kerberos configuration file. This file contains settings that define the Kerberos realms, KDCs, and other parameters for your environment.                                                                                       |
+| **Debug Kerberos Connection** | A checkbox that, when selected, enables the logging of detailed Kerberos connection information in your [log files](Log-files).                                                                                                                                            |
 
 > **Note**: Some settings may be stored in a session cache. If you have updated the settings and still encounter
 > connection issues, restarting DBeaver might be necessary to apply the changes effectively.
@@ -162,3 +163,13 @@ Kerberos authentication, often not working with older configurations.
 To ensure Kerberos authentication functions properly with Oracle databases, it is recommended to use an older version of
 the Oracle JDBC driver. Versions 12.x or 19.x are known to be compatible and should be used for Kerberos authentication.
 By selecting one of these older driver versions, you can avoid the authentication problems introduced in version 21.
+
+### Kerberos ticket cache mismatch
+
+Kerberos authentication may fail if the application uses a different credential cache than the one containing your
+ticket.
+
+Run `klist` to check which cache is in use, and make sure the same cache is configured in DBeaver.
+
+> **Tip**: On macOS, the default cache is often `API:`. If DBeaver does not use this cache, create a file-based
+> cache with `kinit -c` and configure DBeaver to use it. For information on Kerberos connection fields, see [Settings](#settings).
