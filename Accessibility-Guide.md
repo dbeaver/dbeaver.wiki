@@ -36,7 +36,7 @@ To change the screen reader in DBeaver, navigate to **Window -> Preferences -> U
 ### Structure and navigation
 
 DBeaver is an application consisting of many parts, so-called Views, such as [**Database Navigator**](Database-Navigator), [**SQL Editor**](SQL-Editor), [**Data Editor**](Data-Editor), etc.
-A [**Toolbar**](Application-Window-Overview#toolbar) with many buttons inside each [**View**](Application-Window-Overview#workspace) and horizontal and vertical tabs allows you to switch between **Views** and inside them.
+A [**Toolbar**](Application-Window-Overview#toolbar) with many buttons inside each [**View**](Application-Window-Overview#main-area) and horizontal and vertical tabs allows you to switch between **Views** and inside them.
 
 **Main navigation shortcuts**
 - You can switch Views by using <kbd>Ctrl</kbd>+<kbd>F7</kbd> | <kbd>⌘F7</kbd>.

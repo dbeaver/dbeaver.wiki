@@ -1,17 +1,17 @@
-<!-- frontmatter client=Desktop description="DBeaver overview: explore the interface, workspace views, editors, and how to customize your database management environment." keywords="dbeaver split screen, dbeaver close split editor," -->
+<!-- frontmatter client=Desktop description="DBeaver overview: explore the interface, main area, editors, and how to customize your database management environment." keywords="dbeaver split screen, dbeaver close split editor," -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Menu Bar](#menu-bar)
 - [Toolbar](#toolbar)
 - [Shortcut Bar](#shortcut-bar)
-- [Workspace](#workspace)
-  - [Changing Workspace Layout](#changing-workspace-layout)
+- [Main area](#main-area)
+  - [Changing the layout](#changing-the-layout)
   - [Managing View and Editors](#managing-view-and-editors)
 <!-- END doctoc -->
 
 
-The DBeaver window contains a menu bar, a toolbar, a workspace with one or more editors and views, and a status bar:
+The DBeaver window contains a menu bar, a toolbar, a main area with one or more editors and views, and a status bar:
 
 ![](images/ug/appwindow-with-markup.png)
 
@@ -40,7 +40,7 @@ The toolbar contains buttons for the most basic and frequently used commands:
 ![](images/ug/app-toolbar.png)
 
 Some buttons are enabled (colored) and others are disabled (grey). The sets of enabled and disabled buttons change
-depending on which editor is active in the workspace. Only enabled buttons apply to the active view
+depending on which editor is active. Only enabled buttons apply to the active view
 or editor.
 
 > **Tip**: The toolbar can be customized. For more information, please
@@ -48,15 +48,15 @@ or editor.
 
 ## Shortcut Bar
 
-There are two shortcut bars - one on the left and one on the right side of the workspace zone. Shortcut bars host
+There are two shortcut bars - one on the left and one on the right side of the main area. Shortcut bars host
 shortcuts of views and editors and appear if at least one view or editor is minimized, otherwise, they are hidden.
 
-## Workspace
+## Main area
 
-Views are windows within the workspace that provide presentations and ways to navigate the information. For more
+Views are windows within the main area that provide presentations and ways to navigate the information. For more
 information about particular views, see the [Views](Views) article.
 
-Editors are windows in which you can interact with the content of files and databases. 
+Editors are windows in which you can interact with the content of files and databases.
 
 > For more information on Editors, see [Database Object Editor](Database-Object-Editor).
 
@@ -66,22 +66,22 @@ tabbed window. To see the list of hidden tabs, click the Show List icon that als
 
 ![](images/ug/show-list-icon.png)
 
-Several views and editors can be opened simultaneously in the workspace, but only one can be active at a time.
+Several views and editors can be opened simultaneously, but only one can be active at a time.
 
-You can change the layout of the workspace by opening and closing views, docking them in different positions in the
-workspace, collapsing them to the shortcut bar, or expanding them to occupy the whole workspace and restoring them to
+You can change the layout of the main area by opening and closing views, docking them in different positions,
+collapsing them to the shortcut bar, or expanding them to fill the main area and restoring them to
 the latest docked position.
 
-### Changing Workspace Layout
+### Changing the layout
 
-You can move views and editors around the workspace and dock them in different positions:
+You can move views and editors around the main area and dock them in different positions:
 
 * As a tab in a tabbed window
-* As a separate window with a vertical or horizontal layout in any zone of the workspace
+* As a separate window with a vertical or horizontal layout in any zone of the main area
 
 You can also swap locations of two views or editors.
 
-To dock a view to a position in the workspace, press and hold the view's title bar, then drag and drop it onto the
+To dock a view to a position in the main area, press and hold the view's title bar, then drag and drop it onto the
 desired position.
 
 You can resize the view and editor windows. To resize, place the cursor on the window's border until it changes to a
@@ -105,7 +105,7 @@ All views and editors have the **Close**, **Minimize** and **Maximize** buttons:
 
 The Maximize button changes to the Restore button when a view or editor is maximized.
 
-To maximize a view or editor to the size of the whole workspace, do one of the following:
+To maximize a view or editor to fill the main area, do one of the following:
 
 * Click the Maximize button in the upper-right corner of the view.
 * Double-click the title bar of the view or editor.

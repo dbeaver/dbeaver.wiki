@@ -4,6 +4,9 @@
 #### Table of contents
 - [Default location of the workspace](#default-location-of-the-workspace)
   - [Folders inside DBeaverData](#folders-inside-dbeaverdata)
+- [Switch workspace](#switch-workspace)
+  - [Switch workspace](#switch-workspace)
+  - [Copy settings](#copy-settings)
 - [Custom location](#custom-location)
 - [Old default workspace location](#old-default-workspace-location)
 - [Ancient default workspace location](#ancient-default-workspace-location)
@@ -31,6 +34,24 @@ By default, DBeaver stores all its files (configurations, scripts, diagrams, etc
 | `install-data` | Runtime files used by different versions ofr product.   |
 | `secure`      | Global credentials (encrypted with master password). |
 | `settings`    | Global settings (e.g. user interface language). |
+
+## Switch workspace
+
+Switch the workspace to change where DBeaver stores settings, connections, and local data.
+
+### Switch workspace
+
+1. Open **File -> Switch workspace**.
+2. Select a workspace from the list (If you have already switched your workspace previously), or click **Other...**.
+3. In the dialog, choose or enter a new workspace path.
+4. Click **Launch**.
+
+### Copy settings
+
+When switching, you can copy settings to the new workspace:
+
+- **Workbench layout** - opened views, layout, and perspectives
+- **Preferences** - UI behavior, and editors configuration
 
 ## Custom location
 

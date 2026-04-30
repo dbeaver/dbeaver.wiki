@@ -11,8 +11,10 @@
   - [Delete the password file](#delete-the-password-file)
 <!-- END doctoc -->
 
-Automation security in DBeaver allows [scheduled tasks](Task-Scheduler) to run without manual password entry. This
-is useful for automating processes such as sending emails or executing database queries in the background.
+Automation security is required for tasks running from the command line or scripts. Without it, tasks fail because
+**Master password** and **Integrated security** require an active user session to unlock credentials - they don’t work in
+headless mode. This impacts any automation that accesses secured data, such as email sending or background query
+execution.
 
 To use automation security:  
 

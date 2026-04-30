@@ -11,26 +11,35 @@
 - [MacOS](#macos)
   - [Unable to read or write to crontab](#unable-to-read-or-write-to-crontab)
 - [Tasks from password protected projects cannot be run](#tasks-from-password-protected-projects-cannot-be-run)
-- [Console task execution without password interruptions](#console-task-execution-without-password-interruptions)
+- [Tasks fail with a security error when run from the command line](#tasks-fail-with-a-security-error-when-run-from-the-command-line)
 <!-- END doctoc -->
 
 ## User Authentication and Corporate Security
+
+> **Important**: Scheduled tasks don’t work when the **Master password** is enabled.
 
 When you:
 
 - Enable enterprise security for database credentials.
 - Use mail server authentication to send data transfer results.
 
-These settings won’t work in scheduled tasks by default. You can switch to OS-specific encryption to fix this. This
-method doesn’t use the Master password, so it’s slightly less secure. Credentials are still encrypted but could be at
-risk if someone gets access to your computer.
+These settings won’t work in scheduled tasks by default. To fix this, use one of the following:
+
+- switch to OS-specific encryption (**Integrated security**)
+- enable **Automation (console)** mode to run tasks without password prompts
+
+OS-specific encryption and **Automation (console)** mode don’t use the Master password, so they are less secure.
+Credentials are still encrypted but could be at risk if someone gets access to your computer.
 
 ![](images/ug/Security-preferences.png)
 
-To enable OS-specific encryption:
+To configure scheduled tasks without the Master password:
 
 1. Go to **Preferences -> General -> Security**.
-2. Switch from **Master password** to **Integrated security**.
+2. Either:
+
+    - switch to **Integrated security**
+    - or enable **Automation (console)** mode
 
 > For more details on configuring security, see [Security](Security).
 
@@ -108,10 +117,16 @@ The syntax for a single entry is `@ <name of the project> : <password of the pro
 
 > **Note**: `@` and `:` symbols are mandatory.
 
-## Console task execution without password interruptions
+## Tasks fail with a security error when run from the command line
 
-For tasks executed in console mode, such as sending automated emails, consider enabling the Automation (console)
-setting. This setting allows for uninterrupted task performance, preventing continuous password prompts during
-operation. Only enable this on machines where task execution is critical and security can be controlled.
+If your task fails with a `DBSecurityException`, the problem is your current encryption method. **Master password** and
+**Integrated security** both require an active user session to unlock credentials - they don’t work in headless (
+console) mode.
+
+To fix this, switch to the **Automation (console)** encryption method:
+
+1. Go to **Window -> Preferences -> General -> Security**.
+2. Under **Encryption Method**, select **Automation (console)**.
+3. Select **Apply and Close**.
 
 > **Tip**: For setup and management details, see [Automation security](Automation-Security).

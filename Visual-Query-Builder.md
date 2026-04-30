@@ -9,7 +9,7 @@
 - [Query configuration](#query-configuration)
   - [Tables](#tables)
   - [Columns](#columns)
-    - [Selecting columns in the workspace](#selecting-columns-in-the-workspace)
+    - [Selecting columns in the canvas](#selecting-columns-in-the-canvas)
     - [Using the Columns tab in the Query settings](#using-the-columns-tab-in-the-query-settings)
       - [Adding and removing columns](#adding-and-removing-columns)
       - [Adjusting column order](#adjusting-column-order)
@@ -47,11 +47,11 @@ To start using **Visual Query Builder**, click the **Builder** button in the SQL
 
 The **Visual Query Builder** interface consists of the following sections:
 
-- **Workspace**: This area displays all the tables, columns, and their relationships that you have added to
+- **Canvas**: This area displays all the tables, columns, and their relationships that you have added to
   your query.
 
 - **Palette**: The **Palette** shows tools to interact with tables, and the section below
-  displays the tables you have already selected and moved into the **Visual Query Builder** workspace.
+  displays the tables you have already selected and moved into the **Visual Query Builder** canvas.
 
 - **Query settings** window: This section displays the **Query** settings, where you can configure columns,
   conditions, joins, sorting, and other settings related to your query.
@@ -76,7 +76,7 @@ queries and view the results.
 ## Query configuration
 
 The **Visual Query Builder** allows you to easily add tables, set query conditions, and customize how your query results
-are displayed using the **Query settings** available at the bottom of the workspace. These settings provide options for
+are displayed using the **Query settings** available at the bottom of the canvas. These settings provide options for
 filtering, sorting, selecting columns, and setting join conditions, giving you full control over your query results.
 
 To open/close the **Query settings** window, click the **QUERY**
@@ -90,22 +90,22 @@ Below are the sections explaining how to work with the **Visual Query Builder** 
 
 ### Tables
 
-You can add tables to the **Visual Query Builder** workspace using one of the following methods:
+You can add tables to the **Visual Query Builder** canvas using one of the following methods:
 
 1. **Drag-and-Drop**: Drag the tables from the [Database Navigator](Database-Navigator) into the **Visual Query
-   Builder** workspace.
+   Builder** canvas.
 
 2. **Using the Palette**:
     - In the **Pallete** menu, select **Add Table** from the **Tools** section.
-    - Click on the **Visual Query Builder** workspace and choose the necessary table.
+    - Click on the **Visual Query Builder** canvas and choose the necessary table.
 
 ### Columns
 
 By default, all columns (`*`) from the tables you add are selected. To customize use the following methods:
 
-#### Selecting columns in the workspace
+#### Selecting columns in the canvas
 
-- Click the checkboxes next to the column names in the table within the **Visual Query Builder** workspace to include or
+- Click the checkboxes next to the column names in the table within the **Visual Query Builder** canvas to include or
   exclude columns from your query.
 - The SQL script will update automatically in the SQL script area, reflecting your selections.
 
@@ -185,14 +185,14 @@ Select the **Where** tab in the **Query settings**. In this tab, you can specify
 
 ### Joins
 
-When you add a table to the **Visual Query Builder** workspace, the joins are created automatically based on existing
+When you add a table to the **Visual Query Builder** canvas, the joins are created automatically based on existing
 relationships:
 
 - **Automatic Joins**: If the table you add has an existing relationship with one or more tables already in the
-  workspace, the join will be displayed automatically.
+  canvas, the join will be displayed automatically.
 
 - **Inner join** behavior: If the table does not have any existing relationship with the tables already in the
-  workspace, the system will create a `SIMPLE JOIN` with the first table you added to the workspace.
+  canvas, the system will create a `SIMPLE JOIN` with the first table you added to the canvas.
 
 > **Tip**: You can disable automatic joins based on foreign keys in the Miscellaneous tab by unchecking the
 **Auto-create joins according to foreign keys** option. For more information, see [Miscellaneous](#miscellaneous)
@@ -204,7 +204,7 @@ To modify joins in the **Visual Query Builder**, use either the **context menu**
 
 ##### Context menu
 
-Right-click on the connection line between tables in the workspace to open a context menu. You’ll see join options
+Right-click on the connection line between tables in the canvas to open a context menu. You’ll see join options
 labeled with their types (`Left Join`, `Right Join`, `Inner Join`, or `Full outer Join`). For more join options, use
 the [Joins tab](#joins-tab).
 
@@ -213,7 +213,7 @@ the [Joins tab](#joins-tab).
 ##### Joins tab
 
 Open the **Joins** tab in the **Query settings** to manage and adjust join settings for all tables in the
-workspace. In this tab, you can work with the following options:
+canvas. In this tab, you can work with the following options:
 
 | Options                   | Icon                                                           | Description                                                                                                                                                 |
 |---------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|

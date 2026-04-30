@@ -56,12 +56,12 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 
     ![](images/database/teradata/teradata-additional-options.png)
 
-    | Field                                         | Description                                                                                                  |
-    |-----------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-    | **Show all databases**                        | Displays all server databases in the [database navigator](Database-Navigator).                            |
-    | **Show databases and users hierarchically**   | Enable this checkbox to view databases and associated user permissions in a hierarchical structure.          |
-    | **Show only databases in the navigator tree** | Displays databases in the navigator tree and exclude other types of objects like schemas, tables, and users. |
-    | **Use Teradata data format**                  | Use data format specified in the FORMAT clause instead of default formatting settings.                       |
+    | Field                                         | Description                                                                                                                                                    |
+    |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Show all databases**                        | Displays all server databases in the [database navigator](Database-Navigator).                                                                              |
+    | **Show databases and users hierarchically**   | Enable this checkbox to view databases and associated user permissions in a hierarchical structure.                                                            |
+    | **Show only databases in the navigator tree** | Displays databases in the navigator tree and exclude other types of objects like schemas, tables, and users.                                                   |
+    | **Use Teradata format**                       | Use the `FORMAT` clause to control how values are displayed instead of default formatting. If no `FORMAT` is defined for a column, default formatting is used. |
 
 #### Connection details
 

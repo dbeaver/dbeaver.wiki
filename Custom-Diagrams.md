@@ -12,7 +12,7 @@
 <!-- END doctoc -->
 
 
-Custom diagrams let you work with database structure in a separate visual workspace. You can combine tables,
+Custom diagrams let you work with database structure in a separate visual canvas. You can combine tables,
 relationships, and notes in a single diagram without modifying the database schema. 
 
 > **Important**: Even in custom diagrams, you can use only existing database objects.
