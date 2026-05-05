@@ -37,20 +37,12 @@ separate license key from DBeaver - subscription, activation, and billing are ha
 DBeaver Ultimate for AWS is delivered as a preconfigured AMI. You don’t install it manually - you launch an EC2 instance
 based on the selected image in AWS Marketplace.
 
-> Two deployment variants are available:
-> 
-> - [Windows-based image](https://aws.amazon.com/marketplace/pp/prodview-22kb7symw6ch4)
-> - [Linux-based image](https://aws.amazon.com/marketplace/pp/prodview-vkcswkjbpkqp4)
+Two deployment variants are available:
 
-Deployment flow is standard:
+- [Windows-based image](https://aws.amazon.com/marketplace/pp/prodview-22kb7symw6ch4)
+- [Linux-based image](https://aws.amazon.com/marketplace/pp/prodview-vkcswkjbpkqp4)
 
-1. Subscribe to the product in AWS Marketplace.
-2. Continue to configuration.
-3. Choose region, instance type, key pair, and network settings.
-4. Launch the EC2 instance.
-
-After the instance is running, connect to it using a Remote Desktop Protocol. DBeaver Ultimate is
-preinstalled on the image and ready to use after login.
+> For information on deployment, see [Set up Ultimate edition in AWS](DBeaver-Ultimate-Deployment-in-AWS).
 
 ## Supported databases
 

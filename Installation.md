@@ -26,7 +26,7 @@ For downloading the product, please visit the appropriate links below:
 - [DBeaver Community Edition](https://dbeaver.io/download/#requirements).
 
 > If you're using DBeaver Ultimate Edition for AWS, installation is handled through AWS Marketplace. For information on
-> deployment, see [Ultimate Edition for AWS](Ultimate-Edition-for-AWS#installation-and-access).
+> deployment, see [how to set up Ultimate edition in AWS](DBeaver-Ultimate-Deployment-in-AWS).
 
 <div></div>
 

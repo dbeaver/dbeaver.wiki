@@ -2,83 +2,70 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Accessing Connection view modes](#accessing-connection-view-modes)
-- [View modes features](#view-modes-features)
-- [Additional settings](#additional-settings)
+- [View modes](#view-modes)
+- [Customize view settings](#customize-view-settings)
+  - [Settings](#settings)
+  - [Compare view modes](#compare-view-modes)
+  - [Limitations of Simple view](#limitations-of-simple-view)
 <!-- END doctoc -->
 
 
-The Database Navigator in DBeaver displays various database objects by default, including system objects, schemas,
-tables, indexes, utilities, and more.
+In DBeaver, you can control which database objects are displayed in the [Database Navigator](Database-Navigator).
 
-To customize or simplify the [Database Navigator's](Database-Navigator) contents, you may choose from three view
-modes:
+View modes control visibility of objects and available actions across the Database Navigator, 
+[Properties editor](Properties-Editor), and [Diagram editor](ER-Diagrams).
 
-- **Simple**: This mode offers a streamlined view, ideal for users who primarily interact with tables.
-- **Advanced**: This mode provides a comprehensive view of all database objects that DBeaver can manage.
-- **Custom**: This mode allows for a personalized configuration of the Database Navigator display.
+## View modes
+
+- **Simple view**: Shows only tables. [Learn more about limitations](#limitations-of-simple-view)
+- **Advanced view**: Shows all database objects, including system objects, folders, and all supported object types.
+- **Custom view**: Lets you configure which objects and actions are available.
+
+> Advanced mode is default, except in DBeaver Lite, where Simple mode is used.
+
+## Customize view settings
 
 ![](images/ug/Simple-and-advanced-views-overview.png)
 
-## Accessing Connection view modes
-
-To access these settings:
-
 1. Right-click on the desired database within the Database Navigator.
-2. Select **Connection view**.
+2. Select **Customize view**.
 3. Choose between **Simple**, **Advanced**, or **Custom** to suit your preferences.
 
-For the **Custom** view:
+### Settings
 
-1. After selecting **Custom**, an additional window will appear.
-2. In this window, you can configure the custom settings for the Database Navigator view.
+| Setting                       | Description                                                                |
+|-------------------------------|----------------------------------------------------------------------------|
+| **Simple view**               | Shows only tables.                                                         |
+| **Advanced view**             | Shows all database objects.                                                |
+| **Custom view**               | Lets you choose which objects to display. Available only in Advanced mode. |
+| **Show system objects**       | Displays system objects such as `pg_catalog` or `SYSTEM`.                  |
+| **Show connection host name** | Shows the host or tunnel next to the connection name.                      |
+| **Show objects description**  | Displays object descriptions next to their names.                          |
+| **Show statistics info**      | Shows statistics (for example, table size) on the right side.              |
+| **Show action icons**         | Displays action icons (for example, read-only indicator).                  |
 
 > **Important**: Changing the view modes settings affects the currently selected database. To customize the display of
 > objects in each database individually, you must select a specific view mode for each one.
 
-## View modes features
+### Compare view modes
 
-Each view mode offers a unique set of features:
+| Feature                              | Simple view | Advanced view | Custom view (configurable) | Description                                                                            |
+|--------------------------------------|:-----------:|:-------------:|:--------------------------:|----------------------------------------------------------------------------------------|
+| **Show system objects**              |     No      |      Yes      |           Yes/No           | Includes or excludes system objects such as `pg_catalog` or `SYSTEM`                   |
+| **Show utility objects**             |     No      |      Yes      |           Yes/No           | Includes or excludes utility objects like template databases for new database creation |
+| **Show only schemas and tables**     |     Yes     |      No       |           Yes/No           | Displays only schemas and tables, hiding all other objects                             |
+| **Show all tables in a single list** |     No      |      No       |           Yes/No           | Consolidates all tables into one list, regardless of their schema                      |
+| **Hide folders**                     |     Yes     |      No       |           Yes/No           | Hides all intermediate logical folders, displaying objects directly                    |
 
-- **Simple View**: Tailored for ease of use, the **Simple view** offers a minimalist approach, displaying only schemas and
-  tables. It is optimal for users who focus predominantly on these database objects.
+### Limitations of Simple view
 
-- **Advanced View**: The **Advanced view** presents a comprehensive display of the database, showing all database objects,
-  including system objects, all folders, and all supported objects. This mode is intended for users who require
-  visibility across the entire database structure.
-
-- **Custom View**: For those who prefer a personalized setup, the **Custom view** mode provides the ability to configure the
-  Database Navigator.
-
-Following is a detailed comparison of the features across the different view modes, along with descriptions for the
-configurable options available in the **Custom View**:
-
-| Feature                              | Simple View | Advanced View | Custom View (Configurable) | Description                                                                             |
-|--------------------------------------|:-----------:|:-------------:|:--------------------------:|-----------------------------------------------------------------------------------------|
-| **Show system objects**              |     No      |      Yes      |           Yes/No           | Includes or excludes system objects such as `pg_catalog` or `SYSTEM`.                   |
-| **Show utility objects**             |     No      |      Yes      |           Yes/No           | Includes or excludes utility objects like template databases for new database creation. |
-| **Show only schemas and tables**     |     Yes     |      No       |           Yes/No           | Displays only schemas and tables, hiding all other objects for a simplified view.       |
-| **Show all tables in a single list** |     No      |      No       |           Yes/No           | Consolidates all tables into one list, regardless of their schema.                      |
-| **Hide folders**                     |     Yes     |      No       |           Yes/No           | Hides all intermediate logical folders, displaying objects directly.                    |
-
-## Additional settings
-
-In addition to selecting a view mode, there are other settings accessible via the **Connection view** context menu.
+In addition to selecting a view mode, there are other settings accessible via the **Customize view** context menu.
 These settings provide additional information about the database objects and enhance your experience:
 
-| Setting                       | Description                                                                                                                                                                                                                               |
-|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Show connection host name** | Displays the host name or tunnel of the current database next to the connection name.                                                                                                                                                     |
-| **Show objects description**  | Shows object (table, column, etc.) description next to it.                                                                                                                                                                                |
-| **Show statistics info**      | Provides statistical information on objects (e.g. table size), on the right side of the Database Navigator.                                                                                                                               |
-| **Show action icons**         | Shows action icons for database elements. <br/> For example, you can see a read-only icon ![](images/ug/read-only-icon.png) on the right side of the Database Navigator, indicating that a particular connection is in a read-only state. |
+In Simple view, you can't:
 
-These settings can be toggled on or off based on your preference, allowing for a customized Database Navigator. To access
-and modify these settings:
+- create database objects from Database Navigator, Properties editor, or Diagram editor
 
-1. Right-click on the desired database within the Database Navigator.
-2. Navigate to the relevant options.
-3. Select or deselect the options to show or hide the desired information.
+    > **Tip**: You can still create objects using SQL in the SQL Editor.
 
-> **Note**: These settings alter the display for the entire Database Navigator, affecting how all database objects are
-> presented.
+- use copy actions (including **Copy** and **Copy advanced info**) from Database Navigator

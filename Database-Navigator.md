@@ -12,6 +12,7 @@
 - [Toolbar](#toolbar)
 - [View menu](#view-menu)
 - [Context menu](#context-menu)
+  - [Filtering options](#filtering-options)
 - [Navigator preferences](#navigator-preferences)
 - [Additional capabilities](#additional-capabilities)
   - [Drag and drop from Database Navigator](#drag-and-drop-from-database-navigator)
@@ -97,8 +98,8 @@ The toolbar contains buttons for the most basic and frequently used commands:
 | ![](images/ug/Collapse-All-icon.png)           | **Collapse All**                             | Collapses all tree items to the root level.                                                                                            |
 | ![](images/ug/Link-with-Editor-icon.png)       | **Link with editor**                         | Syncs the selected item in active editor with schema in the Database Navigator.                                                        |
 | ![](images/ug/show-all-connections-button.png) | **Show all connections/Show connected only** | Filters the tree to show either all connections or only connected ones.                                                                |
-| ![](images/ug/filter-mode-button.png)          | **Filter mode**                              | Cycles through object filter levels: connections, catalogs and schemas, or individual objects. [Read more](Filter-Database-Objects) |
-| ![](images/ug/View-menu-icon.png)              | **View menu**                                | Opens additional options. [Read more](#view-menu)                                                                                      |
+| ![](images/ug/filter-mode-button.png)          | **Filter mode**                              | Cycles through object filter levels: connections, catalogs and schemas, or individual objects. [Learn more](Filter-Database-Objects) |
+| ![](images/ug/View-menu-icon.png)              | **View menu**                                | Opens additional options. [Learn more](#view-menu)                                                                                      |
 
 ## View menu
 
@@ -136,11 +137,11 @@ Right-click an object in the **Database Navigator** tree to open its context men
 | **Disconnect**               | Disconnects from the database.                                                                                                                                                                                         |
 | **SQL Editor**               | Opens new script, last edited script for this connection.                                                                                                                                                              |
 | **Edit connection**          | Opens the connection settings.                                                                                                                                                                                         |
-| **Connection view**          | Lets you switch between **Simple**, **Advanced**, or **Custom** views. [Read more](Simple-and-Advanced-View)                                                                                                        |
+| **Customize view**           | Lets you switch between **Simple**, **Advanced**, or **Custom** views. [Read more](Simple-and-Advanced-View)                                                                                                        |
 | **View `[object]`**          | Opens the object in a viewer.                                                                                                                                                                                          |
 | **Edit `[object]`**          | Opens the object in an editor.                                                                                                                                                                                         |
 | **Create new `[object]`**    | Starts creating a new object.                                                                                                                                                                                          |
-| **Filter**                   | Opens filtering options for the selected object:<br/> - Hide `[object]`<br/> - Show only `[object]`<br/> - Configure `[object]` filter<br/> - Toggle filter<br/> - Clear filter<br/> [Read more](Configure-Filters) |
+| **Filter**                   | Opens filtering options for the selected object. [Learn more](#filtering-options)                                                                                                                                      |
 | **Copy Advanced Info**       | Copies the object’s full name.                                                                                                                                                                                         |
 | **Read data in SQL console** | Opens a console to preview data from the object.                                                                                                                                                                       |
 | **Compare/Migrate**          | Opens the [export](Data-compare) wizard.                                                                                                                                                                            |
@@ -150,6 +151,23 @@ Right-click an object in the **Database Navigator** tree to open its context men
 | **Tools**                    | Opens tools like [Dashboards](Dashboards), [Tasks](Task-Management), [Backup and restore](Backup-Restore).                                                                                                    |
 
 > **Tip**: The available menu items change depending on the selected object and database.
+
+### Filtering options
+
+Use filtering options to control which objects are visible in the Database Navigator.
+
+To open filtering options, right-click an object and select **Filter**.
+
+Available actions:
+
+- **Hide `[object]`** - Exclude the selected object from the view.
+- **Show only `[object]`** - Show only the selected object.
+- **Configure `[object]` filter** - Set custom filtering rules.
+- **Toggle filter** - Enable or disable the filter.
+- **Clear filter** - Remove all filters.
+
+> For information on filter configuration, see [Configure filters](Configure-Filters).
+
 
 ## Navigator preferences
 

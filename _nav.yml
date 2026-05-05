@@ -2,7 +2,9 @@ nav:
   - Getting started:
       - Welcome: index.md
       - First steps: Getting-started.md
-      - Installation: Installation.md
+      - Installation:
+        - Standalone installation: Installation.md
+        - Install Ultimate edition in AWS: DBeaver-Ultimate-Deployment-in-AWS.md
       - Migrate from Community to PRO: Migration-from-DBeaver-CE-to-DBeaver-PRO.md
       - Application window overview: Application-Window-Overview.md
       - Basic operations: Basic-operations.md
