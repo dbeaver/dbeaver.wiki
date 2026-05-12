@@ -114,7 +114,7 @@ Use the diagram toolbar to access common actions, and the context menu to contro
 | ![](images/erd/buttons/erd-properties-button.png)                                      | **Properties**                      | Selected object properties.                                                                           |
 | ![](images/ug/toggle-outline-button.png)                                               | **Outline**                         | Opens a diagram overview mini-map for easier navigation.                                              |
 | ![](images/erd/buttons/print-diagram-button.png)                                       | **Print**                           | Prints the current diagram.                                                                           |
-| ![](images/erd/buttons/save-diagram-in-external-format-button.png)                     | **Save diagram in external format** | Exports the diagram as `SVG`, `PNG`, `GIF`, `BMP`, or `GraphML`.                                      |
+| ![](images/erd/buttons/save-diagram-in-external-format-button.png)                     | **Save diagram in external format** | Exports the diagram as `SVG` ![](images/commercial.png), `PNG`, `GIF`, `BMP`, or `GraphML`.                    |
 | ![](images/ug/Configure-columns-visibility-icon.png)                                   | **Configuration**                   | Opens diagram [preferences](#diagram-preferences).                                                    |
 | ![](images/erd/buttons/search-button.png)                                              | **Search**                          | Opens the search field and highlights matching tables and columns on the diagram.                     |
 
@@ -148,7 +148,7 @@ Use the diagram toolbar to access common actions, and the context menu to contro
 | **Keep layout**                   | Saves the diagram layout locally. Otherwise, the layout is reset when reopening the editor.                                     |
 | **Copy**                          | Copies the selected diagram object to the clipboard.                                                                            |
 | **Delete**                        | Removes the selected element from the diagram.                                                                                  |
-| **Save diagram as…**              | Exports the diagram as `SVG`, `PNG`, `GIF`, `BMP`, or `GraphML`.                                                                |
+| **Save diagram as…**              | Exports the diagram as `SVG` ![](images/commercial.png), `PNG`, `GIF`, `BMP`, or `GraphML`.                                              |
 | **View Diagram**                  | Opens a new diagram focused on the selected object and its related objects.                                                     |
 | **Tools**                         | Opens additional tools available for the selected object.                                                                       |
 | **Generate SQL**                  | Generates SQL statements for the selected tables or relationships. [Learn more](SQL-Generation#generate-sql-in-the-diagrams) |

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop hide="toc,feedback" description="Navigate the DBeaver documentation to discover features, functions, and supported databases. Get tutorials." keywords="dbeaver documentation, dbeaver tutorial, how to use dbeaver, dbeaver docs, dbeaver guide, dbeaver manual, dbeaver functions" headline="DBeaver Documentation | How to Use DBeaver" -->
+<!-- frontmatter client=Desktop hide="toc,feedback" description="This is the documentation for DBeaver, a universal database management tool for anyone who works with data. Get started with DBeaver guide" keywords="dbeaver documentation, dbeaver tutorial, how to use dbeaver, dbeaver docs, dbeaver guide, dbeaver manual, dbeaver functions" headline="DBeaver Documentation | How to Use DBeaver" -->
 <!-- DOCTOC SKIP -->
 # Welcome to DBeaver Documentation
 
@@ -47,7 +47,7 @@ DBeaver comes in different editions, each tailored to different users and workfl
 
     </div>
 
-## Where to start
+## Getting started with DBeaver guide
 
 <div class="grid cards" markdown>
 

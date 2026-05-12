@@ -22,7 +22,8 @@ To start using commercial versions of DBeaver you can:
 - join [Early Access Program (EAP)](Early-Access-Program-license)
 
 You will receive a license text by email, and it will also be available in your personal account on
-our [website](https://dbeaver.com/). 
+our [website](https://dbeaver.com/). From the personal account, you can also assign license managers,
+monitor usage, and reassign a license. For information on this, see [License management in the user portal](License-Management-in-the-User-Portal).
 
 > The license text contains your License ID (for example, `DB-841MRZHY-ZH54`), start date, and the license owner's name
 > and company.

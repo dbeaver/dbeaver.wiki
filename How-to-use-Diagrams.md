@@ -206,7 +206,7 @@ and columns on the canvas.
 ### Save diagram as
 
 Save the current diagram using **Save diagram as…** on the diagram [toolbar](ER-Diagrams#toolbar) to export it as
-`SVG`, `PNG`, `GIF`, `BMP`, or `GraphML`.
+`SVG`  ![](images/commercial.png), `PNG`, `GIF`, `BMP`, or `GraphML`.
 
 ## Shortcuts
 

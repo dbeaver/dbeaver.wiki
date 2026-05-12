@@ -83,7 +83,7 @@ The settings for Teradata **Driver properties** enable you to adjust the perform
 These adjustments can influence the efficiency, compatibility, and features of your Teradata database.
 
 For a complete walkthrough on setting up Teradata JDBC and ODBC drivers properties, you can refer to the official
-[Teradata JDBC documentation](https://downloads.teradata.com/download/connectivity/jdbc-driver) and [Teradata ODBC documentation](https://docs.teradata.com/r/ODBC-Driver-for-Teradata-User-Guide/June-2022).
+[Teradata JDBC documentation](https://downloads.teradata.com/download/connectivity/jdbc-driver) and [Teradata ODBC documentation](https://docs.teradata.com/r/Enterprise_IntelliFlex_Lake_VMware/ODBC-Driver-for-Teradata-User-Guide-17.20).
 These guides detail each driver's properties and how they can be used to optimize Teradata database connections. 
 
 You can customize the Teradata driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver

@@ -81,8 +81,8 @@ operations and workflow. For detailed guides on these settings, please refer to 
 The settings for Netezza **Driver properties** enable you to adjust the performance of the Netezza JDBC and ODBC driver.
 These adjustments can influence the efficiency, compatibility, and features of your Netezza database.
 
-For a complete walkthrough on setting up Netezza JDBC and ODBC drivers properties, you can refer to the official
-[Netezza JDBC documentation](https://www.ibm.com/docs/en/psfa/7.2.1?topic=configuration-installing-configuring-jdbc).
+For a complete walkthrough on setting up Netezza JDBC and ODBC drivers properties, you can refer to the
+official [Netezza JDBC documentation](https://www.ibm.com/docs/en/netezza?topic=dls-installing-configuring-jdbc).
 These guides detail each driver's properties and how they can be used to optimize Netezza database connections.
 
 You can customize the Netezza driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver

@@ -114,9 +114,8 @@ all necessary credentials except the password.
 To configure Kerberos authentication using a keytab file, follow these steps:
 
 1. Utilize the `ktutil` command-line utility to generate a keytab file. This involves adding entries for your principals
-   along with their encrypted keys. For comprehensive instructions on creating a keytab file, consult
-   the [official documentation](https://www.ibm.com/docs/en/pasc/1.1.1?topic=file-creating-kerberos-principal-keytab)
-   on creating a Kerberos keytab file. 
+   along with their encrypted keys. For comprehensive instructions on creating a keytab file, consult the official IBM
+   documentation on creating a Kerberos principal keytab file.
 2. Specify the path to your keytab file in the **Extra Configuration** section in the **Use keytab** field. 
 3. Attempt to connect to your database. DBeaver will utilize the specified keytab file for authentication.
 

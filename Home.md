@@ -305,7 +305,7 @@ Focused on usability, DBeaver offers:
   - [Import license](How-to-Import-License)
   - [Update license](How-to-Update-License) ![](images/commercial.png)
   - [License administration](License-Administration) ![](images/commercial.png)
-  - [Reassign license](How-to-Reassign-License) ![](images/commercial.png)
+  - [License management in the user portal](License-Management-in-the-User-Portal)
   - ### License types
     - [License types](Differences-between-license-types) ![](images/commercial.png)
     - [Early Access Program license](Early-Access-Program-license) ![](images/commercial.png)

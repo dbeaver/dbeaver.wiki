@@ -1,6 +1,6 @@
 nav:
   - Getting started:
-      - Welcome: index.md
+      - Guides & Tutorials: index.md
       - First steps: Getting-started.md
       - Installation:
         - Standalone installation: Installation.md
@@ -336,7 +336,7 @@ nav:
   - Licenses:
     - Import license: How-to-Import-License.md
     - Update license: How-to-Update-License.md
-    - Reassign license: How-to-Reassign-License.md
+    - License management in the user portal: License-Management-in-the-User-Portal.md
     - License administration: License-Administration.md
     - License types:
         - License types: Differences-between-license-types.md

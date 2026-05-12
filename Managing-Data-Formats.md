@@ -5,7 +5,7 @@
 - [Data Format Profiles](#data-format-profiles)
 - [Changing Data Formats](#changing-data-formats)
   - [Locale](#locale)
-  - [Native Date and Time Mode](#native-date-and-time-mode)
+  - [Disable date/time formatting](#disable-date/time-formatting)
   - [Data Type Format](#data-type-format)
     - [Date](#date)
     - [Time](#time)
@@ -57,11 +57,14 @@ The following groups of data format settings can be adjusted:
 To define this setting select a language, country and variant if available.
 
 
-### Native Date and Time Mode
+### Disable date/time formatting
 
 ![](images/ug/DataFormatting_NativeSettings.png)
 
-Select **Use native date/time format** check-box and the data format originally built-in to the datasource will be used.
+Enable **Disable date/time formatting** to use the database's native format for date/time values instead of the
+client-side format configured in DBeaver.
+
+> **Tip**: Native format is database-specific and may not be supported by all database drivers.
 
 You can change the format of the following data types:
 
