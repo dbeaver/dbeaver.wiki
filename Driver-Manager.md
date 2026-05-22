@@ -23,6 +23,7 @@
     - [Update driver via the UI](#update-driver-via-the-ui)
     - [Update driver through the file system](#update-driver-through-the-file-system)
   - [Update driver automatically](#update-driver-automatically)
+- [Contribute a driver configuration](#contribute-a-driver-configuration)
 <!-- END doctoc -->
 
 
@@ -306,3 +307,15 @@ You can configure your drivers to update automatically on startup.
     | **File repositories**             | URLs of remote repositories used for downloading drivers.                             |
 
 3. Click **Apply and Close**.
+
+<!-- PRO versions: [CE] start -->
+
+## Contribute a driver configuration
+
+If you have configured some driver, and it works good, and you think that it makes sense to have this driver configuration
+in DBeaver - please sent it us. Just create a feature request issue on
+[GitHub](https://github.com/dbeaver/dbeaver/issues) and copy/paste driver description in the ticket (in any suitable form).
+
+Thank you :)
+
+<!-- PRO versions: [CE] end -->

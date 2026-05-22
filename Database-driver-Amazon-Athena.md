@@ -68,7 +68,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **S3 location**        | Enter the output location for query results in the format `s3://aws-athena-query-results-[your-account-id]-[region]/`. Replace `[your-account-id]` with your actual AWS account ID and `[region]` with the region code, for example, `s3://aws-athena-query-results-80980980-us-east-1/`. Ensure you have the necessary permissions set for this S3 location.                                                                         |
 | **Browse**             | Click to open a dialog that allows you to navigate and select an S3 bucket through DBeaver's interface.                                                                                                                                                                                                                                                                                                                               |
 | **Show catalogs**      | Check this option if you want to view the data catalog in the DBeaver connection. This will show the databases and tables defined in Athena's data catalog.                                                                                                                                                                                                                                                                           |
-| **Authentication**     | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>   - [Username/password](Authentication-Database-Native)<br>   - [AWS IAM](AWS-Credentials)<br>     - [DBeaver Profile](Authentication-DBeaver-profile) ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| **Authentication**     | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>   - [Username/password](Authentication-Database-Native)<br>   - [AWS IAM](AWS-Credentials)<br>     - [DBeaver Profile](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO') <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Connection Details** | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                            |
 | **Driver Name**        | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                    |
 | **Driver Settings**    | If there are any specific driver settings, configure them here. For detailed guide on driver properties please refer to the [official AWS Athena documentation](https://s3.amazonaws.com/athena-downloads/drivers/JDBC/SimbaAthenaJDBC-2.0.25.1001/doc/Simba+Athena+JDBC+Connector+Install+and+Configuration+Guide.pdf).                                                                                                              |
@@ -99,9 +99,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
 
-- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
 
 ## Secure Storage with Secret Providers  
 
@@ -130,4 +130,4 @@ DBeaver provides additional features compatible with Athena, but not exclusive t
 | Category          | Feature                                           |
 |-------------------|---------------------------------------------------|
 | Data Transfer     | [Data Export](Data-export)       |
-| Schema Management | [Schema Compare](Schema-compare) ![](images/commercial.png)  |
+| Schema Management | [Schema Compare](Schema-compare) ![](images/commercial.png 'Available only in PRO')  |

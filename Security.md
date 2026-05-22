@@ -4,9 +4,9 @@
 DBeaver has three password provider options:
 
 - **Master password (recommended)** – The most secure option for protecting sensitive
-  data. [Learn more](Managing-Master-Password)  ![](images/commercial.png)
+  data. [Learn more](Managing-Master-Password)  ![](images/commercial.png 'Available only in PRO')
 - **Automation (console)** – Allows automated tasks to run without password
-  prompts. [Learn more](Automation-Security)  ![](images/commercial.png)
+  prompts. [Learn more](Automation-Security)  ![](images/commercial.png 'Available only in PRO')
 - **Integrated security** – Uses your operating system’s security system to store passwords
   securely. [Learn more](Integrated-Security)
 

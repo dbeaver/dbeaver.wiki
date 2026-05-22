@@ -34,7 +34,7 @@ maintenance or cleanup scripts into a single task and run them together at a sch
         | Button                        | Button image                                         | Description                                                            |
         |-------------------------------|------------------------------------------------------|------------------------------------------------------------------------|
         | **Add script**                | ![](images/ug/Add-new-row-button.png)                | Add a [saved scripts](Script-Management) from the local workspace.  |
-        | **Browse remote file system** | ![](images/dt/Browser-remote-file-system-button.png) | Add a script from [Cloud Storage](Cloud-Storage) ![](images/commercial.png)  |
+        | **Browse remote file system** | ![](images/dt/Browser-remote-file-system-button.png) | Add a script from [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')  |
 
          When you add a script, DBeaver automatically assigns the connection associated with that script. The
          connection appears in the **Connections** list.

@@ -25,7 +25,7 @@ Each panel focuses on a specific task:
 | [**Grouping**](Grouping-Panel)                         | Group and aggregate data using SQL-like `GROUP BY` functions.                                                                                    |
 | [**References**](References-Panel)                     | View related records from other tables linked by foreign keys.                                                                                   |
 | [**Result details**](Result-Details-Panel)             | Show query execution details such as job ID, bytes processed, and cache usage.This panel is specific to [BigQuery](Database-driver-BigQuery). |
-| [**Query trace**](Query-Trace-Panel) ![](images/commercial.png) | Trace query execution steps across database nodes. This panel is specific to [Cassandra](Cassandra) and Yugabyte CQL.                         |
+| [**Query trace**](Query-Trace-Panel) ![](images/commercial.png 'Available only in PRO') | Trace query execution steps across database nodes. This panel is specific to [Cassandra](Cassandra) and Yugabyte CQL.                         |
 
 ## Open Panels
 

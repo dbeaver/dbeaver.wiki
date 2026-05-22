@@ -59,6 +59,6 @@ You can clean up the workspace by deleting redundant files that accumulate as yo
     | Name                                | Description                                                                                      |
     |-------------------------------------|--------------------------------------------------------------------------------------------------|
     | Task run history                    | Contains information about previously run tasks along with logs collected during their execution |
-    | Query log history ![](images/commercial.png) | Contains information about previously run (user and meta) SQL queries                            |
+    | Query log history ![](images/commercial.png 'Available only in PRO') | Contains information about previously run (user and meta) SQL queries                            |
 
 3. Click the **Apply and Restart** button to continue.

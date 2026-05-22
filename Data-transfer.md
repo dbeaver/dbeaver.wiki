@@ -21,8 +21,8 @@ export or import until the process is complete.
 | **Export**                           | **Import**               |
 |--------------------------------------|--------------------------|
 | `Database` (table-to-table transfer) | `CSV`                    |
-| `CSV`                                | `XLSX` ![](images/commercial.png) |
-| `DbUnit`                             | `XML` ![](images/commercial.png)  |
+| `CSV`                                | `XLSX` ![](images/commercial.png 'Available only in PRO') |
+| `DbUnit`                             | `XML` ![](images/commercial.png 'Available only in PRO')  |
 | `HTML`                               | `Table`                  |
 | `JSON`                               |                          |
 | `Markdown`                           |                          |
@@ -30,8 +30,8 @@ export or import until the process is complete.
 | `Source code`                        |                          |
 | `TXT`                                |                          |
 | `XML`                                |                          |
-| `Parquet` ![](images/commercial.png)          |                          |
-| `XLSX` ![](images/commercial.png)             |                          |
+| `Parquet` ![](images/commercial.png 'Available only in PRO')          |                          |
+| `XLSX` ![](images/commercial.png 'Available only in PRO')             |                          |
 
 ## Export data
 

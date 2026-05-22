@@ -1,5 +1,10 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Engine settings](#engine-settings)
+<!-- END doctoc -->
+
 
 To use OpenAI as an AI provider in DBeaver, configure it as follows:
 
@@ -22,7 +27,6 @@ To use OpenAI as an AI provider in DBeaver, configure it as follows:
 | **Temperature**                   | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                                                                                           | `0.0`                      |
 | **Transcript model**              | Choose the AI model for speech-to-text transcription. For details, see [AI speech recognition](AI-speech-recognition). Models are loaded dynamically and can be refreshed using the **Refresh models** button next to the field. You can also type a model name manually. | `whisper-1`                |
 | **API base URL**                  | The address where requests to the AI service are sent (for example, `https://api.openai.com/v1/`). Normally this is filled automatically for the selected provider. Change it only if you use a custom endpoint.                                                             | https://api.openai.com/v1/ |
-| **Use legacy API**                | Use the legacy OpenAI chat API (`/v1/chat/completions`). May be useful if you’re using an OpenAI-compatible engine that doesn’t support the newer `/v1/responses` endpoint.                                                                                                  | disabled                   |
 | **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                                                                                          | disabled                   |
 
 > **Tip**: If you use OpenAI with a model that supports tool calling, [AI functions](AI-Functions) are available.

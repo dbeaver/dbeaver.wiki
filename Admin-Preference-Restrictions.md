@@ -59,7 +59,7 @@ This section outlines the parameters that can be configured either through the W
 | `policy.software.install.disabled`             | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace.  |
 | `policy.software.update.disabled`              | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                     |
 | `connection.credentials.save.restricted`       | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the ability to save database credentials across all user profiles. |
-| `policy.wd.check.disabled` ![](images/commercial.png)   | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the Windows Defender SmartScreen check at startup.                 |
+| `policy.wd.check.disabled` ![](images/commercial.png 'Available only in PRO')   | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Disables the Windows Defender SmartScreen check at startup.                 |
 
 #### Configuration file parameters
 

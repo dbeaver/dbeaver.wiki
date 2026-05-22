@@ -1,8 +1,10 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
+#### Table of contents
+- [Engine settings](#engine-settings)
 <!-- END doctoc -->
+
 
 To use GitHub Copilot as an AI provider in DBeaver, configure it as follows:
 

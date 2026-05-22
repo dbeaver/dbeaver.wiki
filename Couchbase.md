@@ -121,9 +121,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
 
-- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
 
 > **Note**: For SSL configuration, the required properties are set within the
 > DBeaver [Driver settings](#couchbase-driver-properties).

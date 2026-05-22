@@ -33,7 +33,7 @@ You can switch between data presentations based on your needs.
 |-------------------------------------------|---------------------------|--------------------------------------------|
 | ![Grid button](images/ug/Grid-button.png) | **Grid**                  | Displays data in a grid, similar to Excel. |
 | ![Text button](images/ug/Text-button.png) | **Text**                  | Shows data in plain text format.           |
-| ![XML button](images/ug/XML-button.png)   | **XML** ![](images/commercial.png) | Shows XML data (for XML tables only).      |  
+| ![XML button](images/ug/XML-button.png)   | **XML** ![](images/commercial.png 'Available only in PRO') | Shows XML data (for XML tables only).      |  
 
 > **Tip**: Use <kbd>CTRL+~</kbd> to toggle between views.
 
@@ -79,7 +79,7 @@ To toggle hints:
 
 | **Cell hint**                      | **Displayed information**                                                           |
 |------------------------------------|-------------------------------------------------------------------------------------|
-| **Foreign keys** ![](images/commercial.png) | Shows linked table information.                                                     |
+| **Foreign keys** ![](images/commercial.png 'Available only in PRO') | Shows linked table information.                                                     |
 | **Table references**               | Adds a button in the cell to navigate to related table.                             |
 | **Arrays**                         | Displays the number of elements in the array.                                       |
 | **Binary data**                    | Shows the size of the binary block in bytes.                                        |

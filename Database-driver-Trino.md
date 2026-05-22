@@ -58,7 +58,7 @@ The connection settings page requires you to fill in specific fields to establis
 | **Host**                  | If you are connecting via host, enter the host address of your Trino database here.                                                 |
 | **Database/Schema**       | Enter the name of the Trino database you want to connect to.                                                                        |
 | **Port**                  | Enter the port number for your Trino database. The default Trino port is `8080`.                                                    |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>  - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png)<br>  - [Trino Kerberos Authentication](Kerberos-Authentication) ![](images/commercial.png)<br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>  - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')<br>  - [Trino Kerberos Authentication](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')<br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | **Driver Settings**       | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
@@ -87,9 +87,9 @@ refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
 
-- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
 
 ### Secure Storage with Secret Providers  
 
@@ -126,5 +126,5 @@ Additional features compatible with Trino, but not exclusive to it:
 |--------------------|------------------------------------------------------------------------------|
 | Data Transfer      | [Data Import](Data-import)                                                |
 |                    | [Data Export](Data-export)                                                |
-| Data Compare       | [Data Compare](Data-compare) ![](images/commercial.png)                            |
-| Data Generation    | [Mock Data Generation](Mock-Data-Generation) ![](images/commercial.png) |
+| Data Compare       | [Data Compare](Data-compare) ![](images/commercial.png 'Available only in PRO')                            |
+| Data Generation    | [Mock Data Generation](Mock-Data-Generation) ![](images/commercial.png 'Available only in PRO') |

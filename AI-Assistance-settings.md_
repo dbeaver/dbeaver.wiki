@@ -144,11 +144,18 @@ Open it in **Window -> Preferences -> General -> AI -> Prompts**.
 
 | Prompt                                                 | What it affects                                                                                            |
 |--------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| **Analyze Data Compare results** ![](images/commercial.png)     | Explains differences found in Data Compare results.                                                        |
-| **Describe database objects** ![](images/commercial.png)        | Returns detailed database object description and its role in the database schema.                          |
-| **Explain SQL queries** ![](images/commercial.png)              | Explains the structure and business value of the SQL query, including involved entities and relationships. |
-| **Explain SQL query execution plan** ![](images/commercial.png) | Explains the SQL query execution plan and helps understand how the database runs the query.                |
-| **Fix SQL query errors** ![](images/commercial.png)             | Fixes SQL query errors using the query text, the error message, and environment information.               |
-| **SQL query completion** ![](images/commercial.png)             | Performs SQL query completion based on the query, comments, and surrounding queries.                       |
+| **Analyze Data Compare results** ![](images/commercial.png 'Available only in PRO')     | Explains differences found in Data Compare results.                                                        |
+| **Describe database objects** ![](images/commercial.png 'Available only in PRO')        | Returns detailed database object description and its role in the database schema.                          |
+| **Explain SQL queries** ![](images/commercial.png 'Available only in PRO')              | Explains the structure and business value of the SQL query, including involved entities and relationships. |
+| **Explain SQL query execution plan** ![](images/commercial.png 'Available only in PRO') | Explains the SQL query execution plan and helps understand how the database runs the query.                |
+| **Fix SQL query errors** ![](images/commercial.png 'Available only in PRO')             | Fixes SQL query errors using the query text, the error message, and environment information.               |
+| **SQL query completion** ![](images/commercial.png 'Available only in PRO')             | Performs SQL query completion based on the query, comments, and surrounding queries.                       |
 | **SQL query generation**                               | Generates SQL queries from a natural language description.                                                 |
-| **Smart mapping** ![](images/commercial.png)                    | Finds the closest matching data types when converting columns between source and target databases.         |
+| **Smart mapping** ![](images/commercial.png 'Available only in PRO')                    | Finds the closest matching data types when converting columns between source and target databases.         |
+
+## Troubleshooting
+
+### AI chat shows N/A on Windows Server
+
+If AI chat displays **N/A** and the error log contains unhandled event loop exceptions, the cause is likely a missing
+WebView2 component. For information on how to fix it, see [Troubleshooting WebView2 issues](Troubleshooting-Missing-WebView2).

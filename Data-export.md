@@ -45,6 +45,9 @@ the export process using `CSV` as an example. For details on supported formats, 
 
     ![](images/dt/dt-export-format.png)
 
+    Set which columns to export. Click **Columns** to open the column list. Select the checkbox next to the table to
+    export all columns, or select individual columns to export only specific data.
+
 3. Set the data extraction options (how data will be read during export) and the format options for your chosen format. Extraction options may affect performance:
 
     ![](images/dt/dt-options-extract.png)
@@ -85,7 +88,6 @@ the export process using `CSV` as an example. For details on supported formats, 
     | **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
     | **Encoding**             | Sets the character encoding for the exported file.                                                                                                                                                                                                                      |
     | **Value display format** | Chooses the format for displaying values in the export.                                                                                                                                                                                                                 |
-    | **Exported columns**     | Allows you to set which columns to export. Configure the columns to export by clicking **Configure**. In the **Action** column, use the down arrow on a row to toggle between **skip** or **export** for that column/table. <br> ![](images/dt/export-skip-columns.png) |
 
     > **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
     > format selected for export.
@@ -106,8 +108,9 @@ the export process using `CSV` as an example. For details on supported formats, 
     > **Tip**: Use **Save** button to open the [task window](Task-Management) and quickly create or configure a data
     > transfer task.
 
-7. Press **Finish**. See extraction progress. You can keep working with your database during the export process as the
-   extraction will be performed in the background.
+7. Click **Finish** to start the export. If the wizard shows **Proceed**, click it to continue through the remaining
+   configuration pages, then click **Finish** on the final page. You can keep working with your database while the export
+   runs in the background.
 
     ![](images/dt/dt_message-success.png)
 

@@ -57,7 +57,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Database**  | Enter the name of the database you want to connect to.                       |
 | **Warehouse** | Enter the name of the virtual warehouse to use for query execution.          |
 | **Schema**    | Enter the name of the schema that contains your tables and views.            |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>       - [Username/password Authentication](Authentication-Snowflake#database-usernamepassword-authentication)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png) <br>  - [Private key](Authentication-Snowflake#private-key-authentication) ![](images/commercial.png) <br>  - [SSO (Browser)](Authentication-Snowflake#sso-authentication) ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).|  
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>       - [Username/password Authentication](Authentication-Snowflake#database-usernamepassword-authentication)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO') <br>  - [Private key](Authentication-Snowflake#private-key-authentication) ![](images/commercial.png 'Available only in PRO') <br>  - [SSO (Browser)](Authentication-Snowflake#sso-authentication) ![](images/commercial.png 'Available only in PRO') <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).|  
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary. |
 | **Driver Name**           | This field will be autofilled based on your selected driver type. |                    
 
@@ -87,9 +87,9 @@ comprehensive understanding, please refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
 
-- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
 
 ### Secure Storage with Secret Providers  
 
@@ -114,13 +114,13 @@ various Snowflake metadata types, allowing you to interact with a wide variety o
       - Foreign Keys
       - References
     - Views
-    - Materialized Views ![](images/commercial.png)
+    - Materialized Views ![](images/commercial.png 'Available only in PRO')
     - Procedures
-    - Sequences ![](images/commercial.png)
-    - Stages ![](images/commercial.png)
-    - Pipes ![](images/commercial.png)
-    - Streams ![](images/commercial.png)
-    - Tasks ![](images/commercial.png)
+    - Sequences ![](images/commercial.png 'Available only in PRO')
+    - Stages ![](images/commercial.png 'Available only in PRO')
+    - Pipes ![](images/commercial.png 'Available only in PRO')
+    - Streams ![](images/commercial.png 'Available only in PRO')
+    - Tasks ![](images/commercial.png 'Available only in PRO')
   - Data types
 
 ### Snowflake features

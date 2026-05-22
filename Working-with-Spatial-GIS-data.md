@@ -13,6 +13,8 @@
   - [Copying coordinates](#copying-coordinates)
   - [Miscellaneous buttons](#miscellaneous-buttons)
   - [Viewing Curve Geometries](#viewing-curve-geometries)
+- [Troubleshooting](#troubleshooting)
+  - [Spatial data viewer shows N/A on Windows Server](#spatial-data-viewer-shows-n/a-on-windows-server)
 <!-- END doctoc -->
 
 
@@ -27,7 +29,7 @@ DBeaver's support of spatial data covers the following databases:
 - [Redshift](Database-driver-Amazon-Redshift)
 - CockroachDB
 - [Clickhouse](Clickhouse)
-- [Databricks](Database-driver-Databricks) ![](images/commercial.png)
+- [Databricks](Database-driver-Databricks) ![](images/commercial.png 'Available only in PRO')
 - [MySQL](Database-driver-MySQL)
 - [MariaDB](Database-driver-MariaDB)
 - [SQLite (GeoPackage)](Database-driver-SQLite)
@@ -37,11 +39,11 @@ DBeaver's support of spatial data covers the following databases:
 - Exasol
 - Altibase
 - [Yellowbrick](Database-driver-Yellowbrick)
-- [Oracle](Oracle) ![](images/commercial.png)
-- [SQL Server](Database-driver-Microsoft-SQL-Server) ![](images/commercial.png)
-- [BigQuery](Database-driver-BigQuery) ![](images/commercial.png)
-- [Snowflake](Snowflake) ![](images/commercial.png)
-- [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL) ![](images/commercial.png)
+- [Oracle](Oracle) ![](images/commercial.png 'Available only in PRO')
+- [SQL Server](Database-driver-Microsoft-SQL-Server) ![](images/commercial.png 'Available only in PRO')
+- [BigQuery](Database-driver-BigQuery) ![](images/commercial.png 'Available only in PRO')
+- [Snowflake](Snowflake) ![](images/commercial.png 'Available only in PRO')
+- [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL) ![](images/commercial.png 'Available only in PRO')
 
 Each of these databases has its own set of features and capabilities for handling spatial data, and DBeaver is equipped
 to work effectively with each of them.
@@ -179,3 +181,9 @@ You can use SQL functions like `st_geomfromtext` and `st_curvetoline` to create 
 > adequately represented by simple polygons or lines, such as circular areas of interest, roads that follow curved paths,
 > or areas defined by a radius from a certain point.
  
+## Troubleshooting
+
+### Spatial data viewer shows N/A on Windows Server
+
+If Spatial data viewer displays **N/A** and the error log contains unhandled event loop exceptions, the cause is likely a missing
+WebView2 component. For information on how to fix it, see [Troubleshooting WebView2 issues](Troubleshooting-Missing-WebView2).

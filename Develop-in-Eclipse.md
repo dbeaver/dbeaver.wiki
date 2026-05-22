@@ -26,7 +26,6 @@ depends on (and which are not included in the standard Eclipse distribution):
 3. Clone repositories:
   - `git clone https://github.com/dbeaver/dbeaver.git`.
   - `git clone https://github.com/dbeaver/dbeaver-common.git`.
-  - `git clone https://github.com/dbeaver/dbeaver-jdbc-libsql`.
 4. Open project in cloned `dbeaver` repo with **File -> Open Project from File System**
 5. You may need to execute **Maven -> Update project** from context menu to sync all dependencies
 

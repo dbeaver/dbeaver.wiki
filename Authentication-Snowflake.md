@@ -7,7 +7,7 @@
 - [Private key authentication](#private-key-authentication)
 <!-- END doctoc -->
 
-DBeaver supports Snowflake's password, SSO ![](images/commercial.png), and private key ![](images/commercial.png) authentication methods, giving you secure access to your [Snowflake](Snowflake) databases.
+DBeaver supports Snowflake's password, SSO ![](images/commercial.png 'Available only in PRO'), and private key ![](images/commercial.png 'Available only in PRO') authentication methods, giving you secure access to your [Snowflake](Snowflake) databases.
 
 > For more details on Snowflake authentication, see [Snowflake documentation](https://docs.snowflake.com/en/user-guide).
 

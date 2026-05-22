@@ -16,11 +16,11 @@ DBeaver can change credentials for the current database user.
 - Exasol
 - [Greenplum](Database-driver-Greenplum)  
 - [MySQL](Database-driver-MySQL)
-- [Netezza](Database-driver-Netezza) ![](images/commercial.png)
+- [Netezza](Database-driver-Netezza) ![](images/commercial.png 'Available only in PRO')
 - [Oracle](Oracle)
 - [PostgreSQL](Database-driver-PostgreSQL)
-- [Redshift](Database-driver-Amazon-Redshift) ![](images/commercial.png)
-- [Snowflake](Snowflake) ![](images/commercial.png)
+- [Redshift](Database-driver-Amazon-Redshift) ![](images/commercial.png 'Available only in PRO')
+- [Snowflake](Snowflake) ![](images/commercial.png 'Available only in PRO')
 - [SQL Server](Database-driver-Microsoft-SQL-Server)
 - Vertica
 

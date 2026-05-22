@@ -55,7 +55,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Connect by (Host/URL)** | Choose whether you want to connect using a host or a URL.                                       |
 | **Host/Instance**         | If you are connecting via host or instance, enter the address of your Databricks database here. |
 | **Database**              | Enter the name of the Databricks database you want to connect to.                               |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png)<br>   - [OAuth (Machine to Machine)](Authentication-Databricks#machine-to-machine) ![](images/commercial.png)<br> - [OAuth (Machine to Machine)](Authentication-Databricks#user-to-machine) ![](images/commercial.png)<br>   - [Personal Access Token](Authentication-Databricks#personal-access-token) ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')<br>   - [OAuth (Machine to Machine)](Authentication-Databricks#machine-to-machine) ![](images/commercial.png 'Available only in PRO')<br> - [OAuth (Machine to Machine)](Authentication-Databricks#user-to-machine) ![](images/commercial.png 'Available only in PRO')<br>   - [Personal Access Token](Authentication-Databricks#personal-access-token) ![](images/commercial.png 'Available only in PRO') <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                     |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                             |
 | **Driver Settings**       | If there are any [specific driver settings](#databricks-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                               |
@@ -97,9 +97,9 @@ refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
 
-- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
 
 ## Secure Storage with Secret Providers  
 

@@ -47,7 +47,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Host**                  | If you are connecting via Host, enter the host address of your ClickHouse database here.                                                                                                                                                                                                                                                                                                                                       |
 | **Database/Schema**       | Enter the name of the ClickHouse database you want to connect to.                                                                                                                                                                                                                                                                                                                                                              |
 | **Port**                  | Enter the port number for your ClickHouse database. The default ClickHouse port is `8123`.                                                                                                                                                                                                                                                                                                                                     |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO') <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                     |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                             |
 | **Driver Settings**       | If there are any [specific driver settings](#clickhouse-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                               |
@@ -107,9 +107,9 @@ refer to these articles:
 
 - [**SSL Configuration**](SSL-Configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
 
-- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
 
 ## Secure Storage with Secret Providers  
 
@@ -147,10 +147,10 @@ Additional features compatible with ClickHouse, but not exclusive to it:
 |----------------------|-------------------------------------------------------------------------------------|
 | Data Transfer        | [Data Import](Data-import)                                                       |
 |                      | [Data Export](Data-export)                                                       |
-| Schema Management    | [Schema Compare ](Schema-compare) ![](images/commercial.png)                              |
-| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation) ![](images/commercial.png) |
+| Schema Management    | [Schema Compare ](Schema-compare) ![](images/commercial.png 'Available only in PRO')                              |
+| Mock Data Generation | 	[Mock data generation guide](Mock-Data-Generation) ![](images/commercial.png 'Available only in PRO') |
 | Data Visualization   | [GIS Guide](Working-with-Spatial-GIS-data)                                       |
-|                      | [Query Execution plan](Query-Execution-Plan) ![](images/commercial.png)                   |
+|                      | [Query Execution plan](Query-Execution-Plan) ![](images/commercial.png 'Available only in PRO')                   |
 
 > **Note**: As a column-oriented database management system, ClickHouse does not include support for referential
 > integrity, such as foreign keys. This particular limitation means that Entity-Relationship (ER) diagrams, which are

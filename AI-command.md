@@ -1,5 +1,12 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Using AI command](#using-ai-command)
+- [Control AI query execution](#control-ai-query-execution)
+  - [Preview and confirm AI command queries](#preview-and-confirm-ai-command-queries)
+<!-- END doctoc -->
+
 
 > **Note**: If you're using DBeaver Community, see the [setup guide in GitHub Wiki](https://github.com/dbeaver/dbeaver/wiki/AI-Assistance-in-DBeaver-Community#ai-command). 
 

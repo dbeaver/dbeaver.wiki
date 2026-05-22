@@ -9,15 +9,12 @@
     - [History](#history)
   - [AI command](#ai-command)
 - [AI Assistant setup](#ai-assistant-setup)
-  - [Providers support](#providers-support)
-    - [OpenAI](#openai)
-    - [GitHub Copilot](#github-copilot)
-  - [AI integration configuration](#ai-integration-configuration)
   - [AI configuration](#ai-configuration)
     - [General](#general)
     - [SQL Completion](#sql-completion)
     - [AI query execution](#ai-query-execution)
     - [Send database structure](#send-database-structure)
+- [Prompts](#prompts)
 - [Disable AI Assistant](#disable-ai-assistant)
 - [Data privacy](#data-privacy)
 <!-- END doctoc -->
@@ -26,8 +23,8 @@ Type a request in plain text, and the AI will generate the corresponding SQL.
 
 Supported providers:
 
-- **OpenAI** ([GPT language model](https://platform.openai.com/docs/models/))  
-- **GitHub Copilot** ([Copilot](https://github.com/features/copilot))  
+- [OpenAI](AI-integration-with-OpenAI)
+- [GitHub Copilot](AI-integration-with-GitHub-Copilot)
 
 ## AI features in DBeaver Community
 
@@ -87,58 +84,10 @@ To use the **AI command**:
 To activate the AI Assistant in DBeaver, configure the API token:
 
 1. Navigate to **Window -> Preferences -> General -> AI**.
-
 2. Ensure the **Enable AI integration** option is activated.
-
 3. In the **API token** field, input your AI secret key.
-
-4. Save the changes. And proceed to add your service keys and configure settings specific to the AI service you’re
-using:
-
-### Providers support
-
-#### OpenAI
-
-1. Sign up on the [OpenAI platform](https://openai.com/api/).
-2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key.
-3. In DBeaver, go to [Engine Settings](#ai-integration-configuration) and insert this key into **API token** field.
-4. Choose the model.
-5. Apply the changes.
-
-> **Note**: OpenAI services are available in specific countries. Consult the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your location.
-
-#### GitHub Copilot
-
-1. Sign in to your [GitHub account](https://github.com/).
-2. Go to the [GitHub Copilot page](https://github.com/features/copilot) and activate a free trial or subscription.
-3. In DBeaver, go to [Engine Settings](#ai-integration-configuration) and select **GitHub Copilot**.
-4. Click **Authorize** to get your OAuth code.
-5. Click **Copy and Open** - this opens the GitHub authorization page.
-6. Paste the code, confirm access, and authorize the GitHub Copilot plugin.
-7. After completing the OAuth flow, the access token will be filled in automatically in DBeaver.
-
-    > **Important**: The token is visible only once. After you save the changes, it’ll be masked for security.
-
-8. Choose the model.
-9. Apply the changes.
-
-### AI integration configuration
-
-For configuring engine configuration, navigate to **Window -> Preferences -> General -> AI**.
-
-![](images/ai/ce-ai-token-settings.png)
-
-| Setting                           | Description                                                                                                                                            |
-|-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enable AI integration**         | Displays the AI Assistant in the SQL Editor.                                                                                                          |
-| **API token**                     | Input your secret key from the provider platform.                                                                                                      |
-| **Model**                         | Choose the AI model.                                                                                                                                   |
-
-| **Temperature**                   | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.     |
-| **Context window size**           | A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
-| **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                    |
-
-> **Note**: The availability of Engine settings may vary depending on the AI provider you are using.
+4. Save the changes. And proceed to add your service keys and configure settings specific to the AI provider you’re
+using.
 
 ### AI configuration
 
@@ -178,6 +127,16 @@ confirmation prompt, or disable autocommit so changes must be committed manually
 |----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Send column data type information**                          | Sends column data types (like `INT`, `VARCHAR`, etc.) to the AI provider. Improves completion quality, but consumes more tokens.                                |
 | **Send object description**                                    | Sends object description to the AI provider. Improves completion, but may consume significant amount of tokens.                                                 |
+
+## Prompts
+
+User-defined instructions are added on top of default instructions. Default instructions can’t be changed.
+
+Open it in **Window -> Preferences -> General -> AI -> Prompts**.
+
+| Prompt                                                 | What it affects                                                                                            |
+|--------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| **SQL query generation**                               | Generates SQL queries from a natural language description.                                                 |
 
 ## Disable AI Assistant  
 

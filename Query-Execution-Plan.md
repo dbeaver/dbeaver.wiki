@@ -13,21 +13,21 @@ This feature is supported for the following data sources:
 
 * MySQL
 * PostgreSQL
-* Microsoft SQL Server ![](images/commercial.png)
+* Microsoft SQL Server ![](images/commercial.png 'Available only in PRO')
 * Oracle
 * DB2 LUW
 * SAP HANA
-* Google Cloud SQL for PostgreSQL ![](images/commercial.png)
-* Google Cloud SQL for SQL Server ![](images/commercial.png)
-* Google Cloud SQL for MySQL ![](images/commercial.png)
-* Couchbase ![](images/commercial.png)
+* Google Cloud SQL for PostgreSQL ![](images/commercial.png 'Available only in PRO')
+* Google Cloud SQL for SQL Server ![](images/commercial.png 'Available only in PRO')
+* Google Cloud SQL for MySQL ![](images/commercial.png 'Available only in PRO')
+* Couchbase ![](images/commercial.png 'Available only in PRO')
 * Firebird
 * Exasol
 * HSQLDB
-* Vertica ![](images/commercial.png)
-* ClickHouse ![](images/commercial.png)
-* AlloyDB ![](images/commercial.png)
-* Netezza ![](images/commercial.png)
+* Vertica ![](images/commercial.png 'Available only in PRO')
+* ClickHouse ![](images/commercial.png 'Available only in PRO')
+* AlloyDB ![](images/commercial.png 'Available only in PRO')
+* Netezza ![](images/commercial.png 'Available only in PRO')
 * OceanBase
 * Ocient
 

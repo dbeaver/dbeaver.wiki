@@ -55,9 +55,9 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Host**                                                  | If you are connecting via host, enter the host address of your Netezza database here.                                                                                                                                                                                                                                                                                                                                                |
 | **Database/Schema**                                       | Enter the name of the Netezza database/schema you want to connect to.                                                                                                                                                                                                                                                                                                                                                                |
 | **Port**                                                  | Enter the port number for your Netezza database. The default Netezza port is `5480`.                                                                                                                                                                                                                                                                                                                                                 |
-| **Authentication**                                        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Username/password Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png)<br>   <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
-| **Show all databases** ![](images/commercial.png)                  | Displays all databases in the [Database Navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.                                                                                                                                                                                                                       |
-| **Use Owners for table structure view** ![](images/commercial.png) | Show fully qualified table names in Database Navigator with owners names instead schemas.                                                                                                                                                                                                                                                                                                                                            |
+| **Authentication**                                        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Username/password Authentication](Authentication-Database-Native)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')<br>   <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| **Show all databases** ![](images/commercial.png 'Available only in PRO')                  | Displays all databases in the [Database Navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.                                                                                                                                                                                                                       |
+| **Use Owners for table structure view** ![](images/commercial.png 'Available only in PRO') | Show fully qualified table names in Database Navigator with owners names instead schemas.                                                                                                                                                                                                                                                                                                                                            |
 | **Connection Details**                                    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                           |
 | **Driver Name**                                           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                   |
 | **Driver Settings**                                       | If there are any [specific driver settings](#netezza-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                                        |
@@ -114,9 +114,9 @@ refer to these articles:
 
 - [**Proxy Configuration**](Proxy-configuration)
 
-- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png)
+- [**Kubernetes Configuration**](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
 
-- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png)
+- [**AWS SSM**](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
 
 ## Secure Storage with Secret Providers  
 
@@ -141,9 +141,9 @@ various Netezza metadata types, allowing you to interact with a wide variety of 
             - Foreign Keys
         - Views
         - Procedures
-        - Sequences ![](images/commercial.png)
-        - Synonyms ![](images/commercial.png)
-- Users ![](images/commercial.png)
+        - Sequences ![](images/commercial.png 'Available only in PRO')
+        - Synonyms ![](images/commercial.png 'Available only in PRO')
+- Users ![](images/commercial.png 'Available only in PRO')
 - Data types
 
 ## Netezza features in DBeaver
@@ -155,8 +155,8 @@ but not exclusive to it:
 |--------------------------------------|-------------------------------------------------------------------------------|
 | Data Transfer                        | [Data Import](Data-import)                                                 |
 |                                      | [Data Export](Data-export)                                                 |
-| Session Management ![](images/commercial.png) | [Session Manager](Session-Manager-Guide)                                   |
-| Schema Management  ![](images/commercial.png) | [Schema Compare](Schema-compare)                                           |
+| Session Management ![](images/commercial.png 'Available only in PRO') | [Session Manager](Session-Manager-Guide)                                   |
+| Schema Management  ![](images/commercial.png 'Available only in PRO') | [Schema Compare](Schema-compare)                                           |
 | Data Visualization                   | [ERD Guide](ER-Diagrams)                                                   |
-|                                      | [Query Execution plan](Query-Execution-Plan) ![](images/commercial.png)             |
-| Data Generation                      | [Mock Data Generation](Mock-Data-Generation)  ![](images/commercial.png) |
+|                                      | [Query Execution plan](Query-Execution-Plan) ![](images/commercial.png 'Available only in PRO')             |
+| Data Generation                      | [Mock Data Generation](Mock-Data-Generation)  ![](images/commercial.png 'Available only in PRO') |
