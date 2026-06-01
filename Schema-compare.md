@@ -3,6 +3,7 @@
 > **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
+- [Supported databases](#supported-databases)
 - [Schema Compare process](#schema-compare-process)
   - [Select two entities to compare](#select-two-entities-to-compare)
   - [Specify objects for comparison](#specify-objects-for-comparison)
@@ -18,8 +19,34 @@ databases, view the changes in a clean diff, and generate scripts to bring one s
 hood, DBeaver uses Liquibase snapshots to read metadata from both sides and highlight the differences between
 them.
 
-> Schema Compare works with most major [databases](Structure-and-Data-Compare#supported-databases) and
-> structural [objects](Structure-and-Data-Compare#objects-included-in-comparison) supported by your database.
+## Supported databases
+
+- Amazon RDS MariaDB
+- Amazon RDS MySQL
+- Amazon RDS Oracle
+- [BigQuery](Database-driver-BigQuery)
+- CockroachDB
+- [DB2 for LUW](Database-driver-IBM-Db2)
+- [DB2i](Database-driver-IBM-Db2)
+- EnterpriseDB
+- [Google Cloud MSSQL](Database-driver-Microsoft-SQL-Server-on-Google-Cloud)
+- [Google Cloud MySQL](Database-driver-MySQL-on-Google-Cloud)
+- [Google Cloud PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud)
+- [Greenplum](Database-driver-Greenplum)
+- HSQL
+- Informix
+- [MariaDB](Database-driver-MariaDB)
+- [MySQL](Database-driver-MySQL)
+- [Netezza](Database-driver-Netezza)
+- [Oracle](Oracle)
+- [PostgreSQL](Database-driver-PostgreSQL)
+- SAP HANA
+- [Snowflake](Snowflake)
+- [SQL Server](Database-driver-Microsoft-SQL-Server)
+- [SQLite](Database-driver-SQLite)
+- [Teradata](Database-driver-Teradata)
+- Vertica
+- YugabyteDB
 
 ## Schema Compare process
 
