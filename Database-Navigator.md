@@ -63,9 +63,17 @@ Use folders to organize connections:
 
 Switch between **Simple**, **Advanced**, or **Custom** view to control how much detail is shown in **Database Navigator**.
 
-Use this option to simplify the tree or show all available objects, depending on your needs.
+![](images/ug/view-mode/simple-and-advanced-view.png)
 
-![](images/ug/simple-and-advanced-view.png)
+Use this option to simplify the tree or show all available objects, depending on your needs. 
+
+> **Tip**: Each connection shows its current view mode as an indicator to the right of the connection name:
+> 
+> - ![](images/ug/view-mode/simple-view-icon.png) Simple
+> - ![](images/ug/view-mode/advanced-view-icon.png) Advanced
+> - ![](images/ug/view-mode/custom-view-icon.png) Custom
+
+<div></div>
 
 > For details, see [Simple and advanced view](Simple-and-Advanced-View).
 

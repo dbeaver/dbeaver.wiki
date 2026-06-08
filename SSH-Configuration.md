@@ -13,7 +13,8 @@
 <!-- END doctoc -->
 
 
-Sometimes the database cannot be accessed directly, in such cases you can use the SSH tunnel. The SSH or Secure Shell is a network communication protocol that allows two computers to communicate and encrypts the shared data. 
+SSH (Secure Shell) encrypts the connection between a client and a server. In DBeaver, you can configure an SSH
+tunnel to connect to a database on a remote server that isn't directly accessible from your network.
 
 DBeaver supports the following SSH authentication methods:
 
@@ -29,6 +30,7 @@ Available agent authentication implementations:
 > **Note**: You have to run the agent first before connecting to the database in DBeaver.
 
 ## Configure SSH tunnels
+
 
 To set up **SSH**, you need to configure the following settings:
 

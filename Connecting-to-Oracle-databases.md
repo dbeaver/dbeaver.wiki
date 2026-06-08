@@ -100,6 +100,10 @@ Kerberos is the most complicated authentication in Oracle.
  KDC server    | KDC server address                    | krb5.your-domain.com 
  Password      | Kerberos user password                |
 
+### Microsoft Entra ID
+
+For Microsoft Entra ID authentication, see [Authentication - Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
+
 
 -->
 <!-- PRO versions: [LE, EE, UE] end -->

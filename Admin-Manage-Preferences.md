@@ -285,9 +285,9 @@ The preferences of **GIS Viewer** from **Data Editor** you can find in the `org.
 
 ## Disable Windows Defender pop-up
 
-| Name                                   | Type    | Default Value | Allowed Values  | Description                                               |
-|----------------------------------------|---------|---------------|-----------------|-----------------------------------------------------------|
-| `windows.defender.startup.check.skip`  | boolean | `false`       | `true`, `false` | Skips the Windows Defender SmartScreen check at startup.  |
+| Name                                   | Type    | Default Value | Allowed Values  | Description                                                                                                 |
+|----------------------------------------|---------|---------------|-----------------|-------------------------------------------------------------------------------------------------------------|
+| `windows.defender.startup.check.skip`  | boolean | `false`       | `true`, `false` | Disables the Windows Defender status check and pop-up at startup. By default (false), the check is enabled. |
 
 > **Tip**: Add this preference to
 `DBeaverData/workspace6/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.prefs` in

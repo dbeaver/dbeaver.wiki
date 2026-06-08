@@ -112,6 +112,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [**Firestore**](Database-driver-Firestore)                                        |               Not available in Community Edition                |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |
 | **GaussDB**                                                                          |                                -                                |
+| **GizmoSQL**                                                                         |                                -                                |
 | [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |
 | **Google Cloud Spanner**                                                             |                                ✓                                |
 | [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |
@@ -133,6 +134,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [**MariaDB**](Database-driver-MariaDB)                                            |                                ✓                                |
 | **Materialize**                                                                      |                                -                                |
 | **MaxDB**                                                                            |                                -                                |
+| **Microsoft Fabric**                                                                 |               Not available in Community Edition                |
 | **Mimer SQL**                                                                        |                                -                                |
 | **MonetDB**                                                                          |                                -                                |
 | [**MySQL**](Database-driver-MySQL)                                                |                                ✓                                |
@@ -223,5 +225,6 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **TDengine Cloud**                                                           |                                ✓                                |
 | **TimescaleDB**                                                              |                                -                                |
 | [**Timestream**](Database-driver-Amazon-Timestream)                       |               Not available in Community Edition                |
+| **Valkey**                                                                   |               Not available in Community Edition                |
 | [**XLSX**](Database-driver-XLSX)                                          |               Not available in Community Edition                |
 | **Yugabyte CQL**                                                             |               Not available in Community Edition                |

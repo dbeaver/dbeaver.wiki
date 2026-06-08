@@ -119,33 +119,38 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Ctrl+Alt+F2                | ⌃+⌥+F2             | Show/hide results panel (Value)      |
 
 ## Data Editor
-|Shortcut for Windows/Linux|Shortcut for macOS|Action|
-|-------|-------|-------|
-|Ctrl+Space|⌃Space|Enable autocomplete|
-|Ctrl+F|⌘F|Find and replace text|
-|Ctrl+Shift+Space|⌃⇧Space|Show Context Information in DIalogs and Windows|
-|Ctrl+Alt+Space|⌃⌥Space|Show Context Information (SQL Editor Context)|
-|Ctrl+X|⌘X|Cut the selection to the clipboard|
-|Ctrl+C|⌘C|Copy the selection to the clipboard|
-|Ctrl+V|⌘V|Paste from the clipboard|
-|Delete|⌦|Delete the selection|
-|Ctrl+O|⌘O|Export Diagram|
-|Ctrl+K|⌘K|Find next item|
-|Ctrl+Shift+K|⇧⌘K|Find previous item|
-|Ctrl+J|⌘J|Incremental find|
-|Ctrl+Shift+J|⇧⌘J|Incremental find reverse|
-|Ctrl+Shift+Q|⌃⇧Q|Toggles quick diff information display on the line number ruler|
-|Ctrl+1|⌘1|Suggest possible fixes for a problem|
-|Ctrl+Y|⇧⌘Z|Redo the last operation|
-|Ctrl+Z|⌘Z|Undo the last operation|
-|Shift+Delete|⇧⌦|Remove selected Pictogram Elements|
-|Ctrl+A|⌘A|Select all|
-|Alt+Shift+A|⌥⌘A|Toggle block/column selection in the current text editor|
-|Ctrl+Shift+Insert|⇧⌘Insert|Toggle insert mode|
-|Alt+Shift+Y|⌥⌘Y|Toggle word wrap in the current text editor|
-|Ctrl+F5|⌘F5|Update selected Pictogram Elements|
-|Alt+/|⌃.|Context insensitive completion|
-|Ctrl+Shift+Space|⌃⇧Space|Context insensitive completion (SQL Editor Context)|
+
+| Shortcut for Windows/Linux | Shortcut for macOS | Action                                                          |
+|----------------------------|--------------------|-----------------------------------------------------------------|
+| Alt+Insert                 | ⌥Insert            | Add row after current row                                       |
+| Shift+Alt+Insert           | ⇧⌥Insert           | Add row before current row                                      |
+| Ctrl+Alt+Insert            | ⌃⌥Insert           | Duplicate row after current row                                 |
+| Ctrl+Shift+Alt+Insert      | ⌃⇧⌥Insert          | Duplicate row before current row                                |
+| Ctrl+Space                 | ⌃Space             | Enable autocomplete                                             |
+| Ctrl+F                     | ⌘F                 | Find and replace text                                           |
+| Ctrl+Shift+Space           | ⌃⇧Space            | Show Context Information in Dialogs and Windows                 |
+| Ctrl+Alt+Space             | ⌃⌥Space            | Show Context Information (SQL Editor Context)                   |
+| Ctrl+X                     | ⌘X                 | Cut the selection to the clipboard                              |
+| Ctrl+C                     | ⌘C                 | Copy the selection to the clipboard                             |
+| Ctrl+V                     | ⌘V                 | Paste from the clipboard                                        |
+| Delete                     | ⌦                  | Delete the selection                                            |
+| Ctrl+O                     | ⌘O                 | Export Diagram                                                  |
+| Ctrl+K                     | ⌘K                 | Find next item                                                  |
+| Ctrl+Shift+K               | ⇧⌘K                | Find previous item                                              |
+| Ctrl+J                     | ⌘J                 | Incremental find                                                |
+| Ctrl+Shift+J               | ⇧⌘J                | Incremental find reverse                                        |
+| Ctrl+Shift+Q               | ⌃⇧Q                | Toggles quick diff information display on the line number ruler |
+| Ctrl+1                     | ⌘1                 | Suggest possible fixes for a problem                            |
+| Ctrl+Y                     | ⇧⌘Z                | Redo the last operation                                         |
+| Ctrl+Z                     | ⌘Z                 | Undo the last operation                                         |
+| Shift+Delete               | ⇧⌦                 | Remove selected Pictogram Elements                              |
+| Ctrl+A                     | ⌘A                 | Select all                                                      |
+| Alt+Shift+A                | ⌥⌘A                | Toggle block/column selection in the current text editor        |
+| Ctrl+Shift+Insert          | ⇧⌘Insert           | Toggle insert mode                                              |
+| Alt+Shift+Y                | ⌥⌘Y                | Toggle word wrap in the current text editor                     |
+| Ctrl+F5                    | ⌘F5                | Update selected Pictogram Elements                              |
+| Alt+/                      | ⌃.                 | Context insensitive completion                                  |
+| Ctrl+Shift+Space           | ⌃⇧Space            | Context insensitive completion (SQL Editor Context)             |
 
 ## Text Editor
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|

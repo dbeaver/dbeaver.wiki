@@ -25,7 +25,7 @@ View modes control visibility of objects and available actions across the Databa
 
 ## Customize view settings
 
-![](images/ug/Simple-and-advanced-views-overview.png)
+![](images/ug/view-mode/Simple-and-advanced-views-overview.png)
 
 1. Right-click on the desired database within the Database Navigator.
 2. Select **Customize view**.

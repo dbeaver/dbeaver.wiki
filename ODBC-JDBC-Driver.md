@@ -16,6 +16,7 @@ an alternative to DBeaver drivers, or if DBeaver does not have a driver for your
 As of now, we aim to support any ODBC drivers. However, the following database drivers have been verified for
 compatibility:
 
+- [Amazon Athena](Database-driver-Amazon-Athena)
 - [Amazon Redshift](Database-driver-Amazon-Redshift)
 - [BigQuery](Database-driver-BigQuery)
 - [DB2 for LUW](Database-driver-IBM-Db2)

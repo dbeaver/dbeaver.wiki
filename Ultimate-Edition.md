@@ -179,6 +179,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **Firebird**                                                                         |                                ✓                                |                -                 |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |                -                 |
 | **GaussDB**                                                                          |                                -                                |                -                 |
+| **GizmoSQL**                                                                         |                                -                                |                -                 |
 | [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |                ✓                 |
 | **Google Cloud Spanner**                                                             |                                ✓                                |                ✓                 |
 | [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |                -                 |
@@ -200,6 +201,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | [**MariaDB**](Database-driver-MariaDB)                                            |                                ✓                                |                -                 |
 | **Materialize**                                                                      |                                -                                |                -                 |
 | **MaxDB**                                                                            |                                -                                |                -                 |
+| **Microsoft Fabric**                                                                 |               Not available in Community Edition                |                -                 |
 | **Mimer SQL**                                                                        |                                -                                |                -                 |
 | **MonetDB**                                                                          |                                -                                |                -                 |
 | [**MySQL**](Database-driver-MySQL)                                                |                                ✓                                |                ✓                 |
@@ -292,5 +294,6 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **TDengine Cloud**                                                           |                                ✓                                |                -                 |
 | **TimescaleDB**                                                              |                                -                                |                -                 |
 | [**Timestream**](Database-driver-Amazon-Timestream)                       |               Not available in Community Edition                |                ✓                 |
+| **Valkey**                                                                   |               Not available in Community Edition                |                -                 |
 | [**XLSX**](Database-driver-XLSX)                                          |               Not available in Community Edition                |                -                 |
 | **Yugabyte CQL**                                                             |               Not available in Community Edition                |                -                 |

@@ -6,8 +6,8 @@
   - [Filter using SQL expressions](#filter-using-sql-expressions)
   - [Filter by cell value](#filter-by-cell-value)
   - [Apply preset SQL filters or templates](#apply-preset-sql-filters-or-templates)
+- [Reuse filters from history](#reuse-filters-from-history)
   - [Clear filters](#clear-filters)
-  - [Save filter settings](#save-filter-settings)
 - [Result set settings](#result-set-settings)
   - [Managing display of columns in data table](#managing-display-of-columns-in-data-table)
   - [Ordering data in columns](#ordering-data-in-columns)
@@ -79,21 +79,25 @@ Use built-in filter expressions or templates to quickly apply common criteria:
 
     ![](images/filters/data_filters/Filters-menu.png)
 
+## Reuse filters from history
+
+DBeaver saves filters you've applied, so you can reuse them without re-entering conditions manually.
+
+To open your filter history, click the dropdown arrow next to the **Apply filter criteria**
+button (![](images/filters/data_filters/Apply-filter-criteria-button.png)) and select **Manage Filters**. A wizard opens
+with a list of previously used filters - select any filter to apply it to the current result set.
+
+![](images/filters/data_filters/data-editor-filters-dropdown.png)
+
+> **Tip**:
+>
+> - You can remove a filter from the list by selecting it in the Manage Filters wizard and clicking the Remove selected
+    filter button (![](images/ug/Delete-current-row-button.png)).
+> - Rename a filter in the wizard for your convenience.
+
 ### Clear filters
 
 To remove all active filters and sorting at once, click **Remove All Filters/Orderings** (![](images/filters/data_filters/Remove-all-filters-orderings.png)).
-
-### Save filter settings
-
-To save your current filter settings for future use:
-
-1. Click the arrow next to **Customize filters** (![](images/ug/Filter-button.png)).
-
-    ![](images/filters/data_filters/filter-criteria-button-arrow.png)
-
-2. Select **Save filter settings for current object** (![](images/filters/data_filters/Save-filter-settings-for-current-object.png)).
-
-Saved settings reapply automatically when you reopen the table or query results.
 
 ## Result set settings
 
