@@ -11,7 +11,7 @@
 
 To turn off AI Assistant temporary:
 
-1. Navigate to **Window -> Preferences -> General -> AI**.
+1. Navigate to **Window -> Preferences -> AI**.
 2. Deselect **Enable AI integration**.
 
 ## Permanent disable

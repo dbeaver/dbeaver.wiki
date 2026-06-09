@@ -32,7 +32,7 @@ To use the **AI speech recognition**:
 ### AI speech recognition settings
 
 You can fine-tune how speech recognition works in **AI Chat**.
-Go to **Window -> Preferences -> General -> AI**.
+Go to **Window -> Preferences -> AI**.
 
 | Setting                   | Description                                              |
 |---------------------------|----------------------------------------------------------|

@@ -25,7 +25,10 @@ Focused on usability, DBeaver offers:
 # Table of contents
 
 - ## [Getting started](Getting-started)
-  - [Installation](Installation)
+  - ### Installation
+    - [Standalone installation](Installation)
+    - [Install Ultimate edition in AWS](DBeaver-Ultimate-Deployment-in-AWS)
+    - [Install as Eclipse plugin](Install-DBeaver-as-an-Eclipse-Plugin)
   - [Migrate from CE to PRO](Migration-from-DBeaver-CE-to-DBeaver-PRO)
   - [Application overview](Application-Window-Overview)
   - [Basic operations](Basic-operations)

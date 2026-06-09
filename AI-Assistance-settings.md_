@@ -8,14 +8,14 @@ Use this page to configure the general behavior of AI in DBeaver.
 ## AI Assistant setup
 
 > **Note**: AI Assistant is turned on by default. If it was disabled earlier, you can re-enable it in **Window ->
-Preferences -> General -> AI** by selecting **Enable AI integration**.
+Preferences -> AI** by selecting **Enable AI integration**.
 
-To activate AI Assistant, open **Window -> Preferences -> General -> AI** and select your provider from the
+To activate AI Assistant, open **Window -> Preferences -> AI** and select your provider from the
 **Service** dropdown menu. Next, set up your [provider](AI-Smart-Assistance#supported-providers).
 
 ## Chat Settings
 
-For configuring AI Chat settings, navigate to **Window -> Preferences -> General -> AI -> Chat Settings**.
+For configuring AI Chat settings, navigate to **Window -> Preferences -> AI -> Chat Settings**.
 
 | Setting                  | Description                                                                                                                                                                                                                                                                      | Default  |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
@@ -32,7 +32,7 @@ For configuring AI Chat settings, navigate to **Window -> Preferences -> General
 
 ## AI Configuration
 
-For configuring specific settings, navigate to **Window -> Preferences -> General -> AI -> Configuration**.
+For configuring specific settings, navigate to **Window -> Preferences -> AI -> Configuration**.
 
 ### General
 
@@ -79,57 +79,13 @@ context size. If the content exceeds this limit, DBeaver automatically shortens 
 1. Removes extra details (data types, keys, constraints, sample data) if all are enabled and the size is too large.
 2. If it’s still too large, trims the snapshot until it fits the context limit.
 
-## Functions
-<!-- version 25.3 -->
+## Tools and MCP
 
-Configure callable AI functions in **Window -> Preferences -> General -> AI -> Functions**.
-
-Use this page to control which actions the AI Assistant can perform automatically.
-When a function is enabled, the assistant can trigger internal operations like exporting data, comparing schemas,
-opening editors, or navigating the interface.
+DBeaver supports two types of AI tools: built-in internal tools and external tools from connected MCP servers.
 
 ![](images/ai/ai-functions-settings.png)
 
-### Available functions
-
-Enable or disable individual functions within each category. Disabled functions are ignored even if your prompt matches
-the action.
-
-### Data transfer actions
-
-These functions let AI Assistant work with data movement, comparison, and export.
-
-| Function                           | Description                                                                                 |
-|------------------------------------|---------------------------------------------------------------------------------------------|
-| **Compare data**                   | Opens the **Data Compare** wizard to analyze differences between tables or databases.       |
-| **Compare schemas**                | Opens the **Schema Compare** wizard to compare database structures.                         |
-| **Export query results to a file** | Exports query results to a file using the **Data Transfer** wizard.                         |
-| **Export table data to a file**    | Exports selected tables to a file using the **Data Transfer** wizard.                       |
-| **Import data**                    | Opens the **Data Transfer** wizard to import data from external files into selected tables. |
-| **Transfer data between tables**   | Copies data from one table to another using the **Data Transfer** wizard.                   |
-
-### Advanced metadata read
-
-This function lets AI Assistant read a small amount of table metadata or sample rows to improve query generation and mapping.
-
-| Function                   | Description                                                                                                                   |
-|----------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| **Read table sample rows** | Reads several rows from a table so the assistant can understand the structure and generate more accurate queries or mappings. |
-
-> **Note**: If you don’t enable these functions, DBeaver won’t send any table data (sample rows) to the AI. To share only structure metadata (table and column names), see [Send database structure](#send-database-structure).
-
-### View and editor actions
-
-These functions let AI Assistant interact with the interface, open and close views, and manage editors or connections.
-
-| Function                        | Description                                                                       |
-|---------------------------------|-----------------------------------------------------------------------------------|
-| **Close editor**                | Closes the selected editor tab.                                                   |
-| **Close view**                  | Closes the selected view panel.                                                   |
-| **Create new connection**       | Opens the [New Connection](Create-Connection) wizard.                          |
-| **Open database object editor** | Opens an editor for a supported database object.                                  |
-| **Open SQL Editor**             | Opens a new SQL Editor tab.                                                       |
-| **Open view**                   | Opens a specific view by its identifier (For example, [Bookmarks](Bookmarks)). |
+> For information on using tools, see [AI Tools & MCP](AI-Tools-and-MCP).
 
 ## Prompts
 
@@ -138,7 +94,7 @@ These functions let AI Assistant interact with the interface, open and close vie
 Use this page to customize the built-in instructions that DBeaver sends to the AI provider for specific
 features. These instructions are applied automatically when you use the related AI feature.
 
-Open it in **Window -> Preferences -> General -> AI -> Prompts**.
+Open it in **Window -> Preferences -> AI -> Prompts**.
 
 > **Note**: User-defined instructions are added on top of default instructions. Default instructions can’t be changed.
 

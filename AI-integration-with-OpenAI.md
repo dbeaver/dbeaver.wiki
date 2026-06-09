@@ -10,7 +10,7 @@ To use OpenAI as an AI provider in DBeaver, configure it as follows:
 
 1. Sign up on the [OpenAI platform](https://openai.com/api/)
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key
-3. In DBeaver, go to [Engine settings](#engine-settings) and insert this key into **API token** field
+3. In DBeaver, go to **Window -> Preferences -> [Engines](#engine-settings)** and insert this key into **API token** field
 4. Choose the model
 5. Click **Test connection** to verify that the key and model work correctly
 6. Apply the changes
@@ -29,4 +29,4 @@ To use OpenAI as an AI provider in DBeaver, configure it as follows:
 | **API base URL**                  | The address where requests to the AI service are sent (for example, `https://api.openai.com/v1/`). Normally this is filled automatically for the selected provider. Change it only if you use a custom endpoint.                                                             | https://api.openai.com/v1/ |
 | **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                                                                                          | disabled                   |
 
-> **Tip**: If you use OpenAI with a model that supports tool calling, [AI functions](AI-Functions) are available.
+> **Tip**: If you use OpenAI with a model that supports tool calling, [AI tools](AI-Tools-and-MCP) are available.

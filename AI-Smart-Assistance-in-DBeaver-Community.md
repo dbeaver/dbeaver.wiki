@@ -83,7 +83,8 @@ To use the **AI command**:
 
 To activate the AI Assistant in DBeaver, configure the API token:
 
-1. Navigate to **Window -> Preferences -> General -> AI**.
+1. Navigate to **Window -> Preferences -> AI**.
+
 2. Ensure the **Enable AI integration** option is activated.
 3. In the **API token** field, input your AI secret key.
 4. Save the changes. And proceed to add your service keys and configure settings specific to the AI provider you’re
@@ -91,7 +92,7 @@ using.
 
 ### AI configuration
 
-For configuring specific settings, navigate to **Window -> Preferences -> General -> AI -> AI configuration**.
+For configuring specific settings, navigate to **Window -> Preferences -> AI -> Configuration**.
 
 #### General
 
@@ -142,7 +143,7 @@ Open it in **Window -> Preferences -> General -> AI -> Prompts**.
 
 To turn off AI Assistant temporary:
 
-1. Navigate to **Window -> Preferences -> General -> AI**.
+1. Navigate to **Window -> Preferences -> AI**.
 2. Deselect **Enable AI integration**.
 
 ## Data privacy

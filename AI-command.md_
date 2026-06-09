@@ -1,12 +1,5 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
-<!-- START doctoc -->
-#### Table of contents
-- [Using AI command](#using-ai-command)
-- [Control AI query execution](#control-ai-query-execution)
-  - [Preview and confirm AI command queries](#preview-and-confirm-ai-command-queries)
-<!-- END doctoc -->
-
 
 > **Note**: If you're using DBeaver Community, see the [setup guide in GitHub Wiki](https://github.com/dbeaver/dbeaver/wiki/AI-Assistance-in-DBeaver-Community#ai-command). 
 
@@ -31,8 +24,8 @@ execution settings.
 
 By default, `SELECT` queries execute immediately, while modification and schema changes require confirmation.
 
-You can adjust this behavior in **Window -> Preferences -> General -> AI -> AI
-configuration -> [AI query execution](AI-Assistance-settings#ai-query-execution)**.
+You can adjust this behavior in **Window -> Preferences -> AI -> 
+Configuration -> [AI query execution](AI-Assistance-settings#ai-query-execution)**.
 
 ### Preview and confirm AI command queries
 

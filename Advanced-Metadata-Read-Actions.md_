@@ -3,11 +3,11 @@
 <!-- version 25.3 -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
-Metadata actions let you quickly inspect parts of your database. These actions are read-only and safe to use in any
+Data read actions let you quickly inspect parts of your database. These actions are read-only and safe to use in any
 environment.
 
 > By default, DBeaver sends only table and column names to the AI provider. No other metadata is shared unless
-> you enable the metadata actions.
+> you enable the data read actions.
 
 ![](images/ai/ai-functions-metadata-read.png)
 
@@ -16,8 +16,7 @@ To use the actions:
 1. Open [AI chat](AI-chat) on the connection you want to explore
 2. Write a prompt that describes what you want to inspect
 
-    > **Note**: To use an action, make sure it’s turned on in
-    the [Functions settings](AI-Assistance-settings#functions). These actions are off by default.
+    > **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools).
 
 3. AI reads your request and uses a small sample of rows to better understand the table structure and return a more accurate answer.
 

@@ -5,6 +5,7 @@ nav:
       - Installation:
         - Standalone installation: Installation.md
         - Install Ultimate edition in AWS: DBeaver-Ultimate-Deployment-in-AWS.md
+        - Install as Eclipse plugin: Install-DBeaver-as-an-Eclipse-Plugin.md
       - Migrate from Community to PRO: Migration-from-DBeaver-CE-to-DBeaver-PRO.md
       - Application window overview: Application-Window-Overview.md
       - Basic operations: Basic-operations.md
@@ -248,11 +249,12 @@ nav:
       - AI chat:
         - AI chat: AI-chat.md
         - Speech recognition: AI-speech-recognition.md
-      - AI functions:
-        - AI functions: AI-Functions.md
+      - AI tools & MCP:
+        - AI tools & MCP: AI-Tools-and-MCP.md
         - Data transfer actions: Data-Transfer-Actions.md
-        - Advanced metadata actions: Advanced-Metadata-Read-Actions.md
+        - Data read actions: Advanced-Metadata-Read-Actions.md
         - View and editor actions: View-and-Editor-Actions.md
+        - Script actions: Script-Actions.md
       - Work with SQL:
         - Query suggestion: AI-query-suggestion.md
         - Explain query: AI-query-explanation.md

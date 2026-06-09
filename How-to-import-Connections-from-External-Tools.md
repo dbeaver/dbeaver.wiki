@@ -3,6 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [How to import connections](#how-to-import-connections)
+  - [DataGrip and JetBrains IDE](#datagrip-and-jetbrains-ide)
   - [Custom connections format](#custom-connections-format)
 <!-- END doctoc -->
 
@@ -40,6 +41,32 @@ To import your database connections from the tools above into DBeaver, follow th
 4. Follow the specific steps provided for each tool to complete the import process.
 
 ![](images/import-connections-wizard.png)
+
+### DataGrip and JetBrains IDE
+
+When importing from DataGrip or a JetBrains IDE, DBeaver offers two input modes:
+
+- **Project folder** - select a JetBrains project folder and DBeaver reads the connection settings from it.
+- **Paste configuration** - paste connection content copied from DataGrip or IntelliJ IDEA directly. DBeaver detects the
+  connections and lets you import them without locating any files. For more information,
+  see [Where are the data source connection details stored](https://youtrack.jetbrains.com/projects/IDEA/issues/IDEA-386572/Where-are-the-Data-Source-connection-details-stored).
+
+    > **Example**:
+    > 
+    > ```xml
+    > #DataSourceSettings#
+    > #LocalDataSource: example@127.0.0.1
+    > #BEGIN#
+    > <data-source source="LOCAL" name="example@127.0.0.1" uuid="...">
+    >   <database-info dbms="MYSQL" version="8.2.0"/>
+    >   <driver-ref>mysql.8</driver-ref>
+    >   <jdbc-url>jdbc:mysql://127.0.0.1:3306</jdbc-url>
+    >   <user-name>example</user-name>
+    > </data-source>
+    > #END#
+    > ```
+
+    You can paste multiple `<data-source>` blocks at once - DBeaver will detect all of them and let you select which ones to import.
 
 ### Custom connections format
 

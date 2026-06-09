@@ -4,7 +4,7 @@
 Work through a typical flow in the SQL editor using AI assistant - from writing a query, to fixing an error, to
 understanding objects.
 
-To get started, open **Window -> Preferences -> General -> AI**, choose
+To get started, open **Window -> Preferences -> AI**, choose
 a [provider](AI-Smart-Assistance#supported-providers), and paste your API token. Then
 adjust [preferences](AI-Assistance-settings) to match your workflow.
 

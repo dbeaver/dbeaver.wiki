@@ -34,9 +34,9 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 - [AI Chat](AI-chat). Chat naturally with AI to ask questions and get queries.
 - [Speech recognition](AI-speech-recognition). Convert spoken input into text and use it to generate SQL queries.
 
-### Use functions
+### Use tools
 
-- [AI Functions](AI-Functions). Let AI open tools, launch wizards, and perform guided actions inside DBeaver.
+- [AI tools](AI-Tools-and-MCP). Let AI open tools, launch wizards, and perform guided actions inside DBeaver.
 
 ### Work with SQL
 

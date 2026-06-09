@@ -30,12 +30,8 @@ For downloading the product, please visit the appropriate links below:
 
 <div></div>
 
-> You can also install DBeaver as a plugin in Eclipse-based IDEs:
-> 
-> - With **Eclipse Marketplace** - open the Eclipse Marketplace, search for [DBeaver](https://marketplace.eclipse.org/content/dbeaver), then drag the
-    Install button into your Eclipse IDE. Follow the installation wizard to accept licenses and restart Eclipse.
-> - With the **Install New Software** wizard - from the Eclipse main menu, select **Help -> Install New Software**,
-    paste `https://dbeaver.com/update/ee/latest/` into the **Work with** field, and press **Enter**.
+> You can also install DBeaver as a plugin in Eclipse-based IDEs. For information on installation methods, 
+> see [Install DBeaver as an Eclipse plugin](Install-DBeaver-as-an-Eclipse-Plugin).
 
 ## Windows and MacOS installer
 
