@@ -123,6 +123,7 @@ To use federated authorization:
 | **Enable SSO**               | Enables AWS Single Sign-On for the selected credentials type. [Learn more](AWS-SSO)                                                                                                                                                |
 | **3rd party account**        | Enables access using a cross-account role or third-party ID.                                                                                                                                                                          |
 | **Use AWS Secrets Manager**  | Enables retrieving database credentials from a secret at connection time. The secret must be created in advance in the same AWS region as your database.                                                                              |
+| **RDS Endpoint**             | Optional RDS endpoint in `host[:port]` format. Required for IAM authentication when you connect through a tunnel or bastion host.                                                                                                     |
 
 > **Tip**: DBeaver also supports additional secure access options:
 >
