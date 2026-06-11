@@ -2,6 +2,8 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using Explain Query using AI](#using-explain-query-using-ai)
 <!-- END doctoc -->
 
 You can use **Explain Query using AI** to quickly understand what your SQL query does. The LLM translates your SQL into

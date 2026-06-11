@@ -192,7 +192,7 @@ diagram canvas. Double-click the note to edit its text.
 
 Generate SQL statements from selected tables using the diagram context menu.
 
-> For details, see [SQL Generation](SQL-Generation#generate-sql-in-the-diagrams).
+> For details, see [SQL Generation](SQL-Generation#generate-sql-in-diagrams).
 
 ### Print diagram
 

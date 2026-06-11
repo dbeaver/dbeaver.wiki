@@ -1,5 +1,10 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Available actions](#available-actions)
+<!-- END doctoc -->
+
 <!-- version 25.3 -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 

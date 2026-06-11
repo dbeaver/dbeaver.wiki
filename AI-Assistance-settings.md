@@ -1,5 +1,21 @@
 <!-- frontmatter client=Desktop search.boost=2 -->
 <!-- META products: [LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [AI Assistant setup](#ai-assistant-setup)
+- [Chat Settings](#chat-settings)
+- [AI Configuration](#ai-configuration)
+  - [General](#general)
+  - [SQL Completion](#sql-completion)
+  - [AI query execution](#ai-query-execution)
+  - [Send database structure](#send-database-structure)
+  - [Automatic prompt reduction](#automatic-prompt-reduction)
+- [Tools and MCP](#tools-and-mcp)
+- [Prompts](#prompts)
+- [Troubleshooting](#troubleshooting)
+  - [AI chat shows N/A on Windows Server](#ai-chat-shows-n/a-on-windows-server)
+<!-- END doctoc -->
+
 
 Use this page to configure the general behavior of AI in DBeaver.
 

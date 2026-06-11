@@ -1,5 +1,15 @@
 <!-- frontmatter client=Desktop search.boost=2 -->
 <!-- META products: [LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Enable AI tools](#enable-ai-tools)
+- [Supported providers](#supported-providers)
+- [Internal tools](#internal-tools)
+- [MCP servers](#mcp-servers)
+  - [Encrypt MCP configuration](#encrypt-mcp-configuration)
+- [Execute tools without confirmation](#execute-tools-without-confirmation)
+<!-- END doctoc -->
+
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 AI tools let the [AI Assistant](AI-Smart-Assistance) take actions directly in DBeaver - not just respond

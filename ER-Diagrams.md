@@ -151,7 +151,7 @@ Use the diagram toolbar to access common actions, and the context menu to contro
 | **Save diagram as…**              | Exports the diagram as `SVG` ![](images/commercial.png 'Available only in PRO'), `PNG`, `GIF`, `BMP`, or `GraphML`.                                              |
 | **View Diagram**                  | Opens a new diagram focused on the selected object and its related objects.                                                     |
 | **Tools**                         | Opens additional tools available for the selected object.                                                                       |
-| **Generate SQL**                  | Generates SQL statements for the selected tables or relationships. [Learn more](SQL-Generation#generate-sql-in-the-diagrams) |
+| **Generate SQL**                  | Generates SQL statements for the selected tables or relationships. [Learn more](SQL-Generation#generate-sql-in-diagrams) |
 | **Undo**                          | Reverts the last action.                                                                                                        |
 | **Redo**                          | Re-applies the reverted action.                                                                                                 |
 | **Select All**                    | Selects all diagram elements.                                                                                                   |

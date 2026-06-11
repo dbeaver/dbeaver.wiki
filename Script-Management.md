@@ -9,6 +9,8 @@
 - [Changing default scripts directory](#changing-default-scripts-directory)
 - [Adding external directory](#adding-external-directory)
 - [SQL Console](#sql-console)
+  - [Read data in SQL console](#read-data-in-sql-console)
+  - [Save your scripts](#save-your-scripts)
 - [Exporting and importing scripts](#exporting-and-importing-scripts)
 <!-- END doctoc -->
 
@@ -61,8 +63,29 @@ You can also link an external directory to your project to either save your scri
 To link an External directory right-click anywhere in the Project Explorer and pick **Create -> Link Folder**. There you can link any directory on your drive to a project. This will allow you to open any externally created scripts through Project explorer and to set this folder as default to save new scripts into.
 
 ## SQL Console
-In some cases you might want to execute a query and not save it in a script. For example, when you read table data using "Read data in SQL console" or open procedure/function source from DDL editor.
-SQL console does not have an associated .sql file. Its contents will be lost when you close it.
+
+SQL console lets you run queries without creating a script. It has no associated `.sql` file, so closing the console
+discards its contents.
+
+### Read data in SQL console
+
+To open a SQL console, use **Read data in SQL console** in the [Database Navigator](Database-Navigator). It generates
+and runs a `SELECT` statement for the selected object automatically.
+
+![](images/ug/Read-data-in-SQL-Console.png)
+
+1. In the **Database Navigator**, right-click the database object you want to query.
+2. Select **Read data in SQL console**.
+3. A **SQL console** opens and runs the query.
+
+### Save your scripts
+
+- Right-click the editor and select **Save**.
+- Use the toolbar: **File -> Save** / **File -> Save As**.
+- Press <kbd>Ctrl+S</kbd>.
+
+> Saving converts the **SQL console** into a **SQL editor**.
+
 ## Exporting and importing scripts
 
 Transfer scripts between environments using the built-in import and export tools.

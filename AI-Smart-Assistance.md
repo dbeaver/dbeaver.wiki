@@ -1,5 +1,21 @@
 <!-- frontmatter client=Desktop search.boost=3 -->
 <!-- META products: [LE, EE, UE, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Supported providers](#supported-providers)
+- [AI Assistant features](#ai-assistant-features)
+  - [Chat](#chat)
+  - [Use tools](#use-tools)
+  - [Work with SQL](#work-with-sql)
+  - [Work with objects](#work-with-objects)
+  - [Work with files](#work-with-files)
+  - [Assist data transfer](#assist-data-transfer)
+  - [Customize prompts](#customize-prompts)
+  - [Best practices for prompt formulation](#best-practices-for-prompt-formulation)
+- [Disable AI Assistant](#disable-ai-assistant)
+- [Data privacy](#data-privacy)
+<!-- END doctoc -->
+
 
 > **Note**: If you're using DBeaver Community, see
 > the [setup guide in GitHub Wiki](https://github.com/dbeaver/dbeaver/wiki/AI-Smart-Assistance-in-DBeaver-Community). AI support

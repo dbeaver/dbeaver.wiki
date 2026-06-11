@@ -2,6 +2,16 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using AI Chat](#using-ai-chat)
+  - [AI Chat configuration](#ai-chat-configuration)
+    - [Connection field](#connection-field)
+    - [Multiple conversations](#multiple-conversations)
+    - [Resetting query context](#resetting-query-context)
+    - [Defining the scope](#defining-the-scope)
+    - [Import files](#import-files)
+    - [Message statistics and token usage](#message-statistics-and-token-usage)
+  - [AI Chat settings](#ai-chat-settings)
 <!-- END doctoc -->
 
 DBeaver provides AI Chat for working with databases in natural language. You can enter requests in plain

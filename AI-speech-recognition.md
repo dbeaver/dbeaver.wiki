@@ -3,6 +3,9 @@
 <!-- version 25.2 -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using AI speech recognition](#using-ai-speech-recognition)
+  - [AI speech recognition settings](#ai-speech-recognition-settings)
 <!-- END doctoc -->
 
 DBeaver provides speech recognition in AI Chat. This feature lets you convert spoken input into text, which

@@ -2,6 +2,8 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Engine settings](#engine-settings)
 <!-- END doctoc -->
 
 To use Ollama as an AI provider in DBeaver, configure it as follows:

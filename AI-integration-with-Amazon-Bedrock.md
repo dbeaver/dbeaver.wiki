@@ -3,6 +3,8 @@
 <!-- version 25.3 -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Engine settings](#engine-settings)
 <!-- END doctoc -->
 
 To use Amazon Bedrock as an AI provider in DBeaver, set it up like this:

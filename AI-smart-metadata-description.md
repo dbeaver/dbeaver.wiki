@@ -2,6 +2,8 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Describe an object](#describe-an-object)
 <!-- END doctoc -->
 
 The **Describe Database Object** command helps you quickly understand the purpose of a table, view, or another object.

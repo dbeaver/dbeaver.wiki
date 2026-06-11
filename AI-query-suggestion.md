@@ -2,6 +2,8 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using AI query suggestion](#using-ai-query-suggestion)
 <!-- END doctoc -->
 
 AI query suggestion helps you finish entire SQL statements based on what you’ve started typing. It works inside
