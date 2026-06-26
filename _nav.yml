@@ -6,6 +6,16 @@ nav:
         - Standalone installation: Installation.md
         - Install Ultimate edition in AWS: DBeaver-Ultimate-Deployment-in-AWS.md
         - Install as Eclipse plugin: Install-DBeaver-as-an-Eclipse-Plugin.md
+        - Windows silent install: Windows-Silent-Install.md
+      - Licenses:
+        - Import license: How-to-Import-License.md
+        - Update license: How-to-Update-License.md
+        - License management in the user portal: License-Management-in-the-User-Portal.md
+        - License administration: License-Administration.md
+        - License types:
+          - License types: Differences-between-license-types.md
+          - Early Access Program (EAP) license: Early-Access-Program-license.md
+          - Microsoft Store license: Microsoft-Store-License.md
       - Migrate from Community to PRO: Migration-from-DBeaver-CE-to-DBeaver-PRO.md
       - Application window overview: Application-Window-Overview.md
       - Basic operations: Basic-operations.md
@@ -338,16 +348,6 @@ nav:
       - Troubleshooting missing WebView2: Troubleshooting-Missing-WebView2.md
       - Making a thread dump: Making-a-thread-dump.md
       - Posting issues: Posting-issues.md
-    - Windows silent install: Windows-Silent-Install.md
-    - Snap installation: Snap-installation.md
-  - Licenses:
-    - Import license: How-to-Import-License.md
-    - Update license: How-to-Update-License.md
-    - License management in the user portal: License-Management-in-the-User-Portal.md
-    - License administration: License-Administration.md
-    - License types:
-        - License types: Differences-between-license-types.md
-        - Early Access Program (EAP) license: Early-Access-Program-license.md
   - About DBeaver:
     - Editions:
       - Standalone:

@@ -47,6 +47,16 @@ DBeaver comes in different editions, each tailored to different users and workfl
 
     </div>
 
+## Download DBeaver
+
+<div class="grid cards" id="download-cards" markdown>
+
+- **DBeaver official website**
+
+    Download DBeaver from [dbeaver.com](https://dbeaver.com/download/)
+
+</div>
+
 ## Getting started with DBeaver guide
 
 <div class="grid cards" markdown>
@@ -65,7 +75,7 @@ DBeaver comes in different editions, each tailored to different users and workfl
 
  - **Getting started**
 
-    Learn the basics to get started with CloudBeaver, including setup steps and key features.
+    Learn the basics to get started with DBeaver, including setup steps and key features.
 
     [Quick start](Getting-started)
 

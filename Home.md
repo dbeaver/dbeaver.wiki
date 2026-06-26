@@ -29,6 +29,17 @@ Focused on usability, DBeaver offers:
     - [Standalone installation](Installation)
     - [Install Ultimate edition in AWS](DBeaver-Ultimate-Deployment-in-AWS)
     - [Install as Eclipse plugin](Install-DBeaver-as-an-Eclipse-Plugin)
+    - [Windows silent install](Windows-Silent-Install)
+    - [Snap installation](Snap-installation)
+  - ### Licenses
+    - [Import license](How-to-Import-License)
+    - [Update license](How-to-Update-License) ![](images/commercial.png 'Available only in PRO')
+    - [License administration](License-Administration) ![](images/commercial.png 'Available only in PRO')
+    - [License management in the user portal](License-Management-in-the-User-Portal)
+    - #### License types
+      - [License types](Differences-between-license-types) ![](images/commercial.png 'Available only in PRO')
+      - [Early Access Program license](Early-Access-Program-license) ![](images/commercial.png 'Available only in PRO')
+      - [Microsoft Store license](Microsoft-Store-License)
   - [Migrate from CE to PRO](Migration-from-DBeaver-CE-to-DBeaver-PRO)
   - [Application overview](Application-Window-Overview)
   - [Basic operations](Basic-operations)
@@ -305,16 +316,6 @@ Focused on usability, DBeaver offers:
     - [Troubleshooting task scheduler issues](Troubleshooting-task-scheduler-issues) ![](images/commercial.png 'Available only in PRO')
     - [Making a thread dump](Making-a-thread-dump)
     - [Posting issues](Posting-issues)
-  - [Windows silent install](Windows-Silent-Install)
-  - [Snap installation](Snap-installation)
-- ## Licenses
-  - [Import license](How-to-Import-License)
-  - [Update license](How-to-Update-License) ![](images/commercial.png 'Available only in PRO')
-  - [License administration](License-Administration) ![](images/commercial.png 'Available only in PRO')
-  - [License management in the user portal](License-Management-in-the-User-Portal)
-  - ### License types
-    - [License types](Differences-between-license-types) ![](images/commercial.png 'Available only in PRO')
-    - [Early Access Program license](Early-Access-Program-license) ![](images/commercial.png 'Available only in PRO')
 - ## About DBeaver
   - ### Editions
     - #### Standalone

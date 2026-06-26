@@ -1,32 +1,35 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="How to get and activate a DBeaver license: import from email, personal account, or on startup." -->
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Import from email](#import-from-email)
 - [Import from the personal account](#import-from-the-personal-account)
-- [Import on startup](#import-on-startup)
-- [Activate license](#activate-license)
+- [Activate paid subscription](#activate-paid-subscription)
   - [First-time activation on startup](#first-time-activation-on-startup)
   - [Insert the license key into the License Manager](#insert-the-license-key-into-the-license-manager)
+  - [Import on startup](#import-on-startup)
   - [License Manager](#license-manager)
 - [Troubleshooting](#troubleshooting)
   - [Unable to activate a monthly subscription license](#unable-to-activate-a-monthly-subscription-license)
 <!-- END doctoc -->
 
 
-To start using commercial versions of DBeaver you can:
+> **Note**: If you installed DBeaver from Microsoft Store, your license is managed differently.
+> See [Microsoft Store license](Microsoft-Store-License).
 
-- [buy](https://dbeaver.com/buy/) a subscription
-- request an [Academic license](https://dbeaver.com/academic-license/) if you are a student or a teacher
-- request a [Trial license](https://dbeaver.com/trial/) for 2 weeks
-- join [Early Access Program (EAP)](Early-Access-Program-license)
+DBeaver offers the following activation options:
 
-You will receive a license text by email, and it will also be available in your personal account on
-our [website](https://dbeaver.com/). From the personal account, you can also assign license managers,
-monitor usage, and reassign a license. For information on this, see [License management in the user portal](License-Management-in-the-User-Portal).
+- **[Free 2-week trial](https://dbeaver.com/trial/)**: explore all features before buying.
+- **[Paid subscription](https://dbeaver.com/buy/)**: a subscription for commercial use.
+- **[Academic license](https://dbeaver.com/academic-license/)**: free access for students and teachers.
+- **[Early Access Program (EAP)](Early-Access-Program-license)**: access to pre-release builds.
 
-> The license text contains your License ID (for example, `DB-841MRZHY-ZH54`), start date, and the license owner's name
-> and company.
+After your license is issued, you'll receive the license key by email. It's also available in your personal account on
+our [website](https://dbeaver.com/). You can import the key directly [from the email](#import-from-email)
+or [from your personal account](#import-from-the-personal-account). From the personal account, you can also assign
+license managers, monitor usage, and reassign a license.
+
+> For information on managing licenses in your account, see [License management in the user portal](License-Management-in-the-User-Portal).
 
 ## Import from email
 
@@ -71,14 +74,7 @@ monitor usage, and reassign a license. For information on this, see [License man
 
 5. [Insert the copied license key](#activate-license) to License Manager in DBeaver
 
-## Import on startup
-
-If you want DBeaver to detect the license file automatically (for example, when deploying on multiple machines),
-you can place the license file in a predefined location before the first launch.  
-
-> For details, see [License Administration](License-Administration).
-
-## Activate license
+## Activate paid subscription
 
 Activate your license either during the first startup or when you need to add or replace a license key in an already
 activated installation. The steps differ depending on whether a license is already present.
@@ -101,6 +97,9 @@ Use this option when you start DBeaver for the first time and no license is inst
 
 ### Insert the license key into the License Manager
 
+Use this option to renew an existing license, replace it with a different one, or add a new license to an already
+activated installation.
+
 1. Go to **Help -> DBeaver License Info** in DBeaver.
 2. Open the License Manager.
 
@@ -116,6 +115,13 @@ Use this option when you start DBeaver for the first time and no license is inst
 4. Press the Import button and your license will be added to the License Manager.
 
     ![](images/license/manager.png)
+
+### Import on startup
+
+If you want DBeaver to detect the license file automatically (for example, when deploying on multiple machines),
+you can place the license file in a predefined location before the first launch.  
+
+> For details, see [License Administration](License-Administration).
 
 ### License Manager
 

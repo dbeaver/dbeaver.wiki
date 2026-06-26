@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="See the viewing and formatting options for your data in DBeaver's Data Editor, including multiple view types and format options." keywords="dbeaver view table data, dbeaver data types, xml data, sql data formatting" headline="DBeaver Documentation | Data View and Format" -->
+<!-- frontmatter client=Desktop description="See the viewing and formatting options for your data in Data Editor, including multiple view types and format options." keywords="dbeaver view table data, dbeaver data types, xml data, sql data formatting" headline="DBeaver Documentation | Data View and Format" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -19,21 +19,22 @@
   - [Advanced coloring options](#advanced-coloring-options)
     - [Gradient coloring](#gradient-coloring)
     - [Regular expression](#regular-expression)
+  - [Group row striping](#group-row-striping)
   - [Reset coloring](#reset-coloring)
 <!-- END doctoc -->
 
 
-In DBeaver you can customize how your data is displayed to suit your needs.
+In DBeaver you can customize how your data is displayed.
 
 ## Data presentation
 
-You can switch between data presentations based on your needs.
+You can switch between data presentations.
 
-| **Button**                                | **View**                  | **Description**                            |
-|-------------------------------------------|---------------------------|--------------------------------------------|
-| ![Grid button](images/ug/Grid-button.png) | **Grid**                  | Displays data in a grid, similar to Excel. |
-| ![Text button](images/ug/Text-button.png) | **Text**                  | Shows data in plain text format.           |
-| ![XML button](images/ug/XML-button.png)   | **XML** ![](images/commercial.png 'Available only in PRO') | Shows XML data (for XML tables only).      |  
+| **Button**                                | **View**                  | **Description**                                                                   |
+|-------------------------------------------|---------------------------|-----------------------------------------------------------------------------------|
+| ![Grid button](images/ug/Grid-button.png) | **Grid**                  | Displays data in a grid, similar to Excel.                                        |
+| ![Text button](images/ug/Text-button.png) | **Text**                  | Shows data in plain text format.                                                  |
+| ![XML button](images/ug/XML-button.png)   | **XML** ![](images/commercial.png 'Available only in PRO') | Shows XML data (for XML tables only). [Learn more](Working-with-XML-and-JSON)  |  
 
 > **Tip**: Use <kbd>CTRL+~</kbd> to toggle between views.
 
@@ -55,7 +56,7 @@ A</kbd>), right-click a cell and select **Layout -> Record**.
 ![](images/ug/Record-view.png)
 
 > **Tip**: You can navigate through rows using the navigation
-> buttons ![Navigation buttons](images/ug/Navigation-buttons.png) at the bottom or the arrow keys on your keyboard. For
+> buttons ![](images/ug/Navigation-buttons.png) at the bottom or the arrow keys on your keyboard. For
 > more details on navigating through rows, see [Navigation](Navigation).
 
 ### Hints
@@ -114,11 +115,11 @@ You can transform how data is presented in DBeaver.
 
 ### Value display formats
 
-| **Format**            | **Description**                                                                                       |
-|-----------------------|-------------------------------------------------------------------------------------------------------|
-| **Display (default)** | Shows data with standard formatting applied for clarity.                                              |
-| **Editable**          | Displays data in a plain, editable text format, useful for quick changes.                             |
-| **Database native**   | Presents data as it appears in the database without additional formatting, reflecting the raw values. |
+| **Format**            | **Description**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Display (default)** | Shows data with standard formatting applied for clarity.                        |
+| **Editable**          | Displays data in a plain, editable text format, useful for quick changes.       |
+| **Database native**   | Presents data as it appears in the database, without formatting.                |
 
 To switch between these formats:
 
@@ -174,7 +175,7 @@ You can choose between text-based or icon-based presentations for boolean values
 
 Go to **Window -> Preferences -> User Interface -> Miscellaneous**.
 
-To toggle between **text-based** and **icon-based** modes, select the desired **Display mode**.
+To toggle between **text-based** and **icon-based** modes, select a **Display mode**.
 
 #### Text based mode
 
@@ -200,13 +201,13 @@ You can highlight rows with the same value in a specific column:
 1. Right-click a cell, then select **View/Format -> Set row color for {column name = value}**.
 2. Choose a color in the palette window and exit the window.
 
-![](images/ug/Colored_rows.png)
+![](images/ug/view-and-format/row-coloring/Colored_rows.png)
 
 ### Coloring rows by data types
 
 You can color values based on their data type.
 
-1. To enable or disable data tyoe colorizing, right-click any cell, select **View/Format**, and check or uncheck 
+1. To enable or disable data type colorizing, right-click any cell, select **View/Format**, and check or uncheck 
    **Colorize Data Types**.
 2. To customize colors for each data type, go to **Window -> Preferences -> User Interface -> Appearance -> Colors and
    Fonts**.
@@ -218,7 +219,7 @@ You can color values based on their data type.
 For advanced options, choose **View/Format -> Row colors...**. In this window you can set multiple conditions, define
 ranges, or even use regular expressions.
 
-![](images/ug/Row-coloring-customization.png)
+![](images/ug/view-and-format/row-coloring/Row-coloring-customization.png)
 
 | Section                               | Description                                                                                                                                                          |
 |---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -231,7 +232,7 @@ ranges, or even use regular expressions.
 | **Apply colors to this column only**  | Restricts the color rule to the selected column.                                                                                                                     |
 | **Operator**                          | Defines the comparison operator for conditions. Options include: `=`, `<>`, `>`, `>=`, `<`, `<=`, `ILIKE`, `LIKE`, `NOT LIKE`, and `REGEX`.                          |
 | **Value(s)**                          | Sets the value or range for the condition. To define a range, enable the **Range/Gradient** checkbox and specify the minimum and maximum values (e.g., `1` to `10`). |
-| **Background**                        | Allows you to choose colors for the cell/s background.                                                                                                               |
+| **Background**                        | Choose colors for the cell background.                                                                                                                               |
 | **Foreground**                        | Sets the text color inside the cells.                                                                                                                                |
 
 #### Gradient coloring
@@ -256,6 +257,37 @@ You can use regular expressions to highlight specific rows.
 4. Choose a **Background** color.
 5. Use **Foreground** to set the text color inside the cells, if needed.
 6. Press **OK** to save your settings.
+
+### Group row striping
+
+Group row striping gives alternating backgrounds to consecutive rows that share the same values in one or more columns.
+The color switches each time the values change.
+
+![](images/ug/view-and-format/row-coloring/group-row-striping.png)
+
+To set up group row striping:
+
+1. Right-click a cell and select **View/Format -> Group row striping...**.
+2. Check **Enable alternating row colors by consecutive groups**.
+3. In the **Grouping columns** list, add the columns to group by:
+
+    - Select a column from the dropdown and click **Add**.
+    - Use **Up** and **Down** to reorder columns.
+    - Click **Remove** to delete a column from the list.
+
+4. Choose **First color** and **Second color** for the two alternating backgrounds.
+5. Optionally, check **Sort rows by grouping columns when data loads** to sort rows so groups appear together on each
+   data load.
+6. Click **OK**.
+
+> **Tip**: You can use multiple columns as a composite key. In that case, the color switches only when the combination
+> of values changes.
+
+<div></div>
+
+> **Note**: Value-based row colors (from **Row colors...**) take priority over group striping. With **Sort rows by
+> grouping columns** enabled, rows re-sort on each refresh. Sorting manually by another column changes the striping order
+> until the next refresh.
 
 ### Reset coloring
 

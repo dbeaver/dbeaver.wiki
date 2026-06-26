@@ -1,10 +1,11 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop description="Frequently asked questions: drivers, connections, licensing, and common issues." -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [How to check driver version](#how-to-check-driver-version)
 - [How to update driver version](#how-to-update-driver-version)
 - [How to update driver version manually](#how-to-update-driver-version-manually)
+- [Microsoft Store](#microsoft-store)
 - [How to get logs](#how-to-get-logs)
 <!-- END doctoc -->
 
@@ -63,6 +64,25 @@ To update a driver version manually:
 7. Click **OK**, then **Test Connection** to verify it works.
 
 > For details, see [Driver Manager guide](Driver-Manager)
+
+## Microsoft Store
+
+- **Does a standard DBeaver license work with the Microsoft Store version?**
+
+    Yes.
+
+- **Can I use an Ultimate Edition add-on with Enterprise Edition or Lite?**
+
+    No. Each add-on is tied to a specific product - an Ultimate Edition add-on works only with Ultimate Edition.
+
+- **Where can I see my purchased add-ons?**
+
+    Add-ons are managed by Microsoft, not DBeaver. You can view them on your [Microsoft account Subscriptions page](https://account.microsoft.com/services).
+
+- **How do I cancel a subscription?**
+
+    On your [Microsoft account Subscriptions page](https://account.microsoft.com/services).
+
 
 ## How to get logs
 

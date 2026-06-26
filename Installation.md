@@ -3,10 +3,14 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Windows and MacOS installer](#windows-and-macos-installer)
+  - [Windows silent install](#windows-silent-install)
 - [ZIP archive](#zip-archive)
 - [Debian Package](#debian-package)
 - [RPM Package](#rpm-package)
+- [Snap package](#snap-package)
+- [Eclipse plugin](#eclipse-plugin)
 - [Automatic updates](#automatic-updates)
+- [Activate license](#activate-license)
 <!-- END doctoc -->
 
 
@@ -19,19 +23,6 @@ DBeaver supports the following operating systems:
 - **Windows Server**: Windows Server 2016 or later versions.
 - **macOS**: macOS 11 or later versions.
 - **Linux**: Most modern distributions.
-
-For downloading the product, please visit the appropriate links below:
-
-- [DBeaver PRO Products](https://dbeaver.com/download/).
-- [DBeaver Community Edition](https://dbeaver.io/download/#requirements).
-
-> If you're using DBeaver Ultimate Edition for AWS, installation is handled through AWS Marketplace. For information on
-> deployment, see [how to set up Ultimate edition in AWS](DBeaver-Ultimate-Deployment-in-AWS).
-
-<div></div>
-
-> You can also install DBeaver as a plugin in Eclipse-based IDEs. For information on installation methods, 
-> see [Install DBeaver as an Eclipse plugin](Install-DBeaver-as-an-Eclipse-Plugin).
 
 ## Windows and MacOS installer
 
@@ -46,6 +37,13 @@ version is already installed. To install DBeaver, run the installer executable a
 > - DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to purchase a separate
     Java license to use DBeaver.
 
+### Windows silent install
+
+Silent mode installs DBeaver without any user interaction. It's useful when you need to deploy it on multiple machines
+at once.
+
+> For the full list of parameters and return codes, see [Windows silent install](Windows-Silent-Install).
+
 ## ZIP archive
 
 To install DBeaver manually without using an installer:
@@ -53,9 +51,9 @@ To install DBeaver manually without using an installer:
 1. Extract the contents of the archive.
    > **Note**:
    > 
-   > * Do not unzip the archive over a previous version of DBeaver. If you already have any version of DBeaver extracted
+   > - Do not unzip the archive over a previous version of DBeaver. If you already have any version of DBeaver extracted
        in the same location, remove it before unzipping the new version.
-   > * All configurations, scripts, and other necessary data are stored in a separate location (usually in the user's
+   > - All configurations, scripts, and other necessary data are stored in a separate location (usually in the user's
        home directory), so uninstalling the program does not affect them.
 
 2. Run the **dbeaver** executable.
@@ -76,6 +74,21 @@ To install DBeaver using an RPM package:
 
 > **Note**: To upgrade DBeaver to a newer version, use the `-Uvh` parameter. For
 > instance: `sudo rpm -Uvh dbeaver-<version>.rpm`.
+<!-- PRO versions: [CE] start -->
+## Snap package
+
+To install the `dbeaver-ce` snap package:
+
+```snap install dbeaver-ce --stable```
+
+> For information on connecting snap interfaces and known issues, see [Snap installation](Snap-installation).
+<!-- PRO versions: [CE] end -->
+
+## Eclipse plugin
+
+You can also install DBeaver as a plugin in Eclipse-based IDEs. For information on installation methods,
+see [Install DBeaver as an Eclipse plugin](Install-DBeaver-as-an-Eclipse-Plugin).
+
 ## Automatic updates
 
 This feature is available only on Windows and macOS.
@@ -86,13 +99,9 @@ and launched automatically upon completion.
 
 > **Note**: DBeaver itself will be gracefully closed to avoid data loss.
 
-<!-- PRO versions: [LE, EE, UE] start -->
-<!--
-
 ## Activate license
 
-After installation, [activate](How-to-Import-License#activate-license) DBeaver to use commercial features.  
+After installation, activate DBeaver to use commercial features:
 
-
--->
-<!-- PRO versions: [LE, EE, UE] end -->
+- [Standard license](How-to-Import-License)
+- [Microsoft Store](Microsoft-Store-License)
