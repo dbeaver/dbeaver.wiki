@@ -60,13 +60,13 @@ Manager** from the main menu.
 
 ![](images/ug/drivers/driver-manager-view.png)
 
-| Button        | Description                                                                                                                                                                       |
-|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **New**       | Creates a new driver configuration.                                                                                                                                               |
-| **Copy**      | Copies the selected driver configuration.                                                                                                                                         |
-| **Edit...**   | Opens the selected driver configuration for editing.                                                                                                                              |
-| **Delete**    | Removes a custom driver configuration permanently. For built-in drivers, this only hides them from the list - they aren't deleted.                                                |
-| **Un-delete** | Opens a list of all hidden built-in drivers. Select the ones you want to restore, the rest stay hidden. There's no time limit, and custom drivers can't be restored once deleted. |
+| Button        | Description                                             |
+|---------------|---------------------------------------------------------|
+| **New**       | Creates a new driver configuration.                     |
+| **Copy**      | Copies the selected driver configuration.               |
+| **Edit...**   | Opens the selected driver configuration for editing.    |
+| **Delete**    | Removes the selected driver configuration from DBeaver. |
+| **Un-delete** | Restores recently deleted driver configurations.        |
 
 ### Add a new driver
 
@@ -83,10 +83,10 @@ necessary details to configure the driver.
 | **Driver Type**       | Specifies the type of the driver used for connecting to the database. Users typically select the appropriate driver type based on the database being connected to. For unsupported databases, the **Generic** type is often used. For more information see [section](#generic-driver) below. |
 | **Class Name**        | The fully qualified name of the Java class for the JDBC driver. This is the main class that Java uses to interact with the database. It can often be found in the driver's documentation or by inspecting the `.jar` file.                                                                   |
 | **URL Template**      | A template for the database connection URL. If left empty, you must specify the JDBC URL manually for each connection. It's recommended to provide a template to simplify connection setup. For more information see [section](#url-template) below.                                         |
-| **Default Port**      | The port number typically used by the database. DBeaver pre-fills this value for new connections, but you can still override it per connection. This is optional and can be left blank if the port is non-standard or varies between installations.                                 |
+| **Default Port**      | The port number typically used by the database. This is optional and can be left blank if the port is non-standard or varies between installations.                                                                                                                                          |
 | **Embedded**          | Check this option if the database runs embedded within an application. This setting adjusts network and connection management configurations accordingly.                                                                                                                                    |
 | **No Authentication** | Indicates that the driver does not use authentication. If selected, user and password input fields will be hidden in connection dialogs.                                                                                                                                                     |
-| **Category**          | Used to group drivers within DBeaver. This field is deprecated but may still appear in some versions of the software.                                                                                                                                                               |
+| **Category**          | Used to group drivers within DBeaver. This field is deprecated but may still appear in some versions of the software.                                                                                                                                                                        |
 | **ID**                | A system-generated unique identifier for the driver. This is usually auto-filled.                                                                                                                                                                                                            |
 | **Description**       | A brief description of the driver.                                                                                                                                                                                                                                                           |
 
@@ -98,9 +98,6 @@ database that supports JDBC, giving you control to manually load the required JD
 This driver is useful for connecting to custom or uncommon databases. It ensures flexibility in setting connection
 parameters, but you must ensure that the JDBC driver you provide is fully compatible with the database to avoid issues
 with connections or queries.
-
-Since there's no predefined metadata model for a Generic driver, you may need to adjust the [Advanced parameters](#advanced-parameters)
-manually to get the correct behavior for indexes, views, stored code, and other database-specific features.
 
 ### URL template
 
@@ -114,10 +111,6 @@ which you provide on the connection configuration page. For the example mentione
 be: `jdbc:postgresql://{host}:{port}/{database}`
 
 > For more information on the available variables, see [Pre-configured variables](Pre-configured-Variables).
-
-The template only covers connection basics like host, port, and database. If your driver supports additional JDBC
-URL properties (such as `ssl=true` or `serverTimezone=UTC`), append them manually to the URL on the connection
-configuration page.
 
 ### Libraries
 
@@ -143,25 +136,11 @@ Click the **Find Class** button, and DBeaver will list all available driver clas
 there is only one driver class per driver, but if multiple classes are listed, you should consult the driver's
 documentation to identify the correct one.
 
-> **Tip**: If a connection using this driver fails with an error like "Most likely required jar files are missing,"
-> one of the driver's dependent `.jar` files is missing from the **Libraries** tab. Add the missing file and try again.
-> The same message can also appear if a `.jar` was built for a newer Java version than the one running DBeaver.
-> If all the files are present and the error persists, check the driver's required Java version.
-
 #### Maven artifacts
 
 DBeaver can download driver `.jars` from the Maven repository, a global collection of Java libraries. If your database
 driver is listed in this public repository, you can use this feature. Maven artifacts are useful because they let you
 see all driver versions and change the driver version during runtime without reconfiguring driver properties.
-
-By default, DBeaver keeps Maven artifacts updated to the latest available version. To lock an artifact to a
-specific version, select it and set a preferred version - this stops automatic updates until you reset it. Click
-**Reset to defaults** to go back to the original version.
-
-> **Tip**: DBeaver checks the cached `.jar` against its recorded checksum, so you don't need to clear any
-> cache manually after an update. To force a fresh download, use **Force download** in the driver download dialog.
-
-<div></div>
 
 > For additional information,
 > see [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver).
@@ -247,9 +226,8 @@ settings for performance optimization or to correct structural issues.
 
 ### Saving the driver and adding a connection
 
-Once you have completed configuring your driver, click the **Ok** button to save the settings. There's no standalone
-way to test a driver on its own. To verify it works, [create a connection](Create-Connection) and use **Test
-Connection**.
+Once you have completed configuring your driver, click the **Ok** button to save the settings. You are now ready to
+[Create a connection](Create-Connection).
 
 ## Driver configuration file
 
