@@ -53,6 +53,10 @@ To switch to **Record view**, which displays columns as rows and hides extra row
 You can also transform all columns into rows. To do this, select all rows (for example, with <kbd>Cmd</kbd>+<kbd>
 A</kbd>), right-click a cell and select **Layout -> Record**.
 
+When you select multiple rows in Record view, the **Text** presentation shows each selected row as a
+separate `Row #N` value column, matching how Grid displays them. Selecting a value column updates the current row
+and its panels.
+
 ![](images/ug/Record-view.png)
 
 > **Tip**: You can navigate through rows using the navigation
@@ -183,7 +187,7 @@ You can customize the following options:
 
 1. Update labels under the **Label** column or use presets.
 2. Align text to the left, center, or right.
-3. Change colors using the **Color** column or reset to the theme’s default.
+3. Change colors using the **Color** column or reset to the theme's default.
 4. Adjust the font style (normal, **bold**, or _italic_).
 
 ![](images/ug/Data-boolean-presentation-preferences.png)
@@ -212,7 +216,7 @@ You can color values based on their data type.
 2. To customize colors for each data type, go to **Window -> Preferences -> User Interface -> Appearance -> Colors and
    Fonts**.
 
-> **Note**: Primary key and foreign key columns aren’t colorized.
+> **Note**: Primary key and foreign key columns aren't colorized.
 
 ### Advanced coloring options
 

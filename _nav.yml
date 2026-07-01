@@ -79,12 +79,11 @@ nav:
           - Kerberos: Kerberos-Authentication.md
       - Driver settings:
           - Driver manager: Driver-Manager.md
-          - ODBC & JDBC driver: ODBC-JDBC-Driver.md
+          - ODBC driver: ODBC-JDBC-Driver.md
           - File-based driver properties: File-based-driver-properties.md
           - How to add additional artifacts to the driver: How-to-add-additional-artifacts-to-the-driver.md
           - JDBC time zones: JDBC-Time-Zones.md
           - JDBC tracing: JDBC-Tracing.md
-          - Deprecated legacy ODBC driver: Deprecated-legacy-ODBC-driver.md
   - Databases support:
       - Database drivers: Database-drivers.md
       - Classic:

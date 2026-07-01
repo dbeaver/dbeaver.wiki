@@ -14,12 +14,11 @@
 <!-- END doctoc -->
 
 
-The Data editor appears:
+The Data editor allows to view and edit data of a database table or view. The Data editor appears:
 
-* as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and views;
-* as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
+- as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and views;
+- as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
 
-The Data editor allows to view and edit data of a database table or view.
 The central part of the Data editor is the data grid. The editor also provides [top toolbar](#top-toolbar), [bottom toolbar](#bottom-toolbar), [left sidebar](#left-sidebar), [right sidebar](#right-sidebar) and a filter field:
 
 > To configure how data is displayed and edited, see [Data Editor preferences](Data-Editor-preferences).
@@ -100,9 +99,8 @@ The number of rows appears in a status field next to the button: ![](images/ug/C
 
 ## Table status indicators
 
-When working in the Data Editor grid, you might notice icons in the top left corner of each table. These icons are tools
-to help you quickly understand why you may encounter limitations while attempting to edit data in specific tables. Here
-is a guide to understanding what each icon means and how it can help you:
+When working in the Data Editor grid, you might notice icons in the top left corner of each table. These icons show why
+you may not be able to edit data in specific tables:
 
 | Icon                                        | Indicator                                                   | Description                                                                                                               |
 |---------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
@@ -121,7 +119,7 @@ Each column has a context menu, accessed by clicking the downward arrow button !
 ![](images/ug/column-submenu.png)
 
 ## Cell context menu
-Every cell in the table data also has a context menu – right-click the cell to open the menu. The context menu provides the
+Every cell in the table data also has a context menu - right-click the cell to open the menu. The context menu provides the
 following items:
 
 | Menu Item               | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
@@ -139,7 +137,7 @@ following items:
 | **Layout**              | Changes the layout of data, see the [Data View and Format](Data-View-and-Format#table-and-record-views) article.                                                                                                                                                                                                                                                                                                                                                     |
 | **Export data**         | Opens the Data Transfer wizard that guides you through the steps to export data to a selected format. See the [Data Transfer](Data-transfer) article.<br/>**Note**: The system exports the whole result set including records that are not visible on the screen and preserves all applied data filters and ordering.                                                                                                                                                |
 | **Generate SQL**        | Opens a submenu where you can select the type of SQL query to generate. See the [SQL Generation](SQL-Generation) article.                                                                                                                                                                                                                                                                                                                                            |
-| **Generate Mock Data**  | Opens Mock Data Generator. See the [Mock Data Generation in DBeaver](Mock-Data-Generation) article.                                                                                                                                                                                                                                                                                                                                              |
+| **Generate Mock Data**  | Opens Mock Data Generator. See the [Mock Data Generation in DBeaver](Mock-Data-Generation) article.                                                                                                                                                                                                                                                                                                                                                         |
 | **Logical structure**   | Opens a submenu allowing you to write virtual column expressions, including use of functions, namespaces, and special variables like `row` and `table`. See the article about [Virtual column expressions](Virtual-column-expressions).                                                                                                                                                                                                                              |
 | **Open with**           | Opens the data in external applications like Excel or a web browser.                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Toggle result panel** | Opens Value panel on the right side of the Data Editor.                                                                                                                                                                                                                                                                                                                                                                                                                 |
@@ -149,8 +147,8 @@ following items:
 
 ### Disable metadata queries
 
-If you want to improve performance and save money in databases where you pay for each query, you can stop reading the
-metadata queries in the Data Editor. This means the editor would not automatically ask for information about tables and 
+If you want to improve performance and save money in databases where you pay for each query, you can turn off
+metadata queries in the Data Editor. This stops the editor from automatically asking for information about tables and
 columns.
 
 To enable, navigate to **Window -> Preferences -> Connections -> Metadata** and check the option **Do not read tables
@@ -166,7 +164,7 @@ information in SQL and data editors**.
       corner of the table grid. For more information on indicators,
       see [Table status indicators](#table-status-indicators).
 
-> **Tip**: This setting is particularly valuable for managing databases, such as:
+> **Tip**: This setting helps most with databases such as:
 >
 > - [Amazon Athena](Database-driver-Amazon-Athena)  
 > - [Amazon Redshift Serverless](Database-driver-Amazon-Redshift)  

@@ -1,20 +1,34 @@
-<!-- frontmatter client=Desktop te_description="Configure JDBC & ODBC connections in Team Edition. Use native ODBC database drivers to connect to any database via driver manager setup." description="An ODBC driver allows you to create a connection to almost any database with that driver in DBeaver. Learn how to create an ODBC connection." keywords="dbeaver odbc, dbeaver odbc connection, dbeaver odbc driver" headline="DBeaver Documentation | ODBC JDBC Driver" -->
+<!-- frontmatter client=Desktop te_description="Configure ODBC connections in Team Edition. Use native ODBC database drivers to connect to any database via driver manager setup." description="An ODBC driver allows you to create a connection to almost any database with that driver in DBeaver. Learn how to create an ODBC connection." keywords="dbeaver odbc, dbeaver odbc connection, dbeaver odbc driver" -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Installing ODBC driver manager](#installing-odbc-driver-manager)
-- [Installing ODBC drivers](#installing-odbc-drivers)
-- [Configuring ODBC data sources](#configuring-odbc-data-sources)
-- [Creating ODBC connections in DBeaver](#creating-odbc-connections-in-dbeaver)
-- [Making existing DBeaver connections use ODBC driver](#making-existing-dbeaver-connections-use-odbc-driver)
+- [Install the ODBC driver manager](#install-the-odbc-driver-manager)
+  - [Windows](#windows)
+  - [Linux](#linux)
+  - [macOS](#macos)
+- [Install ODBC drivers](#install-odbc-drivers)
+- [Configure ODBC data sources](#configure-odbc-data-sources)
+- [Create ODBC connections in DBeaver](#create-odbc-connections-in-dbeaver)
+  - [Use a configured data source](#use-a-configured-data-source)
+  - [Use manual configuration](#use-manual-configuration)
+- [Make existing connections use the ODBC driver](#make-existing-connections-use-the-odbc-driver)
+- [Troubleshooting](#troubleshooting)
+  - [Driver not found or Cannot load driver](#driver-not-found-or-cannot-load-driver)
+  - [Data source name not found](#data-source-name-not-found)
+  - [Connection fails for another reason](#connection-fails-for-another-reason)
 <!-- END doctoc -->
 
-ODBC allows you to create a connection to almost any database in DBeaver by using native ODBC drivers. You can use it as
-an alternative to DBeaver drivers, or if DBeaver does not have a driver for your database.
+ODBC lets you connect to almost any database in DBeaver using ODBC drivers. Use it when DBeaver
+doesn't have a dedicated driver for your database, or when you prefer an ODBC-based workflow.
 
-As of now, we aim to support any ODBC drivers. However, the following database drivers have been verified for
-compatibility:
+DBeaver's native drivers use JDBC and generally perform better and support more database-specific features.
+Use ODBC only when no JDBC driver exists for your database.
+
+> **Tip**: ODBC is a generic interface. Some database-specific features may not be available through it. If you need
+> full database functionality, use a dedicated driver for your specific database instead.
+
+The following databases have been tested with ODBC in DBeaver:
 
 - [Amazon Athena](Database-driver-Amazon-Athena)
 - [Amazon Redshift](Database-driver-Amazon-Redshift)
@@ -30,66 +44,117 @@ compatibility:
 - [SQLite](Database-driver-SQLite)
 - [Snowflake](Snowflake)
 
+Other ODBC drivers may also work but haven't been officially tested.
+
 > **Important**: DBeaver does not and will not support 32-bit ODBC drivers due to the technical limitations of the
-64-bit Java Virtual Machine (JVM).
+> 64-bit Java Virtual Machine (JVM).
 
-## Installing ODBC driver manager
+## Install the ODBC driver manager
 
-DBeaver works with ODBC drivers using ODBC driver manager. A driver manager is a component is installed in
-your operating system that provides access to drivers written in native programming languages.
+DBeaver connects to ODBC drivers through an ODBC driver manager - a component installed at the OS level.
 
-- On **Windows**, a driver manager is already installed by default.
-  <br>You can access it by pressing <kbd>WIN+R</kbd> and typing `odbcad32`.
-- On **Linux** and **macOS**, you need to install this component separately.
-  <br>We recommend the [iODBC driver manager](https://www.iodbc.org/) as it's confirmed to work flawlessly
-  with DBeaver against Linux and macOS. To install, follow the provided instructions.
-  <br>You can access it by typing `iodbcadm-gtk` in the terminal.
+### Windows
 
-## Installing ODBC drivers
+The driver manager is pre-installed on Windows. Open it with <kbd>WIN+R</kbd> and type `odbcad32`.
 
-- On **Windows**, it's done by installing a driver using Windows Installer (`.msi`).
-  The installation is the same as for any other software.
-- On **Linux** and **macOS**, a driver can be either installed from a package manager or by building it manually.
-  <br>Once a driver is installed, you need to add it to the driver manager. Open the driver manager,
-  go to **ODBC Drivers** tab, press **Add a driver** and select required files.
+### Linux
 
-## Configuring ODBC data sources
+Install unixODBC for your distribution, for example:
 
-**Note: The process is mostly the same for all operating systems.**
+- [Ubuntu/Debian](https://www.unixodbc.org/)
+- [Fedora](https://packages.fedoraproject.org/pkgs/unixODBC/unixODBC/)
 
-1. Open the driver manager
-1. Go to **User DSN** or **System DSN** tab
-    1. Choose **User DSN** if you want to create a data source accessible only by the current user
-    1. Choose **System DSN** if you want to create a data source accessible by all users
-1. Click **Add** and choose the appropriate driver
-1. Configure data source settings and click **OK**
+### macOS
 
-## Creating ODBC connections in DBeaver
+Install unixODBC through Homebrew:
 
-Open the **New Database Connection** dialog and select **ODBC** (Not **ODBC - Legacy**).
+```bash
+brew install unixodbc
+```
 
-If you want to use a **configured ODBC data source**, switch to **Data Source** connection type and choose it from a
-drop-down menu:
+Alternatively, download unixODBC from the [official site](https://www.unixodbc.org/) and build it from source.
 
-| Data Source                                     | Data Source (drop-down)                                  |
-|-------------------------------------------------|----------------------------------------------------------|
-| ![](images/odbc/odbc-connection-datasource.png) | ![](images/odbc/odbc-connection-datasource-dropdown.png) |
+> **Important**: 
+> 
+> DBeaver needs to know where unixODBC's library files are. Add this line to
+> [dbeaver.ini](Configuration-files-in-DBeaver#how-to-locate-the-dbeaver-ini), then restart DBeaver:
+> 
+> ```
+> -Djna.library.path=/opt/homebrew/lib
+> ```
+>
+> Use `/usr/local/lib` instead on an Intel Mac.
 
-If you want to use an **ODBC driver directly** and manually configure connection parameters, switch to **Manual**
-connection type and choose an appropriate driver from a drop-down menu and fill the rest of the fields according to your
-configuration:
+## Install ODBC drivers
 
-| Manual                                      | Manual (drop-down)                                   |
-|---------------------------------------------|------------------------------------------------------|
-| ![](images/odbc/odbc-connection-manual.png) | ![](images/odbc/odbc-connection-manual-dropdown.png) |
+- **Windows**: Install the driver using Windows Installer (`.msi`) - same as any other software.
+- **Linux/macOS**: Install from a package manager or build manually. Then register the driver with the driver manager by
+  adding it through the driver manager UI, or by editing `odbcinst.ini` directly.
 
-## Making existing DBeaver connections use ODBC driver
+> Additionally, you can configure a data source (DSN) after installing the driver. See the
+> [unixODBC documentation](https://www.unixodbc.org/) for details.
 
-DBeaver allows you to replace the underlying database driver of a connection with our ODBC driver.
-This is not the same as creating a new ODBC connection as it keeps all database-specific functionality untouched.
+## Configure ODBC data sources
 
-> **Note**: In this mode, you can't use database-specific authentication methods and settings.
+1. Open the driver manager.
+2. Go to the **User DSN** or **System DSN** tab:
 
-To do so, open existing connection and choose **ODBC** as the driver type from the drop-down menu:
+    - **User DSN** - accessible only to the current user.
+    - **System DSN** - accessible to all users on this machine.
+
+3. Click **Add** and choose the appropriate driver.
+4. Configure the data source settings and click **OK**.
+
+## Create ODBC connections in DBeaver
+
+Open the **New Database Connection** dialog and select **ODBC**. You can connect in two ways:
+
+| Connection type | When to use                                           |
+|-----------------|-------------------------------------------------------|
+| Data Source     | A DSN is already configured in your OS driver manager |
+| Manual          | Configure the connection only in DBeaver     |
+
+### Use a configured data source
+
+Use this if you already configured a DSN in your OS driver manager. A DSN (Data Source Name) is a saved configuration
+that stores the driver and connection parameters. Switch to **Data Source** connection type and choose your DSN from the
+drop-down.
+
+![](images/odbc/odbc-connection-datasource-dropdown.png)
+
+### Use manual configuration
+
+Use this if you want the connection settings to live only in DBeaver, without creating a DSN in the OS. Switch
+to **Manual** connection type, choose the driver from the drop-down, and fill in the connection parameters.
+
+![](images/odbc/odbc-connection-manual-dropdown.png)
+
+## Make existing connections use the ODBC driver
+
+Use this if you already have a database connection configured in DBeaver and want it to communicate through an
+ODBC driver instead. This keeps all database-specific features intact - unlike creating a new ODBC connection from
+scratch.
+
+> **Note**: Database-specific authentication methods and settings aren't available in this mode.
+
+To switch, open an existing connection and choose **ODBC** from the driver type drop-down.
 
 ![](images/odbc/odbc-connection-substitution.png)
+
+## Troubleshooting
+
+### Driver not found or Cannot load driver
+
+- Make sure you installed a 64-bit driver. 32-bit drivers won't work.
+- On Linux/macOS, check that the driver is registered in the driver manager.
+- On macOS, make sure `dbeaver.ini` has `-Djna.library.path` pointing to your driver manager's `lib` directory. See
+  [Install the ODBC driver manager](#macos) above.
+
+### Data source name not found
+
+- Verify the DSN exists in the driver manager under **User DSN** or **System DSN**.
+- On Linux/macOS, make sure you registered the driver with the same driver manager that DBeaver is using.
+
+### Connection fails for another reason
+
+Check DBeaver's own log files for the underlying error. See [Log files](Log-files) for where to find them.
