@@ -1,25 +1,22 @@
-<!-- frontmatter client=Desktop search.boost=2 -->
-<!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+<!-- frontmatter client=Desktop -->
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Using AI Chat](#using-ai-chat)
-  - [AI Chat configuration](#ai-chat-configuration)
-    - [Connection field](#connection-field)
-    - [Multiple conversations](#multiple-conversations)
-    - [Resetting query context](#resetting-query-context)
-    - [Defining the scope](#defining-the-scope)
-    - [Import files](#import-files)
-    - [Message statistics and token usage](#message-statistics-and-token-usage)
-  - [AI Chat settings](#ai-chat-settings)
+- [Work with AI Chat](#work-with-ai-chat)
+- [AI Chat configuration](#ai-chat-configuration)
+  - [Connection field](#connection-field)
+  - [Multiple conversations](#multiple-conversations)
+  - [Resetting query context](#resetting-query-context)
+  - [Defining the scope](#defining-the-scope)
+  - [Message statistics and token usage](#message-statistics-and-token-usage)
+- [Voice input](#voice-input)
 <!-- END doctoc -->
+
 
 DBeaver provides AI Chat for working with databases in natural language. You can enter requests in plain
 text to generate SQL queries, get explanations, or ask questions about your databases.
 
-## Using AI Chat
-
-To use the **AI Chat**:
+## Work with AI Chat
 
 1. Click on the **AI Chat** icon ![](images/ai/ai-smart-completion-button.png) located in the DBeaver [toolbar](Application-Window-Overview#toolbar).
 
@@ -42,16 +39,16 @@ To use the **AI Chat**:
 
     ![](images/ai/ai-chat-demo.png)
 
-### AI Chat configuration
+## AI Chat configuration
 
-#### Connection field
+### Connection field
 
 To use a specific connection in **AI Chat**, select the connection from the toolbar at the top of the chat panel.
 The selected connection defines which database the AI will use when generating SQL queries.
 
 ![](images/ai/ai-connection-field.png)
 
-#### Multiple conversations
+### Multiple conversations
 
 You can create multiple chats for different connections.
 
@@ -68,7 +65,7 @@ Messages related to the same query or object in the same connection are kept tog
 
 > **Important**: Deleted conversations can’t be restored.
 
-#### Resetting query context
+### Resetting query context
 
 AI Chat keeps the history of your questions so you can build on them. Sometimes you may want to start fresh. To reset
 the context or clear history up to a certain message, click the reset button (![](images/ug/Clear-columns-button.png))
@@ -77,7 +74,7 @@ next to that message.
 > **Example**: You asked about the “orders” table and then want to switch to “customers”. Reset before your new question
 > so AI doesn’t mix both topics.
 
-#### Defining the scope
+### Defining the scope
 
 To improve accuracy, especially in databases with large schemas, you can use the **Scope** field to limit the context to
 specific database objects.
@@ -94,9 +91,11 @@ specific database objects.
     | **All objects**       | AI can access metadata for all available connections, databases, and schemas        |
     | **Custom**            | Lets you define a more specific scope, such as a particular table or set of objects |
 
-#### Import files
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
 
-<!-- version 26.0 -->
+
+### Import files
 
 You can upload files directly in **AI Chat** and use AI to import data or open files as tables.
 
@@ -116,7 +115,11 @@ File handling in AI Chat is limited to the formats listed below:
 
 > When importing data, you can upload multiple files of the same format and import them together.
 
-#### Message statistics and token usage
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
+
+### Message statistics and token usage
 
 <!-- version 26.0 -->
 
@@ -131,10 +134,33 @@ You can show per-message statistics in **AI Chat**, including message time, time
     - **Show tokens spent**
     - **Show total tokens spent**
 
-### AI Chat settings
+## Voice input
+
+You can dictate your AI Chat requests using your operating system's voice input tools.
+
+| OS          | Tool                                       |
+|-------------|--------------------------------------------|
+| **Windows** | Voice Typing (**Win + H**) or Voice Access |
+| **macOS**   | Dictation                                  |
+
+To use voice input in AI Chat:
+
+1. Click in the AI chat input field.
+2. Start your OS's voice input tool and speak your request.
+3. Review and edit the transcribed text, then press **Send**.
+
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
+
+## AI Chat settings
 
 Adjust chat options to make **AI Chat** work the way you prefer.
 
 Go to **Window -> Preferences -> AI -> Chat Settings**.
 
 > For the full list of AI Chat options, see [Chat Settings](AI-Assistance-settings#chat-settings).
+
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->

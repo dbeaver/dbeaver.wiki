@@ -1,15 +1,10 @@
 <!-- frontmatter client=Desktop search.boost=3 -->
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Supported providers](#supported-providers)
 - [AI Assistant features](#ai-assistant-features)
   - [Chat](#chat)
-  - [Use tools](#use-tools)
-  - [Work with SQL](#work-with-sql)
-  - [Work with objects](#work-with-objects)
-  - [Work with files](#work-with-files)
-  - [Assist data transfer](#assist-data-transfer)
   - [Customize prompts](#customize-prompts)
   - [Best practices for prompt formulation](#best-practices-for-prompt-formulation)
 - [Disable AI Assistant](#disable-ai-assistant)
@@ -17,13 +12,9 @@
 <!-- END doctoc -->
 
 
-> **Note**: If you're using DBeaver Community, see
-> the [setup guide in GitHub Wiki](https://github.com/dbeaver/dbeaver/wiki/AI-Smart-Assistance-in-DBeaver-Community). AI support
-> in Community is limited compared to Lite, Enterprise and Ultimate editions.
-
 DBeaver provides AI powered features for working with databases in natural language, using popular providers. It can 
-[create and edit queries](AI-query-suggestion), [answer questions](AI-chat),
-[troubleshoot errors](AI-error-explanation), or [explore database objects](AI-smart-metadata-description). 
+[create and edit queries](AI-query-suggestion) ![](images/commercial.png 'Available only in PRO'), [answer questions](AI-chat),
+[troubleshoot errors](AI-error-explanation) ![](images/commercial.png 'Available only in PRO'), or [explore database objects](AI-smart-metadata-description) ![](images/commercial.png 'Available only in PRO'). 
 
 ## Supported providers
 
@@ -31,11 +22,11 @@ AI Assistant in DBeaver works with several AI providers.
 
 - [OpenAI](AI-integration-with-OpenAI)
 - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
-- [Azure OpenAI](AI-integration-with-Azure-OpenAI)
-- [Google Gemini](AI-integration-with-Google-Gemini)
-- [Ollama](AI-integration-with-Ollama)
-- [Anthropic Claude](AI-integration-with-Anthropic-Claude)
-- [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
+- [Azure OpenAI](AI-integration-with-Azure-OpenAI) ![](images/commercial.png 'Available only in PRO')
+- [Google Gemini](AI-integration-with-Google-Gemini) ![](images/commercial.png 'Available only in PRO')
+- [Ollama](AI-integration-with-Ollama) ![](images/commercial.png 'Available only in PRO')
+- [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
+- [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
 
 DBeaver isn’t affiliated with these providers. Integration with AI
 assistance is achieved through the public APIs. To use AI Assistant, sign up with a provider and [activate it](AI-Assistance-settings#ai-assistant-setup) in DBeaver.
@@ -48,7 +39,10 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 ### Chat
 
 - [AI Chat](AI-chat). Chat naturally with AI to ask questions and get queries.
-- [Speech recognition](AI-speech-recognition). Convert spoken input into text and use it to generate SQL queries.
+
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 
 ### Use tools
 
@@ -81,6 +75,10 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 - [Map with AI](Data-migration#mapping-rules). Automatically map source tables and columns to
   target names and types. AI analyzes sample data and schema structure, then suggests mappings.
 
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
+
 ### Customize prompts
 
 - [AI prompts](AI-Assistance-settings#prompts). Tune the instructions used for chat, SQL generation, and
@@ -95,9 +93,11 @@ Follow these guidelines to get the most accurate results from AI:
 - **Refine iteratively**: Start broad, then add details step by step to improve results.  
 - **Be explicit**: Mention specific tables or columns if you know them - this helps AI generate precise queries.  
 
-## Disable AI Assistant  
+## Disable AI Assistant
 
-Learn more about [disabling AI Assistant](Disable-AI-assistance).
+You can turn off AI Assistant entirely or disable specific features.
+
+> Learn more in [Disable AI Assistant](Disable-AI-assistance).
 
 ## Data privacy
 

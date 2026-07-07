@@ -252,10 +252,15 @@ Focused on usability, DBeaver offers:
       - [Google Cloud SSO](GCP-SSO) ![](images/commercial.png 'Available only in PRO')
       - [Google Cloud credentials](GCP-Credentials) ![](images/commercial.png 'Available only in PRO')
 - ## AI
-  - [AI Assistant](AI-Smart-Assistance-in-DBeaver-Community)
-  - ### Providers
-    - [OpenAI](AI-integration-with-OpenAI)
-    - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
+  - [AI Smart Assistance](AI-Smart-Assistance)
+  - [AI Chat](AI-chat)
+  - Settings:
+    - [AI Assistant settings](AI-Assistance-settings)
+    - ### Providers
+      - [OpenAI](AI-integration-with-OpenAI)
+      - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
+    - [Disable AI Assistant](Disable-AI-assistance)
+  - [Quick start with AI](Quick-start-with-AI-Assistance)
   - [Data privacy](AI-Assistance-and-Data-Privacy)
 - ## Data transfer and compare
   - ### [Data transfer](Data-transfer)

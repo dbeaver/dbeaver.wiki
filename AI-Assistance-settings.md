@@ -1,16 +1,14 @@
 <!-- frontmatter client=Desktop search.boost=2 -->
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [AI Assistant setup](#ai-assistant-setup)
-- [Chat Settings](#chat-settings)
 - [AI Configuration](#ai-configuration)
   - [General](#general)
   - [SQL Completion](#sql-completion)
   - [AI query execution](#ai-query-execution)
   - [Send database structure](#send-database-structure)
-  - [Automatic prompt reduction](#automatic-prompt-reduction)
-- [Tools and MCP](#tools-and-mcp)
+    - [Automatic prompt reduction](#automatic-prompt-reduction)
 - [Prompts](#prompts)
 - [Troubleshooting](#troubleshooting)
   - [AI chat shows N/A on Windows Server](#ai-chat-shows-n/a-on-windows-server)
@@ -29,6 +27,10 @@ Preferences -> AI** by selecting **Enable AI integration**.
 To activate AI Assistant, open **Window -> Preferences -> AI** and select your provider from the
 **Service** dropdown menu. Next, set up your [provider](AI-Smart-Assistance#supported-providers).
 
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
+
 ## Chat Settings
 
 For configuring AI Chat settings, navigate to **Window -> Preferences -> AI -> Chat Settings**.
@@ -37,14 +39,15 @@ For configuring AI Chat settings, navigate to **Window -> Preferences -> AI -> C
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
 | **Use stream mode**      | Enables data to load and display progressively as it’s received from the server, instead of waiting for the entire response. This improves responsiveness and reduces memory usage when working with large result sets. Available only if supported by the selected AI provider. | on       |
 | **Days to keep chats**   | Sets how many days chat history is stored locally. Older chats will be deleted automatically.                                                                                                                                                                                    | `7`      |
-| **Silence threshold**    | Defines the minimum sound level that’s considered speech. Lower values make recognition more sensitive to quiet voices, but may include background noise.                                                                                                                        | `0.3`%   |
-| **Silence timeout**      | Sets how long to wait (in seconds) after silence before ending the transcription.                                                                                                                                                                                                | `20` sec |
-| **Audio max duration**   | Limits the maximum length of recorded audio for transcription. Longer recordings are automatically trimmed.                                                                                                                                                                      | `60` sec |
 
 > **Important**: If you add [filters](Configure-Filters) in the [Database Navigator](Database-Navigator), only
 > the filtered tables are sent to the AI. The same applies in the Data Editor — if you filter tables, they won’t appear
 > in completion or be validated correctly in queries, because if they’re not in the navigator, there’s no metadata
 > about them.
+
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ## AI Configuration
 
@@ -87,13 +90,17 @@ confirmation prompt, or disable autocommit so changes must be committed manually
 | **Send column data type information**        | Sends column data types (like `INT`, `VARCHAR`, etc.) to the AI provider. Improves completion quality, but consumes more tokens.                                | On      |
 | **Send object description**                  | Sends object description to the AI provider. Improves completion, but may consume significant amount of tokens.                                                 | Off     |
 
-### Automatic prompt reduction
+#### Automatic prompt reduction
 
 When sending database metadata and sample data to the AI provider, the amount of information is limited by the selected
 context size. If the content exceeds this limit, DBeaver automatically shortens the prompt in two steps:
 
 1. Removes extra details (data types, keys, constraints, sample data) if all are enabled and the size is too large.
 2. If it’s still too large, trims the snapshot until it fits the context limit.
+
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 
 ## Tools and MCP
 
@@ -102,6 +109,10 @@ DBeaver supports two types of AI tools: built-in internal tools and external too
 ![](images/ai/ai-functions-settings.png)
 
 > For information on using tools, see [AI Tools & MCP](AI-Tools-and-MCP).
+
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ## Prompts
 

@@ -255,9 +255,7 @@ nav:
     - AI Assistant: AI-Smart-Assistance.md
     - Data privacy: AI-Assistance-and-Data-Privacy.md
     - Features:
-      - AI chat:
-        - AI chat: AI-chat.md
-        - Speech recognition: AI-speech-recognition.md
+      - AI chat: AI-chat.md
       - AI tools & MCP:
         - AI tools & MCP: AI-Tools-and-MCP.md
         - Data transfer actions: Data-Transfer-Actions.md

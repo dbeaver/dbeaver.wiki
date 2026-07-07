@@ -1,5 +1,5 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Affected features](#affected-features)

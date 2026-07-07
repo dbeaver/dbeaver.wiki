@@ -84,7 +84,9 @@
 - Cloud services
   - [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png 'Available only in PRO')
   - [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')
-- [AI Assistant](AI-Smart-Assistance-in-DBeaver-Community)
+- [AI Smart Assistance](AI-Smart-Assistance)
+  - [AI Chat](AI-chat)
+  - [AI Assistant settings](AI-Assistance-settings)
 - [Data transfer and schema compare](Data-transfer)
   - [Data import](Data-import)
   - [Data export](Data-export)

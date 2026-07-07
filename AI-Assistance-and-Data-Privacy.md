@@ -28,12 +28,12 @@ data privacy are as follows:
 
 In addition to these general principles, each AI provider applies its own privacy policy:
 
-| Provider             | Privacy policy                                                                                                                                                              |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **OpenAI**           | Requests are processed under the [OpenAI privacy policy](https://openai.com/policies/privacy-policy).                                                                       |
-| **GitHub Copilot**   | Copilot follows the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).                                           |
-| **Azure OpenAI**     | Operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms.            |
-| **Google Gemini**    | Data is handled according to [Gemini privacy measures](https://ai.google.dev/terms).                                                                                        |
-| **Ollama**           | Ollama follows a local-first design: all AI processing happens on your machine or a self-hosted/company server, and prompts, code, or documents never leave your computer.  |
-| **Anthropic Claude** | Requests are processed according to [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). Review their terms to understand how your data is handled.       |
-| **Amazon Bedrock**   | Requests are processed under the [AWS privacy notice](https://aws.amazon.com/privacy/).                                                                                     |
+| Provider                               | Privacy policy                                                                                                                                                              |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **OpenAI**                             | Requests are processed under the [OpenAI privacy policy](https://openai.com/policies/privacy-policy).                                                                       |
+| **GitHub Copilot**                     | Copilot follows the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).                                           |
+| **Azure OpenAI** ![](images/commercial.png 'Available only in PRO')     | Operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms.            |
+| **Google Gemini** ![](images/commercial.png 'Available only in PRO')    | Data is handled according to [Gemini privacy measures](https://ai.google.dev/terms).                                                                                        |
+| **Ollama** ![](images/commercial.png 'Available only in PRO')           | Ollama follows a local-first design: all AI processing happens on your machine or a self-hosted/company server, and prompts, code, or documents never leave your computer.  |
+| **Anthropic Claude** ![](images/commercial.png 'Available only in PRO') | Requests are processed according to [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). Review their terms to understand how your data is handled.       |
+| **Amazon Bedrock** ![](images/commercial.png 'Available only in PRO')   | Requests are processed under the [AWS privacy notice](https://aws.amazon.com/privacy/).                                                                                     |

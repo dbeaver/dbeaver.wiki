@@ -69,9 +69,9 @@ This section details the parameters that can be set only in the `dbeaver.ini`.
 |----------------------------------|---------------|-----------------|-------------------------------------------------------------|
 | `dbeaver.disable.secure.masking` | `false`       | `false`, `true` | Disables the masking of sensitive information in log files. |
 
-`<!-- PRO versions: [LE, EE, UE] start -->
+<!-- PRO versions: [LE, EE, UE] start -->
 <!--
-`
+
 #### Master password policy settings
 
 | Registry key/Variable Name       | Type              | Default value                                                                                               | Allowed values                                                                                                         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          |

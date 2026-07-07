@@ -29,4 +29,10 @@ To use OpenAI as an AI provider in DBeaver, configure it as follows:
 | **API base URL**                  | The address where requests to the AI service are sent (for example, `https://api.openai.com/v1/`). Normally this is filled automatically for the selected provider. Change it only if you use a custom endpoint.                                                             | https://api.openai.com/v1/ |
 | **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                                                                                          | disabled                   |
 
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 > **Tip**: If you use OpenAI with a model that supports tool calling, [AI tools](AI-Tools-and-MCP) are available.
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
