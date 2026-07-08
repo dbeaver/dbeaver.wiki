@@ -8,8 +8,6 @@
 <!-- END doctoc -->
 
 
-> **Note**: If you're using DBeaver Community, see the [setup guide in GitHub Wiki](https://github.com/dbeaver/dbeaver/wiki/AI-Assistance-in-DBeaver-Community#ai-command). 
-
 The AI command lets you run natural language requests directly in the SQL Editor. Just type `@ai` with your question,
 and DBeaver will generate and execute the SQL for you.
 

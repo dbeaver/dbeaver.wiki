@@ -5,6 +5,7 @@
 - [Supported providers](#supported-providers)
 - [AI Assistant features](#ai-assistant-features)
   - [Chat](#chat)
+  - [Work with SQL](#work-with-sql)
   - [Customize prompts](#customize-prompts)
   - [Best practices for prompt formulation](#best-practices-for-prompt-formulation)
 - [Disable AI Assistant](#disable-ai-assistant)
@@ -78,6 +79,14 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 
 -->
 <!-- PRO versions: [LE, EE, UE] end -->
+
+<!-- PRO versions: [CE] start -->
+### Work with SQL
+
+- [AI command](AI-command). Run AI command directly in the SQL Editor. Type command like  
+  `@ai show films in which Grace Mostel starred`, and let AI generate the SQL for you.
+
+<!-- PRO versions: [CE] end -->
 
 ### Customize prompts
 

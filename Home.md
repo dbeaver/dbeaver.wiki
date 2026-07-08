@@ -254,6 +254,7 @@ Focused on usability, DBeaver offers:
 - ## AI
   - [AI Smart Assistance](AI-Smart-Assistance)
   - [AI Chat](AI-chat)
+  - [AI Command](AI-command)
   - Settings:
     - [AI Assistant settings](AI-Assistance-settings)
     - ### Providers
