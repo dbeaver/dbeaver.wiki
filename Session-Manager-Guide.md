@@ -7,55 +7,54 @@
 <!-- END doctoc -->
 
 
-The Session Manager in DBeaver provides you with control and visibility into your sessions, allowing you to terminate,
-disconnect, view and search for sessions, as well as perform several other actions.
+The Session Manager in DBeaver lets you view, search, and manage active database sessions - including
+terminating or disconnecting them.
 
 ## Supported databases
 
 - Altibase
-- [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL)
+- [AlloyDB](Database-driver-AlloyDB-for-PostgreSQL) ![](images/commercial.png 'Available only in PRO')
 - [Db2 for LUW](Database-driver-IBM-Db2)
 - Exasol
 - Fujitsu Enterprise Postgres
 - [Greenplum](Database-driver-Greenplum)
 - [MariaDB](Database-driver-MariaDB)
-- [MongoDB](MongoDB)
+- [MongoDB](MongoDB) ![](images/commercial.png 'Available only in PRO')
 - [MySQL](Database-driver-MySQL)
-- [MySQL on Google Cloud](Database-driver-MySQL-on-Google-Cloud)
-- [Netezza](Database-driver-Netezza)
+- [MySQL on Google Cloud](Database-driver-MySQL-on-Google-Cloud) ![](images/commercial.png 'Available only in PRO')
+- [Netezza](Database-driver-Netezza) ![](images/commercial.png 'Available only in PRO')
 - [Oracle](Oracle)
 - [PostgreSQL](Database-driver-PostgreSQL)
 - [PostgreSQL on Google Cloud](Database-driver-PostgreSQL-on-Google-Cloud)
-- [Redshift](Database-driver-Amazon-Redshift)
+- [Redshift](Database-driver-Amazon-Redshift) ![](images/commercial.png 'Available only in PRO')
 - [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server)
-- [Microsoft SQL Server on Google Cloud](Database-driver-Microsoft-SQL-Server-on-Google-Cloud)
+- [Microsoft SQL Server on Google Cloud](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) ![](images/commercial.png 'Available only in PRO')
 
 ## How to use
 
 To open the Session Manager:
 
 1. In the [**Database Navigator**](Database-Navigator), navigate to your desired database.
-
 2. Go to the **Administer** section.
+
+    ![](images/ug/tools/session_manager/administer-section.png)
 
 3. Double-click on **Session Manager** or right-click and select **View Session Manager**.
 
 ![](images/ug/tools/session_manager/session-manager-editor.png)
 
-Once you have opened the **Session Manager**, you will have access to a variety of functionalities based on your database type.
-To access these functionalities, you must right-click on the desired session, or select the session and use the
-buttons in the bottom toolbar of the Editor. Here is a rundown of the buttons and their functionalities:
+Right-click a session or select it and use the toolbar buttons at the bottom of the editor. Available actions depend on your database type.
 
 | Button                          | Image                                                                      | Description                                                                            |
 |---------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | **Kill Session**                | ![](images/ug/tools/session_manager/kill-session-button.png)               | Terminates the selected session forcefully.                                            |
 | **Disconnect Session**          | ![](images/ug/tools/session_manager/disconnect-session-button.png)         | Disconnects the selected session from the server.                                      |
-| **Show Active/All Connections** | ![](images/ug/tools/session_manager/show-all-connection-button.png)        | Toggles between displaying only the active sessions and all sessions in your database. |
-| **Show Background**             | ![](images/ug/tools/session_manager/show-background-connection-button.png) | Reveals background processes that are running in the session.                          |
-| **Show Inactive**               | ![](images/ug/tools/session_manager/show-inactive-connection-button.png)   | Shows the sessions that are currently inactive in your database.                       |
-| **Refresh**                     | ![](images/ug/tools/session_manager/refresh-sessions-button.png)           | Updates the session list to reflect the current state of the database.                 |
-| **Configure Auto-Refresh**      | ![](images/ug/tools/session_manager/configure-auto-refresh-button.png)     | Allows you to set up automatic refreshing of the session list.                         |
-| **SQL Script**                  | ![](images/ug/tools/session_manager/sql-button.png)                        | Calls a SQL script that will display sessions in a table format.                       |
+| **Show Active/All Connections** | ![](images/ug/tools/session_manager/show-all-connection-button.png)        | Toggles between active sessions only and all sessions.                                 |
+| **Show Background**             | ![](images/ug/tools/session_manager/show-background-connection-button.png) | Shows background processes running in the session.                                     |
+| **Show Inactive**               | ![](images/ug/tools/session_manager/show-inactive-connection-button.png)   | Shows inactive sessions.                                                               |
+| **Refresh**                     | ![](images/ug/tools/session_manager/refresh-sessions-button.png)           | Updates the session list.                                                              |
+| **Configure Auto-Refresh**      | ![](images/ug/tools/session_manager/configure-auto-refresh-button.png)     | Sets up automatic session list refresh.                                                |
+| **SQL Script**                  | ![](images/ug/tools/session_manager/sql-button.png)                        | Runs a SQL script that displays sessions as a table.                                   |
 
 
 

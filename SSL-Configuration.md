@@ -10,14 +10,14 @@
 <!-- END doctoc -->
 
 
-DBeaver supports the ability to establish connections using Secure Socket Layer (SSL), a protocol for creating
-authenticated and encrypted links between networked computers.
+DBeaver can establish connections using Secure Socket Layer (SSL), a protocol for authenticated and encrypted
+communication between networked computers.
 
 > **Note**: SSL parameters are optional and should only be specified if required by your server configuration. 
 
 ## Setting up SSL configuration
 
-To set up **SSH**, you need to configure the following settings:
+To set up **SSL**, you need to configure the following settings:
 
 1. Start [creating a new connection](Create-Connection).
 2. Click on the plus (![](images/plus-button.png)) button and select **SSL**.
@@ -56,8 +56,8 @@ To set up **SSH**, you need to configure the following settings:
 
 ## Setting up SSL configuration via Driver properties
 
-For some databases, an alternative method to configure SSL settings is available through the **Driver properties** tab.
-This approach allows access to additional or driver-specific SSL options that may not be present in the main SSL tab:
+For some databases, you can configure SSL through the **Driver properties** tab instead. This gives access to
+driver-specific options not available in the main SSL tab:
 
 1. Select the **Driver properties** tab within the **Connection settings**.
 
@@ -77,10 +77,8 @@ settings, which can help bypass common SSL errors.
 
 ## Import custom certificates
 
-Learn how to import custom root and certificate authority (CA) certificates into DBeaver.
-See [Import custom certificates](Import-SSL-Certificates) for detailed instructions.
+See [Import custom certificates](Import-SSL-Certificates).
 
 ## Oracle SSL configuration
 
-Learn how to set up SSL connections for Oracle databases, including wallet creation and configuration steps.
-See [SSL for Oracle](SSL-Configuration-Oracle) for the full guide.
+See [SSL for Oracle](SSL-Configuration-Oracle).

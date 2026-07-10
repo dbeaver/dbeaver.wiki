@@ -60,13 +60,15 @@ Manager** from the main menu.
 
 ![](images/ug/drivers/driver-manager-view.png)
 
-| Button        | Description                                             |
-|---------------|---------------------------------------------------------|
-| **New**       | Creates a new driver configuration.                     |
-| **Copy**      | Copies the selected driver configuration.               |
-| **Edit...**   | Opens the selected driver configuration for editing.    |
-| **Delete**    | Removes the selected driver configuration from DBeaver. |
-| **Un-delete** | Restores recently deleted driver configurations.        |
+| Button        | Description                                                                                                                        |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **New**       | Creates a new driver configuration.                                                                                                |
+| **Copy**      | Copies the selected driver configuration.                                                                                          |
+| **Edit...**   | Opens the selected driver configuration for editing.                                                                               |
+| **Delete**    | Removes a custom driver configuration permanently. For built-in drivers, this only hides them from the list - they aren't deleted. |
+| **Un-delete** | Opens a list of all hidden built-in drivers. Select the ones you want to restore, the rest stay hidden. There's no time limit.     |
+
+> **Important**: Deleting a custom driver is permanent. It can't be restored.
 
 ### Add a new driver
 
@@ -83,10 +85,10 @@ necessary details to configure the driver.
 | **Driver Type**       | Specifies the type of the driver used for connecting to the database. Users typically select the appropriate driver type based on the database being connected to. For unsupported databases, the **Generic** type is often used. For more information see [section](#generic-driver) below. |
 | **Class Name**        | The fully qualified name of the Java class for the JDBC driver. This is the main class that Java uses to interact with the database. It can often be found in the driver's documentation or by inspecting the `.jar` file.                                                                   |
 | **URL Template**      | A template for the database connection URL. If left empty, you must specify the JDBC URL manually for each connection. It's recommended to provide a template to simplify connection setup. For more information see [section](#url-template) below.                                         |
-| **Default Port**      | The port number typically used by the database. This is optional and can be left blank if the port is non-standard or varies between installations.                                                                                                                                          |
+| **Default Port**      | The port number typically used by the database. DBeaver pre-fills this value when you create a new connection, but you can change it in the connection settings. This is optional and can be left blank if the port is non-standard or varies between installations.                |
 | **Embedded**          | Check this option if the database runs embedded within an application. This setting adjusts network and connection management configurations accordingly.                                                                                                                                    |
 | **No Authentication** | Indicates that the driver does not use authentication. If selected, user and password input fields will be hidden in connection dialogs.                                                                                                                                                     |
-| **Category**          | Used to group drivers within DBeaver. This field is deprecated but may still appear in some versions of the software.                                                                                                                                                                        |
+| **Category**          | Used to group drivers within DBeaver. This field is deprecated but may still appear in some versions of the software.                                                                                                                                                               |
 | **ID**                | A system-generated unique identifier for the driver. This is usually auto-filled.                                                                                                                                                                                                            |
 | **Description**       | A brief description of the driver.                                                                                                                                                                                                                                                           |
 
@@ -112,6 +114,12 @@ be: `jdbc:postgresql://{host}:{port}/{database}`
 
 > For more information on the available variables, see [Pre-configured variables](Pre-configured-Variables).
 
+The template only covers connection basics like host, port, and database. If your driver supports additional JDBC
+URL properties (such as `ssl=true` or `serverTimezone=UTC`), append them manually to the URL on the
+[connection configuration page](Create-Connection).
+
+> **Tip**: SSL certificates aren't configured at the driver level. Learn more how to configure [SSL Configuration](SSL-Configuration).
+
 ### Libraries
 
 The Libraries tab displays a list of `.jar` files, binary libraries (such as `.dll` or `.so` files), and other files necessary
@@ -136,14 +144,19 @@ Click the **Find Class** button, and DBeaver will list all available driver clas
 there is only one driver class per driver, but if multiple classes are listed, you should consult the driver's
 documentation to identify the correct one.
 
+> **Tip**: If a connection using this driver fails with an error like "Most likely required jar files are missing,"
+> one of the driver's dependent `.jar` files is missing from the **Libraries** tab. Add the missing file and try again.
+> The same message can also appear if a `.jar` was built for a newer Java version than the one running DBeaver.
+> If all the files are present and the error persists, check the driver's required Java version.
+
 #### Maven artifacts
 
 DBeaver can download driver `.jars` from the Maven repository, a global collection of Java libraries. If your database
 driver is listed in this public repository, you can use this feature. Maven artifacts are useful because they let you
 see all driver versions and change the driver version during runtime without reconfiguring driver properties.
 
-> For additional information,
-> see [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver).
+> For information on updating or changing the driver version, see [How to update driver version](FAQ#how-to-update-driver-version).
+> For additional information, see [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver).
 
 ### Driver properties
 
@@ -226,8 +239,9 @@ settings for performance optimization or to correct structural issues.
 
 ### Saving the driver and adding a connection
 
-Once you have completed configuring your driver, click the **Ok** button to save the settings. You are now ready to
-[Create a connection](Create-Connection).
+Once you have completed configuring your driver, click the **Ok** button to save the settings.
+
+To verify it works, [create a connection](Create-Connection) and use **Test Connection**.
 
 ## Driver configuration file
 

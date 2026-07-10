@@ -46,7 +46,7 @@ license managers, monitor usage, and reassign a license.
 
     Therefore, you need to import your license key from your personal account on our site https://dbeaver.com/signin/.
 
-2. [Insert the copied license key](#activate-license) to License Manager in DBeaver
+2. [Insert the copied license key](#activate-paid-subscription) to License Manager in DBeaver
 
 ## Import from the personal account
 
@@ -72,7 +72,7 @@ license managers, monitor usage, and reassign a license.
 
         ![](images/license/lic-download.png)
 
-5. [Insert the copied license key](#activate-license) to License Manager in DBeaver
+5. [Insert the copied license key](#activate-paid-subscription) to License Manager in DBeaver
 
 ## Activate paid subscription
 
