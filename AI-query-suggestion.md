@@ -11,7 +11,7 @@ the [SQL Editor](SQL-Editor) and shows suggestions as ghost text.
 
 ## Using AI query suggestion
 
-1. Enable AI query suggestion in the [SQL Competition](AI-Assistance-settings#sql-completion) preferences.
+1. Enable AI query suggestion in the [SQL Completion](AI-Assistance-settings#sql-completion) preferences.
 2. Start writing a query in the SQL Editor.
 3. Add a comment above the query to guide the AI.
 

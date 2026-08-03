@@ -2,7 +2,7 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-  - [Buy a Microsoft Store subscription](#buy-a-microsoft-store-subscription)
+- [Buy a Microsoft Store subscription](#buy-a-microsoft-store-subscription)
 - [Troubleshooting](#troubleshooting)
   - [Purchased add-on is not detected](#purchased-add-on-is-not-detected)
   - [Try that again error](#try-that-again-error)
@@ -19,7 +19,7 @@ options:
 - **DBeaver standard license** - [import](How-to-Import-License) an existing license or start
   a [trial](https://dbeaver.com/trial/)
 
-### Buy a Microsoft Store subscription
+## Buy a Microsoft Store subscription
 
 1. Click **Monthly subscription** or **Yearly subscription**.
 2. In the Microsoft Store, confirm your payment method and click **Buy now**.

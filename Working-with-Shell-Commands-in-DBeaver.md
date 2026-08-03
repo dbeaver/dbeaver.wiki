@@ -7,8 +7,8 @@
   - [Command Window](#command-window)
   - [Settings](#settings)
 - [Examples](#examples)
-  - [Example 1 - Backup PostgreSQL Database Before Disconnect](#example-1---backup-postgresql-database-before-disconnect)
-  - [Example 2 - Run a Script After Connect](#example-2---run-a-script-after-connect)
+  - [Backup PostgreSQL Database Before Disconnect](#backup-postgresql-database-before-disconnect)
+  - [Run a Script After Connect](#run-a-script-after-connect)
 <!-- END doctoc -->
 
 
@@ -21,9 +21,11 @@ examples.
 
 To configure and use shell commands in DBeaver, follow these steps:
 
-1. Right-click on the database connection and select **Edit Connection**.
+1. Start [creating a new connection](Create-Connection).
+2. In the connection creation wizard, navigate to **Connection details -> Shell Commands** to configure shell commands.
 
-2. In the **Connection details** window, navigate to the **Shell commands** section.
+> Alternatively, if the connection is already created, right-click it and select **Edit Connection**, then go to 
+**Connection settings -> Initialization -> Shell Commands**.
 
 ![](images/shell-scripts.png)
 
@@ -66,16 +68,17 @@ For more information on the variables that can be used in commands, click on the
 
 Here are some examples of how you can utilize **Shell commands** in DBeaver:
 
-### Example 1 - Backup PostgreSQL Database Before Disconnect
+### Backup PostgreSQL Database Before Disconnect
 
 1. **Event**: Select **Before Disconnect**.
-
 2. **Command Window**: Enter the following command:
-```shell
-pg_dump -U username -h hostname -p port -F c -b -v -f /path/to/backup.sql database_name
-```
-Replace `username`, `hostname`, `port`, `database_name`, and `/path/to/backup.sql` with your PostgreSQL credentials and 
-the desired backup file path.
+
+    ```shell
+    pg_dump -U username -h hostname -p port -F c -b -v -f /path/to/backup.sql database_name
+    ```
+   
+    Replace `username`, `hostname`, `port`, `database_name`, and `/path/to/backup.sql` with your PostgreSQL credentials and 
+    the desired backup file path.
 
 3. **Settings**: You may want to check **Show Process Panel** to see the progress of the backup.
 
@@ -83,17 +86,18 @@ This command will create a custom-format dump of the specified PostgreSQL databa
 before disconnecting, you can ensure that your database is backed up automatically each time you disconnect, providing
 an extra layer of security for your data.
 
-### Example 2 - Run a Script After Connect
+### Run a Script After Connect
 
 You can execute a specific script right after connecting to the database to automate routine tasks. Here's an example:
 
 1. **Event**: Select "After Connect."
-
 2. **Command Window**: Enter the following command:
-```shell
-sh /path/to/your_script.sh
-```
-Replace `/path/to/your_script.sh` with the actual path to the script you want to run.
+
+    ```shell
+    sh /path/to/your_script.sh
+    ```
+   
+    Replace `/path/to/your_script.sh` with the actual path to the script you want to run.
 
 3. **Settings**: You may want to set **Wait for Process to Finish (ms)** to ensure that the script completes before
    proceeding with other tasks.
