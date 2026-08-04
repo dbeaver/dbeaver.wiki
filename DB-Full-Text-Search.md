@@ -2,27 +2,37 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Use full text search](#use-full-text-search)
+- [Search settings](#search-settings)
 <!-- END doctoc -->
 
 
-## Use full text search
+Full-text search finds specific values stored inside your table data, across one or more connections, without writing a
+SQL query.
 
-To do a full text search in the database, click the arrow next to the Search icon in the main toolbar and then click **File Search** on the dropdown menu:
+To search database content, select the **Search** button (![](images/erd/buttons/search-button.png)) on the
+main toolbar, or the arrow next to it, then the **DB Full-Text** tab in the Search window.
 
-![](images/ug/Full-Text-Search-menu.png)
+![](images/ug/search/full-text-search-menu.png)
 
-Alternatively, you can click the **Search** button on the main menu and then click the **DB Full-Text** tab in the Search window:
+## Search settings
 
-![](images/ug/Full-Text-Search-window.png)
+Expand the tree in **Databases** and select the checkboxes next to the connections or database objects to search, enter
+your search text in the **String** field, and refine the search with these settings:
 
-Now you need to choose the database connection or database objects against which to run the search – expand the tree in the **Databases** field to the database connections level or further down and select the checkboxes next to the required connections or database objects.  
-> **Note**: The **Search** button is enabled only when you select the right level of checkboxes – database connections or lower nodes.
+| Setting                   | Description                                                                                                        |
+|---------------------------|--------------------------------------------------------------------------------------------------------------------|
+| Max rows                  | Set the maximum number of rows to search per table. Setting this too high can slow the search down (10 by default) |
+| Case-sensitive            | Match the exact case of your search text                                                                           |
+| Fast search (indexed)     | Search only in indexed columns, and skip columns that aren't indexed                                               |
+| Search in numbers         | Include numeric columns; your search text must be a number to match                                                |
+| Search in LOBs            | Include BLOB, CLOB, and other binary columns; this can slow the search down                                        |
+| Search in foreign objects | Include foreign tables and database links; this can affect performance                                             |
 
-You can apply a case-sensitive search, fast search and search in numbers and LOBs.
+> **Note**: The **Search** button is enabled only after you select connections or database objects in the **Databases**
+> tree - not a higher-level node such as a group of connections.
 
-After you click **Search**, the results will open in [Search](Search-Tool) view:
+Select **Search**. The results open in a [Search](Search-Tool) view:
 
-![](images/ug/Search-results-view.png)
+![](images/ug/search/full-text-search-results-view.png)
 
-Double-clicking a row in the Search view opens the respective object in a dedicated [Database Object editor](Database-Object-Editor).
+Double-click a row in the Search view to open the object in a dedicated [Database Object editor](Database-Object-Editor).

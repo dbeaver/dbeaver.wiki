@@ -24,6 +24,8 @@ DBeaver supports the following operating systems:
 - **macOS**: macOS 11 or later versions.
 - **Linux**: Most modern distributions.
 
+> Download DBeaver from [dbeaver.com](https://dbeaver.com/download/).
+
 ## Windows and MacOS installer
 
 The installer distribution is the recommended method for installing DBeaver on Windows and MacOS. It includes all

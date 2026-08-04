@@ -179,10 +179,11 @@ Focused on usability, DBeaver offers:
   - [Project security](Project-security) ![](images/commercial.png 'Available only in PRO')
   - [Project explorer](Project-Explorer)
 - ## [Search](Search-Tool)
-  - [Data search](Data-Search)
-  - [Database full text search](DB-Full-Text-Search)
+  - [Find in results](Data-Search)
+  - [Database full-text search](DB-Full-Text-Search)
   - [Database metadata search](DB-Metadata-Search)
   - [File search](File-Search)
+  - [Git search](Git-Search) ![](images/commercial.png 'Available only in PRO')
 - ## [Properties Editor](Properties-Editor)
 - ## [Data Editor](Data-Editor)
   - ### Viewing and editing data

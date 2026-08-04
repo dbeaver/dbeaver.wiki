@@ -24,6 +24,8 @@ committing changes, and pulling updates.
 DBeaver's Git support is built on the Eclipse platform. For advanced Git functionalities like branching, and merging
 conflicts, refer to the [Eclipse EGit documentation](https://github.com/eclipse-egit/egit/wiki/User-Guide).
 
+> For information on searching commit history, see [Git search](Git-Search).
+
 ## Create and share a Project repository
 
 To share an existing project, follow these steps:

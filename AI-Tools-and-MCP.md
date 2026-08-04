@@ -39,6 +39,7 @@ AI tools are available only with providers that support tool calling:
 - [OpenAI](AI-integration-with-OpenAI)
 - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
 - [Google Gemini](AI-integration-with-Google-Gemini)
+- [Ollama](AI-integration-with-Ollama)
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
 - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
 

@@ -173,10 +173,11 @@ nav:
         - Project explorer: Project-Explorer.md
     - Search:
         - Search: Search-Tool.md
-        - Data search: Data-Search.md
-        - Full-text search database: DB-Full-Text-Search.md
-        - Metadata search: DB-Metadata-Search.md
+        - Find in results: Data-Search.md
+        - Database full-text search: DB-Full-Text-Search.md
+        - Database metadata search: DB-Metadata-Search.md
         - File search: File-Search.md
+        - Git search: Git-Search.md
   - Properties Editor: Properties-Editor.md
   - Data Editor:
     - Data Editor: Data-Editor.md

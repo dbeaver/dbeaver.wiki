@@ -2,89 +2,102 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Local Client configuration for Windows](#local-client-configuration-for-windows)
-- [Local Client configuration for Mac and Linux](#local-client-configuration-for-mac-and-linux)
-  - [Find a database installation path](#find-a-database-installation-path)
-  - [Configure a local client in DBeaver on Mac and Linux](#configure-a-local-client-in-dbeaver-on-mac-and-linux)
+- [Add a client home](#add-a-client-home)
+- [Find the installation path](#find-the-installation-path)
+  - [Windows](#windows)
+  - [macOS and Linux](#macos-and-linux)
 <!-- END doctoc -->
 
 
-This article provides instructions on how to configure a local database client for use with DBeaver.
+This article shows you how to configure a local database client for DBeaver.
 
-A local client refers to the database client software installed on your machine, allowing DBeaver to interact with your
-databases. This local installation is necessary for specific features like native [backup and restore](Backup-Restore) operations.
+A local client is a set of command-line tools that ship with your database, such as `mysqldump` and `mysql` for MySQL,
+or `pg_dump`, `pg_dumpall`, and `psql` for PostgreSQL. They're usually installed with the database server, but you can
+also install them separately.
 
-Key points to consider:
+DBeaver uses a JDBC driver for everyday tasks like browsing data, running queries, and editing tables, so a
+local client isn't required. You only need one when using native tools, such as [backup and restore](Backup-Restore)
+or running SQL scripts through the native client. If you start one of those tools without a client configured,
+DBeaver reports that the local client is not specified for the connection.
 
-* In the **Community Edition** of DBeaver on Windows, local clients are downloaded from the internet when a remote client is selected in the       **Local Client** options, typically during the first usage of database-specific tools such as backup, or restore functions.
-* Windows users with the [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition),
-  or [Team](https://dbeaver.com/dbeaver-team-edition) editions enjoy a simplified process, as many local clients come
-  pre-included with the software.
-* Mac and Linux users may need to perform additional steps to configure the local client. The exact procedure will vary
-  depending on the system setup.
+> **Tip**: "Local" means the client runs on your machine, not that the database is local. These tools work with remote
+> databases too, as long as the client version is compatible with the server.
 
-## Local Client configuration for Windows
+Before you start:
 
-Upon initial configuration, DBeaver will attempt to automatically identify the paths to local database clients in the
-Windows environment. If this process is unsuccessful, manual path configuration may be necessary.
+<!-- PRO versions: [CE] start -->
+- In the **Community Edition** on Windows, local clients download from the internet when you select a remote client in
+  the **Local Client** options, usually the first time you run a tool like backup or restore.
+<!-- PRO versions: [CE] end -->
+- Windows users on the [Enterprise](Enterprise-Edition), [Ultimate](Ultimate-Edition),
+  or [Team](https://dbeaver.com/dbeaver-team-edition) editions have it easier, since many local clients ship with the
+  software.
+- On macOS and Linux, the client never ships with DBeaver. If it isn't detected, install it or point
+  DBeaver to it by hand. See [Find the installation path](#find-the-installation-path).
 
-## Local Client configuration for Mac and Linux
+## Add a client home
 
-On macOS, DBeaver actively tries to find local database tools automatically, covering a range of installations without
-requiring specific configurations from the user.
+1. [Create a new connection](Create-Connection) and pick your database, for example MySQL. The **Connect to a
+   database** wizard opens.
+2. Open the **Advanced** tab.
 
-> **Tip**:
-> 
-> - **For PostgreSQL on macOS**: Installing the `libpq` package may help DBeaver automatically detect the client.
-    Use `brew install libpq` in your terminal.
-> - **For MySQL Users on macOS**: To facilitate automatic client detection by DBeaver, consider adding
-    the `mysql-client` package. This can be done using the command `brew install mysql-client` in the terminal.
+    ![](images/ug/local-client-configuration.png)
 
-If you encounter any issues with automatic detection, or if you're on a Linux system, follow the subsequent manual
-configuration steps below.
+3. Open the **Local Client** dropdown. If DBeaver detected a client, it's selected automatically. Otherwise,
+   choose **Browse...** at the bottom of the list.
+4. In the **Database Client Homes** dialog, select **Add Home**, choose the client's installation folder, and select
+   **OK**. On macOS, press <kbd>Command+Shift+G</kbd> in the file dialog to paste a path directly.
 
-### Find a database installation path
+    > **Tip**: Don't know the path? Find it first in [Find the installation path](#find-the-installation-path) below.
 
-To find the installation path for the local client of a database in DBeaver, follow these general guidelines:
+    <div></div>
 
-* **For MySQL**: Use `mysqldump` as a keyword in your search command. This utility is often located in the `bin`
-  directory of the MySQL installation.
-* **For PostgreSQL**: Substitute `mysqldump` with `pg_dump` when conducting your search. Like MySQL, this command should
-  be in the `bin` directory of the PostgreSQL installation path.
+    > **Important**: Point to the installation folder that contains `bin`, not to `bin` itself or to an executable. For
+    > example, use `/opt/homebrew/Cellar/mysql-client/9.6.0`, not `/opt/homebrew/Cellar/mysql-client/9.6.0/bin/mysqldump`.
 
-These instructions are applicable to the most commonly used databases, MySQL and PostgreSQL.
+5. Check that the **Local Client** dropdown now shows the client you added, then select **Finish** to create the
+   connection.
+
+> **Tip**: You can also change the client later for an existing connection: select it, open **Edit Connection**
+> (or press <kbd>F4</kbd>), and find the same client selector.
+
+## Find the installation path
+
+DBeaver looks for clients automatically, so you often won't need this. If a client isn't detected, find its
+installation folder here, then add it using the steps above.
+
+### Windows
+
+1. Open Command Prompt.
+2. Use `where /R` to search the drive. For MySQL, search for `mysqldump.exe`. For PostgreSQL, search for
+   `pg_dump.exe`:
+
+    ```
+    where /R C:\ mysqldump.exe
+    ```
+
+    Scanning the whole drive can take a few minutes.
+
+3. The command prints the full path. For example: `C:\Program Files\MySQL\MySQL Server 8.1\bin\mysqldump.exe`
+
+> **Tip**: You can also find it visually. In File Explorer, open the database's program folder under `C:\Program Files`
+> and check its `bin` folder for `mysqldump.exe` or `pg_dump.exe`.
+
+### macOS and Linux
 
 1. Open your terminal.
-
-2. Use the `find` command to locate the MySQL installation:
+2. Use the `find` command to locate the client. For MySQL, search for `mysqldump`. For PostgreSQL, search for `pg_dump`:
 
     ```
-    find / -name "mysqldump" 2>/dev/null
+    find /usr /opt -name "mysqldump" 2>/dev/null
     ```
 
-3. Upon successful execution, the terminal will output the path to your MySQL installation. For
-   example: - `/usr/local/mysql-8.1.0-macos13-arm64/bin/mysqldump`
+3. The terminal prints the path. The location depends on your system:
 
-4. Copy this path for use in the next steps of the configuration process.
+    - **macOS**: `/usr/local/mysql-8.1.0-macos13-arm64/bin/mysqldump`
+    - **Linux**: `/usr/bin/mysqldump`, or something like `/usr/lib/postgresql/16/bin/pg_dump` for PostgreSQL
 
-### Configure a local client in DBeaver on Mac and Linux
-
-1. Open DBeaver.
-
-2. Right-click on the respective database and navigate to **Edit Connection Settings**.
-
-3. Find the **Local Client** section and click on the **Browse** button that appears next to it.
-
-4. Click the **Add Home** button to add a new client path.
-
-5. For Mac users, press <kbd>Command+Shift+G</kbd> to open the prompt for path input. For Linux users, enter the path
-   directly into the file selection dialog.
-
-6. Input the MySQL path location found earlier and confirm. Make sure to input the path up to the database version folder, omitting `/bin/mysql`.
-
-   For example, if the path found is `/usr/local/mysql-8.1.0-macos13-arm64/bin/mysqldump`,
-   input `/usr/local/mysql-8.1.0-macos13-arm64/`.
-
-7. After inputting the corrected path, click the **Open** button to select the path.
-
-8. Click the **OK** button to finalize the local client configuration.
+If the search returns nothing, the client isn't installed yet. On macOS, install it through Homebrew -
+`brew install libpq` for PostgreSQL or `brew install mysql-client` for MySQL. Both are keg-only, so Homebrew doesn't
+add them to your `PATH`. Run `brew --prefix libpq` to get the installation folder, then add it as a client home using
+the steps above.

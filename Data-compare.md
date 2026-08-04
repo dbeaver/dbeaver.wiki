@@ -4,7 +4,10 @@
 <!-- START doctoc -->
 #### Table of contents
 - [How it works](#how-it-works)
-- [Open the Data Compare wizard](#open-the-data-compare-wizard)
+- [Start a comparison](#start-a-comparison)
+  - [Compare two tables](#compare-two-tables)
+  - [Compare fresh query results](#compare-fresh-query-results)
+  - [Compare results you already ran](#compare-results-you-already-ran)
 - [Manage compared objects](#manage-compared-objects)
   - [Add a source and assign a target](#add-a-source-and-assign-a-target)
   - [Remove a pair](#remove-a-pair)
@@ -27,53 +30,91 @@ You can compare:
 
 - **Two tables** - select a pair and compare them directly.
 - **Multiple tables** - select several tables at once and assign each a target to compare against.
-- **Query results** - use a `SELECT` query as a source or target instead of a table.
+- **Query results** - compare the output of a `SELECT` query, run fresh or reuse the rows already loaded in a result set.
 
 > You can compare objects from the same or different databases, or even between different Relational Database Management
 > Systems (RDBMS), such as PostgreSQL and MySQL.
 
 ## How it works
 
-1. [Open the wizard](#open-the-data-compare-wizard) - select your tables or queries
+1. [Start a comparison](#start-a-comparison) - select your tables or queries
 2. [Manage compared objects](#manage-compared-objects) - add pairs, assign source and target
 3. [Map columns](#column-mapping) - match columns between source and target
 4. [Configure keys](#keys-configuration) - set which columns identify each row
 5. [Adjust settings](#compare-settings) - set limits, output format, and export options
 6. [View results](#viewing-the-results) - explore differences and export the SQL diff
 
-## Open the Data Compare wizard
+## Start a comparison
 
-1. Select the objects you want to compare:
+How you start Data Compare decides what you compare and whether DBeaver reads the data fresh or reuses rows
+you already have. Pick the scenario that matches your goal:
 
-    - from the [Database Navigator](Database-Navigator):
+| Goal                              | Where to start          | What gets compared                             |
+|-----------------------------------|-------------------------|------------------------------------------------|
+| Compare two tables                | Database Navigator      | Data is read fresh when the compare runs       |
+| Compare fresh query results       | SQL Editor              | The query runs when the compare starts         |
+| Compare results you already ran   | Data Editor result set  | The rows already loaded in the grid, no re-run |
 
-        > **Tip**: You can select more than two objects.
-   
-        1. Open the context menu, navigate to Compare/Migrate
+### Compare two tables
 
-            ![](images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
-   
-        2. Choose an option:   
+Start from the [Database Navigator](Database-Navigator).
 
-            - **Data Compare** - opens the wizard with the selected objects added as **source** inputs. You then assign
-              a **target** table or query for each source.
-            - **Data Compare between Selection** - opens the wizard with the two selected objects prefilled as a
-              source-target pair.
+> **Tip**: You can select more than two objects.
 
-            > **Note**: **Data Compare between Selection** option is available only when exactly two objects are selected.
+1. Select the tables, open the context menu, and go to Compare/Migrate.
 
-    - From the [SQL Editor](SQL-Editor):
+    ![](images/ug/tools/data-compare/select-tables-from-Database-Navigator.png)
 
-        1. Open the SQL Editor and write a `SELECT` query
+2. Choose an option:
 
-            ![](images/ug/tools/data-compare/data-compare-from-sql-editor.png)
-      
-        2. Select the query, open the context menu, and choose **Execute -> Data Compare from query**.
+    - **Data Compare** - opens the wizard with the selected tables as **source**. You then assign a **target** table
+      or query for each source.
+    - **Data Compare between Selection** - opens the wizard with the two selected tables prefilled as a source-target
+      pair.
 
-    > **Tip**: You can also start the compare through AI by sending a short request in AI chat.
-    > See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+        > **Note**: **Data Compare between Selection** is available only when you select exactly two objects.
 
-2. The Data Compare wizard opens.
+### Compare fresh query results
+
+Start from the [SQL Editor](SQL-Editor) when you want the query to run as part of the comparison.
+
+1. Write a `SELECT` query.
+
+    ![](images/ug/tools/data-compare/data-compare-from-sql-editor.png)
+
+2. Select the query, open the context menu, and choose **Execute -> Data Compare from query**.
+
+The query runs when the compare starts, so you always compare current data. You can select up to two queries at once -
+each one comes in as a separate source, and you assign a target for each.
+
+> **Tip**: You can also start the compare through AI by sending a short request in AI chat.
+> See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+
+### Compare results you already ran
+
+Start from a result set in the [Data Editor](Data-Editor) when you've already run a query and want to compare those
+exact rows without running anything again. This is handy for checking data before and after a change, or for lining up
+two queries you've already executed.
+
+1. Right-click anywhere in the result grid.
+2. Point to **Data Compare to...**.
+3. Do one of the following:
+
+    - Select **Choose...** to open the wizard with the result set as **source**. You then pick a **target** table or
+      query.
+    - If another result tab is open in the same SQL Editor, select it from the submenu to compare the two result sets
+      directly. Both sides use their already-loaded rows, and the wizard opens with source and target set.
+
+> **Warning**: The comparison uses only the rows already fetched into the grid. If the result set loads lazily and you
+> haven't scrolled to the end, the unfetched rows are left out. Load all rows first when you need a complete comparison.
+
+<div></div>
+
+> **Note**: Data Compare started this way uses the rows already loaded in the grid, not a fresh run of the query. If you
+> save the comparison as a task, the task stores the query itself, so the next run executes it fresh instead of reusing
+> the cached rows.
+
+Once you start the comparison, the Data Compare wizard opens.
 
 ![](images/ug/tools/data-compare/data-compare-wizard.png)
 
