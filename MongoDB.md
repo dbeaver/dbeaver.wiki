@@ -74,12 +74,12 @@ The page of the connection settings requires you to fill in specific fields to e
 #### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with MongoDB database. This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
@@ -178,7 +178,7 @@ db.test_col.find()
 ```
 
 > **Note**: Scripts will be executed in the current database. You can not set an explicit database name in your query. 
-> The current database can be changed on the SQL Editor toolbar or on the [Database Navigator](Database-Navigator).  
+> The current database can be changed on the SQL Editor toolbar or on the [Connections](Database-Navigator).  
 
 #### Executing SQL
 

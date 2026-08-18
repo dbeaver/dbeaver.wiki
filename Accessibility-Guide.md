@@ -13,7 +13,7 @@ DBeaver offers you the ability to use most of its features with a keyboard and s
   - [Shortcuts](#shortcuts)
   - [Colors and fonts](#colors-and-fonts)
 - [DBeaver Views and Wizards](#dbeaver-views-and-wizards)
-  - [Database Navigator](#database-navigator)
+  - [Connections](#connections)
   - [New Connection](#new-connection)
   - [Object Properties](#object-properties)
   - [SQL Editor](#sql-editor)
@@ -35,7 +35,7 @@ To change the screen reader in DBeaver, navigate to **Window -> Preferences -> U
 
 ### Structure and navigation
 
-DBeaver is an application consisting of many parts, so-called Views, such as [**Database Navigator**](Database-Navigator), [**SQL Editor**](SQL-Editor), [**Data Editor**](Data-Editor), etc.
+DBeaver is an application consisting of many parts, so-called Views, such as [**Connections**](Database-Navigator), [**SQL Editor**](SQL-Editor), [**Data Editor**](Data-Editor), etc.
 A [**Toolbar**](Application-Window-Overview#toolbar) with many buttons inside each [**View**](Application-Window-Overview#main-area) and horizontal and vertical tabs allows you to switch between **Views** and inside them.
 
 **Main navigation shortcuts**
@@ -61,7 +61,7 @@ Most of DBeaver's functions are accessible through special shortcuts. You can fi
 
 **Themes**: DBeaver supports theme customization to enhance your user experience. Among the available options, DBeaver provides integration for the High-Contrast theme native to Windows systems. For more details on this and other themes, see our comprehensive [theme guide](User-Interface-Themes).
 
-**Fonts**: To change fonts in DBeaver, navigate to **Window -> Preferences –> User Interface -> Appearance -> Color and fonts**, and open DBeaver fonts. The **Main font** allows you to change the font family, size, and color in most elements of DBeaver's interface, including the **Database Navigator** and the **Data Grid**. The Monospace font changes the font in the **SQL Editor** and other **Views** with monospaced fonts.
+**Fonts**: To change fonts in DBeaver, navigate to **Window -> Preferences –> User Interface -> Appearance -> Color and fonts**, and open DBeaver fonts. The **Main font** allows you to change the font family, size, and color in most elements of DBeaver's interface, including the **Connections** and the **Data Grid**. The Monospace font changes the font in the **SQL Editor** and other **Views** with monospaced fonts.
 
 **Data Colorization**: You can [color rows in the **Data Grid**](Data-View-and-Format#coloring-rows-by-data-types) by following some rules or even by [selecting colors for particular data types](Data-View-and-Format#coloring-rows-by-data-types).
 
@@ -69,14 +69,14 @@ Most of DBeaver's functions are accessible through special shortcuts. You can fi
 
 Let's see some comments on using the most popular **Views** in DBeaver with the keyboard and screen reader.
 
-### Database Navigator
+### Connections
 
-In the **Database Navigator**, you can view and open all the database connections and objects inside them. You can move between database objects and open nodes using arrows.
+In the **Connections**, you can view and open all the database connections and objects inside them. You can move between database objects and open nodes using arrows.
 
  - To view object properties, use <kbd>F4</kbd>.
  - To open **SQL Editor** associated with the selected object, use <kbd>F3</kbd>.
 
-[See all **Database Navigator** shortcuts](Shortcuts#database-navigator)
+[See all **Connections** shortcuts](Shortcuts#database-navigator)
 
 ### New Connection
 
@@ -96,7 +96,7 @@ The [**Properties Editor**](Properties-Editor) is used to see all the informatio
 
 ### SQL Editor
 
-The [**SQL Editor**](SQL-Editor) allows you to create and execute SQL scripts associated with a database connection. To open the **SQL Editor**, focus on the connection or table in the **Database Navigator** and press <kbd>F3</kbd>. To execute the SQL script under the cursor, press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
+The [**SQL Editor**](SQL-Editor) allows you to create and execute SQL scripts associated with a database connection. To open the **SQL Editor**, focus on the connection or table in the **Connections** and press <kbd>F3</kbd>. To execute the SQL script under the cursor, press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 
 - [See **SQL Editor** shortcuts](Shortcuts#sql-editor)
 

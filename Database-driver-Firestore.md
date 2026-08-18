@@ -70,12 +70,12 @@ The connection settings page requires you to fill in specific fields to establis
 ### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Firestore connection. This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
@@ -109,7 +109,7 @@ Firestore organizes data into collections, which are containers for documents. A
 subcollections, enabling a hierarchical structure for data organization.
 
 The process for managing Firestore collections mirrors the familiar experience of creating and handling objects in the
-[Database Navigator](Database-Navigator).
+[Connections](Database-Navigator).
 
 ### Creating a Subcollection
 

@@ -5,7 +5,7 @@
 - [Creating a new database connection](#creating-a-new-database-connection)
   - [Use the New Connection Wizard](#use-the-new-connection-wizard)
   - [Use the Menu Bar](#use-the-menu-bar)
-  - [Use the Database Navigator](#use-the-database-navigator)
+  - [Use the Connections](#use-the-connections)
   - [Connection states overview](#connection-states-overview)
   - [Tips](#tips)
 - [Connection management](#connection-management)
@@ -27,7 +27,7 @@ one of the following:
 ### Use the New Connection Wizard
 
 - Click the **New Connection Wizard** button ![](images/ug/new-connection-wizard-button.png) in the [**Toolbar**](Application-Window-Overview#toolbar) or in
-  the [**Database Navigator**](Database-Navigator) view toolbar.
+  the [**Connections**](Database-Navigator) view toolbar.
 
 ![](images/ug/Wizard-select-connection.png)
 
@@ -50,9 +50,9 @@ After selecting the required driver, click **Next**.
 - Click **File** -> **New** -> **DBeaver** and then, in the wizard, click **Database connection** and then
   click **Next**.
 
-### Use the Database Navigator
+### Use the Connections
 
-- Right-click in the **Database Navigator** window area and select **Create** -> **Connection**.
+- Right-click in the **Connections** window area and select **Create** -> **Connection**.
 
 ### Connection states overview
 
@@ -84,10 +84,10 @@ see [Disable multiple connections opening for MFA authentication](Separate-Conne
 
 ## Connection management
 
-In DBeaver, connections are managed within the **Database Navigator** and **Projects** views. Here, you can:
+In DBeaver, connections are managed within the **Connections** and **Projects** views. Here, you can:
 
 - **Edit Connections**: Refine connection details ([Editing Connections](Edit-Connection)).
-- **Rename/Delete**: Manage connections via context menu ([Database Navigator](Database-Navigator)).
+- **Rename/Delete**: Manage connections via context menu ([Connections](Database-Navigator)).
 - **Connect/Disconnect**: Engage or disengage database connections ([Connect to Database](#creating-a-new-database-connection) | [Disconnect from Database](Disconnect-from-Database)).
 
 ## Configuring Connection Settings
@@ -116,7 +116,7 @@ If necessary, you can specify advanced settings. See the [Advanced Settings](#ad
 ### Testing and Finalizing the Connection
 
 - **Test the Connection**: Click **Test Connection** to verify if the connection works.
-- **Finish**: Click **Finish**. The connection appears in the connections tree in the **Database Navigator**.
+- **Finish**: Click **Finish**. The connection appears in the connections tree in the **Connections**.
 
 By following these instructions, you can configure and establish a connection to your desired database within DBeaver.
 
@@ -154,7 +154,7 @@ DBeaver supports various cloud-based secret providers to retrieve database crede
 | **Connection name**                    | Assign a specific name to the connection for easier identification. You can use variables in [SQL Editor](SQL-Editor), all connection parameters and in the driver properties.                                                                                                                              |
 | **Connection type**                    | Use [connection types](Connection-Types) to reflect environments like **Development**, **Test**, or **Production**. **Development** is the default type for new connections. You can also create your own with custom behavior and colors.                                                                  |
 | **Descriptions**                       | Add descriptions for your connection for better understanding.                                                                                                                                                                                                                                                 |
-| **Navigator view**                     | Customize the [navigator view settings](Database-Navigator#simple-and-advanced-view).                                                                                                                                                                                                                       |
+| **Connections view**                     | Customize the [Connections view settings](Database-Navigator#simple-and-advanced-view).                                                                                                                                                                                                                       |
 | **Connection folder**                  | [Organize](Database-Navigator#group-database-objects-in-folders) your connections by placing them in specific folders.                                                                                                                                                                                      |
 | **Security**                           | Control what the connection is allowed to do. You can make the connection read-only, restrict data edits, block structural changes, disable script execution, and prevent data imports. Useful for production and shared environments. [Learn more](Managing-security-restrictions-for-database-connection) |
 | **Filters**                            | Limit which database objects are visible. You can include or exclude schemas, tables, views, or other objects using name patterns. Filters can be local to one object or global for all objects of the same type. [Learn more](Configure-Filters)                                                           |

@@ -27,7 +27,7 @@ Projects in the system are displayed in a tree format and all have the same high
 
 | Section         | Description                                                                                                                                                  |
 |-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Connections** | Repeat the content of the Database Navigator view for this project. Perform the same actions over the objects of the databases as in the Database Navigator. |
+| **Connections** | Repeat the content of the Connections view for this project. Perform the same actions over the objects of the databases as in the Connections. |
 | **Bookmarks**   | Contains [bookmarks](Bookmarks) – shortcuts to database objects.                                                                                          |
 | **Diagrams**    | Contains [Diagrams](ER-Diagrams) that you can drag-and-drop here from other folders.                                                                      |
 | **Scripts**     | Contains [scripts](SQL-Editor) that you can drag-and-drop here from other folders.                                                                        |
@@ -54,12 +54,12 @@ upper-right corner of the window. The view menu contains the following items:
 ### Context Menu
 
 Right-click an object in the tree to access its context menu. For objects under the **Connections** node, see
-the [Database Navigator](Database-Navigator) documentation. Context menus for other nodes offer basic functionalities
+the [Connections](Database-Navigator) documentation. Context menus for other nodes offer basic functionalities
 such as copy-pasting, renaming, and deleting objects, as well as property management and folder creation.
 
 #### Special Actions
 
-* **Set Active Project**: Makes the selected project root node active and visible in the Database Navigator.
+* **Set Active Project**: Makes the selected project root node active and visible in the Connections.
 * **Link File** and **Link Folder**: Create links to files and folders within the file system.
 * **Show Resource in Explorer**: Opens the project's directory in the user's file system.
 * **Restore from Local History...**: Opens the **Restore from Local History** window where you can select a file and its

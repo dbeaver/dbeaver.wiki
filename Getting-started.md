@@ -42,7 +42,7 @@ powerful features.
 
 Refer to these resources for comprehensive support in your database operations.
 
-- **[Database Navigator](Database-Navigator)**
+- **[Connections](Database-Navigator)**
   <br>Navigate through your database schemas and objects with ease.
 
 - **[Data Editor and Viewer](Data-Editor)**

@@ -17,6 +17,8 @@ diagram and apply those changes to the database.
 To enable **Edit mode**, use the diagram [context menu](ER-Diagrams#context-menu) or click the
 **Edit mode** button on the [toolbar](ER-Diagrams#toolbar).
 
+> **Note**: Edit mode is not available for [custom diagrams](Custom-Diagrams).
+
 ## Create and modify objects
 
 In **Edit mode**, you can:

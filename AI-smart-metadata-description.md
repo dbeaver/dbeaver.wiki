@@ -13,7 +13,7 @@ It uses AI to generate a short, human-readable description based on object metad
 
 To use the Metadata description:
 
-1. Open the [Database Navigator](Database-Navigator) or [Properties Editor](Properties-Editor).
+1. Open the [Connections](Database-Navigator) or [Properties Editor](Properties-Editor).
 2. Right-click a supported object:
 
       - Schemas

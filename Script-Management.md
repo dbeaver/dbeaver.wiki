@@ -69,12 +69,12 @@ discards its contents.
 
 ### Read data in SQL console
 
-To open a SQL console, use **Read data in SQL console** in the [Database Navigator](Database-Navigator). It generates
+To open a SQL console, use **Read data in SQL console** in the [Connections](Database-Navigator). It generates
 and runs a `SELECT` statement for the selected object automatically.
 
 ![](images/ug/Read-data-in-SQL-Console.png)
 
-1. In the **Database Navigator**, right-click the database object you want to query.
+1. In the **Connections**, right-click the database object you want to query.
 2. Select **Read data in SQL console**.
 3. A **SQL console** opens and runs the query.
 

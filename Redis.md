@@ -84,12 +84,12 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with Redis database.
 This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring 
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring 
 **Connection Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your
 database operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)
@@ -137,7 +137,7 @@ DBeaver leverages these naming patterns to display keys in a hierarchical format
 in the [connection properties](#redis-connection-settings).
 
 The key browser feature is useful, but for databases with a large key count, locating a specific key through the
-navigator might be challenging. In such cases, using the SQL editor with Redis commands is
+Connections might be challenging. In such cases, using the SQL editor with Redis commands is
 the most effective method to manage keys.
 
 ### Executing commands

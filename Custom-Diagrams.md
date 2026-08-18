@@ -59,7 +59,7 @@ use [Edit mode](Edit-mode).
 
 ### Combine tables from different connections
 
-To add tables to a custom diagram, drag database objects from the [Database Navigator](Database-Navigator) and drop
+To add tables to a custom diagram, drag database objects from the [Connections](Database-Navigator) and drop
 them onto the diagram canvas.
 
 You can add tables from different connections and even from different database types, for example, combine Oracle and

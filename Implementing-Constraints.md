@@ -45,7 +45,7 @@ Creating a new primary key in DBeaver involves a series of steps that guide you 
 
     ![](images/tutorial_images/8_New_Constraint.png)
 
-    - Using the **[Database Navigator](Database-Navigator)**: Navigate to the database where the table you want to add a constraint to is located. Find
+    - Using the **[Connections](Database-Navigator)**: Navigate to the database where the table you want to add a constraint to is located. Find
       and select the table for which you want to create a new constraint. Within the selected table, you'll find a folder
       named **Constraints**.
 
@@ -56,7 +56,7 @@ Creating a new primary key in DBeaver involves a series of steps that guide you 
     > article [Creating columns](Creating-columns#create).
 
 2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
-   the **Constraints** folder (in the **Database Navigator**), and select **Create New Constraint**. If you're using 
+   the **Constraints** folder (in the **Connections**), and select **Create New Constraint**. If you're using 
    the third method, simply click the **Create New Constraint** button. This will open a new window where you'll be able
    to define the details of your new constraint.  
    
@@ -79,7 +79,7 @@ table.
 Here are three options for committing the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
+* Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
@@ -95,14 +95,14 @@ changes and make sure they align with your data requirements.
 
 ### Delete
 
-1. You can delete a primary key either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete a primary key either through the **Properties Editor** or the **Connections**:
 
     - Using the **Properties Editor**: Open the Properties Editor, navigate to the **Constraints** tab of the corresponding table,
       and find the constraint you want to delete.
 
     ![](images/tutorial_images/8b_Delete_PK.png)
 
-    - Using the **Database Navigator**: Navigate to the database where the table with the constraint is located. Find and select
+    - Using the **Connections**: Navigate to the database where the table with the constraint is located. Find and select
       the constraint, open the **Constraints** folder, and find the constraint you want to delete.
 
 2. To delete a primary key, right-click on the key's name and select **Delete**, or you can select the necessary primary

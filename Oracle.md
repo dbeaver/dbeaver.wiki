@@ -65,7 +65,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **NLS Timestamp Format**                     | Specify NLS Timestamp format. The default value of the `NLS_TIMESTAMP_FORMAT` parameter is determined by the `TERRITORY` parameter.                                                                                                      |
     | **Length semantics**                         | specify the length semantics for `VARCHAR2` and `CHAR` table columns, user-defined object attributes, and PL/SQL variables in database objects created in the session. The length semantics can be specified as either `BYTE` or `CHAR`. |
     | **Currency symbol**                          | Specify the Currency symbol.You can find out which currency symbol your current session uses by querying the `V$NLS_PARAMETERS` view.                                                                                                    |
-    | **Show only connected user schema**          | Show only a scheme of a connected user in the [Database Navigator](Database-Navigator).                                                                                                                                               |
+    | **Show only connected user schema**          | Show only a scheme of a connected user in the [Connections](Database-Navigator).                                                                                                                                               |
     | **Hide empty schemas**                       | Check existence of objects within schema and do not show empty schemas in tree. Enabled by default but it may cause performance problems on databases with very big number of objects.                                                   |
     | **Always show `DBA` objects**                | Always shows DBA-related metadata objects in tree even if user do not has `DBA` role.                                                                                                                                                    |
     | **Always use `DBA_*` views**                 | Use `DBA_*` views instead of `ALL_*` views wherever it is possible                                                                                                                                                                       |
@@ -81,12 +81,12 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 #### Connection details
 
 The **Connection Details** section in DBeaver allows to customize your experience while working with Oracle database. This includes
-options for adjusting the **Navigator View**, setting up **Security** measures, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security** measures, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)

@@ -80,7 +80,7 @@ To open the Dashboards panel:
 
 > **Note** The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
-- You can also right-click a connection in **Database Navigator**, then navigate to **Tools -> Open Dashboard**, or use
+- You can also right-click a connection in **Connections**, then navigate to **Tools -> Open Dashboard**, or use
   the keyboard shortcut <kbd>Ctrl+Alt+Shift+B</kbd> to open the Dashboards panel.
 
 ![](images/ug/dashboards/Open_Dashboard_Menu_Option.png)

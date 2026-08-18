@@ -17,7 +17,7 @@ you interact with database objects:
 - **Content area**: Shows detailed information about the selected object.
 - **Toolbar**: Offers tools specific to each tab to streamline tasks.
 
-To open the Metadata editor for an object, in the [Database Navigator](Database-Navigator) or in the [Projects](Projects) view:
+To open the Metadata editor for an object, in the [Connections](Database-Navigator) or in the [Projects](Projects) view:
 
 - Double-click the database object
 - Click the database object and press <kbd>Enter</kbd> or <kbd>F4</kbd>

@@ -257,7 +257,7 @@ DBeaver stores every driver definition in a file called `drivers.xml`, in the wo
 Editing an existing driver can be done through several access points:
 
 - **Driver Manager**: Navigate through **Databases -> Driver Manager** in the main menu to edit any listed driver.
-- **Database Navigator**: Right-click on a database connection to open the context menu, then select **Edit
+- **Connections**: Right-click on a database connection to open the context menu, then select **Edit
   Connection** to open the [**Connection Properties** dialog](Create-Connection#configuring-connection-settings).
   This method allows you to modify the driver settings linked specifically to that connection.
 
@@ -265,7 +265,7 @@ Editing an existing driver can be done through several access points:
 
 You can change the driver version for an existing connection:
 
-1. Select a connection in the [Database Navigator](Database-Navigator)
+1. Select a connection in the [Connections](Database-Navigator)
 2. Go to **Database** in the [Menu bar](Application-Window-Overview#menu-bar)
 3. Click **Change connection(s) driver**, then select a different driver.
 
@@ -278,7 +278,7 @@ You can change the driver version for an existing connection:
 
 #### Update driver via the UI
 
-1. In [Database Navigator](Database-Navigator), right-click your connection
+1. In [Connections](Database-Navigator), right-click your connection
 2. Click **Edit Connection**
 3. In the window that opens, click **Driver Settings**
 4. Go to the **Libraries** tab

@@ -36,7 +36,7 @@ projects that require generating thousands of data entities.
 1. To start generating mock data, you can initiate the **Mock Data Wizard** using one of the following methods,
    depending on your current context:
 
-     1. **[Database Navigator](Database-Navigator)**: Right-click on a table, then select **Tools -> Generate Mock Data**.
+     1. **[Connections](Database-Navigator)**: Right-click on a table, then select **Tools -> Generate Mock Data**.
      2. **[Data Editor](Data-Editor)**: Access the context menu and choose **Generate Mock Data**.
      3. **[Metadata Editor](Database-Object-Editor).**: Right-click on a table and select **Tools -> Generate Mock Data**.
 

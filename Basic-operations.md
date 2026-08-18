@@ -3,7 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [First launch](#first-launch)
-- [Database navigator](#database-navigator)
+- [Connections](#connections)
 - [Object editor](#object-editor)
 - [Basic operations](#basic-operations)
   - [Object creation](#object-creation)
@@ -41,11 +41,11 @@ experience. This section will guide you through what to expect and how to intera
 > **Tip**: For a detailed understanding of DBeaver interface, refer to
 > the [Application Window Overview](Application-Window-Overview) article.
 
-## Database navigator
+## Connections
 
-If you opt to create a sample database, you will see it listed in the Database Navigator.
+If you opt to create a sample database, you will see it listed in the Connections.
 
-The Database Navigator is the central hub for accessing and managing your databases within DBeaver. It allows you to
+Connections is the central hub for accessing and managing your databases within DBeaver. It allows you to
 view and interact with the metadata objects of your databases.
 
 To explore these objects, click on the arrow located next to the database you have created. This action will expand the
@@ -53,12 +53,12 @@ list of metadata objects available in your database instance.
 
 ![](images/tutorial_images/getting_started/Database-navigator.png)
 
-> **Tip**: For an extensive understanding of the Database Navigator's capabilities, refer to
-> the [Database Navigator](Database-Navigator) article.
+> **Tip**: For an extensive understanding of the Connections capabilities, refer to
+> the [Connections](Database-Navigator) article.
 
 ## Object editor
 
-From the Database Navigator, you can access the Object Editor, where you have the capability to examine database objects
+From the Connections, you can access the Object Editor, where you have the capability to examine database objects
 in detail. To view the contents of a table, or to delve into any database object, simply double-click on the desired
 item. This action will open the Object Editor, providing a comprehensive view and interaction options for the selected
 object.
@@ -87,14 +87,14 @@ database objects.
 Creating new objects within your database is a fundamental skill in database management. This process allows you to add
 structures like tables, views, or schemas, which are essential for storing and organizing your data effectively.
 
-1. In the **Database Navigator**, locate your database.
+1. In the **Connections**, locate your database.
 
 2. **Create new object**: Depending on the type of object you wish to create, you might need to navigate to different
    levels within your database connection.
 
     ![](images/tutorial_images/getting_started/Create-new-object.png)
 
-   - First, in the **Database Navigator**, navigate to the level where your new object should be created. This could be at
+   - First, in the **Connections**, navigate to the level where your new object should be created. This could be at
      the connection level (for databases and schemas), within a specific database or schema (for tables, views, etc.),
      or within a table (for columns, foreign keys, indexes, etc.).
 
@@ -116,7 +116,7 @@ structures like tables, views, or schemas, which are essential for storing and o
 
 ### Working with data in DBeaver UI
 
-1. **View and Edit Data**: Navigate to your table in the **Database Navigator**, right-click, and select **View Table
+1. **View and Edit Data**: Navigate to your table in the **Connections**, right-click, and select **View Table
    -> Data** to see the table's contents. Here, you can directly edit the data by typing in new values into the
    cells, and then save your changes.
 
@@ -148,7 +148,7 @@ Dive deeper into specific data management topics with these detailed guides:
 
 ### Executing SQL queries
 
-1. **Open SQL Editor**: Navigate to the database or schema in the [Database Navigator](Database-Navigator),
+1. **Open SQL Editor**: Navigate to the database or schema in the [Connections](Database-Navigator),
    right-click, and select **SQL Editor -> Open SQL Script**. 
 
     ![](images/tutorial_images/getting_started/Open-SQL-script.png)

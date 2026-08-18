@@ -114,7 +114,7 @@ If you want to restrict users from editing connection parameters, you can [prote
 
 You can customize users preferences before they run DBeaver. For example, you can set the default [simple mode](Simple-and-Advanced-View) for all connections (to show only schemas and tables and hide all system and service objects).
 
-[How to manage preferences](Admin-Manage-Preferences#default-navigator-view-for-new-connections)
+[How to manage preferences](Admin-Manage-Preferences#default-connections-view-for-new-connections)
 
 ### Roles in Team Edition
 

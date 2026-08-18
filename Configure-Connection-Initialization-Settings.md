@@ -35,7 +35,7 @@ You can configure these settings for a new or an existing connection.
 
 ### Initialization settings for an existing connection
 
-1. Go to the [**Database Navigator**](Database-Navigator), find the connection you want to configure.
+1. Go to the [**Connections**](Database-Navigator), find the connection you want to configure.
 2. Right-click on it and select **Edit Connection**.
 3. In the edit menu, navigate to the **Connection settings -> Initialization** tab where you can adjust the settings.
 
@@ -87,7 +87,7 @@ set up the session before you start working.
 #### When bootstrap queries run
 
 DBeaver runs bootstrap queries once per session, right after it opens the connection and before it loads metadata into
-the navigator. They run on every new connection, so keep them fast.
+Connections. They run on every new connection, so keep them fast.
 
 If a bootstrap query fails, DBeaver stops and the connection doesn't open. Turn on **Ignore errors** in the bootstrap
 query editor to skip a failed statement and keep going.

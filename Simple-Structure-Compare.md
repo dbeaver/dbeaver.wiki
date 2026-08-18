@@ -12,7 +12,7 @@ DBeaver reads metadata directly from both objects, and highlights structural dif
 
 ## Structure comparison process
 
-1. In the [Database Navigator](Database-Navigator), select two objects or multiple matching objects you want to
+1. In the [Connections](Database-Navigator), select two objects or multiple matching objects you want to
    compare
 
     > You can compare databases, schemas, tables, or other matching containers.

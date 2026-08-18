@@ -78,7 +78,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **URL**                   | If you are connecting via URL, enter the URL of your Google Cloud PostgreSQL database here. This field is hidden if you are connecting via the host.                                                                                                                                                                                                                                  |
     | **Host/Instance**         | For a direct connection to a Google Cloud SQL instance, use the format `project:region:instance`. Here, `project` refers to your Google Cloud project ID, `region` denotes the geographical location of your instance, and `instance` is the unique ID of your Google Cloud SQL instance.                                                                                             |
     | **Database**              | Enter the name of the Google Cloud PostgreSQL database you want to connect to.                                                                                                                                                                                                                                                                                                        |
-    | **Show all databases**    | Displays all databases in the [database navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.                                                                                                                                                                        |
+    | **Show all databases**    | Displays all databases in the [Connections](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**.                                                                                                                                                                        |
      | **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Google Cloud IAM](GCP-Credentials)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
      | **Local Client**          | Specify the local client, see our article about [local client configuration](Local-Client-Configuration).                                                                                                                                                                                                                                                                          |
      | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                            |
@@ -104,12 +104,12 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 ### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Google Cloud PostgreSQL connection. This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)

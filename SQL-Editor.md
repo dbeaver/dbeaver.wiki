@@ -28,15 +28,15 @@ them as files, and reuse them later.
 
 To start working with the SQL Editor, you have several options:
 
-1. **Via Database Navigator**:
-    - Navigate to your desired database connection in the [Database Navigator](Database-Navigator) view.
+1. **Via Connections**:
+    - Navigate to your desired database connection in the [Connections](Database-Navigator) view.
     - Press <kbd>F4</kbd> or go to **SQL Editor** -> **Open SQL script** from the main menu, or right-click on the
       connection and choose **Open SQL script** from the context menu.
     - A **Choose SQL Script** window appears. Click any script to open it in a new tab.
 
 2. **Open Recent SQL script**:
     - Right-click on your database connection and select **SQL Editor** -> **Recent SQL script** from the context menu or go to **SQL
-      Editor** -> **Recent SQL script** from the main menu. Alternatively use the <kbd>Ctrl+Enter</kbd> shortcut in the **Database Navigator** view.
+      Editor** -> **Recent SQL script** from the main menu. Alternatively use the <kbd>Ctrl+Enter</kbd> shortcut in the **Connections** view.
     - A **Choose SQL Script** window appears. Click any script to open it in a new tab.
 
 3. **Create a New SQL Script**:
@@ -148,7 +148,7 @@ If there are many schemas, and they do not fit in the dialog box use the search 
 To configure the set of columns to be visible for each schema in the dialog box, click the **Configure columns**
 button ![](images/ug/Configure-columns-visibility-icon.png).
 
-> **Tip**: You can easily associate the SQL Editor with the connection that is currently in focus in the Database Navigator (the
+> **Tip**: You can easily associate the SQL Editor with the connection that is currently in focus in the Connections (the
 > focus can be on any object of the connection - a table, a folder, etc.) - click the **Link with editor** ![](images/ug/Link-with-Editor-icon.png)
 > or use the shortcut <kbd>Ctrl+Shift+,</kbd>.
 

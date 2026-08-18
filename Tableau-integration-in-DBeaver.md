@@ -89,7 +89,7 @@ Creating a connection between DBeaver and Tableau is a straightforward process:
 
 2. In your profile, select the desired database, right-click, and choose **Create Database Connection**.
 
-3. DBeaver will prompt you to name the connection, and it will appear in the [**Database Navigator**](Database-Navigator).
+3. DBeaver will prompt you to name the connection, and it will appear in the [**Connections**](Database-Navigator).
 
 ![](images/ug/tableau/create-database-connection-tableau.png)
 

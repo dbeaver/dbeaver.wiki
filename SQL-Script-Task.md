@@ -16,7 +16,7 @@ maintenance or cleanup scripts into a single task and run them together at a sch
 
 1. To start creating an SQL Script task, open the **Create a task** dialog. You can do this by:
 
-    - Right-clicking in the database navigator and selecting **Tools -> Create new task...**
+    - Right-clicking in the Connections and selecting **Tools -> Create new task...**
     - Clicking on **Database -> Tasks -> Create new task...**
     - Navigating to **Database -> Tasks -> Database tasks**, right-clicking, and choosing **Create new task...**
 

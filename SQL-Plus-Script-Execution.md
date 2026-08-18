@@ -21,7 +21,7 @@ To use this feature:
 
 ## Execute scripts
 
-1. In the [Database Navigator](Database-Navigator), select a schema within your Oracle database.
+1. In the [Connections](Database-Navigator), select a schema within your Oracle database.
 2. Right-click to open the context menu and choose **Tools -> Execute in SQL Plus**.
 3. A wizard opens, prompting you to select the path to your script.
 4. After selecting your script, click **Start** and wait for the script execution to complete.

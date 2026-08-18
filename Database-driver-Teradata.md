@@ -58,20 +58,20 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 
     | Field                                         | Description                                                                                                                                                    |
     |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Show all databases**                        | Displays all server databases in the [database navigator](Database-Navigator).                                                                              |
+    | **Show all databases**                        | Displays all server databases in the [Connections](Database-Navigator).                                                                              |
     | **Show databases and users hierarchically**   | Enable this checkbox to view databases and associated user permissions in a hierarchical structure.                                                            |
-    | **Show only databases in the navigator tree** | Displays databases in the navigator tree and exclude other types of objects like schemas, tables, and users.                                                   |
+    | **Show only databases in the Connections tree** | Displays databases in the Connections tree and exclude other types of objects like schemas, tables, and users.                                                   |
     | **Use Teradata format**                       | Use the `FORMAT` clause to control how values are displayed instead of default formatting. If no `FORMAT` is defined for a column, default formatting is used. |
 
 #### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with MySQL database. This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)

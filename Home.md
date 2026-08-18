@@ -169,7 +169,7 @@ Focused on usability, DBeaver offers:
     - [XML](Database-driver-XML) ![](images/commercial.png 'Available only in PRO')
   - ### Graph
     - [Neo4j](Database-driver-Neo4j) ![](images/commercial.png 'Available only in PRO')
-- ## [Database navigator](Database-Navigator)
+- ## [Connections](Database-Navigator)
   - [Simple and advanced view](Simple-and-Advanced-View)
   - [Configuring filters](Configure-Filters)
   - [Filter database objects](Filter-Database-Objects)

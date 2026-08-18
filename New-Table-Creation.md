@@ -30,7 +30,7 @@ While this guide is designed around PostgreSQL within DBeaver, the processes can
 ## Create table
 
 In DBeaver, creating a table is a straightforward process. Once you've [connected to your database](Create-Connection), you can
-initiate the table creation process by right-clicking on the Tables folder in the **[Database Navigator](Database-Navigator)** 
+initiate the table creation process by right-clicking on the Tables folder in the **[Connections](Database-Navigator)** 
 and selecting **Create New Table**.  
 
 ![](images/tutorial_images/1_CreateNewTable.png)  
@@ -43,13 +43,13 @@ will depend on the capabilities of your chosen database system.
 
 There are also various ways to create a table: from the **Properties editor** and from the **Diagram**.
 
-- From **Properties editor**: In the **Database Navigator**, double-click on the database name or table name, or select
+- From **Properties editor**: In the **Connections**, double-click on the database name or table name, or select
 **View schema** from the context menu. In the window that opens, navigate to the **Properties** tab, select the
 **Tables** section, right-click on the window, and choose **Create New Table**.
 
-- From **[Diagram](ER-Diagrams)** ![](images/commercial.png 'Available only in PRO') : In the **Database Navigator**, double-click on the database name or table name. In the window that
+- From **[Diagram](ER-Diagrams)** ![](images/commercial.png 'Available only in PRO') : In the **Connections**, double-click on the database name or table name. In the window that
 opens, navigate to the **Diagram** tab, right-click on the window, and choose **Create New Table**. Alternatively, in
-the **Database Navigator**, right-click on the database/table name and click **View Diagram**. In the window that opens,
+the **Connections**, right-click on the database/table name and click **View Diagram**. In the window that opens,
 you can right-click and choose **Create New Table**.
 
 ### Saving changes
@@ -59,7 +59,7 @@ it's important to commit these changes to the database. Until you save your chan
 DBeaver and hasn't been created in the actual database. Here are the three options for saving the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
+* Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
@@ -70,7 +70,7 @@ DBeaver and hasn't been created in the actual database. Here are the three optio
 
 Modifying a table in DBeaver involves adjusting its structure or properties, such as adding, removing, or changing
 columns, adjusting constraints, or altering table settings. To make adjustments, navigate to the **Properties** editor.
-Access this by right-clicking the table's name in the **Database Navigator** menu and selecting **View Table**.  
+Access this by right-clicking the table's name in the **Connections** menu and selecting **View Table**.  
 
 ![](images/tutorial_images/3_View_Table.png)  
 
@@ -80,7 +80,7 @@ system you're working with. Always refer to the documentation of your specific d
 ## Delete table
 
 Deleting a table in DBeaver involves a few simple steps. Firstly, navigate to the table you wish to delete in the
-**Database Navigator**. Once you've located the table, right-click on it and select the **Delete** option from the context
+**Connections**. Once you've located the table, right-click on it and select the **Delete** option from the context
 menu. A confirmation dialog box will appear, allowing you to review the action before it's performed.
 
 ![](images/tutorial_images/3a_Delete_Table.png)  

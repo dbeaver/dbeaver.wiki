@@ -138,7 +138,7 @@ Use the arrow next to the Transaction mode icon to select the required isolation
 
 To configure the default transaction mode:
 
-1. Select the required connection in the [Database Navigator](Database-Navigator), then open its context menu and
+1. Select the required connection in the [Connections](Database-Navigator), then open its context menu and
    choose **Edit Connection**
 2. Go to **Connection settings -> [Initialization](Configure-Connection-Initialization-Settings)**
 
@@ -157,7 +157,7 @@ To configure the default transaction mode:
 
 To configure default transaction behavior:
 
-1. Select the required connection in the [Database Navigator](Database-Navigator)
+1. Select the required connection in the [Connections](Database-Navigator)
 2. Right-click the connection and choose **Edit Connection**
 3. Open **Connection settings -> Initialization -> Transactions**.
 

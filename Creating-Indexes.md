@@ -35,14 +35,14 @@ storage considerations, and restrictions related to null values and certain data
 
    ![](images/tutorial_images/14_Create_Index.png)
 
-- Using the **[Database Navigator](Database-Navigator)**: Navigate to the database where the table you want to add a
+- Using the **[Connections](Database-Navigator)**: Navigate to the database where the table you want to add a
   index to is located. Find and select the table for which you want to create a new index. Within the
   selected table, you'll find a folder named **Indexes**. 
 - Additionally, to create a new index, you can utilize the **Create New Index**
   button ![](images/tutorial_images/New_Index_Button.png) located at the bottom of the **Properties editor**.
 
 2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
-   the **Foreign Keys** folder (in the **Database Navigator**), and select **Create New Index**. If you're using 
+   the **Foreign Keys** folder (in the **Connections**), and select **Create New Index**. If you're using 
    the third method, simply click the **Create New Index** button. This will open a new window where you'll be able
    to customize the index's settings to suit your needs.  
 
@@ -70,7 +70,7 @@ table.
 Here are three options for committing the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
+* Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
@@ -83,7 +83,7 @@ make these modifications as required. Here's the process:
 
 - **Properties Editor**: Open the **Properties Editor** by double-clicking on the table name. Within the selected table, you'll find a
   folder named **Indexes**. Right-click on the index you want to modify and select **View Index**.
-- **Database Navigator**: In the Database Navigator, select the appropriate database and table. Within the selected table, you'll find a
+- **Connections**: In the Connections, select the appropriate database and table. Within the selected table, you'll find a
   folder named **Indexes**. Right-click the index and select **View Index**.
 - **Bottom Menu**: In the **Properties Editor** interface, use the **View Indexes**
   button ![](images/tutorial_images/View_column_button.png) to open the properties of the selected index in the
@@ -93,14 +93,14 @@ make these modifications as required. Here's the process:
 
 ## Delete
 
-1. You can delete an index either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete an index either through the **Properties Editor** or the **Connections**:
 
 - Using the **Properties Editor**: Open the **Properties Editor**, navigate to the **Indexes** tab of the corresponding table,
   and find the index you want to delete.
 
    ![](images/tutorial_images/14c_Delete_Index.png)
 
-- Using the **Database Navigator**: Navigate to the database where the table with the index is located. Open the 
+- Using the **Connections**: Navigate to the database where the table with the index is located. Open the 
   **Indexes** folder, and find the index you want to delete.
 
 2. To delete an index, right-click on the index's name and select **Delete**, or you can select the necessary index and

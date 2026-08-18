@@ -21,7 +21,7 @@ Connection types control how DBeaver behaves when working with a database. They 
 - background color for easy environment recognition
 
 You can assign a connection type when creating or editing a connection. You can also define your own types with custom
-settings and colors. Connection type colors appear in the [Database Navigator](Database-Navigator), all related
+settings and colors. Connection type colors appear in the [Connections](Database-Navigator), all related
 editors and tabs.
 
 ![](images/ug/Colored_connections.png)
@@ -39,7 +39,7 @@ custom settings.
 
 ### Change connection type
 
-1. In the [Database Navigator](Database-Navigator) or **Projects** view, select a connection
+1. In the [Connections](Database-Navigator) or **Projects** view, select a connection
 2. Open the connection properties by pressing <kbd>F4</kbd> or by right-clicking the connection and selecting **Edit
    connection** from the context menu
 3. In the left pane, choose **General**

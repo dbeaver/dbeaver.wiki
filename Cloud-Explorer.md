@@ -137,7 +137,7 @@ When you expand one of the top elements, DBeaver will search cloud databases in 
 If you have a large number of databases in your cloud, you can search or filter them using filter text above the cloud
 navigator.
 
-You can drag-and-drop cloud databases directly to [database navigator view](Database-Navigator)
+You can drag-and-drop cloud databases directly to [Connections view](Database-Navigator)
 or [projects view](Projects-View). You can also add any number of databases to your project directly from the **Cloud
 Explorer**. To do this, click on the database you want to add. Once selected, click on the **Add to Project** button
 ![](images/ug/cloud-explorer/add-to-project-configuration-button.png) located in the bottom right corner of the
@@ -146,7 +146,7 @@ This will add the selected database to your project, making it easier to manage 
 
 ## Database cloud information
 
-You can access your cloud database configuration directly from the **Database Navigator**. To do this, right-click on
+You can access your cloud database configuration directly from the **Connections**. To do this, right-click on
 the database you are interested in and select **Edit Connection**. This action opens a special tab in the connection
 settings dialog. The information displayed in this tab is specific to the cloud and database type of the selected
 database. 

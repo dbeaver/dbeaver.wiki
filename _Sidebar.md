@@ -77,7 +77,7 @@
     - [XML](Database-driver-XML) ![](images/commercial.png 'Available only in PRO')
   - Graph
     - [Neo4j](Database-driver-Neo4j) ![](images/commercial.png 'Available only in PRO')
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Data Editor](Data-Editor)
 - [SQL Editor](SQL-Editor)
 - [Entity relation diagrams (ERD)](ER-Diagrams)

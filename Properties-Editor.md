@@ -44,5 +44,5 @@ specific ones like SQL-based views ([**DDL** and **Source**](SQL-Editor#script-p
 
 ### Context menu
 
-The **Properties** of the sub-entities have context menus that offer the same commands as the [Database Navigator](Database-Navigator).
+The **Properties** of the sub-entities have context menus that offer the same commands as the [Connections](Database-Navigator).
 To access these menus, right-click on the item.

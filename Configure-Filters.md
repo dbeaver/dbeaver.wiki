@@ -6,7 +6,7 @@
 <!-- END doctoc -->
 
 
-You can configure custom filters to filter database objects in the [Database Navigator](Database-Navigator)
+You can configure custom filters to filter database objects in the [Connections](Database-Navigator)
 and [Database Object Editor](Database-Object-Editor).
 
 ## Set filters
@@ -15,7 +15,7 @@ To configure a custom filter:
 
 1. Open the filter settings:
 
-    - In the **Database Navigator**: right-click the object, then click **Filter -> Configure [objects] filter** in
+    - In the **Connections**: right-click the object, then click **Filter -> Configure [objects] filter** in
       the context menu.
     - In the **Database Object Editor**: 
        - in the bottom toolbar of the **Properties** tab, click the **Filter settings**

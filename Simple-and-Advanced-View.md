@@ -10,9 +10,9 @@
 <!-- END doctoc -->
 
 
-In DBeaver, you can control which database objects are displayed in the [Database Navigator](Database-Navigator).
+In DBeaver, you can control which database objects are displayed in the [Connections](Database-Navigator).
 
-View modes control visibility of objects and available actions across the Database Navigator, 
+View modes control visibility of objects and available actions across the Connections, 
 [Properties editor](Properties-Editor), and [Diagram editor](ER-Diagrams).
 
 ## View modes
@@ -27,7 +27,7 @@ View modes control visibility of objects and available actions across the Databa
 
 ![](images/ug/view-mode/Simple-and-advanced-views-overview.png)
 
-1. Right-click on the desired database within the Database Navigator.
+1. Right-click on the desired database within the Connections.
 2. Select **Customize view**.
 3. Choose between **Simple**, **Advanced**, or **Custom** to suit your preferences.
 
@@ -64,8 +64,8 @@ These settings provide additional information about the database objects and enh
 
 In Simple view, you can't:
 
-- create database objects from Database Navigator, Properties editor, or Diagram editor
+- create database objects from Connections, Properties editor, or Diagram editor
 
     > **Tip**: You can still create objects using SQL in the SQL Editor.
 
-- use copy actions (including **Copy** and **Copy advanced info**) from Database Navigator
+- use copy actions (including **Copy** and **Copy advanced info**) from Connections

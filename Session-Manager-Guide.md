@@ -34,7 +34,7 @@ terminating or disconnecting them.
 
 To open the Session Manager:
 
-1. In the [**Database Navigator**](Database-Navigator), navigate to your desired database.
+1. In the [**Connections**](Database-Navigator), navigate to your desired database.
 2. Go to the **Administer** section.
 
     ![](images/ug/tools/session_manager/administer-section.png)

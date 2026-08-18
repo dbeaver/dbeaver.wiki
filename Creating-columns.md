@@ -32,7 +32,7 @@ Creating a new column in DBeaver involves a series of steps that guide you throu
 
    ![](images/tutorial_images/4_RightClick_CreateNewColumn.png)  
 
-- Also you can also add a new column by expanding the table view in the **[Database Navigator](Database-Navigator)** and
+- Also you can also add a new column by expanding the table view in the **[Connections](Database-Navigator)** and
   selecting **Create New Column**.
 
    ![](images/tutorial_images/4a_ExpandTable_CreateNewColumn.png)  
@@ -65,7 +65,7 @@ Saving a column in DBeaver is an essential and simple operation. After you've co
 vital to persist these changes to the database. Until you save your modifications, your new column only exists within DBeaver and hasn't been added to the actual database table. Here are the three options for committing the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
+* Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **[Editor panel](Data-Editor)** and press **Persist** to save the changes.
@@ -83,7 +83,7 @@ Here's how you can modify a column in DBeaver:
 * Via the **Properties Editor**: You can double-click on the table name to open the **Properties Editor**. In this window,
 you can see all the columns of the table. Right-click on the column you want to modify and select **View Column**.
 
-* Via the **Database Navigator**: Go to the **Database Navigator** menu, and choose the proper database and column to modify its
+* Via the **Connections**: Go to the **Connections** menu, and choose the proper database and column to modify its
 settings. Right-click the column and select **View Column**.
 
 * Via the **Bottom Menu**: In the bottom menu of the **Properties Editor** interface, there is a **View Column** button ![](images/tutorial_images/View_column_button.png).
@@ -94,12 +94,12 @@ settings. Right-click the column and select **View Column**.
 
 ## Delete
 
-1. You can delete a column either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete a column either through the **Properties Editor** or the **Connections**:
 
 - Using the **Properties Editor**: Open the Properties Editor, navigate to the **Constraints** tab of the corresponding table,
   and find the column you want to delete.
 
-- Using the **Database Navigator**: Navigate to the database where the table with the column is located. Find and select
+- Using the **Connections**: Navigate to the database where the table with the column is located. Find and select
   the table, open the **Columns** folder, and find the column you want to delete.
 
 2. To delete a column, right-click on the column's name and select **Delete**, or you can select the necessary column

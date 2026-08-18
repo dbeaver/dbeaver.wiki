@@ -9,7 +9,7 @@
 <!-- END doctoc -->
 
 
-In the [Database Navigator](Database-Navigator) and [Database Object Editor](Database-Object-Editor), you can
+In the [Connections](Database-Navigator) and [Database Object Editor](Database-Object-Editor), you can
 filter database objects to simplify the tree view. Filters apply to connections, schemas, tables, views, and other objects.
 
 > A dots icon `(...)` next to a node name means that a filter is active on its subnodes.
@@ -19,11 +19,11 @@ filter database objects to simplify the tree view. Filters apply to connections,
 ## Filter by object type
 
 Use the dropdown next to the filter mode button ![](images/ug/filter-mode-button.png) to choose what types of objects to
-filter in the navigator tree:
+filter in the Connections tree:
 
 | Icon                                                   | Filter option                       | Description                                                     |
 |--------------------------------------------------------|-------------------------------------|-----------------------------------------------------------------|
-| ![](images/ug/filter-connections-button.png)           | **Filter connections**              | Filters connection nodes in the navigator tree.                 |
+| ![](images/ug/filter-connections-button.png)           | **Filter connections**              | Filters connection nodes in the Connections tree.                 |
 | ![](images/ug/filter-catalogs-and-schemas-button.png)  | **Filter catalogs and schemas**     | Filters catalogs and schemas.                                   |
 | ![](images/ug/filter-tables-procedures-button.png)     | **Filter tables, procedures, etc.** | Filters leaf-level objects like tables, views, procedures, etc. |
 
@@ -45,7 +45,7 @@ You can use:
 
 ## Filter by connection status
 
-Use the toolbar in the **Database Navigator** to control which connections are shown:
+Use the toolbar in the **Connections** to control which connections are shown:
 
 | Icon                                           | Filter option            | Description                                  |
 |------------------------------------------------|--------------------------|----------------------------------------------|

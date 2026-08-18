@@ -41,14 +41,14 @@ You can open diagram for individual tables and views, or for full database schem
 ### Open a table or view diagram
 
 To view the Diagram for a table or view, double-click the table or view in the
-[Database Navigator](Database-Navigator) and then, in the [Database Object Editor](Database-Object-Editor), switch
+[Connections](Database-Navigator) and then, in the [Database Object Editor](Database-Object-Editor), switch
 to the **Diagram** tab:
 
 ![](images/erd/ERD-Db-Structure.png)
 
 ### Open a schema diagram
 
-To view the Diagram for a full database schema, double-click the schema name in the Database Navigator
+To view the Diagram for a full database schema, double-click the schema name in the Connections
 or the previous node in the path (usually - **Tables**):
 
 ![](images/erd/ERD-DB-Schema.png)

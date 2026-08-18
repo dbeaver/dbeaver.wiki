@@ -14,7 +14,7 @@
 
 The easiest way to check your driver version.
 
-1. In [Database Navigator](Database-Navigator), right-click your connection.
+1. In [Connections](Database-Navigator), right-click your connection.
 2. Click **Edit Connection**.
 3. In the window that opens, click **Test Connection**.
 4. In the pop-up, check the **Driver** field - that’s your driver version.
@@ -24,7 +24,7 @@ The easiest way to check your driver version.
 
 To update a driver version:
 
-1. In [Database Navigator](Database-Navigator), right-click your connection.
+1. In [Connections](Database-Navigator), right-click your connection.
 2. Click **Edit Connection**.
 3. In the window that opens, click **Driver Settings**.
 4. Go to the **Libraries** tab.
@@ -43,7 +43,7 @@ To update a driver version:
 
 To update a driver version manually:
 
-1. In [Database Navigator](Database-Navigator), right-click your connection.
+1. In [Connections](Database-Navigator), right-click your connection.
 2. Click **Edit Connection**.
 3. In the window that opens, click **Driver Settings**.
 4. Go to the **Libraries** tab.

@@ -24,7 +24,7 @@ objects. It doesn’t include table data.
 
 ### Select containers or objects
 
-1. In the **Database Navigator**, select one or more containers you want to use
+1. In the **Connections**, select one or more containers you want to use
 2. Open the context menu
 3. Choose **Compare/Migrate -> Liquibase Changelog**
 

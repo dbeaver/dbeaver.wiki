@@ -5,12 +5,12 @@
 - [Locating preference files](#locating-preference-files)
 - [Reading and modifying preference files](#reading-and-modifying-preference-files)
 - [Preferences](#preferences)
-  - [Default navigator view for new connections](#default-navigator-view-for-new-connections)
-  - [Miscellaneous navigator settings](#miscellaneous-navigator-settings)
+  - [Default Connections view for new connections](#default-connections-view-for-new-connections)
+  - [Miscellaneous Connections settings](#miscellaneous-connections-settings)
   - [Default transaction settings](#default-transaction-settings)
   - [Metadata settings](#metadata-settings)
   - [Query manager settings](#query-manager-settings)
-  - [Database Navigator settings](#database-navigator-settings)
+  - [Connections settings](#connections-settings)
   - [Error Logs settings](#error-logs-settings)
   - [User Interface settings](#user-interface-settings)
   - [SQL Editor settings](#sql-editor-settings)
@@ -45,7 +45,7 @@ some.other.key=value2
 
 You can place the following preferences in the `org.jkiss.dbeaver.core.prefs` file:  
 
-### Default navigator view for new connections
+### Default Connections view for new connections
 
 | Name                                          | Type    | Default Value | Allowed Values       | Description                                                                                                                       |
 |-----------------------------------------------|---------|---------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ You can place the following preferences in the `org.jkiss.dbeaver.core.prefs` fi
 
 For more information, please see [Simple and Advanced View](Simple-and-Advanced-View).
 
-### Miscellaneous navigator settings
+### Miscellaneous Connections settings
 
 | Name                                         | Type    | Default Value      | Allowed Values            | Description                                                                                                       |
 |----------------------------------------------|---------|--------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -98,13 +98,13 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
 
 > For more details on Query Manager, see [our article](Query-Manager).
 
-### Database Navigator settings
+### Connections settings
 
  Name                                  | Type    | Default Value   | Allowed Values                                                                                                                       | Description                                                    
 ---------------------------------------|---------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------
  navigator.show.connection.host        | boolean | `true`            | `true`, `false`                                                                                                                      | Displays the connection host name.                   
  navigator.show.objects.description    | boolean | `false`           | `true`, `false`                                                                                                                      | Displays the objects description.                    
- navigator.show.child.count            | boolean | `false`           | `true`, `false`                                                                                                                      | Display the number of children for expanded folders in the navigator tree.                    
+ navigator.show.child.count            | boolean | `false`           | `true`, `false`                                                                                                                      | Display the number of children for expanded folders in the Connections tree.                    
  navigator.sort.case.insensitive       | boolean | `false`           | `true`, `false`                                                                                                                      | Order navigator nodes (not folders) alphabetically.                    
  navigator.sort.case.insensitive.ignore.case | boolean | `false`           | `true`, `false`                                                                                                                      | Order navigator nodes without case sensitivity, for example, `A,a,B,b` Requires `navigator.sort.case.insensitive=true`. Otherwise, the setting won’t be saved correctly.                    
  navigator.show.statistics.info        | boolean | `true`            | `true`, `false`                                                                                                                      | Displays the statistics info.                         
@@ -119,9 +119,9 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
  navigator.object.doubleClick          | string  | `EDIT` | `EXPAND`                                                                                                                             | The behavior of double-clicking on the node.            
  navigator.connection.doubleClick      | string  | `EXPAND`          | `EDIT`, `CONNECT`, `SQL_EDITOR`, `SQL_EDITOR_NEW`                                                                                   | The behavior of double-clicking on the connection.     
  navigator.object.defaultEditorPage    | string  | `""`     | `default.object.editor`,`org.jkiss.dbeaver.ui.editors.data.DatabaseDataEditor`,`org.jkiss.dbeaver.ui.editors.erd.editor.ERDEditorEmbedded`| Defines which editor will open upon double-clicking: the Properties Editor (`default.object.editor`), the Data Editor (`org.jkiss.dbeaver.ui.editors.data.DatabaseDataEditor`), or the ERD Editor (`org.jkiss.dbeaver.ui.editors.erd.editor.ERDEditorEmbedded`).               
- navigator.expand.on.connect           | boolean | `false`           | `true`, `false`                                                                                                                      | Expands navigator tree on connect.                 
+ navigator.expand.on.connect           | boolean | `false`           | `true`, `false`                                                                                                                      | Expands Connections tree on connect.                 
  navigator.restore.filters             | boolean | `false`           | `true`, `false`                                                                                                                      | Determines whether navigator filters should be restored upon reopening.             
- navigator.long.list.fetch.size        | integer | `5000`            | integer values                                                                                                                       | Determines nodes limit for Navigator tree.                              
+ navigator.long.list.fetch.size        | integer | `5000`            | integer values                                                                                                                       | Determines nodes limit for Connections tree.                              
  navigator.restore.state.depth         | integer | `0`               | integer values                                                                                                                       | Restores the navigator expanded state up to a certain depth. 
 
 ### Error Logs settings
@@ -194,7 +194,7 @@ transaction.show.notifications | boolean | `true` | `true`, `false` | Shows tran
 | resultset.datetime.editor                  | boolean | `false`                       | `true`, `false`                                                                                  | Enables the advanced datetime editor in the data editor.                                                                                                                                                                                                                  |
 | resultset.edit.new.row.after               | boolean | `true`                        | `true`, `false`                                                                                  | Places newly inserted rows immediately following the currently selected row.                                                                                                                                                                                              |
 | resultset.edit.refreshAfterUpdate          | boolean | `true`                        | `true`, `false`                                                                                  | Automatically refreshes the data after making changes.                                                                                                                                                                                                                    |
-| resultset.filter.use.navigator             | boolean | `true`                        | `true`, `false`                                                                                  | Employs filters in the navigator to refine the displayed data.                                                                                                                                                                                                            |
+| resultset.filter.use.navigator             | boolean | `true`                        | `true`, `false`                                                                                  | Employs filters in Connections to refine the displayed data.                                                                                                                                                                                                            |
 | resultset.confirm.beforeSave               | boolean | `false`                       | `true`, `false`                                                                                  | Displays a prompt asking for a confirmation before saving changes.                                                                                                                                                                                                        |
 | resultset.show.errorDialog                 | boolean | `false`                       | `true`, `false`                                                                                  | Presents error messages in a separate dialog box.                                                                                                                                                                                                                             |
 | resultset.mark.cell.value.occurrences      | boolean | `false`                       | `true`, `false`                                                                                  | Highlights instances of the selected cell's value within the data set.                                                                                                                                                                                                    |

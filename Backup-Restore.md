@@ -263,7 +263,7 @@ through the **Execute script** command. This functionality uses native database 
 
 Steps to use the **Execute script** command:
 
-1. Right-click on the desired database in the navigator tree.
+1. Right-click on the desired database in the Connections tree.
 2. Navigate to **Tools** -> **Execute script**.
 3. A window will appear prompting you to provide the path to your script.
 

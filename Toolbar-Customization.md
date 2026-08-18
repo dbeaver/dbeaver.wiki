@@ -37,7 +37,7 @@ specific needs. Below is a table summarizing the sections available for customiz
 
 | Section                      | Description                                                                                                                                     |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Database Toolbar**         | Manage database connections and navigation. For further details, see our [Database Navigator](Database-Navigator) article.                   |
+| **Database Toolbar**         | Manage database connections and navigation. For further details, see our [Connections](Database-Navigator) article.                   |
 | **Transaction**              | Control database transactions.                                                                                                                  |
 | **Transaction Monitor**      | Monitor transaction status and logs.                                                                                                            |
 | **DataSource Selector**      | Choose active data sources and schemas. Additional information can be found in our article on [Active Database](SQL-Editor#active-database). |

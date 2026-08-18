@@ -27,7 +27,7 @@ identify blocking queries, and deadlocks, allowing you to resolve issues directl
 
 To see the processes causing the blocks and their queries:
 
-1. In the [Database Navigator](Database-Navigator), expand your database connection.  
+1. In the [Connections](Database-Navigator), expand your database connection.  
 2. Go to the **Administer** tab and select **Lock Manager**.  
 3. Review the list of active locks to identify blocking and waiting sessions.
 4. Analyze the **Wait Statement** and **Hold Statement** columns to understand the conflicting queries.

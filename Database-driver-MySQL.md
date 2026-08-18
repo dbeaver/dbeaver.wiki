@@ -48,7 +48,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **URL**                   | If you are connecting via URL, enter the URL of your MySQL database here. This field is disabled if you're connecting via the host.           |
 | **Host**                  | If you are connecting via host, enter the host address of your MySQL database here.                                                           |
 | **Database**              | Enter the name of the MySQL database you want to connect to.                                                                                  |
-| **Show all databases**    | Displays all databases in the [database navigator](Database-Navigator). If not enabled, only the database from the connection is shown.    |
+| **Show all databases**    | Displays all databases in the [Connections](Database-Navigator). If not enabled, only the database from the connection is shown.    |
 | **Port**                  | Enter the port number for your MySQL database. The default MySQL port is `3306`.                                                              |
 | **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>    - [AWS RDS IAM Authentication](AWS-Credentials) ![](images/commercial.png 'Available only in PRO')<br> - [Azure AD Authentication for MySQL](Authentication-Microsoft-Entra-ID) ![](images/commercial.png 'Available only in PRO')<br>  - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')<br>  - [MySQL Kerberos Authentication](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')<br>  - [Two-factor Authentication](Authentication-MySQL-Two-factor) ![](images/commercial.png 'Available only in PRO')<br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Local Client**          | Specify the local client, see our article about [local client configuration](Local-Client-Configuration).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
@@ -60,12 +60,12 @@ The page of the connection settings requires you to fill in specific fields to e
 #### Connection details
 
 The **Connection Details** section in DBeaver allows you to customize your experience while working with MySQL database. This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)

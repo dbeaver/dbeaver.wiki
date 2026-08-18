@@ -13,7 +13,7 @@ To understand what is going on inside the driver, you can enable JDBC tracing:
 
 2. Add line `-Ddbeaver.jdbc.trace=true` in the end of `dbeaver.ini`.
 3. Restart DBeaver.
-4. Connect to your database and browse the metadata in the database navigator/object editors.
+4. Connect to your database and browse the metadata in the Connections/object editors.
 5. In DBeaver [Workspace](Workspace-Location) go to `.metadata` folder.
 6. File `jdbc-api-trace.log` contains all JDBC API invocations and all queries with results.
 

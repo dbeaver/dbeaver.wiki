@@ -15,7 +15,7 @@
 - [Search](#search)
 - [Data viewer](#data-viewer)
 - [Window](#window)
-- [Database Navigator](#database-navigator)
+- [Connections](#connections)
 - [Properties Entity Editor](#properties-entity-editor)
 - [Navigation tree](#navigation-tree)
 - [File](#file)
@@ -224,7 +224,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | F4                         | F4                 | Open editor of current (highlighted) database object                                                                                               |
 | Ctrl+Alt+Shift+A           | ⌃⌥⇧A               | Select and show all rows (no fetch size limit)                                                                                                     |
 | Ctrl+Alt+Shift+C           | ⌃⌥⇧C               | Select row count for query under cursor                                                                                                            |
-| Ctrl+Shift+.               | ⌃⇧.                | Set active connection from database navigator selection                                                                                            |
+| Ctrl+Shift+.               | ⌃⇧.                | Set active connection from Connections selection                                                                                            |
 | Ctrl+Shift+O               | ⌃⇧O                | Show server output console                                                                                                                         |
 | Ctrl+Alt+Shift+W           | ⌃⌥⇧W               | Toggles text editor soft word wrap                                                                                                                 |
 | Ctrl+Shift+I               | ⌃⇧I                | Switch presentation to (AI Chat)                                                                                                                   |
@@ -325,7 +325,7 @@ Use these shortcuts to navigate between relationship lines of the currently sele
 | Ctrl+_                     |⇧⌘-|Split or join the currently active editor (Horizontal)|
 | Ctrl+_                     |⇧⌘[|Split or join the currently active editor (Vertical)|
 
-## Database Navigator
+## Connections
 |Shortcut for Windows/Linux|Shortcut for macOS|Action|
 |-------|-------|-------|
 |Ctrl+Shift+,|⌃⇧,|Link with editor|
@@ -430,7 +430,7 @@ Use these shortcuts to navigate between relationship lines of the currently sele
 | Ctrl+Alt+Shift+C                    | ⌃⌥⇧C               | Copy data with settings in advanced copy                                                             |
 | Ctrl+Shift+V                        | ⌃⇧V                | [Advanced paste](Data-Viewing-and-Editing#advanced-paste)                                         |
 | CTRL+ALT+PAGE_UP CTRL+ALT+PAGE_DOWN |                    | Switch between tabs in database object Properties view                                               |
-| Alt+Insert                          | ⌘+N                | Create Object<br/> It is available both in the **Database Navigator** and the **Properties Editor**. |
+| Alt+Insert                          | ⌘+N                | Create Object<br/> It is available both in the **Connections** and the **Properties Editor**. |
 
 ## Help
 |Shortcut for Windows&Linux|Shortcut for macOS|Action|
@@ -441,4 +441,4 @@ Use these shortcuts to navigate between relationship lines of the currently sele
 
 <a id="cur_query"></a>`*` - Current query is the query under cursor or the selected text. Query is separated from other script queries by delimiter   (; by default) or by empty lines.  
 <a id="cur_script"></a>`**` - Current script is a set of all queries in the current SQL file. If there is a text selection then only queries in this selection are processed. Queries are separated from each other with a delimiter (; by default).  
-<a id="cur_connection"></a>`***` - Current connection detected from active window and selection. If active (focused) window is SQL editor or database object editor then the current connection is the same as in this editor. If the active window is the database navigator then the active connection is the "owner" connection of the currently selected element. In other cases there is no current connection and DBeaver will ask you to choose the connection explicitly.
+<a id="cur_connection"></a>`***` - Current connection detected from active window and selection. If active (focused) window is SQL editor or database object editor then the current connection is the same as in this editor. If the active window is the Connections then the active connection is the "owner" connection of the currently selected element. In other cases there is no current connection and DBeaver will ask you to choose the connection explicitly.

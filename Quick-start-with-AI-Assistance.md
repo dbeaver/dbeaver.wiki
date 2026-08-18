@@ -114,7 +114,7 @@ If the SQL fails, use AI to explain and repair it in one pass.
 
 Ask AI to describe a table, view, or other object in plain language. The result opens in AI chat.
 
-1. Open [Database Navigator](Database-Navigator) or [Properties editor](Properties-Editor)
+1. Open [Connections](Database-Navigator) or [Properties editor](Properties-Editor)
 2. Right-click the object, **Describe database object**
 
     ![](images/ai/tutorial/quickstart-describe-object.png)

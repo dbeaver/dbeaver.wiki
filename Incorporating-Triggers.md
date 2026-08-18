@@ -31,7 +31,7 @@ triggers can vary based on the database system in use, so always refer to the sp
 
 - Open the **[Properties editor](Properties-Editor)** of the database and navigate to the **Functions**
    tab of the corresponding database.
-- Navigate to the database where you want to add a function in the **[Database Navigator](Database-Navigator)**. Within the selected database,
+- Navigate to the database where you want to add a function in the **[Connections](Database-Navigator)**. Within the selected database,
   you'll find a folder named **Functions**. 
 
    ![](images/tutorial_images/15_Create_New_Function.png)
@@ -39,7 +39,7 @@ triggers can vary based on the database system in use, so always refer to the sp
    ![](images/tutorial_images/Create_New_Function_Button.png) located at the bottom of the **Properties editor**.
 
 2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
-   the **Functions** folder (in the **Database Navigator**), and select **Create New Function**. If you're using 
+   the **Functions** folder (in the **Connections**), and select **Create New Function**. If you're using 
    the third method, simply click the **Create New Function** button. This will open a new window where you'll be able
    to customize the function's settings to suit your needs. 
 
@@ -80,7 +80,7 @@ $function$ language plpqsql
 ### Trigger
 
 1. Creating a trigger is a process that mirrors the creation of a function. Once your function is defined, you can move on
-to create the trigger. This can be done through the **Properties Editor** or the **Database Navigator**.
+to create the trigger. This can be done through the **Properties Editor** or the **Connections**.
 
 - In the **Properties Editor**, you can navigate to the **Triggers** section associated with the table for which you want to
 create the trigger, right-click on the window and select **Create New Trigger**. Here, you can also select **Create New Trigger** button ![](images/tutorial_images/Create_New_Trigger_Button.png)
@@ -88,7 +88,7 @@ from the **Bottom menu**.
 
    ![](images/tutorial_images/16_Create_New_Trigger.png)
 
-- Similarly, in the **Database Navigator**, you can right-click on the relevant table, select **Triggers**, and then
+- Similarly, in the **Connections**, you can right-click on the relevant table, select **Triggers**, and then
 choose **Create New Trigger**.
 
 2. Next, you need to provide a name for the trigger and specify the function that it should call when it's activated. The
@@ -123,7 +123,7 @@ commit your modifications, the new trigger and function will only exist within D
 Here are three options for committing the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
+* Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
@@ -142,7 +142,7 @@ The DBeaver interface provides multiple pathways to access and modify functions 
   Right-click on the trigger or function you want to modify and select **View Trigger** or **View Function**.
 - **Bottom Menu**: In the **Properties Editor** interface, use the **View Indexes** or **View Function**
   button ![](images/tutorial_images/View_column_button.png).
-- **Database Navigator**: In the **Database Navigator**, select the appropriate database or table. Within the selected
+- **Connections**: In the **Connections**, select the appropriate database or table. Within the selected
   database or table, you'll find a folder named **Triggers** or **Functions**. Right-click the trigger or function and select
   **View Index** or **View Function**.
 
@@ -150,12 +150,12 @@ The DBeaver interface provides multiple pathways to access and modify functions 
 
 ## Delete
 
-You can delete an index either through the **Properties Editor** or the **Database Navigator**:
+You can delete an index either through the **Properties Editor** or the **Connections**:
 
 - Using the **Properties Editor**: Open the Properties Editor, navigate to the **Triggers** or **Functions** tab of the
   corresponding database (for functions) and table (for triggers), and find the trigger you want to delete.
 
-- Using the **Database Navigator**: Navigate to the database where the table with the trigger or function is located. Open the 
+- Using the **Connections**: Navigate to the database where the table with the trigger or function is located. Open the 
   **Triggers** or **Functions** folder, and find the trigger or function you want to delete.
 
    ![](images/tutorial_images/18_Delete_Function_Trigger.png)

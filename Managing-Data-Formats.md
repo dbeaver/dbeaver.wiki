@@ -26,7 +26,7 @@ In the Preferences dialog box go to Editors -> Data Editor -> Data Formats.
 
 ![](images/ug/Preferences_DataFormats.png)
 
-Or, in the [Database Navigator](Database-Navigator) right-click a connection and select **Edit Connection** menu option.
+Or, in the [Connections](Database-Navigator) right-click a connection and select **Edit Connection** menu option.
 
 ![](images/ug/Database_Navigator_Edit_Connection_menu_option.png)
 

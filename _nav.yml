@@ -160,8 +160,8 @@ nav:
       - Graph:
           - Neo4j: Database-driver-Neo4j.md
   - Navigation:
-    - Database Navigator:
-        - Database Navigator: Database-Navigator.md
+    - Connections:
+        - Connections: Database-Navigator.md
         - Simple and advanced view: Simple-and-Advanced-View.md
         - Configuring filters: Configure-Filters.md
         - Filter database objects: Filter-Database-Objects.md

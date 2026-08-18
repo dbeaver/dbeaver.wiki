@@ -92,7 +92,7 @@ Below are the sections explaining how to work with the **Visual Query Builder** 
 
 You can add tables to the **Visual Query Builder** canvas using one of the following methods:
 
-1. **Drag-and-Drop**: Drag the tables from the [Database Navigator](Database-Navigator) into the **Visual Query
+1. **Drag-and-Drop**: Drag the tables from the [Connections](Database-Navigator) into the **Visual Query
    Builder** canvas.
 
 2. **Using the Palette**:

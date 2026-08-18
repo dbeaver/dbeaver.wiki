@@ -57,7 +57,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **URL**                   | If you are connecting via URL, enter the URL of your Yellowbrick database here. This field is hidden if you are connecting via the host.                                                                                            |
     | **Host**                  | If you are connecting via host, enter the host address of your Yellowbrick database here.                                                                                                                                           |
     | **Database**              | Enter the name of the Yellowbrick database you want to connect to.                                                                                                                                                                  |
-    | **Show all databases**    | (Enabled by default) Displays all databases in the [database navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**. |
+    | **Show all databases**    | (Enabled by default) Displays all databases in the [Connections](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**. |
     | **Port**                  | Enter the port number for your Yellowbrick database. The default Yellowbrick port is `5432`.                                                                                                                                        |
      | **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Username/password Authentication](Authentication-Database-Native)<br>    - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')<br>  - [Kerberos Authentication](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')<br>- [PgPass Authentication](Authentication-PostgreSQL-Pgpass)<br> - [SSPI Authentication (Windows SSO)](Authentication-PostgreSQL-SSPI) ![](images/commercial.png 'Available only in PRO')<br> - Yellowbrick OAuth2 ![](images/commercial.png 'Available only in PRO')<br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
      | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -85,12 +85,12 @@ Correctly configuring your connection ensures seamless interaction between DBeav
 ### Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Yellowbrick connection. This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)

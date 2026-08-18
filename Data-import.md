@@ -20,7 +20,7 @@ example. For details on supported formats, see [Data Transfer](Data-transfer#sup
 ## Steps to import data
 
 1. Choose the database table (or tables) you want to import data into. Do this by right-clicking on the table name in
-   the **Database Navigator** section and then clicking on **Import Data**.
+   the **Connections** section and then clicking on **Import Data**.
 
     ![](images/dt/import/data-transfer-csv-import-files.png)
 

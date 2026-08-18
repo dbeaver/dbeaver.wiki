@@ -92,7 +92,7 @@ You can create a new task from:
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
-- [Database Navigator](Database-Navigator): Right-click a database object, then select **Tools -> Create new task**
+- [Connections](Database-Navigator): Right-click a database object, then select **Tools -> Create new task**
 - [Properties editor](Properties-Editor): Right-click a database object, then choose **Tools -> Create new task**
 
 Alternatively, you can create tasks directly from tools
@@ -116,7 +116,7 @@ Just configure the tool, click **Save** button, fill in the task details, and sa
     |                                     | **Common**: Available for any database type.                                                      |
     |                                     | **Database-specific**: Available only for supported database types.                               |
 
-     > **Note**: The list of available task types depends on the databases listed in **Database Navigator**.
+     > **Note**: The list of available task types depends on the databases listed in **Connections**.
 
 3. Click **Next**.
 4. Complete the task-specific configuration wizard.

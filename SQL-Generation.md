@@ -3,14 +3,14 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Generate SQL in the Data editor](#generate-sql-in-the-data-editor)
-- [Generate SQL in the Database navigator](#generate-sql-in-the-database-navigator)
+- [Generate SQL in the Connections](#generate-sql-in-the-connections)
 - [Generate SQL in diagrams](#generate-sql-in-diagrams)
 - [Additional settings](#additional-settings)
 <!-- END doctoc -->
 
 
 DBeaver can generate SQL scripts automatically from database objects in the [Data Editor](Data-Editor)
-and the [Database Navigator](Database-Navigator).
+and the [Connections](Database-Navigator).
 
 ## Generate SQL in the Data editor
 
@@ -21,9 +21,9 @@ and the [Database Navigator](Database-Navigator).
 
 ![](images/ug/Generate-SQL-from-Data-Editor.png)
 
-## Generate SQL in the Database navigator
+## Generate SQL in the Connections
 
-1. Right-click on a database object in the Database Navigator.
+1. Right-click on a database object in the Connections.
 2. Navigate to **Generate SQL**.
 3. Choose the type of SQL statement you want.
 4. The generated statement opens in a new window.

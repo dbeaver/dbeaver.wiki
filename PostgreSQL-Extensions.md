@@ -3,7 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Install Extensions](#install-extensions)
-  - [Database Navigator](#database-navigator)
+  - [Connections](#connections)
   - [SQL Editor](#sql-editor)
 - [Using Extensions](#using-extensions)
 - [Deleting Extensions](#deleting-extensions)
@@ -19,16 +19,16 @@ experience, making it simpler for you to leverage the full potential of your Pos
 
 ## Install Extensions
 
-With DBeaver, you have two ways to install PostgreSQL Extensions - through the [Database Navigator](Database-Navigator)
+With DBeaver, you have two ways to install PostgreSQL Extensions - through the [Connections](Database-Navigator)
 and using the [SQL Editor](SQL-Editor).
 
 > **Note**: Be sure to have the appropriate permissions to perform the installation. The ability to add extensions
 > typically requires database administrative privileges. Without these, you may encounter errors during the installation
 > process.
 
-### Database Navigator
+### Connections
 
-Navigate to the **Database Navigator** -> **Databases** -> **Extensions**. Right-click on the **Extensions** and select
+Navigate to the **Connections** -> **Databases** -> **Extensions**. Right-click on the **Extensions** and select
 **Create New Extension**. In the opened dialog box, you can select the **Schema**, required **Extension** from the list and 
 confirm the installation.
 
@@ -58,7 +58,7 @@ table.
 
 ## Deleting Extensions
 
-Deleting an extension in DBeaver is as simple as installing one. Navigate to the **Extensions** in the **Database Navigator**,
+Deleting an extension in DBeaver is as simple as installing one. Navigate to the **Extensions** in the **Connections**,
 right-click on the extension you wish to remove, and select **Delete**. Confirm the deletion in the dialog box
 that appears.
 

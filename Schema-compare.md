@@ -52,7 +52,7 @@ them.
 
 ### Select two entities to compare
 
-1. In the **Database Navigator**, select two objects you want to compare - schemas or databases, depending on what your
+1. In the **Connections**, select two objects you want to compare - schemas or databases, depending on what your
    database supports
 
     > **Tip**: You can also start a compare through AI by sending a short request in AI chat. For supported commands,

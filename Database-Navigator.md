@@ -1,4 +1,4 @@
-<!-- frontmatter client=Desktop description="Get a walkthrough of the Database Navigator and its structure, including the menu items for all objects and how to make them show up." keywords="dbeaver database navigator not showing, dbeaver show database navigator, dbeaver show connections, dbeaver open database navigator, database structure, database objects" headline="DBeaver Documentation | Database Navigator" -->
+<!-- frontmatter client=Desktop description="Get a walkthrough of the Connections and its structure, including the menu items for all objects and how to make them show up." keywords="dbeaver Connections not showing, dbeaver show Connections, dbeaver show connections, dbeaver open Connections, database structure, database objects" headline="DBeaver Documentation | Connections" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -13,32 +13,32 @@
 - [View menu](#view-menu)
 - [Context menu](#context-menu)
   - [Filtering options](#filtering-options)
-- [Navigator preferences](#navigator-preferences)
+- [Connections preferences](#connections-preferences)
 - [Additional capabilities](#additional-capabilities)
-  - [Drag and drop from Database Navigator](#drag-and-drop-from-database-navigator)
+  - [Drag and drop from Connections](#drag-and-drop-from-connections)
   - [Shortcuts](#shortcuts)
 <!-- END doctoc -->
 
 
-**Database Navigator** is the main tool in DBeaver for working with database structure and data.
+**Connections** is the main tool in DBeaver for working with database structure and data.
 It shows a tree of objects - like connections, schemas, tables, and views - based on your database type.
 
 ![](images/ug/Database-Navigator.png)
 
-> **Tip**: If you don’t see Database Navigator, go to **Window -> Database Navigator** to open it.
+> **Tip**: If you don’t see Connections, go to **Window -> Connections** to open it.
 
 ## Navigation
 
 ### Browse database objects
 
-Use the tree in **Database Navigator** to view and explore databases.
+Use the tree in **Connections** to view and explore databases.
 Each connection shows its own set of objects - schemas, tables, views, procedures, and more.
 Expand a connection to access its contents.
 Click any object to open it in the appropriate editor or viewer.
 
 ### Filter database objects
 
-Use the filter bar above the navigator tree to search and filter database objects.
+Use the filter bar above the Connections tree to search and filter database objects.
 
 Start typing to highlight matching items. The filter supports partial matches and updates results instantly.
 
@@ -61,7 +61,7 @@ Use folders to organize connections:
 
 ### Simple and advanced view
 
-Switch between **Simple**, **Advanced**, or **Custom** view to control how much detail is shown in **Database Navigator**.
+Switch between **Simple**, **Advanced**, or **Custom** view to control how much detail is shown in **Connections**.
 
 ![](images/ug/view-mode/simple-and-advanced-view.png)
 
@@ -80,17 +80,17 @@ Use this option to simplify the tree or show all available objects, depending on
 ### Highlight object from editor
 
 Use **Link with editor** button ![](images/ug/Link-with-Editor-icon.png) to highlight the object currently opened in
-the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor) in **Database Navigator**.
+the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor) in **Connections**.
 
-When enabled, **Database Navigator** selects and scrolls to the schema that contains the active object.
+When enabled, **Connections** selects and scrolls to the schema that contains the active object.
 
-Toggle this option from the top toolbar of the **Database Navigator**.
+Toggle this option from the top toolbar of the **Connections**.
 
 ![](images/ug/link-with-editor.png)
 
 ### Show all databases
 
-Enable **Show all databases** in the connection settings to display all databases in **Database Navigator**.
+Enable **Show all databases** in the connection settings to display all databases in **Connections**.
 
 Some databases (such as [PostgreSQL](Database-driver-PostgreSQL)) may show only the active database or a limited set
 of schemas by default.
@@ -104,14 +104,14 @@ The toolbar contains buttons for the most basic and frequently used commands:
 | Icon                                           | Menu item                                    | Description                                                                                                                            |
 |------------------------------------------------|----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
 | ![](images/ug/Collapse-All-icon.png)           | **Collapse All**                             | Collapses all tree items to the root level.                                                                                            |
-| ![](images/ug/Link-with-Editor-icon.png)       | **Link with editor**                         | Syncs the selected item in active editor with schema in the Database Navigator.                                                        |
+| ![](images/ug/Link-with-Editor-icon.png)       | **Link with editor**                         | Syncs the selected item in active editor with schema in the Connections.                                                        |
 | ![](images/ug/show-all-connections-button.png) | **Show all connections/Show connected only** | Filters the tree to show either all connections or only connected ones.                                                                |
 | ![](images/ug/filter-mode-button.png)          | **Filter mode**                              | Cycles through object filter levels: connections, catalogs and schemas, or individual objects. [Learn more](Filter-Database-Objects) |
 | ![](images/ug/View-menu-icon.png)              | **View menu**                                | Opens additional options. [Learn more](#view-menu)                                                                                      |
 
 ## View menu
 
-Click the **View Menu** button (![](images/ug/View-menu-icon.png)) in the upper-right corner of the **Database Navigator** panel to open additional options.
+Click the **View Menu** button (![](images/ug/View-menu-icon.png)) in the upper-right corner of the **Connections** panel to open additional options.
 
 | Icon                                                 | Menu item                   | Description                                           |
 |------------------------------------------------------|-----------------------------|-------------------------------------------------------|
@@ -129,7 +129,7 @@ Click the **View Menu** button (![](images/ug/View-menu-icon.png)) in the upper-
 
 ## Context menu
 
-Right-click an object in the **Database Navigator** tree to open its context menu. The menu shows different items depending on the database type and selected object.
+Right-click an object in the **Connections** tree to open its context menu. The menu shows different items depending on the database type and selected object.
 
 | Menu item                    | Description                                                                                                                                                                                                            |
 |------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -162,7 +162,7 @@ Right-click an object in the **Database Navigator** tree to open its context men
 
 ### Filtering options
 
-Use filtering options to control which objects are visible in the Database Navigator.
+Use filtering options to control which objects are visible in the Connections.
 
 To open filtering options, right-click an object and select **Filter**.
 
@@ -177,10 +177,10 @@ Available actions:
 > For information on filter configuration, see [Configure filters](Configure-Filters).
 
 
-## Navigator preferences
+## Connections preferences
 
-You can control how the **Database Navigator** behaves and displays objects.
-These settings are available in **Window -> Preferences -> User Interface -> Navigator**.
+You can control how **Connections** behaves and displays objects.
+These settings are available in **Window -> Preferences -> User Interface -> Connections**.
 
 | Setting name                              | Description                                                                                                                                                                                                                                                                                                               |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -190,30 +190,30 @@ These settings are available in **Window -> Preferences -> User Interface -> Nav
 | **Show action icons**                     | Show action icons for database elements                                                                                                                                                                                                                                                                                   |
 | **Show placeholders for special folders** | Show special folders (e.g. Scripts) even if they were not created yet                                                                                                                                                                                                                                                     |
 | **Folders first**                         | Show folders before regular elements                                                                                                                                                                                                                                                                                      |
-| **Show child count in navigator**         | Display the number of children for expanded folders in the navigator tree                                                                                                                                                                                                                                                 |
+| **Show child count in Connections**       | Display the number of children for expanded folders in the Connections tree                                                                                                                                                                                                                                               |
 | **Order elements alphabetically**         | Order navigator nodes (not folders) alphabetically                                                                                                                                                                                                                                                                        |
 | **Case-insensitive alphabetical sorting** | Order navigator nodes without case sensitivity, for example, `A,a,B,b`                                                                                                                                                                                                                                                    |
 | **Set connection color for all elements** | Color all elements according to connection type, otherwise set color only for connection node itself                                                                                                                                                                                                                      |
 | **Show object modifiers in tree**         | Show object modifiers (e.g. column data type) in the tree right after the name                                                                                                                                                                                                                                            |
-| **Show tooltips**                         | Show tooltips in navigator views                                                                                                                                                                                                                                                                                          |
+| **Show tooltips**                         | Show tooltips in Connections views                                                                                                                                                                                                                                                                                        |
 | **Show file contents in tooltips**        | Show file (e.g. SQL script) contents in tooltips                                                                                                                                                                                                                                                                          |
 | **Show grid lines in lists**              | Displays grid lines between rows and columns in navigator and editor lists for better readability                                                                                                                                                                                                                         |
 | **Double-click on node**                  | - **Open Properties** - opens the object properties tab <br> - **Expand / Collapse** - expands or collapses the selected node in the tree                                                                                                                                                                                 |
 | **Double-click on connection**            | - **Open Properties** - opens the connection properties <br> - **Connect / Disconnect** - connects or disconnects from the database <br> - **Open SQL Editor** - opens the SQL Editor <br> - **Open new SQL Editor** - opens a new SQL Editor tab <br> - **Expand / Collapse** - expands or collapses the connection node |
 | **Default editor page**                   | - **Last opened** - opens the editor on the page that was active last time <br> - **Properties** - opens the Properties page <br> - **Data** - opens the Data tab <br> - **Diagram** - opens the Diagram tab                                                                                                              |
-| **Expand navigator tree on connect**      | Expand the Navigator tree for active elements on connect                                                                                                                                                                                                                                                                  |
-| **Save database navigator filter**        | Saves object filter specified in the database navigator view between application restarts                                                                                                                                                                                                                                 |
+| **Expand Connections tree on connect**    | Expand the Connections tree for active elements on connect                                                                                                                                                                                                                                                                |
+| **Save Connections filter**               | Saves object filter specified in the Connections view between application restarts                                                                                                                                                                                                                                        |
 | **Elements fetch size**                   | Children elements fetch size for long lists. Rest of elements can be read by double clicking on the last element                                                                                                                                                                                                          |
-| **Restore navigator state up to depth**   | Restore navigator state on startup up to depth                                                                                                                                                                                                                                                                            |
+| **Restore Connections state up to depth** | Restore Connections state on startup up to depth                                                                                                                                                                                                                                                                          |
 
 > **Tip**: You can also configure these settings through preference files without opening the app.
 > For details, see [Manage application preferences](Admin-Manage-Preferences).
 
 ## Additional capabilities
 
-### Drag and drop from Database Navigator
+### Drag and drop from Connections
 
-You can drag objects from **Database Navigator** into the **SQL Editor** to quickly add their names to a query.
+You can drag objects from **Connections** into the **SQL Editor** to quickly add their names to a query.
 
 > **Note**: After you drop an object, it stays selected in the editor. If you run the query right away, only the selected part
 > runs - which often causes an error because it's not a complete query. Click in the editor to deselect the object before

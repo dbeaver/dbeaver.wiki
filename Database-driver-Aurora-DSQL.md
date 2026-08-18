@@ -69,7 +69,7 @@ The **Main** tab of the connection settings requires you to fill in specific fie
 | **URL**                   | If you are connecting via URL, enter the URL of your Aurora DSQL database here. This field is hidden if you are connecting via the host.                                                                       |
 | **Host/Instance**         | If you are connecting via host or instance, enter the address of your Aurora DSQL database here.                                                                                                               |
 | **Database**              | Enter the name of the Aurora DSQL database you want to connect to.                                                                                                                                             |
-| **Show all databases**    | Displays all databases in the [database navigator](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**. |
+| **Show all databases**    | Displays all databases in the [Connections](Database-Navigator). <br>  **Note**: This option works only when the **Host** connection type is selected. It does not work when connecting via **URL**. |
 | **Port**                  | Enter the port number for your Aurora DSQL database.                                                                                                                                                           |
 | **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Aurora DSQL Auth](AWS-Credentials)<br> - [DBeaver Profile Authentication](Authentication-DBeaver-profile)  <br>  - [PostgreSQL Kerberos](Kerberos-Authentication)  <br> - [PostgreSQL PgPass](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL SSPI (Windows SSO)](Authentication-PostgreSQL-SSPI)   <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).   |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
@@ -109,12 +109,12 @@ This tab exposes low-level JDBC parameters, such as timeouts, fetch behavior, bi
 ## Connection details
 
 The **Connection Details** section in DBeaver allows for further customization of your Aurora DSQL connection. This includes
-options for adjusting the **Navigator View**, setting up **Security measures**, applying **Filters**, configuring **Connection
+options for adjusting the **Connections View**, setting up **Security measures**, applying **Filters**, configuring **Connection
 Initialization** settings, and setting up **Shell Commands**. Each of these settings can significantly impact your database
 operations and workflow. For detailed guides on these settings, please refer to the following articles:
 
 - [Connection Details Configuration](Create-Connection#connection-details)
-- [Database Navigator](Database-Navigator)
+- [Connections](Database-Navigator)
 - [Security Settings Guide](Managing-security-restrictions-for-database-connection)
 - [Filters Settings Guide](Configure-Filters)
 - [Connection Initialization Settings Guide](Configure-Connection-Initialization-Settings)

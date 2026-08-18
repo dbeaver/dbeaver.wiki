@@ -35,7 +35,7 @@ within the same database.
 
 To initiate the data migration, you need to select your data source. Follow the steps below:
 
-1. Navigate to the [Database Navigator](Database-Navigator).
+1. Navigate to the [Connections](Database-Navigator).
 2. Select one or multiple tables that you want to export.
 3. Right-click to open the context menu.
 4. Choose **Export Data** from the options.

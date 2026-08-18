@@ -7,7 +7,7 @@
   - [Saving changes](#saving-changes)
 - [Working with partitioned tables](#working-with-partitioned-tables)
 - [Deleting Partitions](#deleting-partitions)
-  - [Database Navigator](#database-navigator)
+  - [Connections](#connections)
   - [Properties Editor](#properties-editor)
   - [SQL Editor](#sql-editor)
 <!-- END doctoc -->
@@ -74,7 +74,7 @@ table.
 Here are three options for committing the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for macOS),
+* Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for macOS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
@@ -200,15 +200,15 @@ Consider the table you created before, partitioned by `RANGE (year)` with a Part
 
 ## Deleting Partitions
 
-Deleting a Partition in DBeaver is simple and can be done via the [**Database Navigator**](Database-Navigator), the [**Properties Editor**](Properties-Editor), or the [**SQL
+Deleting a Partition in DBeaver is simple and can be done via the [**Connections**](Database-Navigator), the [**Properties Editor**](Properties-Editor), or the [**SQL
 Editor**](SQL-Editor).
 
 > **Warning**: When a Partition is deleted, all the data stored in that Partition is permanently lost.
 The Partition is also removed from the table's Partitioning scheme. It is always recommended to back up the data before
 deleting a Partition.
 
-### Database Navigator
-1. In the **Database Navigator**, expand the table which contains the Partition you want to delete.
+### Connections
+1. In the **Connections**, expand the table which contains the Partition you want to delete.
 
 2. Right-click on the Partition, then click **Delete**.
 

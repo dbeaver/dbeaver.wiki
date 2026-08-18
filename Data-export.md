@@ -27,7 +27,7 @@ the export process using `CSV` as an example. For details on supported formats, 
 
 1. Start the export:
 
-    - Database Navigator - right-click a table and choose **Export Data**
+    - Connections - right-click a table and choose **Export Data**
 
         ![](images/dt/dt-export_menu.png)
 
@@ -71,7 +71,7 @@ the export process using `CSV` as an example. For details on supported formats, 
     <div></div>
 
     > **Note**: **Use fetched rows**, **Selected rows only**, and **Selected columns only** are available only when
-    exporting from query results or the Data Editor. When exporting from the Database Navigator, or SQL script, data is always read
+    exporting from query results or the Data Editor. When exporting from the Connections, or SQL script, data is always read
     directly from the database.
 
 4. Configure the format settings.

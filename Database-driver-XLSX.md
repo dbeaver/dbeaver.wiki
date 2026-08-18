@@ -40,8 +40,7 @@ this, see our [Database Connection](Create-Connection) article.
 <!--
 
 You can open and work with XLSX files stored in your [Cloud Storage](Cloud-Storage) directly in DBeaver. Double-click a file to
-create a temporary connection. Files opened during a session appear in the **File databases** folder in [Database
-Navigator](Database-Navigator). These temporary connections are removed when you close DBeaver.
+create a temporary connection. Files opened during a session appear in the **File databases** folder in [Connections](Database-Navigator). These temporary connections are removed when you close DBeaver.
 
 -->
 <!-- PRO versions: [UE, TE] end -->

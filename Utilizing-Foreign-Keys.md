@@ -33,14 +33,14 @@ Creating a new foreign key in DBeaver involves a series of steps that guide you 
 
    ![](images/tutorial_images/11_Create_New_FK.png)  
 
-- Using the **[Database Navigator](Database-Navigator)**: Navigate to the database where the table you want to add a
+- Using the **[Connections](Database-Navigator)**: Navigate to the database where the table you want to add a
   foreign key to is located. Find and select the table for which you want to create a new foreign key. Within the
   selected table, you'll find a folder named **Foreign Keys**. 
 - Additionally, to create a new foreign key, you can utilize the **Create New Foreign Key**
   button ![](images/tutorial_images/11e_FK_Button.png) located at the bottom of the **Properties editor**.
 
 2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
-   the **Foreign Keys** folder (in the **Database Navigator**), and select **Create New Foreign Key**. If you're using 
+   the **Foreign Keys** folder (in the **Connections**), and select **Create New Foreign Key**. If you're using 
    the third method, simply click the **Create New Foreign Key** button. This will open a new window where you'll be able
    to customize the foreign key's settings to suit your needs.  
 
@@ -73,7 +73,7 @@ table.
 Here are three options for committing the changes:
 
 * Click on **File** -> **Save** -> **Persist**.
-* Select the desired table in the **Database Navigator** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
+* Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
 * Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
@@ -86,7 +86,7 @@ DBeaver allows you to make these modifications as needed. Here's how:
 
 - **Properties Editor**: Open the Properties Editor by double-clicking on the table name. Within the selected table, you'll find a
   folder named **Foreign Keys**. Right-click on the foreign key you want to modify and select **View Foreign Key**.
-- **Database Navigator**: In the Database Navigator, select the appropriate database and table. Within the selected table, you'll find a
+- **Connections**: In the Connections, select the appropriate database and table. Within the selected table, you'll find a
   folder named **Foreign Keys**. Right-click the foreign key and select **View Foreign Key**.
 - **Bottom Menu**: In the **Properties Editor** interface, use the **View Foreign Key**
   button ![](images/tutorial_images/View_column_button.png) to open the properties of the selected foreign key in the
@@ -96,14 +96,14 @@ DBeaver allows you to make these modifications as needed. Here's how:
 
 ## Delete
 
-1. You can delete a foreign key either through the **Properties Editor** or the **Database Navigator**:
+1. You can delete a foreign key either through the **Properties Editor** or the **Connections**:
 
 - Using the **Properties Editor**: Open the Properties Editor, navigate to the **Foreign Keys** tab of the corresponding table,
   and find the foreign key you want to delete.
 
    ![](images/tutorial_images/11c_Delete_FK.png)
 
-- Using the **Database Navigator**: Navigate to the database where the table with the foreign key is located. 
+- Using the **Connections**: Navigate to the database where the table with the foreign key is located. 
   Open the **Foreign Keys** folder, and find the foreign key you want to delete.
 
 2. To delete a foreign key, right-click on the key's name and select **Delete**, or you can select the necessary foreign

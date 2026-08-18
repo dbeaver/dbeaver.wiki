@@ -40,9 +40,9 @@ For configuring AI Chat settings, navigate to **Window -> Preferences -> AI -> C
 | **Use stream mode**      | Enables data to load and display progressively as it’s received from the server, instead of waiting for the entire response. This improves responsiveness and reduces memory usage when working with large result sets. Available only if supported by the selected AI provider. | on       |
 | **Days to keep chats**   | Sets how many days chat history is stored locally. Older chats will be deleted automatically.                                                                                                                                                                                    | `7`      |
 
-> **Important**: If you add [filters](Configure-Filters) in the [Database Navigator](Database-Navigator), only
+> **Important**: If you add [filters](Configure-Filters) in the [Connections](Database-Navigator), only
 > the filtered tables are sent to the AI. The same applies in the Data Editor — if you filter tables, they won’t appear
-> in completion or be validated correctly in queries, because if they’re not in the navigator, there’s no metadata
+> in completion or be validated correctly in queries, because if they’re not in Connections, there’s no metadata
 > about them.
 
 

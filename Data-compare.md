@@ -51,13 +51,13 @@ you already have. Pick the scenario that matches your goal:
 
 | Goal                              | Where to start          | What gets compared                             |
 |-----------------------------------|-------------------------|------------------------------------------------|
-| Compare two tables                | Database Navigator      | Data is read fresh when the compare runs       |
+| Compare two tables                | Connections      | Data is read fresh when the compare runs       |
 | Compare fresh query results       | SQL Editor              | The query runs when the compare starts         |
 | Compare results you already ran   | Data Editor result set  | The rows already loaded in the grid, no re-run |
 
 ### Compare two tables
 
-Start from the [Database Navigator](Database-Navigator).
+Start from the [Connections](Database-Navigator).
 
 > **Tip**: You can select more than two objects.
 
