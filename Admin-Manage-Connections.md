@@ -25,6 +25,8 @@ All secured information (user name, password, secret keys, etc) is stored in the
 
 DBeaver can load multiple connection files. Any files in the project folder matching the `.dbeaver/data-sources*.json` pattern will be loaded on the startup. So you can create a file, for example, `.dbeaver/data-sources-2.json` in the project folder and DBeaver will see it.
 
+> For more details, see [data-sources.json reference](Data-Sources-Json-Reference). 
+
 **DBeaver < 6.1.3 (Legacy)** <br>
 DBeaver keeps information about project connections in the `.dbeaver-data-sources.xml`. file.  
 

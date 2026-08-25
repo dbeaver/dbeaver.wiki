@@ -23,6 +23,8 @@
 
 This guide describes how to set up an application preferences through configuration files without even booting it up.
 
+> **Tip**: You can also specify parameters directly in your [`data-sources.json`](Data-Sources-Json-Reference) file.
+
 ## Locating preference files
 
 Preference files have the extension `.prefs` and can be found in the [workspace](Workspace-Location) directory under the

@@ -330,6 +330,12 @@ nav:
       - Admin variables: Admin-Variables.md
     - General configuration:
       - Configuration files: Configuration-files-in-DBeaver.md
+      - data-sources.json reference:
+        - data-sources.json reference: Data-Sources-Json-Reference.md
+        - Auth model reference: Auth-Model-Reference.md
+        - Network handlers reference: Network-Handlers-Reference.md
+        - Connection types reference: Connection-Types-Reference.md
+        - Bootstrap settings reference: Bootstrap-Settings-Reference.md
       - Pre-configured database connections: Admin-Manage-Connections.md
       - Pre-configured variables: Pre-configured-Variables.md
       - How to set a variable if dbeaver.ini is read only: How-to-set-a-variable-if-dbeaver-ini-is-read-only.md
@@ -337,7 +343,6 @@ nav:
       - Error log: Log-files.md
       - Background tasks: Background-Tasks.md
       - Workspace location: Workspace-Location.md
-      - Resetting your workspace: Reset-workspace.md
       - Importing CA certificates from your local Java into DBeaver: Importing-CA-certificates-from-your-local-Java-into-DBeaver.md
     - Troubleshooting:
       - Troubleshooting system issues: Troubleshooting-system-issues.md

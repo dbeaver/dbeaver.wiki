@@ -76,7 +76,7 @@ In the **Connections**, you can view and open all the database connections and o
  - To view object properties, use <kbd>F4</kbd>.
  - To open **SQL Editor** associated with the selected object, use <kbd>F3</kbd>.
 
-[See all **Connections** shortcuts](Shortcuts#database-navigator)
+[See all **Connections** shortcuts](Shortcuts#connections)
 
 ### New Connection
 

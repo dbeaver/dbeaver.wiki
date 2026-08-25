@@ -310,13 +310,17 @@ Focused on usability, DBeaver offers:
     - [Admin variables](Admin-Variables)
   - ### General configuration
     - [Configuration files](Configuration-files-in-DBeaver)
+    - #### [data-sources.json reference](Data-Sources-Json-Reference)
+      - [Auth model reference](Auth-Model-Reference)
+      - [Network handlers reference](Network-Handlers-Reference)
+      - [Connection types reference](Connection-Types-Reference)
+      - [Bootstrap settings reference](Bootstrap-Settings-Reference)
     - [Pre-configured variables](Pre-configured-Variables)
     - [How to set a variable if dbeaver.ini is read only](How-to-set-a-variable-if-dbeaver-ini-is-read-only)
     - [Command line](Command-Line)
     - [Error log](Log-files)
     - [Background tasks](Background-Tasks)
     - [Workspace location](Workspace-Location)
-    - [Resetting your workspace](Reset-workspace)
     - [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver)
   - ### Troubleshooting
     - [Troubleshooting system issues](Troubleshooting-system-issues)

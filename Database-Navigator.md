@@ -223,4 +223,4 @@ You can drag objects from **Connections** into the **SQL Editor** to quickly add
 
 You can navigate, filter, and edit objects faster with keyboard shortcuts.
 
-> For a full list, see [Shortcuts](Shortcuts#database-navigator).
+> For a full list, see [Shortcuts](Shortcuts#connections).

@@ -4,8 +4,9 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Add a secret provider](#add-a-secret-provider)
-  - [AWS Secrets Manager](#aws-secrets-manager)
+  - [AWS Secrets](#aws-secrets)
   - [AWS Integrated Cloud Secrets](#aws-integrated-cloud-secrets)
+  - [Google Cloud Secret Manager](#google-cloud-secret-manager)
   - [Vault secrets](#vault-secrets)
     - [Authentication types](#authentication-types)
       - [Password authentication](#password-authentication)
@@ -33,7 +34,7 @@ Before configuring a secret provider in DBeaver, ensure that:
 2. Click **Add** button (![](images/ug/tasks/add-task-button.png)).
 3. Select a provider from the dropdown menu and click **OK**.
 
-### AWS Secrets Manager
+### AWS Secrets
 
 ![](images/ug/secret-manager/aws-secrets-example.png)
 
@@ -63,6 +64,21 @@ Before configuring a secret provider in DBeaver, ensure that:
     | **Region**   | AWS region where secrets are stored.                                                                                                        |
 
 2. Click **OK** and **Apply and Close** to save the configuration.
+
+### Google Cloud Secret Manager
+
+![](images/ug/secret-manager/gcp-secrets-example.png)
+
+1. Fill in the required fields.
+
+   | Field                     | Description                                                                     |
+   |---------------------------|---------------------------------------------------------------------------------|
+   | **Name**                  | Unique identifier for the secret configuration in DBeaver.             |
+   | **Credentials**           | Method used to authenticate with Google Cloud. [Learn more](GCP-Credentials) |
+   | **Project ID**            | Google Cloud project ID where the secrets are stored.                           |
+
+2. Click **OK** and **Apply and Close** to save the configuration.
+
 
 ### Vault secrets
 
