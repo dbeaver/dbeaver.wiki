@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="See how to compare table data or query results in DBeaver. Identify differences, export changes, and generate SQL scripts to sync your data." keywords="compare two tables, data compare, dbeaver compare two databases, dbeaver compare" -->
 <!-- META products: [EE, UE, TE] -->
-> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [How it works](#how-it-works)

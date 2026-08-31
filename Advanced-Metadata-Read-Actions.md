@@ -1,12 +1,11 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
+<!-- version 25.3 -->
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Available actions](#available-actions)
 <!-- END doctoc -->
-
-<!-- version 25.3 -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 Data read actions let you quickly inspect parts of your database. These actions are read-only and safe to use in any
 environment.
@@ -21,7 +20,8 @@ To use the actions:
 1. Open [AI chat](AI-chat) on the connection you want to explore
 2. Write a prompt that describes what you want to inspect
 
-    > **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools).
+    > **Note**: To use an action, open the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools-and-mcp), select
+    > **DBeaver Internal** in the tools list, and make sure the **Data read** category is checked.
 
 3. AI reads your request and uses a small sample of rows to better understand the table structure and return a more accurate answer.
 

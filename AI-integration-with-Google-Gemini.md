@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Engine settings](#engine-settings)
@@ -13,9 +13,11 @@ To use Google Gemini as an AI provider in DBeaver, configure it as follows:
 3. Enable the Gemini API for your project by searching for the Gemini API in the marketplace and clicking **Enable**.
 4. Create credentials for your project by navigating to the **Credentials** page under **APIs & Services**. Choose **Create credentials** and select the appropriate type for your Gemini integration.
 5. Copy the generated credentials.
-6. In DBeaver, go to **Window -> Preferences -> [Engines](#engine-settings)** and insert credentials.
-7. Click **Test connection** to verify that the token and model work correctly.
-8. Apply the changes.
+6. In DBeaver, go to **Window -> Preferences -> [Engines](#engine-settings)**.
+7. Click **+** and choose **Google Gemini** as the engine to create a profile.
+8. Insert the credentials.
+9. Click **Test connection** to verify that the token and model work correctly.
+10. Apply the changes.
 
 > **Note**: Google Gemini services are subject to regional availability. Check the list of [available regions](https://ai.google.dev/available_regions) to ensure access in your area.
 
@@ -26,6 +28,7 @@ To use Google Gemini as an AI provider in DBeaver, configure it as follows:
 | **API token**                         | Input your secret key from the provider platform. You can create an API key in [Google MakerSuite](https://makersuite.google.com/app/apikey).                           |          |
 | **Model**                             | Choose the AI model. Models are loaded dynamically and can be refreshed using the **Refresh models** button next to the field. You can also type a model name manually. |          |
 | **Temperature**                       | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                      | `0.0`    |
+| **Request timeout (sec)**             | Maximum time DBeaver waits for a response from the AI engine before the request fails.                                                                         | `30`     |
 | **Write Gemini queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                     | disabled |
 
 > **Tip**: If you use Gemini with a model that supports tool calling, [AI tools](AI-Tools-and-MCP) are available.

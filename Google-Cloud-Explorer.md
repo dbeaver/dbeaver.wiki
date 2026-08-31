@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Connect to Google Cloud databases in DBeaver. Login to Google Cloud Platform once to browse, manage, and access all GCP databases." -->
 <!-- META products: [UE, TE] -->
-> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) edition only</a>.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition) edition only</a>.
 <!-- START doctoc -->
 #### Table of contents
 - [Requirements for Google Cloud Platform connection](#requirements-for-google-cloud-platform-connection)

@@ -74,6 +74,7 @@ nav:
           - Transaction log: Transaction-Log.md
       - Database authentication models:
           - Database username/password: Authentication-Database-Native.md
+          - Password from shell command: Password-from-Shell-Command.md
           - DBeaver profile: Authentication-DBeaver-profile.md
           - Microsoft Entra ID: Authentication-Microsoft-Entra-ID.md
           - Kerberos: Kerberos-Authentication.md
@@ -109,8 +110,11 @@ nav:
               - JDBC OCI driver: Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
           - PostgreSQL:
               - PostgreSQL: Database-driver-PostgreSQL.md
-              - PgPass authentication: Authentication-PostgreSQL-Pgpass.md
-              - SSPI (Windows SSO): Authentication-PostgreSQL-SSPI.md
+              - PostgreSQL Authentication:
+                - PgPass authentication: Authentication-PostgreSQL-Pgpass.md
+                - SSPI (Windows SSO): Authentication-PostgreSQL-SSPI.md
+              - PostgreSQL Arrays: PostgreSQL-Arrays.md
+              - PostgreSQL Extensions: PostgreSQL-Extensions.md
           - Redis: Redis.md
           - Salesforce:
               - Salesforce: Database-driver-Salesforce.md
@@ -227,9 +231,7 @@ nav:
         - Export command: Export-Command.md
     - Query manager: Query-Manager.md
     - SQL code Editor: SQL-Code-Editor.md
-    - SQL Plus script execution: SQL-Plus-Script-Execution.md
-    - PostgreSQL Arrays: PostgreSQL-Arrays.md
-    - PostgreSQL Extensions: PostgreSQL-Extensions.md
+    - Execute script with local client: Execute-Script-with-Local-Client.md
   - Entity relation diagrams:
       - Diagrams: ER-Diagrams.md
       - How to use diagrams: How-to-use-Diagrams.md
@@ -263,6 +265,7 @@ nav:
         - Data read actions: Advanced-Metadata-Read-Actions.md
         - View and editor actions: View-and-Editor-Actions.md
         - Script actions: Script-Actions.md
+        - User interaction actions: User-Interaction-Actions.md
       - Work with SQL:
         - Query suggestion: AI-query-suggestion.md
         - Explain query: AI-query-explanation.md
@@ -282,6 +285,7 @@ nav:
         - Ollama: AI-integration-with-Ollama.md
         - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
         - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
+        - Grok: AI-integration-with-Grok.md
       - Disable AI Assistant: Disable-AI-assistance.md
   - Data transfer:
       - Data transfer: Data-transfer.md

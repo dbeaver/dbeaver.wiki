@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, EE, UE, TE] -->
-> **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Database Tasks view](#database-tasks-view)
@@ -205,7 +205,7 @@ After modifying the task settings, click the **Save** button.
 
 ### Scheduling tasks
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 
 You can schedule tasks for later/regular execution. See the [Task Scheduler](Task-Scheduler) article.
 

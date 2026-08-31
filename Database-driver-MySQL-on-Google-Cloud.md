@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop te_description="Connect to MySQL on Google Cloud with DBeaver Team Edition. Complete guide for Cloud SQL setup, authentication, and configuration." description="Connect to Google Cloud MySQL in DBeaver. Set up a guide for Cloud SQL authentication, secure connection, driver configuration, and management." -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Feature highlights](#feature-highlights)
@@ -184,6 +184,7 @@ DBeaver provides additional features compatible with Google Cloud MySQL, but not
 |                    | [Data Export](Data-export)     |
 | Session Management | [Session Manager](Session-Manager-Guide)     |
 | Backup and Restore | [How to Backup/Restore data](Backup-Restore) |
+| Script execution   | [Execute script with local client](Execute-Script-with-Local-Client#run-a-script-through-the-native-client) |
 | Schema Management  | [Schema Compare ](Schema-compare)            |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |

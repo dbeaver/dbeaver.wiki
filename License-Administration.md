@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Automate DBeaver license management for enterprise environments. Import licenses via command line, config files, or predefined locations." keywords="dbeaver license" -->
 <!-- META products: [LE, EE, UE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Place the license file in predefined locations](#place-the-license-file-in-predefined-locations)

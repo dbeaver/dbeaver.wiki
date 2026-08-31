@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Discover secure MongoDB authentication options in DBeaver PRO. Protect your data and access databases confidently." -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Settings](#settings)

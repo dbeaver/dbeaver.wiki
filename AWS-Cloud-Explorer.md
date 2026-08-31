@@ -7,7 +7,7 @@
 - [Connection setup](#connection-setup)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) edition only</a>.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition) edition only</a>.
 
 DBeaver facilitates advanced functionalities for efficiently managing and connecting to Amazon Web Services (AWS) databases
 through its user interface. The process for setting up and altering connections is detailed in

@@ -8,8 +8,10 @@
   - [Multiple conversations](#multiple-conversations)
   - [Resetting query context](#resetting-query-context)
   - [Defining the scope](#defining-the-scope)
+  - [Active configuration](#active-configuration)
   - [Message statistics and token usage](#message-statistics-and-token-usage)
 - [Voice input](#voice-input)
+- [AI Chat settings](#ai-chat-settings)
 <!-- END doctoc -->
 
 
@@ -38,6 +40,8 @@ text to generate SQL queries, get explanations, or ask questions about your data
     - **Copy** to copy the query to your clipboard
 
     ![](images/ai/ai-chat-demo.png)
+
+> For information on AI Chat keyboard shortcuts, see [Shortcuts](Shortcuts#ai-chat).
 
 ## AI Chat configuration
 
@@ -76,20 +80,39 @@ next to that message.
 
 ### Defining the scope
 
-To improve accuracy, especially in databases with large schemas, you can use the **Scope** field to limit the context to
-specific database objects.
+To improve accuracy, especially in databases with large schemas, you can limit what database context AI sees.
 
 1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/ai/change-scope-button.png) to open the context menu.
-2. Choose the desired context level:
-   
-    | Scope option          | Description                                                                         |
-    |-----------------------|-------------------------------------------------------------------------------------|
-    | **Current schema**    | AI focuses only on the schema you’re currently using                                |
-    | **Current database**  | AI is limited to the currently selected database                                    |
-    | **This connection**   | AI considers all schemas within the current database connection                     |
-    | **This conversation** | AI uses only the context and metadata gathered in the current chat                  |
-    | **All objects**       | AI can access metadata for all available connections, databases, and schemas        |
-    | **Custom**            | Lets you define a more specific scope, such as a particular table or set of objects |
+2. Under **Applies to**, choose whether the scope below is remembered for the connection or just for this chat:
+
+    | Option                 | Description                                                                    |
+    |------------------------|--------------------------------------------------------------------------------|
+    | **This connection**    | The scope is saved with the connection and reused across conversations         |
+    | **This conversation**  | The scope only applies to the current chat and resets when you start a new one |
+
+3. Under **Metadata sent to AI**, choose how much database context AI sees:
+
+    | Scope option         | Description                                                                         |
+    |----------------------|-------------------------------------------------------------------------------------|
+    | **Current schema**   | AI focuses only on the schema you’re currently using                                |
+    | **Current database** | AI is limited to the currently selected database                                    |
+    | **All objects**      | AI can access metadata for all schemas and objects in the current connection        |
+    | **Custom**           | Lets you define a more specific scope, such as a particular table or set of objects |
+
+### Active configuration
+
+<!-- version 26.2 -->
+
+Each conversation uses the [default AI profile](AI-Assistance-settings#profiles) unless you switch it. To use a
+different provider or model just for the current chat:
+
+1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/ai/change-scope-button.png) to open the
+   context menu.
+2. Under **Active configuration**, pick a profile from the list.
+
+    ![](images/ai/active-configuration.png)
+
+> The switch only applies to the current conversation - it doesn’t change the default profile in **Preferences**.
 
 <!-- PRO versions: [LE, EE, UE] start -->
 <!--
@@ -114,6 +137,15 @@ File handling in AI Chat is limited to the formats listed below:
 | Import data from file | Supports all file [formats](Data-transfer#supported-formats) available for data import.                                                                                                                                                 |
 
 > When importing data, you can upload multiple files of the same format and import them together.
+
+## Clarifying questions
+
+<!-- version 26.2 -->
+
+When your request can be read in more than one way, AI asks you to clarify it right in the chat instead of guessing.
+The question appears as a card with the options to pick from.
+
+> For more details, see [User interaction](User-Interaction-Actions).
 
 
 -->
@@ -149,10 +181,6 @@ To use voice input in AI Chat:
 2. Start your OS's voice input tool and speak your request.
 3. Review and edit the transcribed text, then press **Send**.
 
-<!-- PRO versions: [LE, EE, UE] start -->
-<!--
-
-
 ## AI Chat settings
 
 Adjust chat options to make **AI Chat** work the way you prefer.
@@ -160,7 +188,3 @@ Adjust chat options to make **AI Chat** work the way you prefer.
 Go to **Window -> Preferences -> AI -> Chat Settings**.
 
 > For the full list of AI Chat options, see [Chat Settings](AI-Assistance-settings#chat-settings).
-
-
--->
-<!-- PRO versions: [LE, EE, UE] end -->

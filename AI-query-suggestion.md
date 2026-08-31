@@ -1,17 +1,17 @@
-<!-- frontmatter client=Desktop description="Learn how to use AI query suggestion in DBeaver. This feature helps you finish entire SQL statements based on what you’ve started typing." -->
+<!-- frontmatter client=Desktop description="Learn how to use AI Auto Complete in DBeaver. This feature helps you finish entire SQL statements based on what you’ve started typing." -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Using AI query suggestion](#using-ai-query-suggestion)
+- [Using AI Auto Complete](#using-ai-auto-complete)
 <!-- END doctoc -->
 
-AI query suggestion helps you finish entire SQL statements based on what you’ve started typing. It works inside
+AI Auto Complete helps you finish entire SQL statements based on what you’ve started typing. It works inside
 the [SQL Editor](SQL-Editor) and shows suggestions as ghost text.
 
-## Using AI query suggestion
+## Using AI Auto Complete
 
-1. Enable AI query suggestion in the [SQL Completion](AI-Assistance-settings#sql-completion) preferences.
+1. Enable AI Auto Complete in the [SQL Completion](AI-Assistance-settings#sql-completion) preferences.
 2. Start writing a query in the SQL Editor.
 3. Add a comment above the query to guide the AI.
 
@@ -24,7 +24,7 @@ the [SQL Editor](SQL-Editor) and shows suggestions as ghost text.
     
     > **Note**: You need to place your cursor where you want the query to appear.
 
-4. Right-click anywhere in the **Script panel** to open the context menu, then select **AI commands -> Show AI Suggestion Text**.
+4. Right-click anywhere in the **Script panel** to open the context menu, then select **AI commands -> AI Auto Complete**.
    Or use the shortcut:
 
     - <kbd>⌥+⌘+→</kbd> (macOS).

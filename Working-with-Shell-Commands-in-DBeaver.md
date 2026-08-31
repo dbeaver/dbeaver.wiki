@@ -9,6 +9,7 @@
 - [Examples](#examples)
   - [Backup PostgreSQL Database Before Disconnect](#backup-postgresql-database-before-disconnect)
   - [Run a Script After Connect](#run-a-script-after-connect)
+- [Password from shell command](#password-from-shell-command)
 <!-- END doctoc -->
 
 
@@ -106,3 +107,9 @@ This command will execute the specified shell script immediately after connectin
 command to run after connecting, you can automate routine tasks, such as initializing specific settings or running
 maintenance scripts, each time you establish a connection. This automation enhances efficiency and ensures consistency
 in your database management process.
+
+## Password from shell command
+
+Besides running commands on connection events, DBeaver can also read a database password from the output of a
+shell command at connect time. This is handy for fetching secrets from a vault or CLI instead of storing the password
+locally. For details, see [Password from shell command](Password-from-Shell-Command).

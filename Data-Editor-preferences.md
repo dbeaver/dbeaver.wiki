@@ -99,7 +99,7 @@ Configure **Grid** view options.
 
 ### JSON
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 
 Collapse large `JSON` objects or `arrays` to simplify viewing.
 

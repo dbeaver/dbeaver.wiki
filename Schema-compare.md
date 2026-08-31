@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop te_description="Compare database schema in Team Edition. Postgres schema compare with DDL scripts, migration reports, and Liquibase changelog support." description="Learn how to compare databases or schemas using DBeaver’s Schema Compare feature. Generate DDL scripts and migration reports." keywords="dbeaver compare two databases, dbeaver schema compare" -->
 <!-- META products: [EE, UE, TE] -->
-> **Note**: This feature is available in [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Supported databases](#supported-databases)

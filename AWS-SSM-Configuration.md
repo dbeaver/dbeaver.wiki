@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop te_description="Configure AWS CLI and SSM for secure database connections in Team Edition. Set up Session Manager tunnels to access your databases." description="Learn more about how to set up AWS System Manager in DBeaver to interact with AWS resources for managing and automating operations." -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Configuring AWS CLI and Session Manager Plugin paths](#configuring-aws-cli-and-session-manager-plugin-paths)

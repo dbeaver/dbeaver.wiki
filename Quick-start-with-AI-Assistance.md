@@ -6,7 +6,7 @@
 <!-- END doctoc -->
 
 
-To get started, open **Window -> Preferences -> AI**, choose
+To get started, open **Window -> Preferences -> AI-> Engines**, choose
 a [provider](AI-Smart-Assistance#supported-providers), and paste your API token. Then
 adjust [preferences](AI-Assistance-settings) to match your workflow.
 
@@ -62,7 +62,7 @@ Need a clear explanation, risks, or edge cases?
 
 > For details, see [Explain query using AI](AI-query-explanation).
 
-### Get inline AI query suggestions
+### Get inline AI Auto Complete
 
 Prefer autocomplete-style help? Let AI suggest a full statement as ghost text based on a short intent comment.
 
@@ -76,10 +76,10 @@ Prefer autocomplete-style help? Let AI suggest a full statement as ghost text ba
     > SELECT  
     > ```
 
-3. Right-click, **AI commands -> Show AI Suggestion text**
+3. Right-click, **AI commands -> AI Auto Complete**
 4. Press <kbd>Enter</kbd> to insert
 
-> See [AI query suggestion](AI-query-suggestion) for more details.
+> See [AI Auto Complete](AI-query-suggestion) for more details.
 
 ## Use Tools
 

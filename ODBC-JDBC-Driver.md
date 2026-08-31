@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop te_description="Configure ODBC connections in Team Edition. Use native ODBC database drivers to connect to any database via driver manager setup." description="An ODBC driver allows you to create a connection to almost any database with that driver in DBeaver. Learn how to create an ODBC connection." keywords="dbeaver odbc, dbeaver odbc connection, dbeaver odbc driver" -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Install the ODBC driver manager](#install-the-odbc-driver-manager)

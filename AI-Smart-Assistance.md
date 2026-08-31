@@ -28,6 +28,7 @@ AI Assistant in DBeaver works with several AI providers.
 - [Ollama](AI-integration-with-Ollama) ![](images/commercial.png 'Available only in PRO')
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
 - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
+- [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')
 
 DBeaver isn’t affiliated with these providers. Integration with AI
 assistance is achieved through the public APIs. To use AI Assistant, sign up with a provider and [activate it](AI-Assistance-settings#ai-assistant-setup) in DBeaver.
@@ -51,7 +52,7 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 
 ### Work with SQL
 
-- [Query suggestion](AI-query-suggestion). See SQL suggestions as you type in the SQL Editor.
+- [AI Auto Complete](AI-query-suggestion). See SQL suggestions as you type in the SQL Editor.
 - [Explain query](AI-query-explanation). Run AI to explain what a query does in plain
   language.
 - [Explain SQL execution plan](Query-Execution-Plan). Use AI to analyze query performance, identify bottlenecks, and get

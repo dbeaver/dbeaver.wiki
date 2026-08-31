@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop te_description="Connect to Google Cloud PostgreSQL with JDBC drivers, SSL security, and optimized configuration for PostgreSQL on Cloud SQL." description="Connect to Google Cloud Postgres with DBeaver. Complete guide for Cloud SQL PostgreSQL connection setup, authentication, and configuration." -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Feature Highlights](#feature-highlights)
@@ -213,6 +213,7 @@ DBeaver provides additional features compatible with Google Cloud PostgreSQL, bu
 | Session Management | [Session Manager](Session-Manager-Guide)     |
 | Lock Management    | [Lock Manager](Lock-Manager)                 |
 | Backup and Restore | [How to Backup/Restore data](Backup-Restore) |
+| Script execution   | [Execute script with local client](Execute-Script-with-Local-Client#run-a-script-through-the-native-client) |
 | Schema Management  | [Schema Compare](Schema-compare)             |
 | Data Visualization | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                    | [ERD Guide](ER-Diagrams)                     |

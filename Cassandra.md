@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Learn how to connect DBeaver to Cassandra via database driver, browse tables, and execute CQL queries." keywords="cassandra cql, cassandra database" headline="DBeaver Documentation | Connect to Cassandra & Execute CQL" -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Connecting to Cassandra cluster](#connecting-to-cassandra-cluster)

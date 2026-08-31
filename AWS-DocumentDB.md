@@ -6,7 +6,7 @@
 - [Queries](#queries)
 <!-- END doctoc -->
 
-> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 
 AWS DocumentDB is based on the [MongoDB](MongoDB) engine.  
 It has several minor differences in the query processing and network configuration.  

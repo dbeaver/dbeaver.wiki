@@ -1,8 +1,9 @@
 <!-- frontmatter client=Desktop search.boost=2 -->
 <!-- META products: [LE, EE, UE, TE] -->
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Enable AI tools](#enable-ai-tools)
+- [Enable AI Tools and MCP](#enable-ai-tools-and-mcp)
 - [Supported providers](#supported-providers)
 - [Internal tools](#internal-tools)
 - [MCP servers](#mcp-servers)
@@ -10,20 +11,19 @@
 - [Execute tools without confirmation](#execute-tools-without-confirmation)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+DBeaver comes with a set of built-in AI tools and can connect to external MCP servers, allowing the
+[AI Assistant](AI-Smart-Assistance) to act on your databases instead of only answering with text. Describe what you
+need in [AI Chat](AI-chat) or an [ai command](AI-command), and the assistant exports the data, opens the editor,
+or reads the metadata for you.
 
-AI tools let the [AI Assistant](AI-Smart-Assistance) take actions directly in DBeaver - not just respond
-with text. You can use them in [AI Chat](AI-chat) and through [AI Commands](AI-command).
-
-DBeaver includes a set of [built-in tools](#internal-tools) for common tasks like data transfer, metadata reads,
-and editor control. If you need more, connect any [MCP server](#mcp-servers) - its tools become available in the
-assistant automatically.
+[Built-in tools](#internal-tools) ship with DBeaver as **DBeaver Internal**. To add more, connect an
+[MCP server](#mcp-servers) - its tools appear in the same **Installed Tools and MCP** list.
 
 ![](images/ai/ai-functions-settings.png)
 
 > You can find more information about Model Context Protocol (MCP) [here](https://modelcontextprotocol.io/docs/getting-started/intro).
 
-## Enable AI tools
+## Enable AI Tools and MCP
 
 1. Open **Window -> Preferences -> AI -> Tools & MCP**
 2. Select **Enable Tools and MCP**.
@@ -49,12 +49,13 @@ AI tools are available only with providers that support tool calling:
 ## Internal tools
 <!-- version 25.3 -->
 
-| Category                                               | Description                                                                            |
-|--------------------------------------------------------|----------------------------------------------------------------------------------------|
-| [Data transfer actions](Data-Transfer-Actions)      | Import, export, and compare data or schemas using DBeaver's transfer wizards. |
-| [Data read actions](Advanced-Metadata-Read-Actions) | Read sample data or metadata for improved context and more accurate suggestions.       |
-| [View and editor actions](View-and-Editor-Actions)  | Open, close, or manage editors, views, and connections in the workspace.               |
-| [Script actions](Script-Actions)                    | Retrieve script contents or list available scripts in your workspace.                  |
+| Category                                                | Description                                                                            |
+|---------------------------------------------------------|----------------------------------------------------------------------------------------|
+| [Data transfer actions](Data-Transfer-Actions)       | Import, export, and compare data or schemas using DBeaver's transfer wizards. |
+| [Data read actions](Advanced-Metadata-Read-Actions)  | Read sample data or metadata for improved context and more accurate suggestions.       |
+| [View and editor actions](View-and-Editor-Actions)   | Open, close, or manage editors, views, and connections in the workspace.               |
+| [Script actions](Script-Actions)                     | Retrieve script contents or list available scripts in your workspace.                  |
+| [User interaction actions](User-Interaction-Actions) | Ask you to clarify an ambiguous request by choosing from a list of options.            |
 
 ## MCP servers
 <!-- version 26.1 -->

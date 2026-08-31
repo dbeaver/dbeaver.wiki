@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [CE, EE] -->
-> **Note**: This feature is available in Community and [Enterprise](Enterprise-Edition.md) editions only.
+> **Note**: This feature is available in Community and [Enterprise](Enterprise-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Eclipse Marketplace](#eclipse-marketplace)

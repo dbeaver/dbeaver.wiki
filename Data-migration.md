@@ -24,7 +24,7 @@
   - [Step 7 Export completion notification](#step-7-export-completion-notification)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in Community, [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 
 **Data Migration** in DBeaver provides the functionality to transfer data between different databases or between tables
 within the same database.

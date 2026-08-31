@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Learn how to set up and manage Google Cloud SQL for Microsoft SQL Server databases using DBeaver." headline="DBeaver Documentation | Connect to Cloud SQL for SQL Server" -->
 <!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This driver is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This driver is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Feature Highlights](#feature-highlights)

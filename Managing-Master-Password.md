@@ -1,6 +1,6 @@
 <!-- frontmatter client=Desktop description="Learn how to configure, change, recover, and delete a master password in DBeaver. Encrypt sensitive data in a secure storage system." -->
 <!-- META products: [LE, EE, UE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Security considerations](#security-considerations)

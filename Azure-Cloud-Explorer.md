@@ -5,7 +5,7 @@
 - [Connection setup](#connection-setup)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Ultimate](Ultimate-Edition.md) edition only</a>.
+> **Note**: This feature is available in [Ultimate](Ultimate-Edition) edition only</a>.
 
 DBeaver offers enhanced capabilities for managing and connecting to Azure databases directly from the DBeaver
 interface. The processes for creating and modifying connections are comprehensively detailed in

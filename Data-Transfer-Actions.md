@@ -1,12 +1,11 @@
 <!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
+<!-- version 25.3 -->
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Available actions](#available-actions)
 <!-- END doctoc -->
-
-<!-- version 25.3 -->
-> **Note**: This feature is available in [Lite](Lite-Edition.md), [Enterprise](Enterprise-Edition.md), and [Ultimate](Ultimate-Edition.md) editions only.
 
 AI data transfer actions help you run export, import, and comparison tools through natural language. When your request
 describes an action, DBeaver opens the appropriate wizard and picks the right mode or format based on what you
@@ -19,7 +18,8 @@ To use the actions:
 1. Open [AI chat](AI-chat) on the connection you want to work with
 2. Write a prompt that describes the export, import, or comparison you need
 
-    > **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools).
+    > **Note**: To use an action, open the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools-and-mcp), select
+    > **DBeaver Internal** in the tools list, and make sure the **Data Transfer actions** category is checked.
 
 3. AI reads your request and opens the matching wizard with the right mode or format
 
@@ -37,5 +37,4 @@ databases. Just describe what you want in AI chat, and the assistant opens the w
 | **Import data**                    | Imports a file into a selected table           | - [Data import](Data-import) wizard in import mode<br>- Target table pre-selected<br>- You pick the file<br>- Column mapping shown after file selection                              | `"import a CSV file into my table"`                       |
 | **Transfer data between tables**   | Copies data from one table to another          | - [Data migration](Data-migration) wizard<br>- Source and target tables set<br>- Transfer method selected automatically<br>- Filters and mappings adjustable before starting the job | `"migrate data from prod.customers to stage.customers"`   |
 
-> **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools).
 > If the matching action is enabled, the assistant opens the correct wizard automatically.

@@ -3,9 +3,10 @@
 <!-- START doctoc -->
 #### Table of contents
 - [AI Assistant setup](#ai-assistant-setup)
+  - [Profiles](#profiles)
+- [Chat Settings](#chat-settings)
 - [AI Configuration](#ai-configuration)
   - [General](#general)
-  - [SQL Completion](#sql-completion)
   - [AI query execution](#ai-query-execution)
   - [Send database structure](#send-database-structure)
     - [Automatic prompt reduction](#automatic-prompt-reduction)
@@ -17,37 +18,46 @@
 
 Use this page to configure the general behavior of AI in DBeaver.
 
-![](images/ai/ai-token-settings.png)
-
-## AI Assistant setup
-
 > **Note**: AI Assistant is turned on by default. If it was disabled earlier, you can re-enable it in **Window ->
 Preferences -> AI** by selecting **Enable AI integration**.
 
-To activate AI Assistant, open **Window -> Preferences -> AI** and select your provider from the
-**Service** dropdown menu. Next, set up your [provider](AI-Smart-Assistance#supported-providers).
+## AI Assistant setup
 
-<!-- PRO versions: [LE, EE, UE] start -->
-<!--
+To get started, open **Window -> Preferences -> AI-> Engines**, choose
+a [provider](AI-Smart-Assistance#supported-providers), and paste your API token.
 
+![](images/ai/ai-token-settings.png)
+
+### Profiles
+
+The Engines page manages AI configurations as **profiles**. Each profile pairs a name with one provider and its own
+settings, so you can keep several configurations side by side - for example, two OpenAI profiles with different
+models or keys.
+
+- Click Add icon (![](images/ug/tasks/add-task-button.png)) to create a profile: pick a provider, then set its **ID** (
+  fixed after creation) and **Name** (you can rename it anytime).
+- Click the trash icon (![](images/ug/Delete-DB-object.png)) to delete the selected profile.
+
+> The profile selected when you apply changes becomes the **default** and appears in bold in the list. AI features
+  use the default profile unless you pick another one explicitly.
 
 ## Chat Settings
 
-For configuring AI Chat settings, navigate to **Window -> Preferences -> AI -> Chat Settings**.
+For configuring AI Chat settings, navigate to **Window -> Preferences -> AI ->Configuration -> Chat Settings**.
 
-| Setting                  | Description                                                                                                                                                                                                                                                                      | Default  |
-|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| **Use stream mode**      | Enables data to load and display progressively as it’s received from the server, instead of waiting for the entire response. This improves responsiveness and reduces memory usage when working with large result sets. Available only if supported by the selected AI provider. | on       |
-| **Days to keep chats**   | Sets how many days chat history is stored locally. Older chats will be deleted automatically.                                                                                                                                                                                    | `7`      |
+| Setting                                  | Description                                                                                                                                                                                         | Default |
+|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| **Use stream mode**                      | Displays the AI's reply as it's generated instead of waiting for the full response. Gives a faster perceived response and lower memory use. Available only if the selected AI provider supports it. | On      |
+| **Execute in a new SQL console**         | Opens a new SQL console when you run a query from the AI chat and keeps the executed query there. When you turn this off, DBeaver reuses the currently active console instead.             | On      |
+| **Include source in query comment**      | Shows your original request above the AI-generated query in the SQL Editor.                                                                                                                         | Off     |
+| **Format SQL query** ![](images/commercial.png 'Available only in PRO')   | Formats the generated SQL query using your database's default keyword case.                                                                                                                         | Off     |
+| **Table join rule** ![](images/commercial.png 'Available only in PRO')    | Controls how the AI joins tables in generated queries: the AI's default judgment, explicit `JOIN` clauses, or sub-queries.                                                                          | Default |
+| **Days to keep chats** ![](images/commercial.png 'Available only in PRO') | Sets how many days chat history is stored locally. Older chats will be deleted automatically.                                                                                                       | `7`     |
 
 > **Important**: If you add [filters](Configure-Filters) in the [Connections](Database-Navigator), only
 > the filtered tables are sent to the AI. The same applies in the Data Editor — if you filter tables, they won’t appear
 > in completion or be validated correctly in queries, because if they’re not in Connections, there’s no metadata
 > about them.
-
-
--->
-<!-- PRO versions: [LE, EE, UE] end -->
 
 ## AI Configuration
 
@@ -61,12 +71,19 @@ For configuring specific settings, navigate to **Window -> Preferences -> AI -> 
 
 > Besides the listed options, you can also type in a language that's not included in the dropdown menu.
 
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
+
 ### SQL Completion
 
-| Setting                             | Description                                                                                                    | Default |
-|-------------------------------------|----------------------------------------------------------------------------------------------------------------|---------|
-| **Include source in query comment** | Shows your original request above the AI-generated query in the SQL Editor.                                    | Off     |
-| **Execute SQL immediately**         | Runs the translated SQL query immediately after generation.                                                    | Off     |
+| Setting                       | Description                                                                                | Default |
+|-------------------------------|--------------------------------------------------------------------------------------------|---------|
+| **Enable AI Auto Complete**   | Suggests SQL completions triggered by a shortcut, based on the current query and comments. | On      |
+
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ### AI query execution
 
@@ -85,10 +102,12 @@ confirmation prompt, or disable autocommit so changes must be committed manually
 
 ### Send database structure
 
-| Setting                                      | Description                                                                                                                                                     | Default |
-|----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| **Send column data type information**        | Sends column data types (like `INT`, `VARCHAR`, etc.) to the AI provider. Improves completion quality, but consumes more tokens.                                | On      |
-| **Send object description**                  | Sends object description to the AI provider. Improves completion, but may consume significant amount of tokens.                                                 | Off     |
+| Setting                                                        | Description                                                                                                                      | Default |
+|----------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|---------|
+| **Send column data type information**                          | Sends column data types (like `INT`, `VARCHAR`, etc.) to the AI provider. Improves completion quality, but consumes more tokens. | On      |
+| **Send object description**                                    | Sends object description to the AI provider. Improves completion, but may consume significant amount of tokens.                  | Off     |
+| **Send foreign keys information** ![](images/commercial.png 'Available only in PRO')            | Sends foreign key information to the AI provider. Improves completion quality, but consumes more tokens.                         | Off     |
+| **Send unique and primary keys information** ![](images/commercial.png 'Available only in PRO') | Sends unique and primary key information to the AI provider. Improves completion quality, but consumes more tokens.              | Off     |
 
 #### Automatic prompt reduction
 
@@ -101,6 +120,15 @@ context size. If the content exceeds this limit, DBeaver automatically shortens 
 <!-- PRO versions: [LE, EE, UE] start -->
 <!--
 
+
+### Read sample data
+
+| Setting                       | Description                                                                                                         | Default |
+|-------------------------------|---------------------------------------------------------------------------------------------------------------------|---------|
+| **Default sample rows count** | Default number of rows the [Read table sample rows](AI-Tools-and-MCP) tool returns when a row count isn't given. | `10`    |
+| **Max sample rows count**     | Maximum number of rows the [Read table sample rows](AI-Tools-and-MCP) tool can return.                           | `200`   |
+
+> These settings only apply when the **Read table sample rows** tool is enabled. For information on enabling tools, see [AI Tools & MCP](AI-Tools-and-MCP).
 
 ## Tools and MCP
 
@@ -132,7 +160,7 @@ Open it in **Window -> Preferences -> AI -> Prompts**.
 | **Explain SQL queries** ![](images/commercial.png 'Available only in PRO')              | Explains the structure and business value of the SQL query, including involved entities and relationships. |
 | **Explain SQL query execution plan** ![](images/commercial.png 'Available only in PRO') | Explains the SQL query execution plan and helps understand how the database runs the query.                |
 | **Fix SQL query errors** ![](images/commercial.png 'Available only in PRO')             | Fixes SQL query errors using the query text, the error message, and environment information.               |
-| **SQL query completion** ![](images/commercial.png 'Available only in PRO')             | Performs SQL query completion based on the query, comments, and surrounding queries.                       |
+| **AI Auto Complete** ![](images/commercial.png 'Available only in PRO')                 | Performs AI Auto Complete based on the query, comments, and surrounding queries.                           |
 | **SQL query generation**                               | Generates SQL queries from a natural language description.                                                 |
 | **Smart mapping** ![](images/commercial.png 'Available only in PRO')                    | Finds the closest matching data types when converting columns between source and target databases.         |
 
