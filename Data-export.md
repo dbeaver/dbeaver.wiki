@@ -23,6 +23,10 @@ the export process using `CSV` as an example. For details on supported formats, 
 > **Note**: Each format may have [specific configuration settings](#export-parameters) that can be
 > adjusted to meet your needs.
 
+<div></div>
+
+> For database-to-database transfers, see [Data migration](Data-migration).
+
 ## Steps to export data
 
 1. Start the export:

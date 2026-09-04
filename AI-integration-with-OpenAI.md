@@ -6,16 +6,20 @@
 <!-- END doctoc -->
 
 
+> OpenAI supports two login methods: an API token or a ChatGPT account subscription.
+
 To use OpenAI as an AI provider in DBeaver, configure it as follows:
 
 1. Sign up on the [OpenAI platform](https://openai.com/api/)
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key
-3. In DBeaver, go to **Window -> Preferences -> [Engines](#engine-settings)**
+3. In DBeaver, go to **Window -> Preferences -> [Model configurations](#engine-settings)**
 4. Click **+** and choose **OpenAI** as the engine to create a profile
-5. Insert this key into the **API token** field
-6. Choose the model
-7. Click **Test connection** to verify that the key and model work correctly
-8. Apply the changes
+5. Select a login method:
+    - **API token**: Insert the secret key into the **API token** field.
+    - **ChatGPT account**: Sign in to your ChatGPT account.
+6. Choose the model.
+7. Click **Test connection** to verify that the key and model work correctly.
+8. Apply the changes.
 
 > **Note**: OpenAI services are available in specific countries. Consult the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your location.
 

@@ -13,7 +13,7 @@ To use Azure OpenAI as an AI provider in DBeaver, configure it as follows:
 3. Open the **AI Apps and Agents** category
 4. Select **Azure OpenAI** from the list and click **Create**
 5. Generate and copy the credentials for the newly created service
-6. In DBeaver, go to **Window -> Preferences -> [Engines](#engine-settings)**
+6. In DBeaver, go to **Window -> Preferences -> [Model configurations](#engine-settings)**
 7. Click **+** and choose **Azure OpenAI** as the engine to create a profile
 8. Insert the credentials
 9. Apply the changes

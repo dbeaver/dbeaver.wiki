@@ -8,6 +8,7 @@
   - [Access keys](#access-keys)
   - [User name/password](#user-name/password)
   - [Federated authorization](#federated-authorization)
+    - [Supported identity provider plugins](#supported-identity-provider-plugins)
 - [Credential settings](#credential-settings)
 <!-- END doctoc -->
 
@@ -95,35 +96,47 @@ To use User name/password:
 
 ### Federated authorization
 
-Use federated authorization to authenticate with AWS through an external identity provider.
+Use federated authorization to authenticate with AWS through an identity provider plugin.
+
+#### Supported identity provider plugins
+
+- Active Directory Federation Services
+- [Microsoft Entra ID (formerly Azure AD)](Authentication-Microsoft-Entra-ID#client-secret)
+- [Microsoft Entra ID SSO with MFA](Authentication-Microsoft-Entra-ID#enterprise-application)
+- [Microsoft Entra ID OAuth2](Authentication-Microsoft-Entra-ID#oauth2-for-redshift)
+- Okta
+- PingFederate
 
 To use federated authorization:
 
-1. Select **Federated authorization** in the dropdown
-2. Choose your provider in the **FS plugin** field (e.g., Okta, Microsoft Entra ID)
-3. Enter your **User** and **Region**
+1. Select **Federated authorization** in the dropdown.
+2. Choose your provider in the **FS plugin** field.
+3. Enter your **User** and **Region**.
 4. (Optional) Configure a **Role name**.
 
 > For information on individual fields, see the [Credential settings](#credential-settings) section.
 
 ## Credential settings
 
-| Setting                      | Description                                                                                                                                                                                                                           |
-|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **User**                     | Your database or IAM user name.                                                                                                                                                                                                       |
-| **Password**                 | The database password (for User name/password method).                                                                                                                                                                                |
-| **Region**                   | The AWS region where your resource is located.                                                                                                                                                                                        |
-| **Access key**               | Your AWS IAM Access Key ID.                                                                                                                                                                                                           |
-| **Secret key**               | Your AWS IAM Secret Access Key.                                                                                                                                                                                                       |
-| **Session token**            | A temporary token required for session-based authentication.                                                                                                                                                                          |
-| **Profile name**             | Name of the selected AWS profile from the shared credentials or config file. Used when **AWS Profile** is selected as the credentials type.                                                                                           |
-| **Role Name**                | The Amazon Resource Name (ARN) of the IAM role to assume.                                                                                                                                                                             |
-| **FS plugin**                | The identity provider plugin for federated login:<br> - Active Directory Federation Services <br> - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) <br> - Microsoft Entra ID SSO with MFA <br> - Okta <br> - PingFederate |
-| **Save credentials locally** | Saves your password or keys in the secure storage.                                                                                                                                                                                    |
-| **Enable SSO**               | Enables AWS Single Sign-On for the selected credentials type. [Learn more](AWS-SSO)                                                                                                                                                |
-| **3rd party account**        | Enables access using a cross-account role or third-party ID.                                                                                                                                                                          |
-| **Use AWS Secrets Manager**  | Enables retrieving database credentials from a secret at connection time. The secret must be created in advance in the same AWS region as your database.                                                                              |
-| **RDS Endpoint**             | Optional RDS endpoint in `host[:port]` format. Required for IAM authentication when you connect through a tunnel or bastion host.                                                                                                     |
+| Setting                      | Description                                                                                                                                                                                                                 |
+|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **User**                     | Your database or IAM user name.                                                                                                                                                                                             |
+| **Password**                 | The database password (for User name/password method).                                                                                                                                                                      |
+| **Region**                   | The AWS region where your resource is located.                                                                                                                                                                              |
+| **Access key**               | Your AWS IAM Access Key ID.                                                                                                                                                                                                 |
+| **Secret key**               | Your AWS IAM Secret Access Key.                                                                                                                                                                                             |
+| **Session token**            | An optional temporary token used with **Access/secret keys**.                                                                                                                                                               |
+| **Profile name**             | Name of the selected AWS profile from the shared credentials or config file. Used when **AWS profile** is selected as the credentials type.                                                                                 |
+| **Role Name**                | The Amazon Resource Name (ARN) of the IAM role to assume.                                                                                                                                                                   |
+| **FS plugin**                | The identity provider plugin for federated login. See [Supported plugins](#supported-identity-provider-plugins).                                                                                                            |
+| **Save credentials locally** | Saves your password or keys in the secure storage.                                                                                                                                                                          |
+| **Enable SSO**               | Enables AWS Single Sign-On for the selected credentials type. [Learn more](AWS-SSO)                                                                                                                                      |
+| **3rd party account**        | Enables access using a cross-account role or third-party ID.                                                                                                                                                                |
+| **Account ID**               | AWS account ID used for third-party access. Appears when **3rd party account** is selected.                                                                                                                                 |
+| **External ID**              | External ID used for third-party access. Appears when **3rd party account** is selected.                                                                                                                                    |
+| **Use AWS Secrets Manager**  | Enables retrieving database credentials from a secret at connection time. For more information, see [Secret Providers](Secret-Providers). The secret must be created in advance in the same AWS region as your database. |
+| **Secret Name**              | Name of the secret in [AWS Secrets Manager](Secret-Providers). Appears when **Use AWS Secrets Manager** is selected.                                                                                                     |
+| **RDS Endpoint**             | Optional RDS endpoint in `host[:port]` format. Required for IAM authentication when you connect through a tunnel or bastion host. Appears for AWS RDS connections.                                                          |
 
 > **Tip**: DBeaver also supports additional secure access options:
 >

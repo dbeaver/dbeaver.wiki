@@ -31,7 +31,8 @@ Focused on usability, DBeaver offers:
     - [Install as Eclipse plugin](Install-DBeaver-as-an-Eclipse-Plugin)
     - [Windows silent install](Windows-Silent-Install)
     - [Snap installation](Snap-installation)
-  - ### Licenses
+  - [Initial configuration](Product-Configuration)
+   - ### Licenses
     - [Import license](How-to-Import-License)
     - [Update license](How-to-Update-License) ![](images/commercial.png 'Available only in PRO')
     - [License administration](License-Administration) ![](images/commercial.png 'Available only in PRO')
@@ -105,6 +106,7 @@ Focused on usability, DBeaver offers:
     - [JDBC tracing](JDBC-Tracing)
     - [Deprecated legacy ODBC driver](Deprecated-legacy-ODBC-driver)
 - ## [Databases support](Database-drivers)
+  - [Multi Source Database](Multi-Source-Database-Driver) ![](images/commercial.png 'Available only in PRO')
   - ### Classic
     - [Apache Hive](Apache-Hive)
     - [Cassandra](Cassandra) ![](images/commercial.png 'Available only in PRO')
@@ -165,7 +167,8 @@ Focused on usability, DBeaver offers:
   - ### Embedded
     - [SQLite](Database-driver-SQLite)
   - ### File drivers
-    - [Multi source](Database-driver-Files-MultiSource) ![](images/commercial.png 'Available only in PRO')
+    - [DDL](Database-driver-DDL) ![](images/commercial.png 'Available only in PRO')
+    - [Multi format](Database-driver-Files-MultiSource) ![](images/commercial.png 'Available only in PRO')
     - [CSV](Database-driver-CSV)
     - [JSON](Database-driver-JSON) ![](images/commercial.png 'Available only in PRO')
     - [Parquet](Database-driver-Parquet) ![](images/commercial.png 'Available only in PRO')

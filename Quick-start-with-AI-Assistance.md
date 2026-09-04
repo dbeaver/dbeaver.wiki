@@ -6,7 +6,7 @@
 <!-- END doctoc -->
 
 
-To get started, open **Window -> Preferences -> AI-> Engines**, choose
+To get started, open **Window -> Preferences -> AI-> Model configurations**, choose
 a [provider](AI-Smart-Assistance#supported-providers), and paste your API token. Then
 adjust [preferences](AI-Assistance-settings) to match your workflow.
 

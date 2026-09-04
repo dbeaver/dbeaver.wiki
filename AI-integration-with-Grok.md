@@ -6,11 +6,13 @@
 - [Engine settings](#engine-settings)
 <!-- END doctoc -->
 
+> Grok supports two login methods: an API token or an xAI account subscription.
+
 To use Grok as an AI provider in DBeaver, configure it as follows:
 
 1. Sign up on the [xAI Console](https://console.x.ai/).
 2. Open the [API keys page](https://console.x.ai/team/default/api-keys) and generate a new API key.
-3. In DBeaver, go to **Window -> Preferences -> [Engines](#engine-settings)** and select **Grok/xAI**.
+3. In DBeaver, go to **Window -> Preferences -> [Model configurations](#engine-settings)** and select **Grok/xAI**.
 4. Select a login method:
     - **API token**: Insert the API key into the **API token** field.
     - **xAI account**: Sign in to your xAI account.

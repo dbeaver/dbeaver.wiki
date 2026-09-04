@@ -11,6 +11,7 @@
 - [Eclipse plugin](#eclipse-plugin)
 - [Automatic updates](#automatic-updates)
 - [Activate license](#activate-license)
+- [Initial configuration](#initial-configuration)
 <!-- END doctoc -->
 
 
@@ -107,3 +108,7 @@ After installation, activate DBeaver to use commercial features:
 
 - [Standard license](How-to-Import-License)
 - [Microsoft Store](Microsoft-Store-License)
+
+## Initial configuration
+
+After installation and license activation, start DBeaver and complete the [initial configuration](Product-Configuration).

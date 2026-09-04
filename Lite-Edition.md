@@ -80,6 +80,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Altibase**                                                                         |                                -                                |
 | **Apache Arrow**                                                                     |               Not available in Community Edition                |
 | **Apache Calcite Avatica**                                                           |                                ✓                                |
+| **Apache Doris**                                                                     |                                -                                |
 | **Apache Kylin**                                                                     |                                -                                |
 | **Aurora DSQL**                                                                      |               Not available in Community Edition                |
 | **Azure SQL Server**                                                                 |                                ✓                                |
@@ -116,6 +117,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |
 | **Google Cloud Spanner**                                                             |                                ✓                                |
 | [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |
+| **GreptimeDB**                                                                       |                                -                                |
 | **Greengage**                                                                        |               Not available in Community Edition                |
 | **H2 Embedded**                                                                      |                                ✓                                |
 | **H2 Embedded V.2**                                                                  |                                -                                |
@@ -186,6 +188,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Apache Drill**                                                             |                                ✓                                |
 | [**Apache Hive**](Apache-Hive)                                            |                                ✓                                |
 | **Apache Ignite**                                                            |                                -                                |
+| **Apache IoTDB**                                                             |                                -                                |
 | **Apache Kyuubi**                                                            |                                -                                |
 | **Apache Phoenix**                                                           |                                -                                |
 | **Apache Spark**                                                             |                                -                                |
@@ -199,15 +202,21 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [**Couchbase**](Couchbase)                                                |               Not available in Community Edition                |
 | [**Couchbase 5+**](Couchbase)                                             |               Not available in Community Edition                |
 | [**CSV**](Database-driver-CSV)                                            |                                +                                |
+| **DDL**                                                                      |                                -                                |
 | **DBF**                                                                      |                                -                                |
 | [**DocumentDB**](AWS-DocumentDB)                                          |               Not available in Community Edition                |
 | [**DynamoDB**](AWS-DynamoDB)                                              |               Not available in Community Edition                |
 | **Elasticsearch**                                                            |                                ✓                                |
+| **etcd**                                                                     |               Not available in Community Edition                |
 | **Gemfire XD**                                                               |                                -                                |
 | [**Google BigQuery**](Database-driver-BigQuery)                           |                                ✓                                |
 | [**Google Cloud Bigtable**](Google-Bigtable)                              |               Not available in Community Edition                |
+| **DolphinDB**                                                                |                                -                                |
 | [**InfluxDB**](InfluxDB)                                                  |               Not available in Community Edition                |
 | [**InfluxDB 2**](InfluxDB)                                                |               Not available in Community Edition                |
+| **TimechoDB**                                                                |                                -                                |
+| **Timeplus**                                                                 |                                -                                |
+| **Timeplus Proton**                                                          |                                -                                |
 | [**InfluxDB 3**](InfluxDB)                                                |               Not available in Community Edition                |
 | [**Keyspaces**](AWS-Keyspaces)                                            |               Not available in Community Edition                |
 | **Machbase**                                                                 |                                -                                |

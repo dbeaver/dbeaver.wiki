@@ -41,5 +41,6 @@ The **Value viewer** supports several data formats and provides dedicated tools 
 | [XML and JSON data](Working-with-XML-and-JSON)      | Edit and format structured text data using syntax highlighting and auto formatting. |
 | [Dictionary data](Working-with-Dictionary-Data)     | Explore and manage reference or metadata tables used as lookup dictionaries.        |
 | [Spatial (GIS) data](Working-with-Spatial-GIS-data) | Visualize and analyze geometric or geographic data on an interactive map.           |
+| HTML data                                              | View HTML content in a read-only HTML preview.                                      |
 
 > Each data type opens in the **Value viewer** with its own tools for formatting, visualization, and export.

@@ -23,14 +23,14 @@ Preferences -> AI** by selecting **Enable AI integration**.
 
 ## AI Assistant setup
 
-To get started, open **Window -> Preferences -> AI-> Engines**, choose
+To get started, open **Window -> Preferences -> AI-> Model configurations**, choose
 a [provider](AI-Smart-Assistance#supported-providers), and paste your API token.
 
 ![](images/ai/ai-token-settings.png)
 
 ### Profiles
 
-The Engines page manages AI configurations as **profiles**. Each profile pairs a name with one provider and its own
+The Model configurations page manages AI configurations as **profiles**. Each profile pairs a name with one provider and its own
 settings, so you can keep several configurations side by side - for example, two OpenAI profiles with different
 models or keys.
 

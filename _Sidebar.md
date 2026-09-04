@@ -23,6 +23,7 @@
   - [Auto and manual commit modes](Auto-and-Manual-Commit-Modes)
   - [Driver Manager](Driver-Manager)
 - Databases support
+  - [Multi Source Database](Multi-Source-Database-Driver) ![](images/commercial.png 'Available only in PRO')
   - Classic
     - [Apache Hive/Spark/Impala](Apache-Hive)
     - [Cassandra](Cassandra) ![](images/commercial.png 'Available only in PRO')
@@ -69,7 +70,7 @@
   - Embedded
     - [SQLite](Database-driver-SQLite)
   - File drivers
-    - [Multi Source](Database-driver-Files-MultiSource) ![](images/commercial.png 'Available only in PRO')
+    - [Multi format](Database-driver-Files-MultiSource) ![](images/commercial.png 'Available only in PRO')
     - [CSV](Database-driver-CSV)
     - [JSON](Database-driver-JSON) ![](images/commercial.png 'Available only in PRO')
     - [Parquet](Database-driver-Parquet) ![](images/commercial.png 'Available only in PRO')

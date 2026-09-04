@@ -14,13 +14,18 @@
   - [Enterprise application](#enterprise-application)
   - [Client secret](#client-secret)
   - [Client certificate](#client-certificate)
+  - [OAuth2 for Redshift](#oauth2-for-redshift)
+- [Use Azure Key Vault](#use-azure-key-vault)
 - [Troubleshooting](#troubleshooting)
   - [Authentication fails](#authentication-fails)
   - [Group-based authentication fails](#group-based-authentication-fails)
 <!-- END doctoc -->
 
-DBeaver comes with Microsoft Entra ID (formerly Azure AD) authentication support, 
-allowing secure access to your databases.
+DBeaver supports Microsoft Entra ID (formerly Azure AD) authentication.
+
+Use it to [authenticate database connections](#configure-an-authentication-type), access Azure resources through
+[Cloud Explorer](Azure-Cloud-Explorer), and manage Azure Key Vault secrets in [secret
+providers](Configure-Secret-Providers).
 
 > The official [Entra documentation](https://learn.microsoft.com/en-us/entra/).
 
@@ -221,6 +226,33 @@ Use this when your org prefers certificates to secrets.
 5. Click **Test connection**, then **Save**.
 
 > For information on certificate credentials in Azure, see [Certificate credentials](https://learn.microsoft.com/en-us/entra/identity-platform/certificate-credentials).
+
+### OAuth2 for Redshift
+
+Use this authentication type to connect to AWS Redshift with Microsoft Entra ID OAuth2.
+
+1. Open **Edit connection**.
+2. Set **Authentication** to **AWS Redshift IAM**.
+3. Set **Credentials** to **Federated authorization**.
+4. Select **Microsoft Entra ID OAuth2** in the **FS Plugin** field.
+5. Enter the values below:
+
+    | Field             | Description                                           |
+    |-------------------|-------------------------------------------------------|
+    | **Tenant ID**     | Your Microsoft Entra directory (tenant) ID.           |
+    | **Client ID**     | Your application's Application (client) ID.           |
+    | **Client Secret** | The secret value for your registered application.     |
+    | **Scope**         | The OAuth scope used when requesting an access token. |
+
+6. Click **Test connection**, then **Save**.
+
+## Use Azure Key Vault
+
+Use the same Microsoft Entra ID authentication methods to access Azure Key Vault secrets.
+
+![](images/ug/secret-manager/azure-key-vault-example.png)
+
+> For information on configuring Azure Key Vault, see [Configure secret providers](Configure-Secret-Providers#azure-key-vault).
 
 ## Troubleshooting
 

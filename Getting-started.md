@@ -29,6 +29,9 @@ powerful features.
 - **[Install DBeaver](Installation)**
   <br>Follow the instructions to install DBeaver on your operating system.
 
+- **[Configure DBeaver](Product-Configuration)**
+  <br>Choose the language, appearance, optional features, and data collection settings for your first session.
+
 - **[Import license](How-to-Import-License)**
   <br>If you have a PRO version, learn how to import your license to unlock the full capabilities of DBeaver.
 

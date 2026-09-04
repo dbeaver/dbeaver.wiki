@@ -12,7 +12,7 @@ Ensure that [Ollama](https://ollama.com/) is already installed and running on a 
 For installation instructions, see the [Ollama docs](https://github.com/ollama/ollama).  
 You will need the host address where Ollama is installed to proceed.
 
-1. In DBeaver, go to **Window -> Preferences -> [Engines](#engine-settings)**
+1. In DBeaver, go to **Window -> Preferences -> [Model configurations](#engine-settings)**
 2. Click **+** and choose **Ollama** as the engine to create a profile
 3. Specify the host address of your Ollama server in the **Instance host** field, ensuring it follows the
    format `http://host:port`

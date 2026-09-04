@@ -6,6 +6,7 @@
 - [Creating a project](#creating-a-project)
 - [Deleting Project](#deleting-project)
 - [Exporting and importing projects](#exporting-and-importing-projects)
+- [Managing projects from the command line](#managing-projects-from-the-command-line)
 <!-- END doctoc -->
 
 
@@ -65,3 +66,14 @@ Transfer projects between environments using the built-in import and export tool
 
 > **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without [migrating the
 > entire workspace](Workspace-Location#migrating-workspace).
+
+## Managing projects from the command line
+
+If you want to automate project setup, you can also manage projects from the command line.
+
+Use the command-line parameters to:
+
+- link an existing external folder as a project.
+- unlink a project from the workspace while keeping its files on disk.
+
+> For information on available parameters and examples, see [Command line](Command-Line).

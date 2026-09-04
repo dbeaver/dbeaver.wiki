@@ -78,7 +78,7 @@ them.
     - **Individual objects** - such as tables or views, when supported by the driver
     - **Datasources** - when the database doesn’t support schemas or catalogs
 
-    > **Tip**: Use [Preferencies](#schema-compare-global-preferences) to adjust additional Schema Compare options.
+    > **Tip**: Use [Preferences](#schema-compare-global-preferences) to adjust additional Schema Compare options.
 
 2. If everything looks right, click **Next** to continue to comparison settings
 

@@ -22,8 +22,8 @@ connection in DBeaver, please refer to our [Creating a Connection](Create-Connec
 
 DBeaver supports two BigQuery drivers. Select the appropriate one in the **Connect to a database** window:
 
-- **BigQuery** - the standard driver for production use.
-- **BigQuery (Experimental)** - based on the new [Google JDBC driver for BigQuery](https://docs.cloud.google.com/bigquery/docs/jdbc-for-bigquery), currently in preview and not yet officially released.
+- **BigQuery** - the official Google JDBC driver for BigQuery and the default choice for new connections.
+- **BigQuery (Legacy)** - the previous Simba-based driver. Use it when you need compatibility with an existing connection.
 
 ![](images/database/bigquery/bigquery-drivers.png)
 
@@ -131,7 +131,7 @@ DBeaver provides additional features compatible with BigQuery, but not exclusive
 |                   | [Data Export](Data-export)                                       |
 | Schema Management | [Schema Compare](Schema-compare)                                 |
 |                   | [ERD Guide](ER-Diagrams)                                         |
-| Data Generation   | [Mock Data Generation](Mock-Data-Generation)          |
+| Data Generation   | [Mock Data Generation](Mock-Data-Generation)                     |
 | Query insights    | [Result details](Result-Details-Panel)                           |
 |                   | [Disable metadata queries](Data-Editor#disable-metadata-queries) |
 | Dashboards        | [Bytes Processed for Project](Dashboards)                        |

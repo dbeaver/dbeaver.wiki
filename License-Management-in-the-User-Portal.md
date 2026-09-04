@@ -122,6 +122,8 @@ Add users to a group license and manage access for your team.
 
 ### Assign users manually
 
+> **Note**: You can't reassign an individual monthly subscription.
+
 1. Open the **Licenses** tab.
 
     ![](images/license/tab.png)

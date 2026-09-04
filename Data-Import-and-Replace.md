@@ -2,12 +2,12 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Which databases support replace and insert methods?](#which-databases-support-replace-and-insert-methods?)
-- [MySQL](#mysql)
-- [SQLite](#sqlite)
-- [PostgreSQL](#postgresql)
-- [FireBird](#firebird)
-- [Oracle](#oracle)
+- [Database-specific methods](#database-specific-methods)
+  - [MySQL](#mysql)
+  - [SQLite](#sqlite)
+  - [PostgreSQL](#postgresql)
+  - [Firebird](#firebird)
+  - [Oracle](#oracle)
 <!-- END doctoc -->
 
 
@@ -72,84 +72,87 @@ If we set the "REPLACE INTO" method in the settings, the result of the insert wi
 
 There will be no insertion errors, the first three lines will be replaced and the fourth to sixth lines will be added to the table.
 
-## Which databases support replace and insert methods?
+## Database-specific methods
 
-## MySQL
-<a href="https://dev.mysql.com/doc/refman/8.0/en/insert.html">INSERT IGNORE</a> and <a href="https://dev.mysql.com/doc/refman/8.0/en/replace.html">REPLACE INTO</a>
+The following examples show methods used by some supported databases. The methods available in the **On duplicate key**
+list depend on the target database and its driver.
 
-Insert examples:
+### MySQL
 
-"INSERT IGNORE"
+**INSERT IGNORE**
+
 ```sql
-INSERT IGNORE INTO language_insert(language_id, name, last_update) 
-VALUES(1, 'English', '2006-02-15 05:02:19.0');
+INSERT IGNORE INTO language_insert(language_id, name, last_update)
+VALUES (1, 'English', '2006-02-15 05:02:19.0');
 ```
 
-"REPLACE INTO"
+**REPLACE INTO**
+
 ```sql
-REPLACE INTO language_insert(language_id, name, last_update) 
-VALUES(1, 'English', '2006-02-15 05:02:19.0');
+REPLACE INTO language_insert(language_id, name, last_update)
+VALUES (1, 'English', '2006-02-15 05:02:19.0');
 ```
 
-## SQLite
-<a href="https://sqlite.org/lang_insert.html">Documentation</a>
-<br> "INSERT OR IGNORE" and "INSERT OR REPLACE"
+> Learn more about [`INSERT IGNORE`](https://dev.mysql.com/doc/refman/8.4/en/insert.html) and [`REPLACE INTO`](https://dev.mysql.com/doc/refman/8.4/en/replace.html).
 
-Insert examples:
+### SQLite
 
-"INSERT OR IGNORE"
+**INSERT OR IGNORE**
+
 ```sql
-INSERT OR IGNORE INTO language_insert(language_id, name, last_update) 
-VALUES(1, 'English', '2006-02-15 05:02:19.0');
+INSERT OR IGNORE INTO language_insert(language_id, name, last_update)
+VALUES (1, 'English', '2006-02-15 05:02:19.0');
 ```
 
-"INSERT OR REPLACE"
+**INSERT OR REPLACE**
+
 ```sql
-INSERT OR REPLACE INTO language_insert(language_id, name, last_update) 
-VALUES(1, 'English', '2006-02-15 05:02:19.0');
+INSERT OR REPLACE INTO language_insert(language_id, name, last_update)
+VALUES (1, 'English', '2006-02-15 05:02:19.0');
 ```
 
+> Learn more about [SQLite INSERT](https://sqlite.org/lang_insert.html).
 
-## PostgreSQL
-Available for <a href="https://www.postgresql.org/docs/9.5/sql-insert.html">PostgreSQL version 9.5</a>.
-<br/> "ON CONFLICT DO NOTHING" and "ON CONFLICT DO UPDATE SET"
+### PostgreSQL
 
-Insert examples:
+**ON CONFLICT DO NOTHING**
 
-"ON CONFLICT DO NOTHING"
 ```sql
-INSERT INTO language_insert(language_id, name, last_update) 
-VALUES(1, 'English', '2006-02-15 05:02:19.0') ON CONFLICT DO NOTHING;
+INSERT INTO language_insert(language_id, name, last_update)
+VALUES (1, 'English', '2006-02-15 05:02:19.0') ON CONFLICT DO NOTHING;
 ```
 
-"ON CONFLICT DO UPDATE SET"
+**ON CONFLICT DO UPDATE SET**
+
 ```sql
-INSERT INTO language_insert(language_id, name, last_update) 
-VALUES(1, 'English', '2006-02-15 05:02:19.0') 
-ON CONFLICT (language_id) 
-DO UPDATE SET (language_id, name, last_update) = (EXCLUDED.language_id, EXCLUDED.name, EXCLUDED.last_update);
+INSERT INTO language_insert(language_id, name, last_update)
+VALUES (1, 'English', '2006-02-15 05:02:19.0')
+ON CONFLICT (language_id)
+DO UPDATE SET (language_id, name, last_update) =
+(EXCLUDED.language_id, EXCLUDED.name, EXCLUDED.last_update);
 ```
 
-## FireBird
-Available for <a href="https://firebirdsql.org/refdocs/langrefupd21-update-or-insert.html">FireBird version 2.1</a>. 
-<br/> "UPDATE OR INSERT INTO"
+> Learn more about [PostgreSQL INSERT](https://www.postgresql.org/docs/current/sql-insert.html).
 
-Insert examples:
+### Firebird
 
-"UPDATE OR INSERT INTO"
+**UPDATE OR INSERT INTO**
+
 ```sql
-UPDATE OR INSERT INTO language_insert(language_id, name, last_update) 
-VALUES(1, 'English', '2006-02-15 05:02:19.0');
+UPDATE OR INSERT INTO language_insert(language_id, name, last_update)
+VALUES (1, 'English', '2006-02-15 05:02:19.0');
 ```
 
-## Oracle
-Available for <a href="https://docs.oracle.com/cd/E11882_01/server.112/e41084/sql_elements006.htm#CHDEGDDG">Oracle version 11.2</a>.
-<br/> "INSERT IGNORE ROW INDEX"
+> Learn more about [Firebird UPDATE OR INSERT](https://www.firebirdsql.org/refdocs/langrefupd25-update-or-insert.html).
 
-Insert examples:
+### Oracle
 
-"INSERT IGNORE ROW INDEX"
+**INSERT IGNORE ROW INDEX**
+
 ```sql
-INSERT /*+ IGNORE_ROW_ON_DUPKEY_INDEX(LANGUAGE_INSERT, LANGUAGE_INSERT_PK) */ 
-INTO LANGUAGE_INSERT(LANGUAGE_ID, NAME, LAST_UPDATE) VALUES(1, 'English', TIMESTAMP '2006-02-15 05:02:19.0');
+INSERT /*+ IGNORE_ROW_ON_DUPKEY_INDEX(LANGUAGE_INSERT, LANGUAGE_INSERT_PK) */
+INTO LANGUAGE_INSERT(LANGUAGE_ID, NAME, LAST_UPDATE) VALUES
+(1, 'English', TIMESTAMP '2006-02-15 05:02:19.0');
 ```
+
+> Learn more about [Oracle hints](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Comments.html).

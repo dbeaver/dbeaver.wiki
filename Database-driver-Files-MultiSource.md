@@ -3,7 +3,7 @@
 > **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Multi Source driver connection settings](#multi-source-driver-connection-settings)
+- [Multi Format driver connection settings](#multi-format-driver-connection-settings)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
   - [Folder structure](#folder-structure)
@@ -11,7 +11,7 @@
   - [Additional features](#additional-features)
 <!-- END doctoc -->
 
-This guide explains how to set up and use the **Multi Source** driver in DBeaver. This driver allows
+This guide explains how to set up and use the **Multi Format** driver in DBeaver. This driver allows
 you to work with multiple files of different formats within a single connection, including:
 
 - [CSV](Database-driver-CSV)
@@ -22,13 +22,13 @@ you to work with multiple files of different formats within a single connection,
 
 You can query data from different sources simultaneously, apply filters and sorting, and even join data across files.
 
-> **Important**: When using the **Multi Source** driver, all connected files are read-only. To make changes,
+> **Important**: When using the **Multi Format** driver, all connected files are read-only. To make changes,
 > update the original files outside DBeaver.
 
-Before you start, create a connection in DBeaver and select the **Multi Source** driver. If you haven’t
+Before you start, create a connection in DBeaver and select the **Multi Format** driver. If you haven’t
 done this, see our [Database Connection](Create-Connection) article.
 
-![](images/database/multi-source/multi-source-drivers.png)
+![](images/database/multi-format/multi-format-drivers.png)
 <!-- PRO versions: [UE, TE] start -->
 <!--
 
@@ -39,19 +39,19 @@ create a temporary connection. Files opened during a session appear in the **Fil
 -->
 <!-- PRO versions: [UE] end -->
 
-## Multi Source driver connection settings
+## Multi Format driver connection settings
 
-This section describes how to set up a connection using the **Multi Source** driver. The connection settings page
+This section describes how to set up a connection using the **Multi Format** driver. The connection settings page
 requires the following fields:
 
-![](images/database/multi-source/multi-source-connection-page.png)
+![](images/database/multi-format/multi-source-connection-page.png)
 
-| **Field**                 | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Connect by (Path/URL)** | Choose whether to connect using a local host path or a URL.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **File paths**            | Specify the location of the Multi Source file(s). Choose an action: <br><br> - **Edit**: Modify an existing file or folder selection. <br> - **Add**: Add a new file or folder. <br> - **Remove**: Delete a selected file or folder. <br><br> When **Editing** or **Adding**, choose from:<br><br> - **File**: Select a single file.<br> - **Folder**: Choose a directory containing multiple files. For more details, see [Folder structure](#folder-structure) section. <br> - **Remote**: Access a remote folder via [Cloud Storage](Cloud-Storage). This feature is available only in Ultimate and Team Editions. |
-| **Driver name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **Driver settings**       | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Field**                 | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Connect by (Path/URL)** | Choose whether to connect using a local host path or a URL.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **File paths**            | Specify the location of the Multi Source file(s). Choose an action: <br><br> - **Edit**: Modify an existing file or folder selection. <br> - **Add**: Add a new file or folder. <br> - **Remove**: Delete a selected file or folder. <br><br> When **Editing** or **Adding**, choose from:<br><br> - **File**: Select a single file.<br> - **Folder**: Choose a directory containing multiple files. For more details, see [Folder structure](#folder-structure) section. <br> - **Remote**: Access a remote folder via [Cloud Storage](Cloud-Storage). This feature is available only in Ultimate Edition. |
+| **Driver name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| **Driver settings**       | If there are any specific driver settings, configure them here.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
 > **Tip**: When using the **Folder** option, DBeaver scans the directory up to two levels deep for supported
 > files. If the folder contains multiple files, DBeaver organizes them into schemas based on their directory
@@ -61,7 +61,7 @@ requires the following fields:
 
 ### Advanced SQL query capabilities
 
-The **Multi Source** driver supports the full range of SQL queries:  
+The **Multi Format** driver supports the full range of SQL queries:  
 
 - **Simple queries** (e.g., `SELECT * FROM table`): Data is read directly from the files.
 - **Complex queries** (e.g., using `WHERE`, `JOIN`, `ORDER BY`, `GROUP BY`): When a complex query is executed for the
@@ -103,19 +103,19 @@ DBeaver will create:
 ### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.) on multiple files for the first
-time, the **Multi Source** driver processes the data by importing it into a temporary internal SQLite database.
+time, the **Multi Format** driver processes the data by importing it into a temporary internal SQLite database.
 
 By default, this internal database stores data temporarily on the disk during your session and is cleared
 when DBeaver restarts. To speed up queries on the same files in future sessions, you can specify the
 `internalDbFilePath` option in the **Driver properties** tab (e.g., `C:\User\database.db`) to reuse the processed data.
 
-![](images/database/multi-source/internal-database-settings.png)
+![](images/database/multi-format/internal-database-settings.png)
 
 > For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
 
 ### Additional features
 
-DBeaver provides additional features compatible with **Multi Source** driver, but not exclusive to it:
+DBeaver provides additional features compatible with the **Multi Format** driver, but not exclusive to it:
 
 | Category           | Feature                                         |
 |--------------------|-------------------------------------------------|

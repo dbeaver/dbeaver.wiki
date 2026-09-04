@@ -1,12 +1,20 @@
 nav:
   - Getting started:
       - Guides & Tutorials: index.md
+      - DBeaver editions:
+          - Standalone:
+              - Enterprise edition: Enterprise-Edition.md
+              - Lite edition: Lite-Edition.md
+              - Ultimate edition: Ultimate-Edition.md
+          - Cloud-hosted:
+              - Ultimate edition for AWS: Ultimate-Edition-for-AWS.md
       - First steps: Getting-started.md
       - Installation:
         - Standalone installation: Installation.md
         - Install Ultimate edition in AWS: DBeaver-Ultimate-Deployment-in-AWS.md
         - Install as Eclipse plugin: Install-DBeaver-as-an-Eclipse-Plugin.md
         - Windows silent install: Windows-Silent-Install.md
+      - Initial configuration: Product-Configuration.md
       - Licenses:
         - Import license: How-to-Import-License.md
         - Update license: How-to-Update-License.md
@@ -87,6 +95,7 @@ nav:
           - JDBC tracing: JDBC-Tracing.md
   - Databases support:
       - Database drivers: Database-drivers.md
+      - Multi Source Database: Multi-Source-Database-Driver.md
       - Classic:
           - Apache Hive: Apache-Hive.md
           - Cassandra: Cassandra.md
@@ -155,7 +164,8 @@ nav:
       - Embedded:
           - SQLite: Database-driver-SQLite.md
       - File drivers:
-          - Multi source: Database-driver-Files-MultiSource.md
+          - DDL: Database-driver-DDL.md
+          - Multi format: Database-driver-Files-MultiSource.md
           - CSV: Database-driver-CSV.md
           - JSON: Database-driver-JSON.md
           - Parquet: Database-driver-Parquet.md
@@ -265,7 +275,7 @@ nav:
         - Data read actions: Advanced-Metadata-Read-Actions.md
         - View and editor actions: View-and-Editor-Actions.md
         - Script actions: Script-Actions.md
-        - User interaction actions: User-Interaction-Actions.md
+        - User interaction: User-Interaction-Actions.md
       - Work with SQL:
         - Query suggestion: AI-query-suggestion.md
         - Explain query: AI-query-explanation.md
@@ -355,15 +365,7 @@ nav:
       - Troubleshooting missing WebView2: Troubleshooting-Missing-WebView2.md
       - Making a thread dump: Making-a-thread-dump.md
       - Posting issues: Posting-issues.md
-  - About DBeaver:
-    - Editions:
-      - Standalone:
-        - Enterprise edition: Enterprise-Edition.md
-        - Lite edition: Lite-Edition.md
-        - Ultimate edition: Ultimate-Edition.md
-      - Cloud-hosted:
-        - Ultimate edition for AWS: Ultimate-Edition-for-AWS.md
-    - Release cycles: DBeaver-release-cycles.md
-    - Statistics collection: Statistics-Collection.md
-    - Customer technical support: Customer-technical-support-information.md
+  - Release cycles: DBeaver-release-cycles.md
+  - Statistics collection: Statistics-Collection.md
+  - Customer technical support: Customer-technical-support-information.md
   - FAQ: FAQ.md

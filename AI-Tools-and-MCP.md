@@ -49,13 +49,13 @@ AI tools are available only with providers that support tool calling:
 ## Internal tools
 <!-- version 25.3 -->
 
-| Category                                                | Description                                                                            |
-|---------------------------------------------------------|----------------------------------------------------------------------------------------|
-| [Data transfer actions](Data-Transfer-Actions)       | Import, export, and compare data or schemas using DBeaver's transfer wizards. |
-| [Data read actions](Advanced-Metadata-Read-Actions)  | Read sample data or metadata for improved context and more accurate suggestions.       |
-| [View and editor actions](View-and-Editor-Actions)   | Open, close, or manage editors, views, and connections in the workspace.               |
-| [Script actions](Script-Actions)                     | Retrieve script contents or list available scripts in your workspace.                  |
-| [User interaction actions](User-Interaction-Actions) | Ask you to clarify an ambiguous request by choosing from a list of options.            |
+| Category                                               | Description                                                                            |
+|--------------------------------------------------------|----------------------------------------------------------------------------------------|
+| [Data transfer actions](Data-Transfer-Actions)      | Import, export, and compare data or schemas using DBeaver's transfer wizards. |
+| [Data read actions](Advanced-Metadata-Read-Actions) | Read sample data or metadata for improved context and more accurate suggestions.       |
+| [View and editor actions](View-and-Editor-Actions)  | Open, close, or manage editors, views, and connections in the workspace.               |
+| [Script actions](Script-Actions)                    | Retrieve script contents or list available scripts in your workspace.                  |
+| [User interaction](User-Interaction-Actions) | Ask you to clarify an ambiguous request by choosing from a list of options.            |
 
 ## MCP servers
 <!-- version 26.1 -->

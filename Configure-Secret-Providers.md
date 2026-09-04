@@ -6,6 +6,7 @@
 - [Add a secret provider](#add-a-secret-provider)
   - [AWS Secrets](#aws-secrets)
   - [AWS Integrated Cloud Secrets](#aws-integrated-cloud-secrets)
+  - [Azure Key Vault](#azure-key-vault)
   - [Google Cloud Secret Manager](#google-cloud-secret-manager)
   - [Vault secrets](#vault-secrets)
     - [Authentication types](#authentication-types)
@@ -65,6 +66,30 @@ Before configuring a secret provider in DBeaver, ensure that:
 
 2. Click **OK** and **Apply and Close** to save the configuration.
 
+### Azure Key Vault
+
+<!-- version 26.2 -->
+
+![](images/ug/secret-manager/azure-key-vault-example.png)
+
+1. Fill in the required fields.
+
+    | Field                              | Description                                                                              |
+    |------------------------------------|------------------------------------------------------------------------------------------|
+    | **Name**                           | Unique identifier for the secret configuration in DBeaver                       |
+    | **Key Vault name**                 | Name of the Azure Key Vault that stores the secrets                                      |
+    | **Credentials**                    | Type used to authenticate with Azure. [Learn more](Authentication-Microsoft-Entra-ID) |
+
+2. Click **OK** and **Apply and Close** to save the configuration.
+
+<!-- PRO versions: [UE, TE] start -->
+<!--
+
+> **Tip**: Select **Cloud Integration** to use an [Azure Cloud](Azure-Cloud-Explorer) configuration. Choose an
+> existing configuration or set up a new one, then enter the vault name.
+
+-->
+<!-- PRO versions: [UE, TE] end -->
 ### Google Cloud Secret Manager
 
 ![](images/ug/secret-manager/gcp-secrets-example.png)
