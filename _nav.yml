@@ -97,6 +97,7 @@ nav:
       - Database drivers: Database-drivers.md
       - Multi Source Database: Multi-Source-Database-Driver.md
       - Classic:
+          - Apache Doris: Database-driver-Apache-Doris.md
           - Apache Hive: Apache-Hive.md
           - Cassandra: Cassandra.md
           - ClickHouse: Clickhouse.md

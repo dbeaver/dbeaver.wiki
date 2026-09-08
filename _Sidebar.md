@@ -25,6 +25,7 @@
 - Databases support
   - [Multi Source Database](Multi-Source-Database-Driver) ![](images/commercial.png 'Available only in PRO')
   - Classic
+    - [Apache Doris](Database-driver-Apache-Doris)
     - [Apache Hive/Spark/Impala](Apache-Hive)
     - [Cassandra](Cassandra) ![](images/commercial.png 'Available only in PRO')
     - [ClickHouse](Clickhouse)
