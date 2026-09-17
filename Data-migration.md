@@ -66,10 +66,10 @@ Configure your data mapping settings and press **Next** to proceed to the next s
 
 | Icon                                                 | Option            | Description                                                                                                                                                                                                                                                                                |
 |------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/dt/dt_migration/configure-button.png)     | **Customize**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                                                                                                                                                                           |
-| ![](images/dt/dt_migration/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                                                                                                                                                                             |
-| ![](images/dt/dt_migration/mapp-with-ai-button.png)  | **Smart mapping** | Automatically maps source tables and columns to target names and types using AI. It analyzes sample data and schema structure, then suggests how to name the new tables and columns in the target database. In the [Mapping Rules](#mapping-rules), you can choose how AI matches columns. |
-| ![](images/dt/dt_migration/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section.                                                                                                                                                   |
+| ![](images/icons/customise-button.png)     | **Customize**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                                                                                                                                                                           |
+| ![](images/icons/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                                                                                                                                                                             |
+| ![](images/icons/smart-mapping-button.png)  | **Smart mapping** | Automatically maps source tables and columns to target names and types using AI. It analyzes sample data and schema structure, then suggests how to name the new tables and columns in the target database. In the [Mapping Rules](#mapping-rules), you can choose how AI matches columns. |
+| ![](images/icons/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section.                                                                                                                                                   |
 
 > **Note**: **Smart mapping** is available only when AI is enabled. For setup instructions,
 > see [AI Assistant setup](AI-Assistance-settings#ai-assistant-setup).
@@ -106,7 +106,7 @@ You can specify the target table where the data will be transferred in multiple 
     - **Browse**: Opens the **Choose Target Table** window
 
 - **Browse** button: Click the **Target** cell for the desired **Source** row, then click the three dots
-  button (![](images/dt/dt_migration/target-button.png)).
+  button (![](images/icons/target-button.png)).
 
     ![](images/dt/dt_migration/choose-target-table.png)
 
@@ -132,7 +132,7 @@ To skip a table, clear its checkbox in the mapping list. To recreate an existing
 create the table** in the bottom controls. This option is available only for a selected table with an **Existing** or 
 **Recreate** mapping state.
 
-> **Tip**: If the cells are marked with ![](images/dt/dbt_step3_Target_red.png), it means that in the target table, there are no
+> **Tip**: If the cells are marked with ![](images/icons/dbt-step3-target-red.png), it means that in the target table, there are no
 > columns with matching names, otherwise the names will be filled in automatically.
 
 #### Transform column values

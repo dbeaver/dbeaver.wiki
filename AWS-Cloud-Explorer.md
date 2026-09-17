@@ -46,7 +46,7 @@ For details on required permissions, see [AWS Permissions](AWS-Permissions).
 
 ## Connection setup
 
-1. Click on the Cloud Explorer button ![](images/ug/cloud-explorer/cloud-explorer-button.png) or
+1. Click on the Cloud Explorer button ![](images/icons/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.
 
 2. Navigate to the Amazon Web Services section.  

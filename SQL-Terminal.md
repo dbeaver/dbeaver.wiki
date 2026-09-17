@@ -13,7 +13,7 @@ the [SQL Editor](SQL-Editor).
 
 ## SQL Terminal
 
-To open the **SQL Terminal**, press the corresponding button ![](images/sql_terminal/SQL-Terminal-button.png) on the 
+To open the **SQL Terminal**, press the corresponding button ![](images/icons/sql-terminal-icon.png) on the 
 **SQL Editor** toolbar.
 
 > **Note**: The toolbar is customizable.

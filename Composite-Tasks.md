@@ -30,10 +30,10 @@ data export tasks into a composite task, making managing and running them togeth
 
     | Button/Checkbox Name        | Button Image                                            | Description                                                                              |
     |-----------------------------|---------------------------------------------------------|------------------------------------------------------------------------------------------|
-    | **+ (Add)**                 | ![](images/ug/tasks/add-task-button.png)                | Click to add existing tasks.                                                             |
-    | **Create and add new task** | ![](images/ug/tasks/create-and-add-new-task-button.png) | Directly creates a new task and adds it to the composite task.                           |
-    | **Edit task**               | ![](images/ug/tasks/edit-task-button.png)               | Change the settings of a selected task.                                                  |
-    | **Delete task**             | ![](images/ug/tasks/delete-task-button.png)             | Removes the selected task from the composite task.                                       |
+    | **+ (Add)**                 | ![](images/icons/add-button.png)                | Click to add existing tasks.                                                             |
+    | **Create and add new task** | ![](images/icons/create-and-add-new-task-button.png) | Directly creates a new task and adds it to the composite task.                           |
+    | **Edit task**               | ![](images/icons/edit-task-button.png)               | Change the settings of a selected task.                                                  |
+    | **Delete task**             | ![](images/icons/delete-button.png)             | Removes the selected task from the composite task.                                       |
     | **Drag-and-drop area**      |                                                         | Drag tasks from **Database tasks** and drop them here to add them to the composite task. |
     | **Ignore task error**       |                                                         | Allows the composite task to continue even if one task fails.                            |
     | **Show all notifications**  |                                                         | Shows all notifications for the tasks within the composite task.                         |

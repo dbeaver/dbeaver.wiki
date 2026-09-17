@@ -19,7 +19,7 @@ To configure a custom filter:
       the context menu.
     - In the **Database Object Editor**: 
        - in the bottom toolbar of the **Properties** tab, click the **Filter settings**
-         button (![](images/ug/Filter-button.png)) 
+         button (![](images/icons/filter-button.png)) 
        - Alternatively, right-click the [content area](Database-Object-Editor#content-area-and-toolbar), and click
         **Filter -> Configure [objects] filter** in the context menu.
 

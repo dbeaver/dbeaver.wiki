@@ -129,7 +129,7 @@ To set notation or routing type in Diagram:
 
 Alternatively, adjust these settings through the Diagram toolbar:
 
-1. Click the **Settings** button ![](images/ug/Configure-columns-visibility-icon.png).
+1. Click the **Settings** button ![](images/icons/configure-columns-visibility-icon.png).
 2. In the **Advanced** section, find the **Notation type** or **Routing type** dropdown menu.
 3. Choose your preferred setting.
 

@@ -20,15 +20,15 @@ Its toolbar includes common buttons available for all data types:
 
 | Button                                            | Name                        | Description                                                                                          |
 |---------------------------------------------------|-----------------------------|------------------------------------------------------------------------------------------------------|
-| ![](images/ug/Apply-cell-value-button.png)        | **Apply cell changes**      | Apply the changes made in the Value viewer to the data table.                                        |
-| ![](images/ug/Auto-apply-value-button.png)        | **Auto-apply value**        | Automatically update the data table when you edit a value in the viewer. Changes appear immediately. |
-| ![](images/ug/XML_editor_load_from_file_icon.png) | **Load from file**          | Load data from a local file.                                                                         |
-| ![](images/ug/XML_editor_save_to_file_icon.png)   | **Save to file**            | Save the current content to a local file.                                                            |
-| ![](images/ug/XML_editor_icon.png)                | **Content viewer settings** | Switch between Binary, XML, Text, and JSON formats.                                                  |
-| ![](images/ug/Open-in-external-editor-button.png) | **Open in external editor** | Open the content in an external editor for advanced editing.                                         |
+| ![](images/icons/apply-cell-value-button.png)        | **Apply cell changes**      | Apply the changes made in the Value viewer to the data table.                                        |
+| ![](images/icons/auto-apply-value-button.png)        | **Auto-apply value**        | Automatically update the data table when you edit a value in the viewer. Changes appear immediately. |
+| ![](images/icons/load-from-file-icon.png) | **Load from file**          | Load data from a local file.                                                                         |
+| ![](images/icons/save-to-file-icon.png)   | **Save to file**            | Save the current content to a local file.                                                            |
+| ![](images/icons/content-viewer-settings-button.png)                | **Content viewer settings** | Switch between Binary, XML, Text, and JSON formats.                                                  |
+| ![](images/icons/open-in-external-editor-button.png) | **Open in external editor** | Open the content in an external editor for advanced editing.                                         |
 
 > **Note**: These buttons only save changes in the viewer, not in the database.
-> To save data to the database, use **Save** (![](images/ug/Save-button-Data-Editor.png)) on the bottom toolbar of the [Data editor](Data-Editor).
+> To save data to the database, use **Save** (![](images/icons/save-data-editor-button.png)) on the bottom toolbar of the [Data editor](Data-Editor).
 
 Additional toolbar buttons and context menu options appear depending on the data type, such as `Array`, `JSON`, `datetime`, or `Binary`.
 

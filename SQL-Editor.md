@@ -102,7 +102,7 @@ You can view and manage multiple query results within a single tab.
 
 To use the Multiple results feature in the SQL Editor, follow these steps:
 
-1. **Add Toolbar Item**: Add the **Show multiple results in a single tab** ![](images/ug/toggle-execution-result-orientation-button.png) to the SQL Editor toolbar. [Read more](Toolbar-Customization) on Toolbar customization.
+1. **Add Toolbar Item**: Add the **Show multiple results in a single tab** ![](images/icons/toggle-execution-result-orientation-button.png) to the SQL Editor toolbar. [Read more](Toolbar-Customization) on Toolbar customization.
 
     **Alternatively**:
 
@@ -113,8 +113,8 @@ To use the Multiple results feature in the SQL Editor, follow these steps:
 
 3. **View results**:
 
-    - To view multiple results in a single tab, execute queries using the **Execute SQL Script** button ![](images/ug/execute-button.png).
-    - You can collapse some result sets according to your preference by clicking the arrow button ![](images/ug/toggle-button.png).
+    - To view multiple results in a single tab, execute queries using the **Execute SQL Script** button ![](images/icons/execute-button.png).
+    - You can collapse some result sets according to your preference by clicking the arrow button ![](images/icons/toggle-button.png).
 
 > **Important**: When using two or more queries in parallel, exercise caution as this may lead to client UI freeze, high
 > database server load, or transaction deadlock.
@@ -146,10 +146,10 @@ The Choose catalog/schema dialog box opens. In the list of schemas, double-click
 If there are many schemas, and they do not fit in the dialog box use the search field ![](images/ug/Search-field.png) to find the schema.
 
 To configure the set of columns to be visible for each schema in the dialog box, click the **Configure columns**
-button ![](images/ug/Configure-columns-visibility-icon.png).
+button ![](images/icons/configure-columns-visibility-icon.png).
 
 > **Tip**: You can easily associate the SQL Editor with the connection that is currently in focus in the Connections (the
-> focus can be on any object of the connection - a table, a folder, etc.) - click the **Link with editor** ![](images/ug/Link-with-Editor-icon.png)
+> focus can be on any object of the connection - a table, a folder, etc.) - click the **Link with editor** ![](images/icons/link-with-editor-icon.png)
 > or use the shortcut <kbd>Ctrl+Shift+,</kbd>.
 
 ### Layout Adjustment
@@ -178,7 +178,7 @@ You can use the Outline feature in the SQL Editor to get a structured view of yo
 Here's how you can access the Outline:
 
 * Use the shortcut: <kbd>Alt+Shift+Q, O</kbd> (on macOS use <kbd>⌥⌘Q O</kbd>).
-* Click on the **Toggle Outline** button ![](images/ug/toggle-outline-button.png) in the SQL Editor bottom toolbar.
+* Click on the **Toggle Outline** button ![](images/icons/toggle-outline-button.png) in the SQL Editor bottom toolbar.
 * Select **Panels -> Toggle outline** from the [Script panel](SQL-Editor#script-panel).
 * Select **SQL Editor -> Panels -> Toggle outline** from [Menu bar](Application-Window-Overview#menu-bar).
 
@@ -194,7 +194,7 @@ and SQL Editor is interactive:
 ### Error indication
 
 The SQL Editor indicates errors during the execution of an incorrect query by displaying an error
-icon ![](images/ug/sql-editor-error-icon.png) to the left of the query text. Hovering over this icon reveals a tooltip.
+icon ![](images/icons/query-error-icon.png) to the left of the query text. Hovering over this icon reveals a tooltip.
 
 - **Tooltip**: A tooltip will show a detailed list of errors.
 - **Error list**: Moving the mouse over an error in the list will highlight it directly in the query.

@@ -49,7 +49,7 @@ Preferences -> Query Manager**.
 | **Transactions**          | Display database transactions.                       |
 | **Queries**               | Include executed SQL queries.                        |
 
-> **Tip**: Click the **Refresh** button ![](images/ug/Refresh-projects-icon.png) in the toolbar to update the **Query
+> **Tip**: Click the **Refresh** button ![](images/icons/refresh-icon.png) in the toolbar to update the **Query
 Manager** and see the latest queries.
 
 ### Query log storage and display settings
@@ -75,7 +75,7 @@ To store query logs in a file and control how many entries appear in the **Query
 To filter queries in the **Query Manager** by time range, connection, catalog, or schema, open the filter settings:  
 
 - Right-click in the **Query Manager** view and select **Filters**.  
-- Click the **Filters** button ![](images/ug/Filter-button.png) in the toolbar.
+- Click the **Filters** button ![](images/icons/filter-button.png) in the toolbar.
 
 | Filter         | Description                                                                 |
 |----------------|-----------------------------------------------------------------------------|
@@ -120,7 +120,7 @@ DBeaver provides an option to automatically remove old query history records. To
 
 ## Clearing query history
 
-You can erase all entries from the **Query Manager** by clicking the **Clear Log** button ![](images/ug/Clear-log-button.png) in the view's toolbar.  
+You can erase all entries from the **Query Manager** by clicking the **Clear Log** button ![](images/icons/clear-log-button.png) in the view's toolbar.  
 
 - In **Community Edition**, the query history is automatically deleted after a restart.
 - You can clear history manually by going to **Help -> Clear History** and selecting **Query Log History**. ![](images/commercial.png 'Available only in PRO')

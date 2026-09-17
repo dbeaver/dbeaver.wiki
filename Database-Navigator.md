@@ -69,9 +69,9 @@ Use this option to simplify the tree or show all available objects, depending on
 
 > **Tip**: Each connection shows its current view mode as an indicator to the right of the connection name:
 > 
-> - ![](images/ug/view-mode/simple-view-icon.png) Simple
-> - ![](images/ug/view-mode/advanced-view-icon.png) Advanced
-> - ![](images/ug/view-mode/custom-view-icon.png) Custom
+> - ![](images/icons/simple-view-icon.png) Simple
+> - ![](images/icons/advanced-view-icon.png) Advanced
+> - ![](images/icons/custom-view-icon.png) Custom
 
 <div></div>
 
@@ -79,7 +79,7 @@ Use this option to simplify the tree or show all available objects, depending on
 
 ### Highlight object from editor
 
-Use **Link with editor** button ![](images/ug/Link-with-Editor-icon.png) to highlight the object currently opened in
+Use **Link with editor** button ![](images/icons/link-with-editor-icon.png) to highlight the object currently opened in
 the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor) in **Connections**.
 
 When enabled, **Connections** selects and scrolls to the schema that contains the active object.
@@ -103,26 +103,26 @@ The toolbar contains buttons for the most basic and frequently used commands:
 
 | Icon                                           | Menu item                                    | Description                                                                                                                            |
 |------------------------------------------------|----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/ug/Collapse-All-icon.png)           | **Collapse All**                             | Collapses all tree items to the root level.                                                                                            |
-| ![](images/ug/Link-with-Editor-icon.png)       | **Link with editor**                         | Syncs the selected item in active editor with schema in the Connections.                                                        |
-| ![](images/ug/show-all-connections-button.png) | **Show all connections/Show connected only** | Filters the tree to show either all connections or only connected ones.                                                                |
-| ![](images/ug/filter-mode-button.png)          | **Filter mode**                              | Cycles through object filter levels: connections, catalogs and schemas, or individual objects. [Learn more](Filter-Database-Objects) |
-| ![](images/ug/View-menu-icon.png)              | **View menu**                                | Opens additional options. [Learn more](#view-menu)                                                                                      |
+| ![](images/icons/collapse-all-icon.png)           | **Collapse All**                             | Collapses all tree items to the root level.                                                                                            |
+| ![](images/icons/link-with-editor-icon.png)       | **Link with editor**                         | Syncs the selected item in active editor with schema in the Connections.                                                        |
+| ![](images/icons/show-all-connections-button.png) | **Show all connections/Show connected only** | Filters the tree to show either all connections or only connected ones.                                                                |
+| ![](images/icons/filter-mode-button.png)          | **Filter mode**                              | Cycles through object filter levels: connections, catalogs and schemas, or individual objects. [Learn more](Filter-Database-Objects) |
+| ![](images/icons/view-menu-button.png)              | **View menu**                                | Opens additional options. [Learn more](#view-menu)                                                                                      |
 
 ## View menu
 
-Click the **View Menu** button (![](images/ug/View-menu-icon.png)) in the upper-right corner of the **Connections** panel to open additional options.
+Click the **View Menu** button (![](images/icons/view-menu-button.png)) in the upper-right corner of the **Connections** panel to open additional options.
 
 | Icon                                                 | Menu item                   | Description                                           |
 |------------------------------------------------------|-----------------------------|-------------------------------------------------------|
-| ![](images/ug/new-connection-wizard-button.png)      | **New Database Connection** | Opens the connection wizard.                          |
-| ![](images/ug/driver-manager-button.png)             | **Driver Manager**          | Opens the driver manager for configuring drivers.     |
+| ![](images/icons/new-connection-icon.png)      | **New Database Connection** | Opens the connection wizard.                          |
+| ![](images/icons/driver-manager-icon.png)             | **Driver Manager**          | Opens the driver manager for configuring drivers.     |
 |                                                      | **Active Project**          | Switches between projects.                            |
-| ![](images/ug/Create-new-folder-button.png)          | **New Folder**              | Creates a new folder in the current project.          |
-| ![](images/ug/Collapse-All-icon.png)                 | **Collapse All**            | Collapses all nodes in the tree.                      |
-| ![](images/ug/Link-with-Editor-icon.png)             | **Link with editor**        | Syncs the selected object with the active editor tab. |
-| ![](images/ug/Configure-columns-visibility-icon.png) | **Preferences**             | Opens DBeaver settings.                               |
-| ![](images/ug/Refresh-button.png)                    | **Refresh Projects**        | Reloads all projects and folders.                     |
+| ![](images/icons/new-folder-icon.png)          | **New Folder**              | Creates a new folder in the current project.          |
+| ![](images/icons/collapse-all-icon.png)                 | **Collapse All**            | Collapses all nodes in the tree.                      |
+| ![](images/icons/link-with-editor-icon.png)             | **Link with editor**        | Syncs the selected object with the active editor tab. |
+| ![](images/icons/configure-columns-visibility-icon.png) | **Preferences**             | Opens DBeaver settings.                               |
+| ![](images/icons/refresh-button.png)                    | **Refresh Projects**        | Reloads all projects and folders.                     |
 
 > **Tip**: Use the **View Menu** for project-level actions and layout options - it’s different from the context menu,
 > which changes based on the selected object.

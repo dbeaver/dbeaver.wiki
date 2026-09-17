@@ -93,7 +93,7 @@ structures like tables, views, or schemas, which are essential for storing and o
 
     ![](images/tutorial_images/getting_started/Fill-in-the-details.png)
 
-4. **Save**: To complete the creation of the object, click the **Save** button ![](images/ug/Save-button-Data-Editor.png).
+4. **Save**: To complete the creation of the object, click the **Save** button ![](images/icons/save-data-editor-button.png).
 
 
 ### Working with data in DBeaver UI
@@ -104,13 +104,13 @@ structures like tables, views, or schemas, which are essential for storing and o
 
     ![](images/tutorial_images/getting_started/View-and-edit-data.png)
 
-2. **Inserting new data**: Use the **Add Row** button ![](images/ug/Add-new-row-button.png) in the table data view to add new records. Fill out the new row
+2. **Inserting new data**: Use the **Add Row** button ![](images/icons/add-new-row-button.png) in the table data view to add new records. Fill out the new row
    with your data and click **Save**.
 
     ![](images/tutorial_images/getting_started/Insert-new-data.png)
 
 3. **Deleting data**: Select the rows you want to remove and click the **Delete current row**
-   button ![](images/ug/Delete-current-row-button.png). Confirm the deletion and save your changes.
+   button ![](images/icons/delete-current-row-button.png). Confirm the deletion and save your changes.
 
     ![](images/tutorial_images/getting_started/Delete-data.png)
 

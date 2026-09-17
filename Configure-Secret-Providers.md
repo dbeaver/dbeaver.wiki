@@ -32,7 +32,7 @@ Before configuring a secret provider in DBeaver, ensure that:
 
     ![](images/ug/secret-manager/secret-management-preferences.png)
 
-2. Click **Add** button (![](images/ug/tasks/add-task-button.png)).
+2. Click **Add** button (![](images/icons/add-button.png)).
 3. Select a provider from the dropdown menu and click **OK**.
 
 ### AWS Secrets

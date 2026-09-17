@@ -96,16 +96,16 @@ To add a column:
   click **OK**. To remove all columns, click **Clear** and then **OK**.
 
 - Alternatively, you can remove a column by clicking the column name and then clicking the **Remove grouping column**
-  button ![](images/tutorial_images/Delete_button.png) in the panel's toolbar.
+  button ![](images/icons/delete-button.png) in the panel's toolbar.
 
 To clear all results from the **Grouping panel**, click the **Clear grouping**
-button ![](images/ug/Clear-columns-button.png).
+button ![](images/icons/clear-columns-button.png).
 
 ## Additional settings
 
 ### Default sorting
 
-Click the **Default Sorting** button ![](images/ug/Default-sorting-button.png) to access sorting options for the grouped data. The dropdown menu provides the
+Click the **Default Sorting** button ![](images/icons/default-sorting-button.png) to access sorting options for the grouped data. The dropdown menu provides the
 following sorting criteria:
 
 | Option         | Description                                 |
@@ -118,12 +118,12 @@ Select the desired option to apply the corresponding sorting criteria to the gro
 
 ### Show duplicates only
 
-Click the **Show duplicates only (COUNT > 1)** button (![](images/ug/Show-duplicates-only-button.png)) to filter the
+Click the **Show duplicates only (COUNT > 1)** button (![](images/icons/show-duplicates-only-button.png)) to filter the
 results and display only those rows where the `COUNT` is greater than 1.
 
 ### Show percent of total rows
 
-Click the **Show percent of total rows** button (![](images/ug/show-percent-of-total-rows-button.png)) to add a column
+Click the **Show percent of total rows** button (![](images/icons/show-percent-of-total-rows-button.png)) to add a column
 that shows how much each row contributes to the total result set.
 
 > By default, percentages are calculated from the full result set. If you filter data in the grouping panel, they’re

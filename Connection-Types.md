@@ -55,7 +55,7 @@ custom settings.
 
     ![](images/ug/Properties-for-connection-types_window.png)
 
-2. Click the **New** button (![](images/ug/New-connection-type.png)) to add a connection type
+2. Click the **New** button (![](images/icons/new-connection-type.png)) to add a connection type
 3. Configure the [preferences](#connection-types-preferences) for the new type
 4. Click **Apply** to save your changes, or **Apply and Close** to save and exit. Use **Restore Defaults** to undo all edits.
 
@@ -70,7 +70,7 @@ custom settings.
 
 1. Open the **connection properties** (<kbd>F4</kbd> or right-click the connection and select **Edit connection**)
 2. On the **General** page, click **Edit** next to the **Connection type** field
-3. Select the connection type you want to remove, then click the **Delete** button (![](images/ug/Delete-connection-type-button.png))
+3. Select the connection type you want to remove, then click the **Delete** button (![](images/icons/delete-connection-type-button.png))
 4. In the confirmation dialog, click **Yes** to delete or **No** to cancel
 5. Click **Apply** or **Apply and Close** to save your changes.
 

@@ -33,8 +33,8 @@ maintenance or cleanup scripts into a single task and run them together at a sch
 
         | Button                        | Button image                                         | Description                                                            |
         |-------------------------------|------------------------------------------------------|------------------------------------------------------------------------|
-        | **Add script**                | ![](images/ug/Add-new-row-button.png)                | Add a [saved scripts](Script-Management) from the local workspace.  |
-        | **Browse remote file system** | ![](images/dt/Browser-remote-file-system-button.png) | Add a script from [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')  |
+        | **Add script**                | ![](images/icons/add-new-row-button.png)                | Add a [saved scripts](Script-Management) from the local workspace.  |
+        | **Browse remote file system** | ![](images/icons/browser-remote-file-system-button.png) | Add a script from [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')  |
 
          When you add a script, DBeaver automatically assigns the connection associated with that script. The
          connection appears in the **Connections** list.
@@ -61,7 +61,7 @@ maintenance or cleanup scripts into a single task and run them together at a sch
 
         1. Click **Configure**
         2. Select the SQL Script task
-        3. Click **Add** button (![](images/ug/Add-new-row-button.png)) and enter the variable name and default value
+        3. Click **Add** button (![](images/icons/add-new-row-button.png)) and enter the variable name and default value
 
         > **Tip**: Enable **Show variables before run** to enter variable values each time the task runs.
 

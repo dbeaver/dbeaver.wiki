@@ -49,7 +49,7 @@ Creating a new primary key in DBeaver involves a series of steps that guide you 
       and select the table for which you want to create a new constraint. Within the selected table, you'll find a folder
       named **Constraints**.
 
-    - You can also utilize the **Create New Constraint** button ![](images/tutorial_images/Constraint_create_button.png) 
+    - You can also utilize the **Create New Constraint** button ![](images/icons/constraint-create-button.png) 
       located at the bottom of the **Properties editor**.
 
     > **Tip**: You can create primary key during the column creation process as described in the
@@ -81,7 +81,7 @@ Here are three options for committing the changes:
 * Click on **File** -> **Save** -> **Persist**.
 * Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
-* Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
+* Utilize the **Save** button ![](images/icons/save-button.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
 
 ### Modify
@@ -106,7 +106,7 @@ changes and make sure they align with your data requirements.
       the constraint, open the **Constraints** folder, and find the constraint you want to delete.
 
 2. To delete a primary key, right-click on the key's name and select **Delete**, or you can select the necessary primary
-   key and press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the **Bottom Menu** of the **Properties Editor**).
+   key and press the <kbd>Delete</kbd> key, or **Delete button** ![](images/icons/delete-button.png) (in the **Bottom Menu** of the **Properties Editor**).
 
 3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct constraint for deletion. 

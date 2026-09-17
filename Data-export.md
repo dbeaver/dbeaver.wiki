@@ -100,7 +100,7 @@ the export process using `CSV` as an example. For details on supported formats, 
 
     ![](images/dt/dt-options-output.png)
 
-    Choose where the exported data will be saved - local files (![](images/dt/browse-button.png)), or external storage.
+    Choose where the exported data will be saved - local files (![](images/icons/browse-button.png)), or external storage.
 
     > For details on exporting data to external storage, see [Data transfer to external storage](Data-transfer-external-storage).
 

@@ -25,7 +25,7 @@ DBeaver lets you filter data in the [Data editor](Data-Editor) to quickly find w
 Filter data directly using custom SQL criteria:
 
 1. Enter an SQL expression in the [filter field](Data-Editor#top-toolbar) above the table.
-2. Click **Apply filter criteria** (![](images/filters/data_filters/Apply-filter-criteria-button.png)) or press <kbd>Enter</kbd>.
+2. Click **Apply filter criteria** (![](images/icons/run-button.png)) or press <kbd>Enter</kbd>.
 
 ![](images/filters/data_filters/Filter_field.png)
 
@@ -84,7 +84,7 @@ Use built-in filter expressions or templates to quickly apply common criteria:
 DBeaver saves filters you've applied, so you can reuse them without re-entering conditions manually.
 
 To open your filter history, click the dropdown arrow next to the **Apply filter criteria**
-button (![](images/filters/data_filters/Apply-filter-criteria-button.png)) and select **Manage Filters**. A wizard opens
+button (![](images/icons/run-button.png)) and select **Manage Filters**. A wizard opens
 with a list of previously used filters - select any filter to apply it to the current result set.
 
 ![](images/filters/data_filters/data-editor-filters-dropdown.png)
@@ -92,12 +92,12 @@ with a list of previously used filters - select any filter to apply it to the cu
 > **Tip**:
 >
 > - You can remove a filter from the list by selecting it in the Manage Filters wizard and clicking the Remove selected
-    filter button (![](images/ug/Delete-current-row-button.png)).
+    filter button (![](images/icons/delete-current-row-button.png)).
 > - Rename a filter in the wizard for your convenience.
 
 ### Clear filters
 
-To remove all active filters and sorting at once, click **Remove All Filters/Orderings** (![](images/filters/data_filters/Remove-all-filters-orderings.png)).
+To remove all active filters and sorting at once, click **Remove All Filters/Orderings** (![](images/icons/remove-all-filters-orderings.png)).
 
 ## Result set settings
 
@@ -107,8 +107,8 @@ The main way to customize your data table’s appearance is with the **Result Se
 
 To open this window:
 
-- Click the **Custom Filters** button (![](images/ug/Filter-button.png)) in the editor's top toolbar.
-- Click the **Show attribute filters** button (![](images/ug/Filter-button.png)) in the column header, then select
+- Click the **Custom Filters** button (![](images/icons/filter-button.png)) in the editor's top toolbar.
+- Click the **Show attribute filters** button (![](images/icons/filter-button.png)) in the column header, then select
   **Customize filters** from the dropdown menu.
 - Right-click on the table and select **Filters -> Customize filters** from the context menu.
 
@@ -140,9 +140,9 @@ You can also quickly manage columns using these toolbar buttons:
 
 | Button                                                 | Action              |
 |--------------------------------------------------------|---------------------|
-| ![](images/filters/data_filters/Show-all-button.png)   | Show all columns.   |
-| ![](images/filters/data_filters/Show-None-button.png)  | Hide all columns.   |
-| ![](images/filters/data_filters/Reset-button.png)      | Reset to default.   |
+| ![](images/icons/show-all-button.png)   | Show all columns.   |
+| ![](images/icons/show-none-button.png)  | Hide all columns.   |
+| ![](images/icons/refresh-icon.png)      | Reset to default.   |
 
 ### Ordering data in columns
 
@@ -150,7 +150,7 @@ You can order data in columns three ways:
 
 1. **From column headers**:
 
-   1. Click the arrow next to **Customize filters** (![](images/filters/data_filters/filter-criteria-button.png)).
+   1. Click the arrow next to **Customize filters** (![](images/icons/filter-button.png)).
    2. Choose ordering options from the dropdown menu.
 
     | Menu section   | Option                        | Description                         |
@@ -190,7 +190,7 @@ You can order data in columns three ways:
         | Button                                                          | Action                  |
         |-----------------------------------------------------------------|-------------------------|
         | ![](images/filters/data_filters/Move-up-down-buttons.png)       | Move columns up or down |
-        | ![](images/filters/data_filters/Reset-button.png)               | Reset to default        |
+        | ![](images/icons/refresh-icon.png)               | Reset to default        |
 
 ### Sorting columns in data table
 
@@ -198,7 +198,7 @@ You can rearrange columns two ways:
 
 - Drag the column type icon in the header to a new position.
 - Open the **Result Set Order/filter Settings** window, then:
-    - Click **Sort** (![](images/filters/data_filters/Sort-button.png)) to sort columns alphabetically.
+    - Click **Sort** (![](images/icons/sort-button.png)) to sort columns alphabetically.
     - Click the column name, then use buttons (![](images/filters/data_filters/Move-up-down-buttons.png)) to move the
       column up or down and click **OK**.
 

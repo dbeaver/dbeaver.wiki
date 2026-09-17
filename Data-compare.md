@@ -132,8 +132,8 @@ Use the **Compared objects** page to set up what you compare. Here you add and r
 
 1. On the **Compared objects** page, click one of the toolbar buttons:
 
-    - click **Add table(s) as a source** button (![](images/ug/tools/data-compare/add-table-as-a-source-button.png)) to add one or more objects as **source**
-    - click **Add query as a source** button (![](images/ug/tools/data-compare/add-query-as-a-source-button.png)) to add an SQL query result as **source**
+    - click **Add table(s) as a source** button (![](images/icons/add-table-as-a-source-button.png)) to add one or more objects as **source**
+    - click **Add query as a source** button (![](images/icons/add-query-as-a-source-button.png)) to add an SQL query result as **source**
 
 2. For each added source, assign a target:
 
@@ -144,7 +144,7 @@ Use the **Compared objects** page to set up what you compare. Here you add and r
 
 ### Remove a pair
 
-Select a row in the list, then click **Remove selected pair** button (![](images/ug/tools/data-compare/remove-selected-pair-button.png)).
+Select a row in the list, then click **Remove selected pair** button (![](images/icons/delete-button.png)).
 
 ### Change source or target
 
@@ -172,7 +172,7 @@ when objects have different column names, order, or structure.
     - open the **Target** cell dropdown to map the source column to a different target column
     - if a column has no match on the other side, it’s shown as `<unspecified>`
 
-3. (Optional) click **Auto assign columns** button (![](images/ug/tools/data-compare/auto-assign-columns-button.png)) to match columns automatically.
+3. (Optional) click **Auto assign columns** button (![](images/icons/auto-assign-columns-button.png)) to match columns automatically.
 
 > **Note**: Key columns are handled separately. They are used to match rows, not as regular mapped columns.
 
@@ -182,7 +182,7 @@ Keys are used to match rows between **source** and **target**. Rows are sorted a
 so keys must uniquely identify each row.
 
 1. In the top list, select the source-target pair you want to configure.
-2. Click **Choose constraints** button (![](images/ug/tools/data-compare/choose-constraints-button.png)). The **Configure constraints** dialog opens.
+2. Click **Choose constraints** button (![](images/icons/choose-constraints-button.png)). The **Configure constraints** dialog opens.
 3. In the dialog, select one or more key columns for **source** and **target**, then click **OK**.
 
 ![](images/ug/tools/data-compare/keys-configuration.png)
@@ -230,7 +230,7 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 <!--
 
 > **Tip**: You can export file to a remote file system via [Cloud Storage](Cloud-Storage) using the
-> **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png).
+> **Browser remote file system** button ![](images/icons/browser-remote-file-system-button.png).
 
 -->
 <!-- PRO versions: [UE] end -->
@@ -262,19 +262,19 @@ effectively.
 
 | Feature             | Button image                                                | Description                                                                                                                                                                                                                                                                                   |
 |---------------------|-------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Analyze with AI** | ![](images/ai/ai-smart-completion-button.png)               | Analyzes changes and provides recommendations using [AI](AI-Smart-Assistance).                                                                                                                                                                                                             |
-| **Export changes**  | ![](images/ug/tools/data-compare/export-changes-button.png) | The results of the **Data Compare** can be exported as an SQL script, which includes `DELETE`, `INSERT`, and `UPDATE` statements to make the data in the second table match the first. Alternatively, you can export the results in an `HTML` format as a table for easy viewing and sharing. |
-| **Swap tables**     | ![](images/ug/tools/data-compare/swap-tables-button.png)    | The **Swap tables** button allows you to switch the positions of the source and target data panels within the viewer.                                                                                                                                                                         |
-| **Show summary**    | ![](images/ug/tools/data-compare/show-summary-button.png)   | By clicking the **Show Summary** button, you can access a statistical summary and analysis of the differences found between the datasets. This summary provides a quick overview of the total changes, including the number of modified, deleted, and inserted rows.                          |
+| **Analyze with AI** | ![](images/icons/ai-smart-completion-button.png)               | Analyzes changes and provides recommendations using [AI](AI-Smart-Assistance).                                                                                                                                                                                                             |
+| **Export changes**  | ![](images/icons/export-changes-button.png) | The results of the **Data Compare** can be exported as an SQL script, which includes `DELETE`, `INSERT`, and `UPDATE` statements to make the data in the second table match the first. Alternatively, you can export the results in an `HTML` format as a table for easy viewing and sharing. |
+| **Swap tables**     | ![](images/icons/swap-tables-button.png)    | The **Swap tables** button allows you to switch the positions of the source and target data panels within the viewer.                                                                                                                                                                         |
+| **Show summary**    | ![](images/icons/show-summary-button.png)   | By clicking the **Show Summary** button, you can access a statistical summary and analysis of the differences found between the datasets. This summary provides a quick overview of the total changes, including the number of modified, deleted, and inserted rows.                          |
 
 > **Tip**: You can also export the comparison results table through [Export data](Data-transfer) button
-> ![](images/ug/tools/data-compare/export-data-button.png) in the bottom toolbar
+> ![](images/icons/export-data-button.png) in the bottom toolbar
 > or [copy](Data-Viewing-and-Editing#copying-and-pasting-cells) rows or individual values that differ.
 
 ## Troubleshooting
 
 If the **Next** button is greyed out, there's a configuration error in the **Compared objects** page. Look for a
-warning icon (![](images/ug/tools/data-compare/warning-icon.png)) next to a pair in the source-target list and
+warning icon (![](images/icons/warning-icon.png)) next to a pair in the source-target list and
 hover over it to see the error details.
 
 ### No key columns are chosen
@@ -282,7 +282,7 @@ hover over it to see the error details.
 No key columns are configured for the pair. Without keys, DBeaver can't match rows between source and target.
 
 1. Select the affected pair in the top list
-2. Click **Choose constraints** button (![](images/ug/tools/data-compare/choose-constraints-button.png)) and select at least one key
+2. Click **Choose constraints** button (![](images/icons/choose-constraints-button.png)) and select at least one key
 3. Click **OK** - the warning disappears and **Next** becomes active.
 
 ### No target specified

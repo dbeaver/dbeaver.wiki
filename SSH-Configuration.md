@@ -35,7 +35,7 @@ Available agent authentication implementations:
 To set up **SSH**, you need to configure the following settings:
 
 1. Start [creating a new connection](Create-Connection).
-2. Click on the plus (![](images/plus-button.png)) button and select **SSH**.
+2. Click on the plus (![](images/icons/add-button.png)) button and select **SSH**.
 
     ![](images/ug/network/ssh/ssh-configuration-select-ssh.png)
 
@@ -73,7 +73,7 @@ To add a jump server:
 1. Ensure **Use SSH Tunnel** is checked.
 2. Expand the **Jump servers** group.
 3. Specify your target in the **Settings** section.
-4. Click on the **Create new jump host** button ![](images/ug/network/ssh/Create-new-jump-host-button.png) to add your
+4. Click on the **Create new jump host** button ![](images/icons/add-list-button.png) to add your
    first jump server configuration.
 
 Repeat step 3 for each additional jump host you need to add, configuring each one within the **Settings** section.
@@ -164,8 +164,8 @@ Depending on the authentication method selected, DBeaver also compares:
 
 ## Configuring Cloud SSH Tunnels
 
-- To configure Cloud SSH Tunnels, start by navigating to the **Cloud Explorer** button ![](images/ug/cloud-explorer/cloud-explorer-button.png) in the Toolbar.
-- Select **Edit** button ![](images/ug/cloud-explorer/edit-configuration-button.png) for an existing connection or **New** button ![](images/plus-button.png) to create a new connection.
+- To configure Cloud SSH Tunnels, start by navigating to the **Cloud Explorer** button ![](images/icons/cloud-explorer-button.png) in the Toolbar.
+- Select **Edit** button ![](images/icons/edit-button.png) for an existing connection or **New** button ![](images/icons/add-button.png) to create a new connection.
 - In the opened window, go to the **Tunnels** tab.
 
     ![](images/ug/cloud-explorer/ssh-cloud-tunnel-configuration.png)

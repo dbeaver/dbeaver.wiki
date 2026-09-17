@@ -26,7 +26,7 @@ one of the following:
 
 ### Use the New Connection Wizard
 
-- Click the **New Connection Wizard** button ![](images/ug/new-connection-wizard-button.png) in the [**Toolbar**](Application-Window-Overview#toolbar) or in
+- Click the **New Connection Wizard** button ![](images/icons/new-connection-icon.png) in the [**Toolbar**](Application-Window-Overview#toolbar) or in
   the [**Connections**](Database-Navigator) view toolbar.
 
 ![](images/ug/Wizard-select-connection.png)
@@ -60,10 +60,10 @@ Database connections in DBeaver might have the following states, each represente
 
 | Icon                                     | Description                                                                    |
 |------------------------------------------|--------------------------------------------------------------------------------|
-| ![](images/ug/PostgreSQL-icon.png)       | Indicates a non-active connection.                                             |
-| ![](images/ug/DB-icon-not-connected.png) | Shows that network settings (like SSH tunnel) are specified but not connected. |
-| ![](images/ug/DB-icon-connected.png)     | Marks a successfully established connection.                                   |
-| ![](images/ug/Connection-error-icon.png) | Reflects a connection error.                                                   |
+| ![](images/icons/postgre-sql-icon.png)       | Indicates a non-active connection.                                             |
+| ![](images/icons/db-icon-not-connected.png) | Shows that network settings (like SSH tunnel) are specified but not connected. |
+| ![](images/icons/db-icon-connected.png)     | Marks a successfully established connection.                                   |
+| ![](images/icons/connection-error-icon.png) | Reflects a connection error.                                                   |
 
 ### Tips
 

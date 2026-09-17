@@ -20,7 +20,7 @@ To use it:
 
 1. Install and configure the external storage client on your system.
 2. Ensure the storage is available as a local folder.
-3. In the output step, click **Browse** (![](images/dt/browse-button.png)) and select the target directory.
+3. In the output step, click **Browse** (![](images/icons/browse-button.png)) and select the target directory.
 
 > Files are written locally and synced automatically by the storage client.
 
@@ -34,7 +34,7 @@ You can export data directly to a remote file system using [Cloud Storage](Cloud
 To use it:
 
 1. [Configure](Cloud-Explorer#cloud-configuration) Cloud Storage in DBeaver
-2. In the output step, click **Browser remote file system** button (![](images/dt/Browser-remote-file-system-button.png)).
+2. In the output step, click **Browser remote file system** button (![](images/icons/browser-remote-file-system-button.png)).
 3. Select the target directory in the remote storage.
 
 -->

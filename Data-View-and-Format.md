@@ -32,9 +32,9 @@ You can switch between data presentations.
 
 | **Button**                                | **View**                  | **Description**                                                                   |
 |-------------------------------------------|---------------------------|-----------------------------------------------------------------------------------|
-| ![Grid button](images/ug/Grid-button.png) | **Grid**                  | Displays data in a grid, similar to Excel.                                        |
-| ![Text button](images/ug/Text-button.png) | **Text**                  | Shows data in plain text format.                                                  |
-| ![XML button](images/ug/XML-button.png)   | **XML** ![](images/commercial.png 'Available only in PRO') | Shows XML data (for XML tables only). [Learn more](Working-with-XML-and-JSON)  |  
+| ![Grid button](images/icons/grid-button.png) | **Grid**                  | Displays data in a grid, similar to Excel.                                        |
+| ![Text button](images/icons/text-button.png) | **Text**                  | Shows data in plain text format.                                                  |
+| ![XML button](images/icons/xml-button.png)   | **XML** ![](images/commercial.png 'Available only in PRO') | Shows XML data (for XML tables only). [Learn more](Working-with-XML-and-JSON)  |  
 
 > **Tip**: Use <kbd>CTRL+~</kbd> to toggle between views.
 
@@ -46,7 +46,7 @@ By default, data appears in the **Table view**, where rows and columns are organ
 
 To switch to **Record view**, which displays columns as rows and hides extra rows in a single **Value** column:
 
-- Select a cell and click **Record** ![Record button](images/ug/Record-button.png) on the bottom toolbar.
+- Select a cell and click **Record** ![Record button](images/icons/record-button.png) on the bottom toolbar.
 - Select a cell and press <kbd>Tab</kbd>.
 - Or, right-click a cell and select **Layout -> Record**.
 
@@ -230,8 +230,8 @@ ranges, or even use regular expressions.
 | **Fields list (left panel)**          | A large list that shows all the available fields (e.g., `id`, `city`, `name`, etc.) that you can customize.                                                          |
 | **Configuration panel (right panel)** | The area where you configure settings for the selected field. It contains:                                                                                           |
 | **Settings (top-right field)**        | Displays current rules or conditions applied to the selected column. Use the buttons on the right to:                                                                |
-|                                       | - **Add** a new condition ![Add Row Button](images/ug/Add-new-row-button.png).                                                                                       |
-|                                       | - **Delete** an existing condition ![Delete Row Button](images/ug/Delete-connection-type-button.png).                                                                |
+|                                       | - **Add** a new condition ![Add Row Button](images/icons/add-new-row-button.png).                                                                                       |
+|                                       | - **Delete** an existing condition ![Delete Row Button](images/icons/delete-connection-type-button.png).                                                                |
 | **Range/gradient**                    | Enables gradient coloring for a value range.                                                                                                                         |
 | **Apply colors to this column only**  | Restricts the color rule to the selected column.                                                                                                                     |
 | **Operator**                          | Defines the comparison operator for conditions. Options include: `=`, `<>`, `>`, `>=`, `<`, `<=`, `ILIKE`, `LIKE`, `NOT LIKE`, and `REGEX`.                          |

@@ -177,7 +177,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 |Alt+Down|⌃⇧↓|Moves the selected lines down (Editing Text)|
 |Ctrl+Shift+Down|⌥↓|Moves the selected lines down (SQL Editor Context)|
 |Alt+Up|⌃⇧↑|Moves the selected lines up (Editing Text)|
-|Ctrl+Shift+Up|⌥↑|Moves the selected lines up (SQL Editor Context)|
+|Ctrl+Shift+Up|⌃⌥↑|Moves the selected lines up (SQL Editor Context)|
 |Ctrl+Right|⌥→|Go to the next word|
 |Ctrl+Left|⌥←|Go to the previous word|
 |Ctrl+Shift+Numpad_Multiply|⇧⌘Numpad_Multiply|Resets the folding structure|

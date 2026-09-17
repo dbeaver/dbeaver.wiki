@@ -37,7 +37,7 @@ Creating a new foreign key in DBeaver involves a series of steps that guide you 
   foreign key to is located. Find and select the table for which you want to create a new foreign key. Within the
   selected table, you'll find a folder named **Foreign Keys**. 
 - Additionally, to create a new foreign key, you can utilize the **Create New Foreign Key**
-  button ![](images/tutorial_images/11e_FK_Button.png) located at the bottom of the **Properties editor**.
+  button ![](images/icons/11e-fk-button.png) located at the bottom of the **Properties editor**.
 
 2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
    the **Foreign Keys** folder (in the **Connections**), and select **Create New Foreign Key**. If you're using 
@@ -75,7 +75,7 @@ Here are three options for committing the changes:
 * Click on **File** -> **Save** -> **Persist**.
 * Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
-* Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
+* Utilize the **Save** button ![](images/icons/save-button.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
 
 ## Modify
@@ -89,7 +89,7 @@ DBeaver allows you to make these modifications as needed. Here's how:
 - **Connections**: In the Connections, select the appropriate database and table. Within the selected table, you'll find a
   folder named **Foreign Keys**. Right-click the foreign key and select **View Foreign Key**.
 - **Bottom Menu**: In the **Properties Editor** interface, use the **View Foreign Key**
-  button ![](images/tutorial_images/View_column_button.png) to open the properties of the selected foreign key in the
+  button ![](images/icons/view-column-button.png) to open the properties of the selected foreign key in the
   **Editor panel**.
 
    ![](images/tutorial_images/11d_FK_Properties.png)
@@ -107,7 +107,7 @@ DBeaver allows you to make these modifications as needed. Here's how:
   Open the **Foreign Keys** folder, and find the foreign key you want to delete.
 
 2. To delete a foreign key, right-click on the key's name and select **Delete**, or you can select the necessary foreign
-   key and press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the
+   key and press the <kbd>Delete</kbd> key, or **Delete button** ![](images/icons/delete-button.png) (in the
    **Bottom Menu** of the **Properties Editor**).
 3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct foreign key for deletion.

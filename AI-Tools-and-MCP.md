@@ -63,7 +63,7 @@ AI tools are available only with providers that support tool calling:
 To add an MCP server:
 
 1. Open **Window -> Preferences -> AI -> Tools & MCP**
-2. Click **Add New MCP** (![](images/ug/tasks/add-task-button.png))
+2. Click **Add New MCP** (![](images/icons/add-button.png))
 3. Fill in the connection settings and click **Apply**
 
 ![](images/ai/add-an-mcp-server.png)
@@ -79,8 +79,8 @@ To add an MCP server:
 All connected servers appear in the **Installed Tools and MCP** list. Each server shows its connection status, enabled
 state, and the number of available tools.
 
-Select a server and use the edit (![](images/ug/cloud-explorer/edit-configuration-button.png)) or
-delete (![](images/ug/Delete-DB-object.png)) icons to update or remove it.
+Select a server and use the edit (![](images/icons/edit-button.png)) or
+delete (![](images/icons/delete-button.png)) icons to update or remove it.
 
 ### Encrypt MCP configuration
 

@@ -78,22 +78,22 @@ query steps. Learn more on how to [analyze the graph](#analyze-the-graph).
 Select a node to view [detailed execution information](#detailed-execution-information).
 
 > **Tip**: Some metrics are available only when specific EXPLAIN options are enabled during plan generation. If required metrics
-> are missing, reevaluate (![](images/ug/Refresh-projects-icon.png)) the execution plan with additional EXPLAIN options
+> are missing, reevaluate (![](images/icons/refresh-icon.png)) the execution plan with additional EXPLAIN options
 > enabled.
 
 ### Graph toolbar
 
 | Button                                                                                 | Action                          | Description                                                                                                                            |
 |----------------------------------------------------------------------------------------|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/ai/ai-smart-completion-button.png)                                          | Ask AI                          | Explains the execution plan and provides optimization tips using AI. For more information, see [AI Assistant](AI-Smart-Assistance). |
-| ![](images/ug/Save-to-local-disk-button.png)                                           | Save plan                       | Saves the execution plan.                                                                                                              |
-| ![](images/ug/execution-plan/toggle-direction.png)                                     | Toggle direction                | Switches the graph layout between horizontal and vertical modes.                                                                       |
-| ![](images/ug/execution-plan/switch-view.png)                                          | Toggle layout                   | Switches between compact and tree graph layouts.                                                                                       |
-| ![](images/ug/execution-plan/expand-all.png)                                           | Expand all                      | Expands all nodes in the graph.                                                                                                        |
-| ![](images/ug/execution-plan/expand-light.png)                                         | Collapse all except heavy route | Collapse nodes except the heaviest execution path.                                                                                     |
-| ![](images/erd/buttons/zoom-in-button.png) ![](images/erd/buttons/zoom-out-button.png) | Zoom In / Zoom Out              | Zooms in or out of the graph.                                                                                                          |
-| ![](images/erd/buttons/search-button.png)                                              | Fit to screen                   | Fits the entire graph into the available space.                                                                                        |
-| ![](images/ug/Refresh-projects-icon.png)                                               | Reevaluate                      | Reruns the execution plan using the current query and options.                                                                         |
+| ![](images/icons/ai-smart-completion-button.png)                                          | Ask AI                          | Explains the execution plan and provides optimization tips using AI. For more information, see [AI Assistant](AI-Smart-Assistance). |
+| ![](images/icons/save-to-file-icon.png)                                           | Save plan                       | Saves the execution plan.                                                                                                              |
+| ![](images/icons/toggle-direction.png)                                     | Toggle direction                | Switches the graph layout between horizontal and vertical modes.                                                                       |
+| ![](images/icons/switch-view.png)                                          | Toggle layout                   | Switches between compact and tree graph layouts.                                                                                       |
+| ![](images/icons/expand-all.png)                                           | Expand all                      | Expands all nodes in the graph.                                                                                                        |
+| ![](images/icons/expand-light.png)                                         | Collapse all except heavy route | Collapse nodes except the heaviest execution path.                                                                                     |
+| ![](images/icons/zoom-in-button.png) ![](images/icons/zoom-out-button.png) | Zoom In / Zoom Out              | Zooms in or out of the graph.                                                                                                          |
+| ![](images/icons/search-icon.png)                                              | Fit to screen                   | Fits the entire graph into the available space.                                                                                        |
+| ![](images/icons/refresh-icon.png)                                               | Reevaluate                      | Reruns the execution plan using the current query and options.                                                                         |
 
 ### Analyze the graph
 
@@ -133,15 +133,15 @@ The simple plan view displays the execution plan as a table.
 Select a row to view [detailed execution information](#detailed-execution-information).
 
 > **Tip**: Some metrics are available only when specific EXPLAIN options are enabled during plan generation. If required metrics
-> are missing, reevaluate (![](images/ug/Refresh-projects-icon.png)) the execution plan with additional EXPLAIN options
+> are missing, reevaluate (![](images/icons/refresh-icon.png)) the execution plan with additional EXPLAIN options
 > enabled.
 
 ### Simple plan view toolbar
 
 | Button                                   | Action                 | Description                                                    |
 |------------------------------------------|------------------------|----------------------------------------------------------------|
-| ![](images/ug/Refresh-projects-icon.png) | Reevaluate the plan    | Reruns the execution plan using the current query and options. |
-| ![](images/ug/View-Source-button.png)    | Open the source query  | Opens the SQL script associated with the execution plan.       |
+| ![](images/icons/refresh-icon.png) | Reevaluate the plan    | Reruns the execution plan using the current query and options. |
+| ![](images/icons/view-source-button.png)    | Open the source query  | Opens the SQL script associated with the execution plan.       |
 
 ## Detailed execution information
 

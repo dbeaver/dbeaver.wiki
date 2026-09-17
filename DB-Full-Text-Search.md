@@ -9,7 +9,7 @@
 Full-text search finds specific values stored inside your table data, across one or more connections, without writing a
 SQL query.
 
-To search database content, select the **Search** button (![](images/erd/buttons/search-button.png)) on the
+To search database content, select the **Search** button (![](images/icons/search-icon.png)) on the
 main toolbar, or the arrow next to it, then the **DB Full-Text** tab in the Search window.
 
 ![](images/ug/search/full-text-search-menu.png)

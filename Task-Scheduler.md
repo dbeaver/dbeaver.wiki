@@ -27,7 +27,7 @@ To open the view:
 
 - navigate to **Database -> Tasks -> Database Tasks**
 - or go to **Window -> Database Tasks**
-- or click the **Show View (Database Tasks)** icon (![](images/ug/tools/task_scheduler/task-main-toolbar.png)) in the main toolbar
+- or click the **Show View (Database Tasks)** icon (![](images/icons/task-main-toolbar.png)) in the main toolbar
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
@@ -41,7 +41,7 @@ To schedule a task:
 
     ![](images/ug/tools/task_scheduler/task-schedule-menu.png)
 
-    - or select the task you want to schedule and click the **Schedule task** icon (![](images/ug/tools/task_scheduler/task-schedule-icon.png)) in the **Database Tasks** toolbar.
+    - or select the task you want to schedule and click the **Schedule task** icon (![](images/icons/task-schedule-icon.png)) in the **Database Tasks** toolbar.
 
 3. You'll see the scheduler configuration dialog. Here, you can set:
 

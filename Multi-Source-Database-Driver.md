@@ -46,12 +46,12 @@ from Connections, or create and configure a new one. The multi-source connection
 > source.
 
 1. Create and test each source connection.
-2. On the [toolbar](Application-Window-Overview#toolbar), select **Create Multi Source Database** (![](images/database/multi-source/create-multi-source-database.png)).
+2. On the [toolbar](Application-Window-Overview#toolbar), select **Create Multi Source Database** (![](images/icons/create-multi-source-database.png)).
 
-    - Alternatively, click the **New Database Connection** button ![](images/ug/new-connection-wizard-button.png) and select **Multi Source Database**.
+    - Alternatively, click the **New Database Connection** button ![](images/icons/new-connection-icon.png) and select **Multi Source Database**.
     - Or select **Database -> Create Multi Source Database**.
 
-3. On the **Configuration** page, select **Add database** (![](images/plus-button.png)), choose a source connection, and
+3. On the **Configuration** page, select **Add database** (![](images/icons/add-button.png)), choose a source connection, and
    confirm your selection. 
 
     > To add a datasource from Connections, drag it to the configuration tree.

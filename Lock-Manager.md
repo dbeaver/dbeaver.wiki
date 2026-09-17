@@ -40,8 +40,8 @@ To manage locks and resolve conflicts, use the options available bottom toolbar 
 
 | **Button**                                                             | **Name**                   | **Description**                                                                                 |
 |------------------------------------------------------------------------|----------------------------|-------------------------------------------------------------------------------------------------|
-| ![](images/ug/tools/lock_manager/kill-session-button.png)                           | **Kill waiting session**   | Terminates the session or process waiting for a lock, resolving blocking issues by stopping it. |
-| ![](images/ug/tools/session_manager/configure-auto-refresh-button.png) | **Configure auto-refresh** | Sets up automatic refresh intervals to keep lock data updated without manual input.             |
-| ![](images/ug/Refresh-projects-icon.png)                               | **Refresh locks**          | Manually refreshes lock data to show the most recent information about active locks.            |
+| ![](images/icons/kill-session-button.png)                           | **Kill waiting session**   | Terminates the session or process waiting for a lock, resolving blocking issues by stopping it. |
+| ![](images/icons/configure-auto-refresh-button.png) | **Configure auto-refresh** | Sets up automatic refresh intervals to keep lock data updated without manual input.             |
+| ![](images/icons/refresh-icon.png)                               | **Refresh locks**          | Manually refreshes lock data to show the most recent information about active locks.            |
 
 > **Tip**: You can right-click on a specific lock in the list and use the context menu to perform the same actions.

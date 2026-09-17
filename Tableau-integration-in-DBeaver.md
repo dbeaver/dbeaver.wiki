@@ -51,12 +51,12 @@ To configure Tableau credentials in DBeaver, follow these steps:
 
 2. In the Tableau settings, you will find the following options:
 
-| Option                                          | Description                                                                                                                                                                                                                                                                                                                                      |
-|-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enable Tableau Integration**                  | Enables Tableau in connections and in UI.                                                                                                                                                                                                                                                                                                        |
-| **Tableau Profile**                             | Manage Tableau profiles. User profiles are displayed here, and you can work with them using the buttons: <br/> ![](images/ug/tableau/add-profile-button-tableau.png) - Add profile  <br/> ![](images/ug/tableau/remove-profile-button-tableau.png) - Remove profile  <br/> ![](images/ug/tableau/edit-profile-button-tableau.png) - Edit profile |
-| **Test Connection**                             | Test the connection between DBeaver and Tableau.                                                                                                                                                                                                                                                                                        |
-| **Automatically associate Tableau connections** | Automatically associate Tableau connections with DBeaver data sources. [Learn more about associate connection](#associate-dbeaver-and-tableau-connection).                                                                                                                                                                              |
+| Option                                          | Description                                                                                                                                                                                                                                                                               |
+|-------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Enable Tableau Integration**                  | Enables Tableau in connections and in UI.                                                                                                                                                                                                                                                 |
+| **Tableau Profile**                             | Manage Tableau profiles. User profiles are displayed here, and you can work with them using the buttons: <br/> ![](images/icons/add-button.png) - Add profile  <br/> ![](images/icons/remove-profile-button.png) - Remove profile  <br/> ![](images/icons/edit-button.png) - Edit profile |
+| **Test Connection**                             | Test the connection between DBeaver and Tableau.                                                                                                                                                                                                                                 |
+| **Automatically associate Tableau connections** | Automatically associate Tableau connections with DBeaver data sources. [Learn more about associate connection](#associate-dbeaver-and-tableau-connection).                                                                                                                       |
 
 ### Adding a Tableau Profile in DBeaver
 
@@ -65,13 +65,13 @@ When you click on **Add Profile**, a **Create new Tableau profile** window will 
 
 ![](images/ug/tableau/create-new-profile-tableau.png)
 
-| Field                                    | Description                                                                                                                                                                                                                                    |
-|------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Profile name**                         | The name of the profile in DBeaver (choose a convenient name for yourself).                                                                                                                                                                    |
-| **Site URL**                             | The URL should look like this: `https://prod-uk-a.online.tableau.com`.                                                                                                                                                                         |
-| **SITE ID (required for Tableau Cloud)** | Enter the correct `SITE ID` used during Tableau registration (e.g., copy `testaccountcom` from your Tableau home page URL like `https://prod-uk-a.online.tableau.com/#/site/testaccountcom/home`).                                             |
+| Field                                    | Description                                                                                                                                                                                                                                                                        |
+|------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Profile name**                         | The name of the profile in DBeaver (choose a convenient name for yourself).                                                                                                                                                                                               |
+| **Site URL**                             | The URL should look like this: `https://prod-uk-a.online.tableau.com`.                                                                                                                                                                                                             |
+| **SITE ID (required for Tableau Cloud)** | Enter the correct `SITE ID` used during Tableau registration (e.g., copy `testaccountcom` from your Tableau home page URL like `https://prod-uk-a.online.tableau.com/#/site/testaccountcom/home`).                                                                                 |
 | **Trust self-signed certificate**        | Allows not to validate the server certificate. This option is useful if you are using a self-signed certificate and need it to pass validation. For more information on managing certificates, you can refer to our [article about trust stores](Managing-Truststore-Settings). |
-| **Authentication**                       | Use the credentials of the account you use (login/password or token name/value).                                                                                                                                                               |
+| **Authentication**                       | Use the credentials of the account you use (login/password or token name/value).                                                                                                                                                                                                   |
 
 After filling out the profile details, you can test the connection to Tableau to ensure that everything is set up
 correctly. This step verifies that the provided information is accurate and that DBeaver can successfully communicate
@@ -85,7 +85,7 @@ can be found [in the official Tableau documentation](https://help.tableau.com/cu
 Creating a connection between DBeaver and Tableau is a straightforward process:
 
 1. In the DBeaver [toolbar](Application-Window-Overview#toolbar), click on the **Show View (Tableau)** button 
-   ![](images/ug/tableau/tableau-button.png). The Tableau view will open in the lower part of DBeaver, displaying your profiles.
+   ![](images/icons/tableau-button.png). The Tableau view will open in the lower part of DBeaver, displaying your profiles.
 
 2. In your profile, select the desired database, right-click, and choose **Create Database Connection**.
 

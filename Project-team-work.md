@@ -65,7 +65,7 @@ To share an existing project, follow these steps:
 
 To clone an existing repository, ensure you have a GitHub account and follow these steps:
 
-1. Click on **Create Project from Git** ![](images/ug/git/create-project-from-git-button.png) at the **Projects** Tab or
+1. Click on **Create Project from Git** ![](images/icons/create-project-from-git-button.png) at the **Projects** Tab or
    navigate through **File -> Git -> Create Project from Git** in the [Main menu](Application-Window-Overview#menu-bar).
 
 2. Obtain the remote repository's URL from its GitHub page by clicking the **Code** button and copying the URL/SSH.
@@ -94,7 +94,7 @@ these steps to update your remote repository:
     ![](images/ug/git/commit-changes.png)
 
 2. In the **Git Staging** tab at the bottom, you will see **Unstaged Changes**. Use the **Add Selected files to the
-   index** ![](images/ug/git/add-selected-files-to-the-index-button.png) or **Add all files to the index** ![](images/ug/git/add-all-files-to-the-index-button.png) button to stage the changes you want to commit. Enter a
+   index** ![](images/icons/add-selected-files-to-index-button.png) or **Add all files to the index** ![](images/icons/add-all-files-to-the-index-button.png) button to stage the changes you want to commit. Enter a
    commit message and then execute the commit using the **Commit** button or <kbd>Ctrl+Enter</kbd>. The commit will then
    be visible in the **History** tab (**Window -> Show view -> Other -> Version Control(Team) -> History**).
 

@@ -131,7 +131,7 @@ To maintain consistency between your local SQLite database and the remote server
 
 2. Save changes.
 
-3. Click the **Synchronize** button ![](images/database/sqlite/Synchronize-button.png) in the main [toolbar](Application-Window-Overview#toolbar).
+3. Click the **Synchronize** button ![](images/icons/synchronize-button.png) in the main [toolbar](Application-Window-Overview#toolbar).
 
 4. A dialog will prompt you with two options:
 

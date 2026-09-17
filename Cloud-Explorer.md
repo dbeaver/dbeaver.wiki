@@ -62,7 +62,7 @@ The **Cloud Explorer** allows you to easily connect with and manage various data
 ## Cloud configuration
 
 To start configuring, click the **Cloud Explorer** button
-![](images/ug/cloud-explorer/cloud-explorer-button.png) in the [Toolbar](Application-Window-Overview#toolbar).
+![](images/icons/cloud-explorer-button.png) in the [Toolbar](Application-Window-Overview#toolbar).
 
 ### First-time setup
 
@@ -79,7 +79,7 @@ Once completed, **Cloud Explorer** will display your cloud databases.
 ### Add a new configuration
 
 To create an additional setup, click the **New** button
-![](images/plus-button.png) in the **Cloud Explorer** dialog.
+![](images/icons/add-button.png) in the **Cloud Explorer** dialog.
 
 #### Amazon Web Services
 
@@ -127,7 +127,7 @@ DBeaver supports SSH tunnel connections for enhanced security when accessing clo
 
 Once you've configured your cloud provider access, open the **Cloud Explorer** dialog and add database
 connections. In the top drop-down of the explorer dialog, you can select the active cloud configuration or click
-**Edit** button ![](images/ug/cloud-explorer/edit-configuration-button.png) to change the cloud configuration.
+**Edit** button ![](images/icons/edit-button.png) to change the cloud configuration.
 
 You can see cloud databases in the center of the dialog in a hierarchical view. All databases are grouped by database/service type.
 When you expand one of the top elements, DBeaver will search cloud databases in configured availability zones/regions.
@@ -140,7 +140,7 @@ navigator.
 You can drag-and-drop cloud databases directly to [Connections view](Database-Navigator)
 or [projects view](Projects-View). You can also add any number of databases to your project directly from the **Cloud
 Explorer**. To do this, click on the database you want to add. Once selected, click on the **Add to Project** button
-![](images/ug/cloud-explorer/add-to-project-configuration-button.png) located in the bottom right corner of the
+![](images/icons/add-to-project-button.png) located in the bottom right corner of the
 **Cloud Explorer** dialog, or right-click on the database and select **Add to Project** from the context menu.
 This will add the selected database to your project, making it easier to manage and navigate your databases within specific projects.
 

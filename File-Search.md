@@ -8,7 +8,7 @@
 
 File search finds text inside files in your workspace, such as SQL scripts, without opening each file individually.
 
-To search file contents for a string, select the **Search** button (![](images/erd/buttons/search-button.png)) on the
+To search file contents for a string, select the **Search** button (![](images/icons/search-icon.png)) on the
 main toolbar, or the arrow next to it, then **File Search** on the dropdown menu.
 
 The Search window opens showing the File Search tab:
@@ -45,11 +45,11 @@ The toolbar of the Search view for File search provides more tools in addition t
 | Button                                             | Name                           | Description                                                                                        |
 |----------------------------------------------------|--------------------------------|----------------------------------------------------------------------------------------------------|
 | ![](images/ug/Show-next-previous-match-button.png) | **Show Next / Previous Match** | Open the file in a separate viewer and move the highlight to the next/previous match, respectively |
-| ![](images/ug/Remove-selected-matches-button.png)  | **Remove Selected Matches**    | Removes selected row (row in focus) of the results                                                 |
-| ![](images/ug/Remove-all-matches-button.png)       | **Remove All Matches**         | Removes all results in the view                                                                    |
+| ![](images/icons/remove-selected-matches-button.png)  | **Remove Selected Matches**    | Removes selected row (row in focus) of the results                                                 |
+| ![](images/icons/remove-all-button.png)       | **Remove All Matches**         | Removes all results in the view                                                                    |
 | ![](images/ug/Expand-Collapse-all-buttons.png)     | **Expand/Collapse All**        | Expand/collapse the tree of results                                                                |
 
-The view also provides a view menu (select the **View Menu** button (![](images/ug/View-menu-icon.png)), in the
+The view also provides a view menu (select the **View Menu** button (![](images/icons/view-menu-button.png)), in the
 upper-right corner of the view) that contains the following items:
 
 | Menu item        | Description                                     |

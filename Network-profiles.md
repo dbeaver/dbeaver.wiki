@@ -44,7 +44,7 @@ You manage profiles on the **Network profiles** page. Open it for the scope you 
 
 ### Create a profile
 
-1. In the left panel, click **Create** (![](images/ug/network/profile_create.png)).
+1. In the left panel, click **Create** (![](images/icons/profile-create.png)).
 2. Enter a name for the profile and click **OK**.
 
     > **Important**: A local profile overrides a global one with the same name. If a project has a local profile named
@@ -66,14 +66,14 @@ You manage profiles on the **Network profiles** page. Open it for the scope you 
 Copy a profile to reuse its settings as a starting point.
 
 1. Select the profile you want to copy.
-2. Click **Copy** (![](images/ug/network/profile_copy.png)).
+2. Click **Copy** (![](images/icons/profile-copy.png)).
 3. Rename the copy and adjust its network options.
 4. Click **Apply and close**.
 
 ### Delete a profile
 
 1. Select the profile you want to remove.
-2. Click **Delete** (![](images/ug/network/profile_delete.png)).
+2. Click **Delete** (![](images/icons/profile-delete.png)).
 3. Confirm the deletion.
 
 > **Important**: You can't delete a local profile that's still used by a connection. DBeaver lists the connections
@@ -91,8 +91,8 @@ Copy a profile to reuse its settings as a starting point.
 
     The dropdown lists global and local profiles together. An icon marks each one's scope:
 
-    - ![](images/ug/network/global_profile.png) global profile
-    - ![](images/ug/network/connection_profile.png) local profile
+    - ![](images/icons/global-profile.png) global profile
+    - ![](images/icons/connection-profile.png) local profile
 
     > The connection uses every network setting from the profile.
 

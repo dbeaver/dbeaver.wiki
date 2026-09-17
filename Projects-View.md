@@ -39,17 +39,17 @@ menu.
 
 ### View Menu items
 
-To open the view menu, click the **View Menu** button ![View Menu Icon](images/ug/View-menu-icon.png) located in the
+To open the view menu, click the **View Menu** button ![View Menu Icon](images/icons/view-menu-button.png) located in the
 upper-right corner of the window. The view menu contains the following items:
 
 | Icon                                            | Item                    | Description                                                                                                                                     |
 |-------------------------------------------------|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/ug/Create-project-icon.png)          | Create Project          | Opens the Project Create wizard.                                                                                                                |
-| ![](images/ug/Create-project-from-git-icon.png) | Create Project from Git | Opens the Import Projects from Git wizard. Learn more about Git Team work in our [article](Project-team-work)                                |
-| ![](images/ug/Refresh-projects-icon.png)        | Refresh Projects        | Refreshes the projects tree to display changes caused by creating, modifying or deleting projects.                                               |
-| ![](images/ug/Collapse-All-icon.png)            | Collapse All            | Collapses the tree to the root level.                                                                                                           |
-| ![](images/ug/Link-with-Editor-icon.png)        | Link with editor        | Highlights the object in the tree that has its editor open <br/> **Note**: Button enabled when at least one editor is open, otherwise disabled. |
-| ![](images/ug/Configure-button.png)             | Preferences             | Opens the Preferences window, allowing you to adjust resource locations settings specific to the Projects view.                                 |
+| ![](images/icons/create-project-icon.png)          | Create Project          | Opens the Project Create wizard.                                                                                                                |
+| ![](images/icons/create-project-from-git-button.png) | Create Project from Git | Opens the Import Projects from Git wizard. Learn more about Git Team work in our [article](Project-team-work)                                |
+| ![](images/icons/refresh-icon.png)        | Refresh Projects        | Refreshes the projects tree to display changes caused by creating, modifying or deleting projects.                                               |
+| ![](images/icons/collapse-all-icon.png)            | Collapse All            | Collapses the tree to the root level.                                                                                                           |
+| ![](images/icons/link-with-editor-icon.png)        | Link with editor        | Highlights the object in the tree that has its editor open <br/> **Note**: Button enabled when at least one editor is open, otherwise disabled. |
+| ![](images/icons/configure-icon.png)             | Preferences             | Opens the Preferences window, allowing you to adjust resource locations settings specific to the Projects view.                                 |
 
 ### Context Menu
 

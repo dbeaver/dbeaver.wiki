@@ -14,7 +14,7 @@ to an Azure database using DBeaver.
 
 ## Connection setup
 
-1. Click on the Cloud Explorer button ![](images/ug/cloud-explorer/cloud-explorer-button.png) or
+1. Click on the Cloud Explorer button ![](images/icons/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.
 
 2. Navigate to the **Microsoft Azure** section, choose the authentication type and enter your credentials. For detailed

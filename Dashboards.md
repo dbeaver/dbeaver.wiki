@@ -75,7 +75,7 @@ ongoing SQL `SELECT` queries and dynamically generated charts, ensuring that dat
 
 To open the Dashboards panel:
 
-- Press the **Open Dashboard** button ![](images/ug/dashboards/Open_Dashboard_icon.png) on
+- Press the **Open Dashboard** button ![](images/icons/open-dashboard-icon.png) on
   the top toolbar. The default configuration of the dashboards panel for the current database connection will appear.
 
 > **Note** The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
@@ -89,22 +89,22 @@ Once you open the Dashboards panel, the following controls are available on the 
 
 | Name                    | Icon                                                     | Description                                                                                                                                                                                        |
 |-------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Settings**            | ![](images/ug/dashboards/Dashboard_Settings_icon.png)    | Opens the dashboard's configuration.                                                                                                                                                               |
-| **Add chart**           | ![](images/ug/dashboards/Dashboard_Add_icon.png)         | Opens a window where you can select which chart to add to the dashboard.                                                                                                                           |
-| **Show charts catalog** | ![](images/ug/dashboards/show-charts-catalog-button.png) | Opens the side menu displaying available charts.                                                                                                                                                   |
-| **Delete dashboards**   | ![](images/ug/dashboards/Dashboard_Delete_icon.png)      | Deletes the Dashboard panel. Default dashboards cannot be permanently deleted and will be restored automatically if removed; however, custom dashboards, once deleted, must be manually recreated. |
+| **Settings**            | ![](images/icons/configure-icon.png)    | Opens the dashboard's configuration.                                                                                                                                                               |
+| **Add chart**           | ![](images/icons/add-chart-button.png)         | Opens a window where you can select which chart to add to the dashboard.                                                                                                                           |
+| **Show charts catalog** | ![](images/icons/show-charts-catalog-button.png) | Opens the side menu displaying available charts.                                                                                                                                                   |
+| **Delete dashboards**   | ![](images/icons/delete-button.png)      | Deletes the Dashboard panel. Default dashboards cannot be permanently deleted and will be restored automatically if removed; however, custom dashboards, once deleted, must be manually recreated. |
 
 ### Adding charts
 
 To add a chart to the Dashboards panel:
 
-- Press the **Add chart** button ![](images/ug/dashboards/Dashboard_Add_icon.png) on the Dashboards panel's toolbar,
+- Press the **Add chart** button ![](images/icons/add-chart-button.png) on the Dashboards panel's toolbar,
   choose one of the charts from the list of available charts, and press **Add** button or double-click on it, or
   press <kbd>Enter</kbd>.
 
 - You can also right-click in any place of the Dashboards panel and then select the **Add chart** option.
 
-- Alternatively, press the **Show charts catalog** button ![](images/ug/dashboards/show-charts-catalog-button.png) on
+- Alternatively, press the **Show charts catalog** button ![](images/icons/show-charts-catalog-button.png) on
   the Dashboards panel's toolbar to open the side menu displaying available charts. From this menu, you can add a chart
   to the dashboard by dragging it to the Dashboard panel, double-clicking on it, or press <kbd>Enter</kbd>.
 
@@ -112,7 +112,7 @@ To add a chart to the Dashboards panel:
 
 To remove a chart from the Dashboards panel:
 
-- Press the **Remove chart** button ![](images/ug/dashboards/Dashboard_Remove_icon.png) located on the chart panel's toolbar.
+- Press the **Remove chart** button ![](images/icons/remove-chart-button.png) located on the chart panel's toolbar.
 - Select the **Remove chart** option from the chart's context menu.
 
 ### Resetting charts
@@ -122,15 +122,15 @@ If you want to restart a chart's calculations, you can reset it.
 To reset a chart:
 
 - Right-click on the chart and select the **Reset dashboards**
-  option ![](images/ug/dashboards/Dashboard_Reset_icon.png).
+  option ![](images/icons/reset-dashboard-button.png).
 - Left-click on the chart and press the **Reset dashboards** button on the chart panel's toolbar.
 
 ### Changing chart representation
 
 To adjust chart representation settings:
 
-- Right-click on a chart and select the **Settings** menu option ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards toolbar.
-- Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) located on the chart panel's toolbar.
+- Right-click on a chart and select the **Settings** menu option ![](images/icons/configure-icon.png) on the Dashboards toolbar.
+- Press the **Settings** button ![](images/icons/configure-icon.png) located on the chart panel's toolbar.
 
 Then, in the opened dialog, change the parameters you want.
 
@@ -152,8 +152,8 @@ Then, in the opened dialog, change the parameters you want.
 
 To adjust a chart's configuration settings:
 
-- Right-click on a chart and select the **Settings** menu option ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards toolbar.
-- Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) located on the chart panel's toolbar.
+- Right-click on a chart and select the **Settings** menu option ![](images/icons/configure-icon.png) on the Dashboards toolbar.
+- Press the **Settings** button ![](images/icons/configure-icon.png) located on the chart panel's toolbar.
 
 in the opened dialog box, press the **Configuration** menu option.
 
@@ -188,7 +188,7 @@ By default, if there is no active connection to the database and you open its Da
 the panel will be empty.
 
 You can force a database connection on the Dashboard panel's activation by pressing the **Settings**
-button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the dashboards panel's toolbar and then selecting the **Connect to database on activation** checkbox.
+button ![](images/icons/configure-icon.png) on the dashboards panel's toolbar and then selecting the **Connect to database on activation** checkbox.
 
 ### Detaching charts
 
@@ -199,7 +199,7 @@ Dashboards panel or a single chart, and drag-and-drop them to any place you want
 
 - To detach a single chart:
   - Double left-click over it. 
-  - Select the **View in popup** button ![](images/ug/dashboards/view-in-popup-button.png).
+  - Select the **View in popup** button ![](images/icons/view-in-popup-button.png).
 
 ### Changing chart view
 
@@ -207,7 +207,7 @@ You can change the representation of a dashboard and view it as a **Pie**, **Bar
 dashboard view: 
 
 - Right-click on it and select the **View as** menu option.
-- Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) located on the chart panel's
+- Press the **Settings** button ![](images/icons/configure-icon.png) located on the chart panel's
   toolbar and select the **View** menu option.
 
 ### Copying chart to clipboard
@@ -245,7 +245,7 @@ You can create a new custom dashboard either from scratch or from any existing d
 
 #### To create a chart from scratch
 
-1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
+1. Press the **Settings** button ![](images/icons/configure-icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
 3. In the **Manage dashboard charts** window, click the **New Database chart** button.
 4. Set up all configuration parameters as required and press **OK**. 
@@ -257,7 +257,7 @@ You can create a new custom dashboard either from scratch or from any existing d
 
 #### To create a chart from a template
 
-1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
+1. Press the **Settings** button ![](images/icons/configure-icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
 3. In the **Manage dashboard charts** window, select any of the existing charts from the list and click **Copy**.
 4. Adjust all configuration parameters as required and press **OK**.
@@ -270,7 +270,7 @@ If you need to change the chart's name, ID, or any other configuration setting, 
 
 #### To edit a chart's configuration
 
-1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
+1. Press the **Settings** button ![](images/icons/configure-icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
 3. In the **Manage dashboard charts** window, select any of the custom charts from the list and click **Edit...**.
 4. Adjust all configuration parameters as required and press **OK**.
@@ -283,7 +283,7 @@ If you want to delete a dashboard, follow the steps described below.
 
 #### To delete a dashboard
 
-1. Press the **Settings** button ![](images/ug/dashboards/Dashboard_Settings_icon.png) on the Dashboards panel toolbar.
+1. Press the **Settings** button ![](images/icons/configure-icon.png) on the Dashboards panel toolbar.
 2. In the opened dialog box, click the **Manage charts...** button.
 3. In the **Manage dashboard charts** window, select any of the custom charts from the list and click **Delete**.
 
@@ -296,7 +296,7 @@ display data from any accessible URL.
 
 To add a web chart to a dashboard, follow these steps:
 
-1. Click on the arrow next to the **Open Dashboard** button ![](images/ug/dashboards/Open_Dashboard_icon.png) on the top
+1. Click on the arrow next to the **Open Dashboard** button ![](images/icons/open-dashboard-icon.png) on the top
    toolbar, and select **new project dashboard**.
 
 > **Note** The toolbar is customizable. For further information, refer
@@ -325,7 +325,7 @@ DBeaver supports integrating Tableau charts for enhanced data visualization.
 
 To access and use Tableau charts, follow these steps:
 
-1. Click on the arrow next to the **Open Dashboard** button ![](images/ug/dashboards/Open_Dashboard_icon.png) on the top
+1. Click on the arrow next to the **Open Dashboard** button ![](images/icons/open-dashboard-icon.png) on the top
    toolbar, and select **new project dashboard**.
 2. Enter a **Name** and **ID** for your dashboard; this will open the Dashboard panel.
 3. On the right side of the Dashboard panel, Tableau charts will be available in a dropdown menu.

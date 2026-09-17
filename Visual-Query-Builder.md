@@ -62,10 +62,10 @@ The **Visual Query Builder** interface consists of the following sections:
 
 The **Visual Query Builder** works in a similar way to the **SQL Editor** when you run queries.
 
-- Click the **Execute SQL statement** button ![](images/visual_query_builder/query_builder_run_icon.png) to run your
+- Click the **Execute SQL statement** button ![](images/icons/run-button.png) to run your
   query. You will see the results in the same tab.
 - You can also use the **Execute SQL statement in new tab**
-  button ![](images/visual_query_builder/query_builder_run1_icon.png) to run the query and open the results in a new
+  button ![](images/icons/run-query-button.png) to run the query and open the results in a new
   tab.
 
 You will find both buttons on the vertical toolbar of the **Visual Query Builder**, giving you easy ways to run your
@@ -80,10 +80,10 @@ are displayed using the **Query settings** available at the bottom of the canvas
 filtering, sorting, selecting columns, and setting join conditions, giving you full control over your query results.
 
 To open/close the **Query settings** window, click the **QUERY**
-button ![](images/visual_query_builder/query-button.png).
+button ![](images/icons/query-button.png).
 
 > **Tip**: You can toggle the visibility of the generated SQL query text by using the **Show/hide generated SQL query
-text** button ![](images/visual_query_builder/query_builder_run_icon.png) on the right side of the window or by
+text** button ![](images/icons/run-button.png) on the right side of the window or by
 > pressing <kbd>Ctrl+B</kbd> (<kbd>⌃B</kbd> for macOS).
 
 Below are the sections explaining how to work with the **Visual Query Builder** capabilities in more detail:
@@ -111,7 +111,7 @@ By default, all columns (`*`) from the tables you add are selected. To customize
 
 ![](images/visual_query_builder/selecting-columns-in-the-workspace.png)
 
-> **Tip**: Click **Hide unused columns** button (![](images/visual_query_builder/hide-unused-columns.png)) in the
+> **Tip**: Click **Hide unused columns** button (![](images/icons/hide-unused-columns.png)) in the
 > toolbar to collapse columns you’re not using. Keys stay visible even when this option is on.
 
 #### Using the Columns tab in the Query settings
@@ -127,18 +127,18 @@ By default, all columns (`*`) from the tables you add are selected. To customize
 
 ##### Adding and removing columns
 
-- **Adding a Column**: Press the **Add** button ![](images/visual_query_builder/query_builder_add_icon.png). A new column
+- **Adding a Column**: Press the **Add** button ![](images/icons/add-list-button.png). A new column
   will be added to the query. Click on the first cell in the **Column or Expression** column and select a column from
   the dropdown list that appears.
 
     ![](images/visual_query_builder/using-the-columns-tab-in-the-query-settings.png)
 
 - **Removing a Column**: To remove a column, click on the row containing its name and press the **Remove**
-  button ![](images/visual_query_builder/query_builder_remove_icon.png).
+  button ![](images/icons/remove-condition-button.png).
 
 ##### Adjusting column order
 
-Use the **Move Up/Down** buttons ![](images/visual_query_builder/query_builder_move_icon.png) to change the display
+Use the **Move Up/Down** buttons ![](images/icons/move-item-button.png) to change the display
 order of columns in the result table. This will adjust the sequence in which the columns appear in your query.
 
 ##### Aliases
@@ -176,11 +176,11 @@ Select the **Where** tab in the **Query settings**. In this tab, you can specify
 #### Adding and removing conditions
 
 - **Adding a conditional expression**: Click the **Add**
-  button ![](images/visual_query_builder/query_builder_add_icon.png) on the right side of the tab. This action will
+  button ![](images/icons/add-list-button.png) on the right side of the tab. This action will
   create a new condition row, and a default `WHERE` clause will be automatically added to the SQL script area.
 
 - **Removing a conditional expression**: To remove an existing condition, select the row containing the condition you
-  wish to delete and click the **Remove** button ![](images/visual_query_builder/query_builder_remove_icon.png) on the
+  wish to delete and click the **Remove** button ![](images/icons/remove-condition-button.png) on the
   right side of the tab.
 
 ### Joins
@@ -220,8 +220,8 @@ canvas. In this tab, you can work with the following options:
 | **Table/Conditions**      |                                                                | Displays the tables involved in the join along with the join conditions.                                                                                    |
 | **Type**                  |                                                                | Allows you to modify the join type (e.g., `Simple`, `Inner`, `Left`, `Right`, `Full`, `Cross`, `Natural`).                                                  |
 | **Alias**                 |                                                                | Lets you define a custom name for the join.                                                                                                                 |
-| **Add Column/Expression** | ![](images/visual_query_builder/query_builder_add_icon.png)    | Adds a new join condition. Select a row in **Table/Conditions** to enable this button in the right-side menu. Also available in the context menu.           |
-| **Remove**                | ![](images/visual_query_builder/query_builder_remove_icon.png) | Removes the selected join condition. Select a row in **Table/Conditions** to enable this button in the right-side menu. Also available in the context menu. |
+| **Add Column/Expression** | ![](images/icons/add-list-button.png)    | Adds a new join condition. Select a row in **Table/Conditions** to enable this button in the right-side menu. Also available in the context menu.           |
+| **Remove**                | ![](images/icons/remove-condition-button.png) | Removes the selected join condition. Select a row in **Table/Conditions** to enable this button in the right-side menu. Also available in the context menu. |
 
 To change a join condition:
 
@@ -245,12 +245,12 @@ Select the **Sorting** tab in the **Query settings**. In this tab, you can speci
 
 #### Adding and removing sorting conditions
 
-- **Adding a sorting condition**: Click the **Add** button ![](images/visual_query_builder/query_builder_add_icon.png) on the
+- **Adding a sorting condition**: Click the **Add** button ![](images/icons/add-list-button.png) on the
   right side of the tab. This action will create a new sorting row, and a default `ORDER BY` expression will be
   automatically added to the SQL script area.
 
 - **Removing a sorting condition**: To remove an existing sorting condition, select the row containing the condition you wish to
-  delete and click the **Remove** button ![](images/visual_query_builder/query_builder_remove_icon.png) on the right
+  delete and click the **Remove** button ![](images/icons/remove-condition-button.png) on the right
   side of the tab.
 
 ### Miscellaneous

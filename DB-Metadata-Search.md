@@ -9,7 +9,7 @@
 Metadata search finds database objects, such as tables, columns, views, procedures, and constraints, by name across one
 or more connections.
 
-To search database content, select the **Search** button (![](images/erd/buttons/search-button.png)) on the
+To search database content, select the **Search** button (![](images/icons/search-icon.png)) on the
 main toolbar, or the arrow next to it, then the **DB Metadata** tab in the Search window.
 
 ![](images/ug/search/metadata-search-window.png)

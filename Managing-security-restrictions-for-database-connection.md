@@ -19,7 +19,7 @@ Within the **Security** section of the connection configuration, the following o
    data can be modified or deleted.
 
     > **Tip**: Alternatively, you can use the [toolbar](Application-Window-Overview#toolbar) icon
-    `Make [database name] read-only` (![](images/make-database-read-only-icon.png)) to quickly toggle this mode.
+    `Make [database name] read-only` (![](images/icons/make-database-read-only-icon.png)) to quickly toggle this mode.
 
 2. By clicking on the **Edit permissions**, you can access additional security settings:
 

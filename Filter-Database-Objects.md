@@ -18,14 +18,14 @@ filter database objects to simplify the tree view. Filters apply to connections,
 
 ## Filter by object type
 
-Use the dropdown next to the filter mode button ![](images/ug/filter-mode-button.png) to choose what types of objects to
+Use the dropdown next to the filter mode button ![](images/icons/filter-mode-button.png) to choose what types of objects to
 filter in the Connections tree:
 
 | Icon                                                   | Filter option                       | Description                                                     |
 |--------------------------------------------------------|-------------------------------------|-----------------------------------------------------------------|
-| ![](images/ug/filter-connections-button.png)           | **Filter connections**              | Filters connection nodes in the Connections tree.                 |
-| ![](images/ug/filter-catalogs-and-schemas-button.png)  | **Filter catalogs and schemas**     | Filters catalogs and schemas.                                   |
-| ![](images/ug/filter-tables-procedures-button.png)     | **Filter tables, procedures, etc.** | Filters leaf-level objects like tables, views, procedures, etc. |
+| ![](images/icons/filter-connections-button.png)           | **Filter connections**              | Filters connection nodes in the Connections tree.                 |
+| ![](images/icons/filter-catalogs-and-schemas-button.png)  | **Filter catalogs and schemas**     | Filters catalogs and schemas.                                   |
+| ![](images/icons/filter-tables-procedures-button.png)     | **Filter tables, procedures, etc.** | Filters leaf-level objects like tables, views, procedures, etc. |
 
 ![](images/ug/DB-filter-object-types.png)
 
@@ -49,8 +49,8 @@ Use the toolbar in the **Connections** to control which connections are shown:
 
 | Icon                                           | Filter option            | Description                                  |
 |------------------------------------------------|--------------------------|----------------------------------------------|
-| ![](images/ug/show-all-connections-button.png) | **Show all connections** | Displays all saved connections.              |
-| ![](images/ug/show-connected-only-button.png)  | **Show connected only**  | Displays only currently active connections.  |
+| ![](images/icons/show-all-connections-button.png) | **Show all connections** | Displays all saved connections.              |
+| ![](images/icons/show-connected-only-button.png)  | **Show connected only**  | Displays only currently active connections.  |
 
 You can switch between these modes by clicking the icon.
 

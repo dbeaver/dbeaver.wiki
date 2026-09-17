@@ -34,7 +34,7 @@ To enable a Project password:
 
 1. Open the project properties:
     - Navigate to **File -> Project Security** in the main menu.
-    - Click the **Configure** icon ![](images/ug/Configure-button.png) in the [Project Explorer](Project-Explorer)
+    - Click the **Configure** icon ![](images/icons/configure-icon.png) in the [Project Explorer](Project-Explorer)
       toolbar, then switch to the **Project Security** tab.
     - Press <kbd>ALT+Enter</kbd> for Windows/<kbd>⌘+I</kbd> for macOS on your Project folder in the **Projects** view and
       switch to the **Project Security** tab.

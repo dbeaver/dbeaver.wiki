@@ -45,7 +45,7 @@ From this view, you can:
 To open it:
 
 - Go to **Database -> Tasks -> Database Tasks**,
-- Or click **Open Tasks view** (![](images/ug/tools/task_manager/open-database-tasks-button.png)) from the task creation wizard.
+- Or click **Open Tasks view** (![](images/icons/tasks-button.png)) from the task creation wizard.
 
 ### Toolbar actions
 
@@ -53,12 +53,12 @@ The toolbar includes quick-access buttons:
 
 | Icon                                                          | Name                  | Description                                                       |
 |---------------------------------------------------------------|-----------------------|-------------------------------------------------------------------|
-| ![](images/ug/tools/task_manager/schedule-task-button.png)    | **Open scheduler**    | Configure time-based task runs.                                   |
-| ![](images/ug/Refresh-button.png)                             | **Refresh**           | Reload the task list.                                             |
-| ![](images/ug/tools/task_manager/group-tasks-by-category.png) | **Group by category** | Toggle grouping by category (Common/Database-specific).           |
-| ![](images/ug/tools/task_manager/group-tasks-by-type.png)     | **Group by type**     | Toggle grouping by type (Export, Import, etc.).                   |
-| ![](images/ug/tools/task_manager/run-task-button.png)         | **Run task**          | Start the selected task manually.                                 |
-| ![](images/ug/tools/task_manager/view-menu-button.png)        | **View menu**         | Open options to create a new task, add a folder, or delete items. |
+| ![](images/icons/task-schedule-icon.png)    | **Open scheduler**    | Configure time-based task runs.                                   |
+| ![](images/icons/refresh-button.png)                             | **Refresh**           | Reload the task list.                                             |
+| ![](images/icons/tasks-button.png) | **Group by category** | Toggle grouping by category (Common/Database-specific).           |
+| ![](images/icons/group-tasks-by-type.png)     | **Group by type**     | Toggle grouping by type (Export, Import, etc.).                   |
+| ![](images/icons/run-button.png)         | **Run task**          | Start the selected task manually.                                 |
+| ![](images/icons/view-menu-button.png)        | **View menu**         | Open options to create a new task, add a folder, or delete items. |
 
 > **Tip**: You can also right-click a task in the list to access these actions.
 
@@ -88,7 +88,7 @@ You can create a new task from:
 
 - [Database Tasks](#database-tasks-view) view: Go to **Database -> Tasks -> Database Tasks**
 - [Menu bar](Application-Window-Overview#menu-bar): Go to **Database -> Tasks -> Create New Task**
-- [Toolbar](Application-Window-Overview#toolbar): click arrow next to **Open Tasks view** (![](images/ug/tools/task_manager/open-database-tasks-button.png)) and choose **Create new task**.
+- [Toolbar](Application-Window-Overview#toolbar): click arrow next to **Open Tasks view** (![](images/icons/tasks-button.png)) and choose **Create new task**.
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
@@ -159,7 +159,7 @@ Available actions:
 
 | Action     | How to use it                                                                                                                                                                                                              |
 |------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Add**    | Click the **View Menu** button (![](images/ug/tools/task_manager/view-menu-button.png)) in the view's toolbar and select **Create new task...**, or right-click to open the context menu and choose **Create new task...** |
+| **Add**    | Click the **View Menu** button (![](images/icons/view-menu-button.png)) in the view's toolbar and select **Create new task...**, or right-click to open the context menu and choose **Create new task...** |
 | **Edit**   | Select a task, then right-click and choose **Edit task**                                                                                                                                                                   |
 | **Delete** | Select a task, then right-click and choose **Delete**                                                                                                                                                                      |
 
@@ -171,7 +171,7 @@ Available actions:
 1. Select a task in the **Database Tasks** view.
 2. Right-click it to open the context menu.
 3. Click **Run task**.
-    - Alternatively, use **Run task** button (![](images/ug/tools/task_manager/run-task-button.png)) on the view’s toolbar.
+    - Alternatively, use **Run task** button (![](images/icons/run-button.png)) on the view’s toolbar.
 
 #### Run tasks from the command line
 
@@ -216,7 +216,7 @@ You can set how long a task can run before it stops automatically. This helps av
 To configure it:
 
 1. In the [Database Tasks](#database-tasks-view) view, select or create a task.
-2. Click the **Timeout** button (![](images/ug/tools/task_manager/timeout-button.png)).
+2. Click the **Timeout** button (![](images/icons/timeout-button.png)).
 
     > **Note**: The **Timeout** button is enabled after you finish setting up the task.
 

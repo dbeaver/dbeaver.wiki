@@ -42,7 +42,7 @@ You can control the transaction mode in two ways:
 ### Manual commit mode
 
 To enable manual commit while working in the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor), click the **Manual commit**
-button (![](images/ug/transaction-mode/Switch-to-auto-commit-mode-button.png)) on the [toolbar](Application-Window-Overview#toolbar).
+button (![](images/icons/switch-to-manual-commit-mode-button.png)) on the [toolbar](Application-Window-Overview#toolbar).
 
 > Use **Manual commit** when you want full control over applying changes.
 
@@ -61,8 +61,8 @@ Use action buttons to choose what happens with current transaction:
 
 | Action        | Button                                              | What it does                 |
 |---------------|-----------------------------------------------------|------------------------------|
-| **Commit**    | ![](images/ug/transaction-mode/Commit-button.png)   | Applies all pending changes  |
-| **Rollback**  | ![](images/ug/transaction-mode/Rollback-button.png) | Discards all pending changes |
+| **Commit**    | ![](images/icons/commit-button.png)   | Applies all pending changes  |
+| **Rollback**  | ![](images/icons/rollback-button.png) | Discards all pending changes |
 
 To review all active transactions before applying or discarding them, use **Pending transactions**.
 
@@ -71,7 +71,7 @@ To review all active transactions before applying or discarding them, use **Pend
 This window shows all active transactions for the current session, including those from multiple connections.
 
 To open the [Pending transactions](Pending-Transactions), click the arrow next to the **Transaction Log**
-button (![](images/ug/Transaction-log-button.png)) in the toolbar and choose **Pending transactions**.
+button (![](images/icons/transaction-log-button.png)) in the toolbar and choose **Pending transactions**.
 
 ![](images/ug/Pending-transactions-window.png)
 
@@ -80,7 +80,7 @@ button (![](images/ug/Transaction-log-button.png)) in the toolbar and choose **P
 Use the **Transaction log** to review operations executed in the current session.
 
 To open the [Transaction log](Transaction-Log) and review executed operations, click the **Transaction log**
-button (![](images/ug/Transaction-log-button.png)) in the toolbar.
+button (![](images/icons/transaction-log-button.png)) in the toolbar.
 
 ![](images/ug/Transaction-Log.png)
 
@@ -93,7 +93,7 @@ button (![](images/ug/Transaction-log-button.png)) in the toolbar.
 > **Important**: Changes committed in **Auto-commit** mode applied immediately and can’t be rolled back.
 
 To enable **Auto-commit** while working in the SQL Editor or Data Editor, click the **Auto-commit**
-button (![](images/ug/transaction-mode/Switch-to-manual-commit-mode-button.png)) on the [toolbar](Application-Window-Overview#toolbar).
+button (![](images/icons/switch-to-auto-commit-mode-button.png)) on the [toolbar](Application-Window-Overview#toolbar).
 
 #### Executing statements
 

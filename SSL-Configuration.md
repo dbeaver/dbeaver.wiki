@@ -20,7 +20,7 @@ communication between networked computers.
 To set up **SSL**, you need to configure the following settings:
 
 1. Start [creating a new connection](Create-Connection).
-2. Click on the plus (![](images/plus-button.png)) button and select **SSL**.
+2. Click on the plus (![](images/icons/add-button.png)) button and select **SSL**.
 
     ![](images/ug/network/ssl/ssl-configuration-select-ssl.png)
 

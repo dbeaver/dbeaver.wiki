@@ -31,20 +31,21 @@ to the Eclipse IDE that IntelliJ IDEA does not support.
 2. Navigate to the created folder using the command: `cd dbeaver-ce`.
 3. Clone the DBeaver repository with: `git clone https://github.com/dbeaver/dbeaver.git`.
 4. Clone the IDEA generator with: `git clone https://github.com/dbeaver/idea-rcp-launch-config-generator.git`.
-5. Clone the common components with: `git clone https://github.com/dbeaver/dbeaver-common.git`.
+5. Clone the DataDam API with: `git clone https://github.com/dbeaver/datadam-api.git`.
+6. Clone the common components with: `git clone https://github.com/dbeaver/dbeaver-common.git`.
    > **Tip**: Optionally, for documentation purposes, clone the WIKI repository
    with: `git clone https://github.com/dbeaver/dbeaver.wiki.git` (skip this step if you do not need the WIKI).
-6. Clone the DBeaver osgi common repository with: `git clone https://github.com/dbeaver/dbeaver-osgi-common`.
-7. (Optional) Clone the Cloudbeaver repository with `git clone https://github.com/dbeaver/cloudbeaver.git`
-8. Open the `dbeaver/product/aggregate` folder in the console and run `mvn clean package`. Besides product build
+7. Clone the DBeaver osgi common repository with: `git clone https://github.com/dbeaver/dbeaver-osgi-common`.
+8. (Optional) Clone the Cloudbeaver repository with `git clone https://github.com/dbeaver/cloudbeaver.git`
+9. Open the `dbeaver/product/aggregate` folder in the console and run `mvn clean package`. Besides product build
    this will trigger Maven tools which generate dynamic source code.
-9. Execute the `tools/generate_workspace` script in either the DBeaver or CloudBeaver repository, depending on the workspace
+10. Execute the `tools/generate_workspace` script in either the DBeaver or CloudBeaver repository, depending on the workspace
    you need. Once dependencies are downloaded and IDEA configurations are created, the `dbeaver-workspace` folder will
    appear. The IDEA configuration, by default, will be generated in `dbeaver-workspace/dbeaver-ce`
    or `dbeaver-workspace/cloudbeaver-ce`, which can be opened in IntelliJ IDEA.
-10. Launch IntelliJ IDEA and open the project in the folder. It should contain all launch configurations.
-11. If you see a popup about importing Maven projects, **press Skip**. Otherwise, IDEA might add all existing modules as Maven projects, breaking the project build. 
-12. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> (or `Rebuild project`) and wait. CloudBeaver requires the following
+11. Launch IntelliJ IDEA and open the project in the folder. It should contain all launch configurations.
+12. If you see a popup about importing Maven projects, **press Skip**. Otherwise, IDEA might add all existing modules as Maven projects, breaking the project build. 
+13. For DBeaver, everything is set up and ready. Press <kbd>CTRL+F9</kbd> (or `Rebuild project`) and wait. CloudBeaver requires the following
     additional steps to launch properly
 
 ### Additional steps for Cloudbeaver

@@ -42,7 +42,7 @@ The Cell Editor in DBeaver is a tool designed for detailed data editing within i
 Editor, follow either of these methods:
 
 - Right-click on the desired cell and select **Edit -> Edit cell** from the context menu.
-- Click the cell to focus, then either press <kbd>Shift+Enter</kbd> or click the **Edit cell** button (![](images/ug/Edit-cell-value-button.png)) located
+- Click the cell to focus, then either press <kbd>Shift+Enter</kbd> or click the **Edit cell** button (![](images/icons/edit-cell-value-button.png)) located
   in the bottom toolbar.
 
 > **Note**: The toolbar is customizable. See [Toolbar Customization](Toolbar-Customization) article.
@@ -86,9 +86,9 @@ Refer to the table below for instructions on adding, copying, and deleting rows 
 
 | Action            | Description                                                                                                                                                                             | Button/Image                                                        |
 |-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|
-| **Adding rows**   | To add a new, empty row, click the **Add row** button in the bottom toolbar. This inserts a row below the focused row. Populate the new row via inline editing or separate cell editor. | ![Add Row Button](images/ug/Add-new-row-button.png)                 |
-| **Copying rows**  | To duplicate rows, select the rows and click the **Duplicate row** button. The duplicates will appear below the original rows.                                                          | ![Duplicate Row Button](images/ug/Duplicate-current-row-button.png) |
-| **Deleting rows** | For deleting rows, select them and click the **Delete current row** button. Rows marked for deletion turn red and are removed upon saving.                                              | ![Delete Row Button](images/ug/Delete-current-row-button.png)       |
+| **Adding rows**   | To add a new, empty row, click the **Add row** button in the bottom toolbar. This inserts a row below the focused row. Populate the new row via inline editing or separate cell editor. | ![Add Row Button](images/icons/add-new-row-button.png)                 |
+| **Copying rows**  | To duplicate rows, select the rows and click the **Duplicate row** button. The duplicates will appear below the original rows.                                                          | ![Duplicate Row Button](images/icons/duplicate-current-row-button.png) |
+| **Deleting rows** | For deleting rows, select them and click the **Delete current row** button. Rows marked for deletion turn red and are removed upon saving.                                              | ![Delete Row Button](images/icons/delete-current-row-button.png)       |
 
 ## Copying and pasting cells
 
@@ -168,14 +168,14 @@ efficiently, especially in bulk operations or when special data considerations a
 
 In DBeaver, data modifications are committed to the database when saved. To confirm changes:
 
-- Click the **Save** button ![](images/ug/Save-button-Data-Editor.png) in the bottom toolbar.
-- To revert modifications, click the **Cancel** button ![](images/ug/Cancel-button-Data-Editor.png).
+- Click the **Save** button ![](images/icons/save-data-editor-button.png) in the bottom toolbar.
+- To revert modifications, click the **Cancel** button ![](images/icons/cancel-data-editor-button.png).
 
 > **Tip**: The **Save** and **Cancel** buttons are enabled only after making edits and moving to another cell.
 
 To validate changes before saving, preview the SQL script:
 
-- Click the dropdown arrow next to the **Save** button ![](images/ug/Save-button-Data-Editor.png).
+- Click the dropdown arrow next to the **Save** button ![](images/icons/save-data-editor-button.png).
 - Choose **Generate Script**. The Preview Changes window will display the SQL script for review and copying if required.
 
   ![](images/ug/Preview-changes-window.png)

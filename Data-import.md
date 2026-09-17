@@ -40,7 +40,7 @@ example. For details on supported formats, see [Data Transfer](Data-transfer#sup
     ![](images/dt/import/data-transfer-csv-input-files.png)
 
     > **Tip**: You can import files from a remote file system using the [Cloud Storage](Cloud-Storage) by
-    > clicking the **Browser remote file system** button ![](images/dt/Browser-remote-file-system-button.png). This
+    > clicking the **Browser remote file system** button ![](images/icons/browser-remote-file-system-button.png). This
     > feature is exclusively available to users of the Ultimate Edition, Team Edition, and CloudBeaver PRO versions.
 
 4. In the next window, set CSV-to-table mappings.

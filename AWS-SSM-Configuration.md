@@ -37,7 +37,7 @@ Manager Plugin. Follow these steps to configure the paths:
 To configure AWS SSM, follow these steps:
 
 1. Start [creating a new connection](Create-Connection).
-2. Click on the plus (![](images/plus-button.png)) button and select **AWS SSM**.
+2. Click on the plus (![](images/icons/add-button.png)) button and select **AWS SSM**.
 
     ![](images/ug/network/ssm/add-aws-ssm.png)
 

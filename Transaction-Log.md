@@ -15,7 +15,7 @@ data-changing queries, and review their execution status.
 To open the Transaction Log:
 
 1. While working in the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor), click the **Transaction Log**
-   button (![](images/ug/Transaction-log-button.png)) in the [toolbar](Application-Window-Overview#toolbar), or click
+   button (![](images/icons/transaction-log-button.png)) in the [toolbar](Application-Window-Overview#toolbar), or click
    the statistics field to the left of it
 2. The Transaction Log window opens and displays transactions executed in the current session.
 

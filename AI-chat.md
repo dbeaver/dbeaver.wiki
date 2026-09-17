@@ -20,11 +20,11 @@ text to generate SQL queries, get explanations, or ask questions about your data
 
 ## Work with AI Chat
 
-1. Click on the **AI Chat** icon ![](images/ai/ai-smart-completion-button.png) located in the DBeaver [toolbar](Application-Window-Overview#toolbar).
+1. Click on the **AI Chat** icon ![](images/icons/ai-smart-completion-button.png) located in the DBeaver [toolbar](Application-Window-Overview#toolbar).
 
     ![](images/ai/ai-in-toolbar.png)
 
-    - Alternatively, open the [SQL Editor](SQL-Editor) and click on the **AI Assistant** icon ![](images/ai/ai-smart-completion-button.png) located in the left toolbar.
+    - Alternatively, open the [SQL Editor](SQL-Editor) and click on the **AI Assistant** icon ![](images/icons/ai-smart-completion-button.png) located in the left toolbar.
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
@@ -67,16 +67,16 @@ Messages related to the same query or object in the same connection are kept tog
 
 | Action         | Button/icon                              | How to do it                                                    |
 |----------------|------------------------------------------|-----------------------------------------------------------------|
-| Add a new chat | ![](images/ug/tasks/add-task-button.png) | Click the button to start a new conversation                    |
+| Add a new chat | ![](images/icons/add-button.png) | Click the button to start a new conversation                    |
 | Switch chats   | *(Dropdown menu)*                        | Use the dropdown menu to switch between existing chats          |
-| Delete a chat  | ![](images/ug/Delete-DB-object.png)      | Select the chat from the dropdown, then click the delete button |
+| Delete a chat  | ![](images/icons/delete-button.png)      | Select the chat from the dropdown, then click the delete button |
 
 > **Important**: Deleted conversations can’t be restored.
 
 ### Resetting query context
 
 AI Chat keeps the history of your questions so you can build on them. Sometimes you may want to start fresh. To reset
-the context or clear history up to a certain message, click the reset button (![](images/ug/Clear-columns-button.png))
+the context or clear history up to a certain message, click the reset button (![](images/icons/clear-columns-button.png))
 next to that message.
 
 > **Example**: You asked about the “orders” table and then want to switch to “customers”. Reset before your new question
@@ -86,7 +86,7 @@ next to that message.
 
 To improve accuracy, especially in databases with large schemas, you can limit what database context AI sees.
 
-1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/ai/change-scope-button.png) to open the context menu.
+1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/icons/change-scope-button.png) to open the context menu.
 2. Under **Applies to**, choose whether the scope below is remembered for the connection or just for this chat:
 
     | Option                 | Description                                                                    |
@@ -110,7 +110,7 @@ To improve accuracy, especially in databases with large schemas, you can limit w
 Each conversation uses the [default AI profile](AI-Assistance-settings#profiles) unless you switch it. To use a
 different provider or model just for the current chat:
 
-1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/ai/change-scope-button.png) to open the
+1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/icons/change-scope-button.png) to open the
    context menu.
 2. Under **Active configuration**, pick a profile from the list.
 
@@ -131,7 +131,7 @@ You can upload files directly in **AI Chat** and use AI to import data or open f
 To add files, do one of the following:
 
 - drag and drop file(s) into the AI Chat input area
-- click the **Attach a file** button (![](images/ai/attach-a-file-button.png)) in the chat input and select file(s) manually
+- click the **Attach a file** button (![](images/icons/attach-a-file-button.png)) in the chat input and select file(s) manually
 
 File handling in AI Chat is limited to the formats listed below:
 
@@ -162,7 +162,7 @@ The question appears as a card with the options to pick from.
 You can show per-message statistics in **AI Chat**, including message time, time spent, and token usage.
 
 1. In the **AI Chat** toolbar, click the arrow next to the **Settings**
-   button (![](images/ug/Configure-columns-visibility-icon.png)) to open the dropdown menu.
+   button (![](images/icons/configure-columns-visibility-icon.png)) to open the dropdown menu.
 2. Enable the stats you want to see:
 
     - **Show message time**

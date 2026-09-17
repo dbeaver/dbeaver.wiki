@@ -11,7 +11,7 @@ SHA-1 ID.
 
 > **Note**: Git search is available only for projects under [Git version control](Project-team-work).
 
-To search commits, select the **Search** button (![](images/erd/buttons/search-button.png)) on the
+To search commits, select the **Search** button (![](images/icons/search-icon.png)) on the
 main toolbar, or the arrow next to it, then **Git Search** on the dropdown menu.
 
 ## Search settings

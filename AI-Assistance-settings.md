@@ -34,9 +34,9 @@ The Model configurations page manages AI configurations as **profiles**. Each pr
 settings, so you can keep several configurations side by side - for example, two OpenAI profiles with different
 models or keys.
 
-- Click Add icon (![](images/ug/tasks/add-task-button.png)) to create a profile: pick a provider, then set its **ID** (
+- Click Add icon (![](images/icons/add-button.png)) to create a profile: pick a provider, then set its **ID** (
   fixed after creation) and **Name** (you can rename it anytime).
-- Click the trash icon (![](images/ug/Delete-DB-object.png)) to delete the selected profile.
+- Click the trash icon (![](images/icons/delete-button.png)) to delete the selected profile.
 
 > The profile selected when you apply changes becomes the **default** and appears in bold in the list. AI features
   use the default profile unless you pick another one explicitly.

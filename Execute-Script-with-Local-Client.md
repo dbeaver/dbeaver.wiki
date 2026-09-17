@@ -26,7 +26,7 @@ DBeaver runs the script against the database and shows the output in the task lo
 <!--
 
 > **Tip**: In the file field, you can pick a file from a local directory or use the **Browser remote file system**
-> button ![](images/dt/Browser-remote-file-system-button.png) to select one from a remote file system.
+> button ![](images/icons/browser-remote-file-system-button.png) to select one from a remote file system.
 
 -->
 <!-- PRO versions: [UE] end -->

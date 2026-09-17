@@ -39,7 +39,7 @@ storage considerations, and restrictions related to null values and certain data
   index to is located. Find and select the table for which you want to create a new index. Within the
   selected table, you'll find a folder named **Indexes**. 
 - Additionally, to create a new index, you can utilize the **Create New Index**
-  button ![](images/tutorial_images/New_Index_Button.png) located at the bottom of the **Properties editor**.
+  button ![](images/icons/new-index-button.png) located at the bottom of the **Properties editor**.
 
 2. Depending on the method you chose in step 1, either right-click on the window (in the **Properties Editor**) or within
    the **Foreign Keys** folder (in the **Connections**), and select **Create New Index**. If you're using 
@@ -72,7 +72,7 @@ Here are three options for committing the changes:
 * Click on **File** -> **Save** -> **Persist**.
 * Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
-* Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
+* Utilize the **Save** button ![](images/icons/save-button.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
 
 ## Modify
@@ -86,7 +86,7 @@ make these modifications as required. Here's the process:
 - **Connections**: In the Connections, select the appropriate database and table. Within the selected table, you'll find a
   folder named **Indexes**. Right-click the index and select **View Index**.
 - **Bottom Menu**: In the **Properties Editor** interface, use the **View Indexes**
-  button ![](images/tutorial_images/View_column_button.png) to open the properties of the selected index in the
+  button ![](images/icons/view-column-button.png) to open the properties of the selected index in the
   **Editor panel**.
 
    ![](images/tutorial_images/14b_View_Index.png)
@@ -104,7 +104,7 @@ make these modifications as required. Here's the process:
   **Indexes** folder, and find the index you want to delete.
 
 2. To delete an index, right-click on the index's name and select **Delete**, or you can select the necessary index and
-   press the <kbd>Delete</kbd> key, or **Delete button** ![](images/tutorial_images/Delete_button.png) (in the
+   press the <kbd>Delete</kbd> key, or **Delete button** ![](images/icons/delete-button.png) (in the
    **Bottom Menu** of the **Properties Editor**).
 3. A confirmation dialog will appear, asking you to confirm the deletion. Before proceeding, ensure that you've selected
    the correct index for deletion.

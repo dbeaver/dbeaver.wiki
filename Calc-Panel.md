@@ -29,14 +29,14 @@ The panel updates automatically to show statistics for the selected data.
 ## Group data
 
 To group data by columns, click **Group by columns**
-(![](images/ug/Group-by-columns-button.png)) on the toolbar.
+(![](images/icons/group-by-columns-button.png)) on the toolbar.
 
 Click it again to remove grouping and show summary values for all columns.
 
 ## Use functions
 
 By default, the panel shows **Count** and **Count distinct**.
-To add more, click **Add** (![](images/plus-button.png)) and choose a function:
+To add more, click **Add** (![](images/icons/add-button.png)) and choose a function:
 
 | Function           | Description                                          |
 |--------------------|------------------------------------------------------|
@@ -54,8 +54,8 @@ To add more, click **Add** (![](images/plus-button.png)) and choose a function:
 > numeric-only and mixed (numeric and string) aggregation. When it’s off, only numeric columns are included in calculations.
 
 To remove a function, select it and click **Remove function**
-(![](images/tutorial_images/Delete_button.png)) or use the context menu.
-To clear all, click **Reset** (![](images/ug/Reset-button.png)).
+(![](images/icons/delete-button.png)) or use the context menu.
+To clear all, click **Reset** (![](images/icons/clear-button.png)).
 
 ## Copy results
 

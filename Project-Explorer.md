@@ -22,9 +22,9 @@ The **Project Explorer** view provides a toolbar that contains the following but
 
 Button|Name|Description
 ------|----|-----------
-![](images/ug/Configure-columns-visibility-icon.png)|**Configure columns visibility**|Opens a dialog box in which you can select columns to display in the view
-![](images/ug/Collapse-All-icon.png)|**Collapse All**|Collapses the tree to the root level
-![](images/ug/Expand-All-icon.png)|**Expand All**| Expands the tree nodes
-![](images/ug/Link-with-Editor-icon.png)|**Link with editor**|- Enabled when at least one editor is open, otherwise disabled<br/>- Highlights the object in the tree that has its editor open
+![](images/icons/configure-columns-visibility-icon.png)|**Configure columns visibility**|Opens a dialog box in which you can select columns to display in the view
+![](images/icons/collapse-all-icon.png)|**Collapse All**|Collapses the tree to the root level
+![](images/icons/expand-all-icon.png)|**Expand All**| Expands the tree nodes
+![](images/icons/link-with-editor-icon.png)|**Link with editor**|- Enabled when at least one editor is open, otherwise disabled<br/>- Highlights the object in the tree that has its editor open
 
 To sort the metadata in the table by a certain column, click the column header.

@@ -80,7 +80,7 @@ available sections:
 Access the [Data Editor](Data-Editor) toolbar customization options through the following steps:
 
 * Go to **Window -> Preferences -> User Interface -> Toolbar Customization**.
-* Alternatively, execute an SQL query in the SQL Editor, then in the Results tab, click on the Configure button ![](images/ug/Configure-button.png) and choose Toolbar Customization.
+* Alternatively, execute an SQL query in the SQL Editor, then in the Results tab, click on the Configure button ![](images/icons/configure-icon.png) and choose Toolbar Customization.
 
 Within the customization menu, you can tailor the **Result set bottom toolbar** to fit your workflow. This section
 allows you to alter the tools for interacting with the displayed data sets.

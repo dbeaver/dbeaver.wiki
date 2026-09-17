@@ -26,7 +26,7 @@ them:
 ## Creating a project
 
 1. To create a project, go to the [Projects view](Projects-View), and click **Create Project**
-button ![](images/ug/Create-project-icon.png) in the toolbar. This opens the Project Create Wizard.
+button ![](images/icons/create-project-icon.png) in the toolbar. This opens the Project Create Wizard.
 
     ![](images/ug/Create-project-wizard.png)
 

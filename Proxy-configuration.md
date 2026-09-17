@@ -97,7 +97,7 @@ Drivers are usually downloaded from the `maven.org` website. You may also ask yo
 If your access to external databases is restricted, configure a proxy directly in the connection settings:
 
 1. Start [creating a new connection](Create-Connection)
-2. Click on the plus (![](images/plus-button.png)) button and select **Proxy**
+2. Click on the plus (![](images/icons/add-button.png)) button and select **Proxy**
 
     ![](images/ug/network/add-proxy.png)
 

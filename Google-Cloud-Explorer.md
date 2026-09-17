@@ -26,7 +26,7 @@ following pre-requisites:
 
 ## Connection setup
 
-1. Click on the Cloud Explorer button ![Cloud Explorer Button](images/ug/cloud-explorer/cloud-explorer-button.png) or
+1. Click on the Cloud Explorer button ![Cloud Explorer Button](images/icons/cloud-explorer-button.png) or
    navigate to **Database** -> **Cloud Explorer** in the menu.
 2. Proceed to the **Google Cloud Platform** section within Cloud Explorer.
 

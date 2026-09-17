@@ -17,7 +17,7 @@ transactions and commit or roll them back.
 
 To see pending transactions:
 
-1. While working in the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor), click the arrow next to the **Transaction Log** button (![](images/ug/Transaction-log-button.png)) in the [toolbar](Application-Window-Overview#toolbar) and choose **Pending transactions**.
+1. While working in the [SQL Editor](SQL-Editor) or [Data Editor](Data-Editor), click the arrow next to the **Transaction Log** button (![](images/icons/transaction-log-button.png)) in the [toolbar](Application-Window-Overview#toolbar) and choose **Pending transactions**.
 
     ![](images/ug/Pending-transactions-open.png)
 
@@ -58,7 +58,7 @@ The **Transactions list** shows queries for the selected connection.
 You can commit or roll back transactions directly from this window:
 
 1. Select the connection with uncommitted transactions
-2. Click **Commit** (![](images/ug/transaction-mode/Commit-button.png)) or
-   **Rollback** (![](images/ug/transaction-mode/Rollback-button.png)), depending on your goal.
+2. Click **Commit** (![](images/icons/commit-button.png)) or
+   **Rollback** (![](images/icons/rollback-button.png)), depending on your goal.
 
 If the operation succeeds, both buttons are disabled. If it fails, the system shows an error message.

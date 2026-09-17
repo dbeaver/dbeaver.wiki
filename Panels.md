@@ -29,7 +29,7 @@ Each panel focuses on a specific task:
 
 ## Open Panels
 
-To open a Panels, click **Panels** (![](images/ug/panels-button.png)) on the bottom toolbar or use [shortcut](Shortcuts#panels).
+To open a Panels, click **Panels** (![](images/icons/panels-button.png)) on the bottom toolbar or use [shortcut](Shortcuts#panels).
 
 > By default, the [Value viewer](Value-Panel) opens, but you can switch to any other panel from the dropdown menu
 > next to **Panels**.

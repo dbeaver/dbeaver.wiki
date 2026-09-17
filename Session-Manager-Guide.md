@@ -47,14 +47,14 @@ Right-click a session or select it and use the toolbar buttons at the bottom of 
 
 | Button                          | Image                                                                      | Description                                                                            |
 |---------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| **Kill Session**                | ![](images/ug/tools/session_manager/kill-session-button.png)               | Terminates the selected session forcefully.                                            |
-| **Disconnect Session**          | ![](images/ug/tools/session_manager/disconnect-session-button.png)         | Disconnects the selected session from the server.                                      |
-| **Show Active/All Connections** | ![](images/ug/tools/session_manager/show-all-connection-button.png)        | Toggles between active sessions only and all sessions.                                 |
-| **Show Background**             | ![](images/ug/tools/session_manager/show-background-connection-button.png) | Shows background processes running in the session.                                     |
-| **Show Inactive**               | ![](images/ug/tools/session_manager/show-inactive-connection-button.png)   | Shows inactive sessions.                                                               |
-| **Refresh**                     | ![](images/ug/tools/session_manager/refresh-sessions-button.png)           | Updates the session list.                                                              |
-| **Configure Auto-Refresh**      | ![](images/ug/tools/session_manager/configure-auto-refresh-button.png)     | Sets up automatic session list refresh.                                                |
-| **SQL Script**                  | ![](images/ug/tools/session_manager/sql-button.png)                        | Runs a SQL script that displays sessions as a table.                                   |
+| **Kill Session**                | ![](images/icons/kill-session-text-button.png)               | Terminates the selected session forcefully.                                            |
+| **Disconnect Session**          | ![](images/icons/disconnect-session-button.png)         | Disconnects the selected session from the server.                                      |
+| **Show Active/All Connections** | ![](images/icons/show-active-all-connections-button.png)        | Toggles between active sessions only and all sessions.                                 |
+| **Show Background**             | ![](images/icons/show-background-connections-button.png) | Shows background processes running in the session.                                     |
+| **Show Inactive**               | ![](images/icons/show-inactive-connections-button.png)   | Shows inactive sessions.                                                               |
+| **Refresh**                     | ![](images/icons/refresh-sessions-button.png)           | Updates the session list.                                                              |
+| **Configure Auto-Refresh**      | ![](images/icons/configure-auto-refresh-button.png)                        | Sets up automatic session list refresh.                                                |
+| **SQL Script**                  | ![](images/icons/sql-button.png)                                           | Runs a SQL script that displays sessions as a table.                                   |
 
 
 

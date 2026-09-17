@@ -61,7 +61,7 @@ DBeaver and hasn't been created in the actual database. Here are the three optio
 * Click on **File** -> **Save** -> **Persist**.
 * Select the desired table in the **Connections** and press <kbd>Ctrl+S</kbd> (or <kbd>CMD+S</kbd> for Mac OS),
   choose **Persist** to save the changes.
-* Utilize the **Save** button ![](images/tutorial_images/10b_SaveButton.png) located at the bottom of the
+* Utilize the **Save** button ![](images/icons/save-button.png) located at the bottom of the
   **Properties editor** and press **Persist** to save the changes.
 
 ![](images/tutorial_images/10_Table_Save.png)
