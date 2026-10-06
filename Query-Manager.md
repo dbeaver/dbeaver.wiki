@@ -33,7 +33,7 @@ To access the **Query Manager**:
 ## Properties
 
 To customize the **Query Manager** view, open the **context menu** in the **Query Manager** view or go to **Window ->
-Preferences -> Query Manager**.
+Preferences -> Connections -> Query Manager**.
 
 ![](images/ug/Query-Manager-properties.png)
 
@@ -55,7 +55,7 @@ Manager** and see the latest queries.
 ### Query log storage and display settings
 
 To store query logs in a file and control how many entries appear in the **Query Manager**, configure the settings in 
-**Window -> Preferences -> Query Manager**.
+**Window -> Preferences -> Connections -> Query Manager**.
 
 | Setting                           | Description                                                                                   |
 |-----------------------------------|-----------------------------------------------------------------------------------------------|
@@ -93,7 +93,7 @@ Once you've selected the filters, use the following buttons:
 ### SQL history database
 
 By default, DBeaver stores query history in a local database file. You can check its location in **Window ->
-Preferences -> Query Manager -> SQL History Database** or by clicking the **Database settings** button in the
+Preferences -> Connections -> Query Manager -> SQL History Database** or by clicking the **Database settings** button in the
 **Query Manager's** toolbar.
 
 - The **Database path** field shows the current location of the query history database (`qmdb` file).
@@ -105,7 +105,7 @@ Preferences -> Query Manager -> SQL History Database** or by clicking the **Data
 
 DBeaver provides an option to automatically remove old query history records. To enable this feature:
 
-1. Navigate to **Window -> Preferences -> General -> Query Manager -> SQL History Database**
+1. Navigate to **Window -> Preferences -> Connections -> Query Manager -> SQL History Database**
 2. Select the **Cleanup old records** checkbox. 
 3. Specify the **Days to keep history**. It will retain only the records from the specified number of days and delete
    older entries.

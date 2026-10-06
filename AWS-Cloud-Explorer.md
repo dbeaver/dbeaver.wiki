@@ -59,7 +59,9 @@ For details on required permissions, see [AWS Permissions](AWS-Permissions).
     > If your setup requires additional configuration:
     >
     > - For SSH-based connections, enter the required credentials in the [**Tunnels**](SSH-Configuration) tab.
-    > - For a custom S3 endpoint used with [Cloud Storage](Cloud-Storage), provide the required settings in the **S3** tab.
+    > - For custom S3-compatible storage used with [Cloud Storage](Cloud-Storage), open the **S3** tab:
+    >     - **Custom S3 Endpoint**: Enter the endpoint URL. Leave it empty to use the default AWS S3 endpoint for the selected region.
+    >     - **Use Path-Style Access**: After entering a custom endpoint, select this option if the storage uses `endpoint/bucket/key` instead of `bucket.endpoint/key`.
 
 5. Verify the correctness of your credentials by clicking on the **Test Connection** button. Then click on **Apply and
    Close** to save your settings and close the settings window.

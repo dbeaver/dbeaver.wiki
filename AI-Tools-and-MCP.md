@@ -1,12 +1,12 @@
-<!-- frontmatter client=Desktop search.boost=2 -->
+<!-- frontmatter client=Desktop -->
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Enable AI Tools and MCP](#enable-ai-tools-and-mcp)
 - [Supported providers](#supported-providers)
-- [Internal tools](#internal-tools)
-- [MCP servers](#mcp-servers)
+- [Supported tools](#supported-tools)
+- [External MCP servers](#external-mcp-servers)
   - [Encrypt MCP configuration](#encrypt-mcp-configuration)
 - [Execute tools without confirmation](#execute-tools-without-confirmation)
 <!-- END doctoc -->
@@ -16,12 +16,14 @@ DBeaver comes with a set of built-in AI tools and can connect to external MCP se
 need in [AI Chat](AI-chat) or an [ai command](AI-command), and the assistant exports the data, opens the editor,
 or reads the metadata for you.
 
-[Built-in tools](#internal-tools) ship with DBeaver as **DBeaver Internal**. To add more, connect an
-[MCP server](#mcp-servers) - its tools appear in the same **Installed Tools and MCP** list.
+[Built-in tools](#supported-tools) ship with DBeaver as **DBeaver Internal**. To add more, connect an
+[MCP server](#external-mcp-servers) - its tools appear in the same **Installed Tools and MCP** list.
+
+You can find more information about Model Context Protocol (MCP) [here](https://modelcontextprotocol.io/docs/getting-started/intro).
 
 ![](images/ai/ai-functions-settings.png)
 
-> You can find more information about Model Context Protocol (MCP) [here](https://modelcontextprotocol.io/docs/getting-started/intro).
+> DBeaver can also act as an MCP server. For setup instructions, see [MCP server](Model-Context-Protocol-Server).
 
 ## Enable AI Tools and MCP
 
@@ -46,7 +48,7 @@ AI tools are available only with providers that support tool calling:
 > If your provider doesn’t support tool calling, AI Assistant will continue to respond with text or SQL
 > suggestions as usual. Make sure the model you select supports tool calling.
 
-## Internal tools
+## Supported tools
 <!-- version 25.3 -->
 
 | Category                                               | Description                                                                            |
@@ -55,9 +57,9 @@ AI tools are available only with providers that support tool calling:
 | [Data read actions](Advanced-Metadata-Read-Actions) | Read sample data or metadata for improved context and more accurate suggestions.       |
 | [View and editor actions](View-and-Editor-Actions)  | Open, close, or manage editors, views, and connections in the workspace.               |
 | [Script actions](Script-Actions)                    | Retrieve script contents or list available scripts in your workspace.                  |
-| [User interaction](User-Interaction-Actions) | Ask you to clarify an ambiguous request by choosing from a list of options.            |
+| [User interaction](User-Interaction-Actions)        | Ask you to clarify an ambiguous request by choosing from a list of options.            |
 
-## MCP servers
+## External MCP servers
 <!-- version 26.1 -->
 
 To add an MCP server:

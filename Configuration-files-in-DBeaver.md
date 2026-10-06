@@ -63,21 +63,24 @@ Here are the common locations based on the operating system and installation met
 
 ## Other configuration files
 
-The `data-sources.json` and `tasks.json` configuration files in DBeaver serve crucial roles, particularly when it comes
-to the portability of database connections and tasks configurations across different DBeaver installations.
+The `data-sources.json` and `tasks.json` files store database connection and task configurations. You can also use these
+files to transfer configurations between DBeaver installations.
 
-| Configuration file  | Capabilities                                                                                                                                                                                                                                                                                                                                                             |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `data-sources.json` | The value of `data-sources.json` lies in its ability to facilitate the migration of database connections from one DBeaver installation to another. This is particularly useful when moving to a new workstation, setting up a team member with the same database connections, or ensuring consistency across different environments for testing or development purposes. |
-| `tasks.json`        | This file stores the configuration for various tasks, such as SQL scripts execution, data transfer operations, and other automated tasks. Similar to `data-sources.json`, `tasks.json` allows for the easy migration of configured tasks from one DBeaver instance to another.                                                                                           |
+| Configuration file  | Capabilities                                                                                                                                                                       |
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `data-sources.json` | Stores database connection configurations and can also be used to transfer them between DBeaver installations                                                                      |
+| `tasks.json`        | Stores task configurations, such as SQL script execution, data transfer operations, and other automated tasks, and can also be used to transfer them between DBeaver installations |
+
+> **Note**: Saved credentials may require re-entry or migration, depending on the selected credential storage provider.
 
 ### Location of the other configuration files
 
-The location of `data-sources.json` and `tasks.json` files is consistent across all operating systems, relative to the
-DBeaver workspace:
+The `data-sources.json` and `tasks.json` files are stored in project metadata under the `DBeaverData` product data root.
+The default workspace is `DBeaverData/workspace6`, and each project's configuration files are under
+`DBeaverData/workspace6/<project>/.dbeaver/`:
 
-- **data-sources.json**: `./workspace6/General/.dbeaver/data-sources.json`
-- **tasks.json**: `./workspace6/General/.dbeaver/tasks.json`
+- **data-sources.json**: `DBeaverData/workspace6/General/.dbeaver/data-sources.json`
+- **tasks.json**: `DBeaverData/workspace6/General/.dbeaver/tasks.json`
 
 > **Tip**: Detailed instructions on finding your workspace are available in [Workspace Location](Workspace-Location)
 > article.

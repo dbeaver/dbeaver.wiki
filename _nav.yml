@@ -47,45 +47,43 @@ nav:
         - Secret requirements: Secret-Requirements.md
         - Configure secret providers: Configure-Secret-Providers.md
         - Secret provider setup example: Secret-Provider-Setup-Example.md
-  - Configure connection:
-      - Connection settings:
-          - Create connection: Create-Connection.md
-          - Edit connection: Edit-Connection.md
-          - Invalidate and reconnect: Invalidate-and-Reconnect-to-Database.md
-          - Disconnect from database: Disconnect-from-Database.md
-          - Change current user password: Change-current-user-password.md
-          - Shell commands: Working-with-Shell-Commands-in-DBeaver.md
-          - Initialization settings: Configure-Connection-Initialization-Settings.md
-          - Security restrictions for database connection: Managing-security-restrictions-for-database-connection.md
-          - Connection types: Connection-Types.md
-          - Local client configuration: Local-Client-Configuration.md
-          - Multiple datasource connections: Separate-Connections.md
-      - Network configuration:
-          - Network configuration: Network-configuration.md
-          - Connection network options:
-            - SSH configuration: SSH-Configuration.md
-            - SSL:
-                - SSL configuration: SSL-Configuration.md
-                - Truststore management:
-                    - Manage certificates: Managing-Truststore-Settings.md
-                    - Import custom certificates: Import-SSL-Certificates.md
-                - Oracle SSL configuration: SSL-Configuration-Oracle.md
-            - Proxy:
-                - Proxy configuration: Proxy-configuration.md
-                - Proxy configuration with system files: Proxy-configuration-with-system-files.md
-            - Kubernetes configuration: Kubernetes-configuration.md
-            - AWS SSM configuration: AWS-SSM-Configuration.md
-          - Network profiles: Network-profiles.md
-      - Transaction mode:
-          - Transaction mode: Auto-and-Manual-Commit-Modes.md
-          - Pending transactions: Pending-Transactions.md
-          - Transaction log: Transaction-Log.md
-      - Database authentication models:
-          - Database username/password: Authentication-Database-Native.md
-          - Password from shell command: Password-from-Shell-Command.md
-          - DBeaver profile: Authentication-DBeaver-profile.md
-          - Microsoft Entra ID: Authentication-Microsoft-Entra-ID.md
-          - Kerberos: Kerberos-Authentication.md
+      - Change the password for the database: Change-current-user-password.md
+      - Security restrictions for database connection: Managing-security-restrictions-for-database-connection.md
+  - Database connection:
+      - Create connection: Create-Connection.md
+      - Configure connection:
+        - Configure connection: Manage-Connections.md
+        - Shell commands: Working-with-Shell-Commands-in-DBeaver.md
+        - Initialization settings: Configure-Connection-Initialization-Settings.md
+        - Connection types: Connection-Types.md
+        - Local client configuration: Local-Client-Configuration.md
+        - Network configuration:
+            - Network configuration: Network-configuration.md
+            - Connection network options:
+              - SSH configuration: SSH-Configuration.md
+              - SSL:
+                  - SSL configuration: SSL-Configuration.md
+                  - Truststore management:
+                      - Manage certificates: Managing-Truststore-Settings.md
+                      - Import custom certificates: Import-SSL-Certificates.md
+                  - Oracle SSL configuration: SSL-Configuration-Oracle.md
+              - Proxy:
+                  - Proxy configuration: Proxy-configuration.md
+                  - Proxy configuration with system files: Proxy-configuration-with-system-files.md
+              - Kubernetes configuration: Kubernetes-configuration.md
+              - AWS SSM configuration: AWS-SSM-Configuration.md
+            - Network profiles: Network-profiles.md
+        - Transaction mode:
+            - Transaction mode: Auto-and-Manual-Commit-Modes.md
+            - Pending transactions: Pending-Transactions.md
+            - Transaction log: Transaction-Log.md
+        - Database authentication models:
+            - Database username/password: Authentication-Database-Native.md
+            - Password from shell command: Password-from-Shell-Command.md
+            - DBeaver profile: Authentication-DBeaver-profile.md
+            - Microsoft Entra ID: Authentication-Microsoft-Entra-ID.md
+            - Kerberos: Kerberos-Authentication.md
+      - Multiple datasource connections: Separate-Connections.md
       - Driver settings:
           - Driver manager: Driver-Manager.md
           - ODBC driver: ODBC-JDBC-Driver.md
@@ -270,13 +268,15 @@ nav:
     - Data privacy: AI-Assistance-and-Data-Privacy.md
     - Features:
       - AI chat: AI-chat.md
+      - MCP server: Model-Context-Protocol-Server.md
       - AI tools & MCP:
         - AI tools & MCP: AI-Tools-and-MCP.md
-        - Data transfer actions: Data-Transfer-Actions.md
-        - Data read actions: Advanced-Metadata-Read-Actions.md
-        - View and editor actions: View-and-Editor-Actions.md
-        - Script actions: Script-Actions.md
-        - User interaction: User-Interaction-Actions.md
+        - Internal tools:
+          - Data transfer actions: Data-Transfer-Actions.md
+          - Data read actions: Advanced-Metadata-Read-Actions.md
+          - View and editor actions: View-and-Editor-Actions.md
+          - Script actions: Script-Actions.md
+          - User interaction: User-Interaction-Actions.md
       - Work with SQL:
         - Query suggestion: AI-query-suggestion.md
         - Explain query: AI-query-explanation.md

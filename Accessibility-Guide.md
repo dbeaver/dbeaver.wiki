@@ -12,6 +12,9 @@ DBeaver offers you the ability to use most of its features with a keyboard and s
   - [Structure and navigation](#structure-and-navigation)
   - [Shortcuts](#shortcuts)
   - [Colors and fonts](#colors-and-fonts)
+    - [Themes](#themes)
+    - [Fonts](#fonts)
+    - [Data Colorization](#data-colorization)
 - [DBeaver Views and Wizards](#dbeaver-views-and-wizards)
   - [Connections](#connections)
   - [New Connection](#new-connection)
@@ -59,11 +62,30 @@ Most of DBeaver's functions are accessible through special shortcuts. You can fi
 
 ### Colors and fonts
 
-**Themes**: DBeaver supports theme customization to enhance your user experience. Among the available options, DBeaver provides integration for the High-Contrast theme native to Windows systems. For more details on this and other themes, see our comprehensive [theme guide](User-Interface-Themes).
+#### Themes
 
-**Fonts**: To change fonts in DBeaver, navigate to **Window -> Preferences –> User Interface -> Appearance -> Color and fonts**, and open DBeaver fonts. The **Main font** allows you to change the font family, size, and color in most elements of DBeaver's interface, including the **Connections** and the **Data Grid**. The Monospace font changes the font in the **SQL Editor** and other **Views** with monospaced fonts.
+DBeaver supports theme customization to enhance your user experience. Among the available options,
+DBeaver provides integration for the High-Contrast theme native to Windows systems. 
 
-**Data Colorization**: You can [color rows in the **Data Grid**](Data-View-and-Format#coloring-rows-by-data-types) by following some rules or even by [selecting colors for particular data types](Data-View-and-Format#coloring-rows-by-data-types).
+> For more details on this and other themes, see our comprehensive [theme guide](User-Interface-Themes).
+
+#### Fonts
+
+To change the interface fonts:
+
+1. Open **Window -> Preferences -> User Interface**.
+2. Select the edit icon next to **Main font** or **Monospace font**.
+3. Choose a font in the dialog.
+
+To increase the application font size, select the edit icon next to **Main font**, choose a larger size in the font
+dialog, and select **OK** in **Preferences**.
+
+To open the [Colors and Fonts](#colors-and-fonts) settings, select **Colors and Fonts** on the same page.
+
+#### Data Colorization
+
+You can [color rows in the **Data Grid**](Data-View-and-Format#coloring-rows-by-data-types) by following some rules
+or even by [selecting colors for particular data types](Data-View-and-Format#coloring-rows-by-data-types).
 
 ## DBeaver Views and Wizards
 

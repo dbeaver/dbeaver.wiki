@@ -9,9 +9,12 @@
   - [Resetting query context](#resetting-query-context)
   - [Defining the scope](#defining-the-scope)
   - [Active configuration](#active-configuration)
-  - [Message statistics and token usage](#message-statistics-and-token-usage)
+  - [Import files](#import-files)
+- [Clarifying questions](#clarifying-questions)
 - [Voice input](#voice-input)
 - [AI Chat settings](#ai-chat-settings)
+  - [Customize the AI Chat display](#customize-the-ai-chat-display)
+  - [Message statistics and token usage](#message-statistics-and-token-usage)
 <!-- END doctoc -->
 
 
@@ -20,7 +23,7 @@ text to generate SQL queries, get explanations, or ask questions about your data
 
 ## Work with AI Chat
 
-1. Click on the **AI Chat** icon ![](images/icons/ai-smart-completion-button.png) located in the DBeaver [toolbar](Application-Window-Overview#toolbar).
+1. Click on the **AI Chat** icon located in the DBeaver [toolbar](Application-Window-Overview#toolbar).
 
     ![](images/ai/ai-in-toolbar.png)
 
@@ -65,11 +68,11 @@ You can create multiple chats for different connections.
 The first chat is created automatically when you open **AI Chat**. Each chat is named based on your first prompt.
 Messages related to the same query or object in the same connection are kept together in one conversation.
 
-| Action         | Button/icon                              | How to do it                                                    |
-|----------------|------------------------------------------|-----------------------------------------------------------------|
-| Add a new chat | ![](images/icons/add-button.png) | Click the button to start a new conversation                    |
-| Switch chats   | *(Dropdown menu)*                        | Use the dropdown menu to switch between existing chats          |
-| Delete a chat  | ![](images/icons/delete-button.png)      | Select the chat from the dropdown, then click the delete button |
+| Action         | Button/icon                         | How to do it                                                    |
+|----------------|-------------------------------------|-----------------------------------------------------------------|
+| Add a new chat | ![](images/icons/add-button.png)    | Click the button to start a new conversation                    |
+| Switch chats   | *(Dropdown menu)*                   | Use the dropdown menu to switch between existing chats          |
+| Delete a chat  | ![](images/icons/delete-button.png) | Select the chat from the dropdown, then click the delete button |
 
 > **Important**: Deleted conversations can’t be restored.
 
@@ -107,20 +110,17 @@ To improve accuracy, especially in databases with large schemas, you can limit w
 
 <!-- version 26.2 -->
 
-Each conversation uses the [default AI profile](AI-Assistance-settings#profiles) unless you switch it. To use a
-different provider or model just for the current chat:
+Each conversation starts with the [default AI profile](AI-Assistance-settings#profiles). To change the active profile
+or model, use the selector row below **AI Chat**:
 
-1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/icons/change-scope-button.png) to open the
-   context menu.
-2. Under **Active configuration**, pick a profile from the list.
+1. Select **Profile**, then choose a profile. This selection applies only to the current conversation and doesn't change
+   the default profile in **Preferences**.
+2. Select **Model**, then choose a model. The first time you open **Model** for a profile, the available models load
+   automatically. Later openings reuse the loaded list.
 
     ![](images/ai/active-configuration.png)
 
 > The switch only applies to the current conversation - it doesn’t change the default profile in **Preferences**.
-
-<!-- PRO versions: [LE, EE, UE] start -->
-<!--
-
 
 ### Import files
 
@@ -144,31 +144,13 @@ File handling in AI Chat is limited to the formats listed below:
 
 ## Clarifying questions
 
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- version 26.2 -->
 
 When your request can be read in more than one way, AI asks you to clarify it right in the chat instead of guessing.
 The question appears as a card with the options to pick from.
 
 > For more details, see [User interaction](User-Interaction-Actions).
-
-
--->
-<!-- PRO versions: [LE, EE, UE] end -->
-
-### Message statistics and token usage
-
-<!-- version 26.0 -->
-
-You can show per-message statistics in **AI Chat**, including message time, time spent, and token usage.
-
-1. In the **AI Chat** toolbar, click the arrow next to the **Settings**
-   button (![](images/icons/configure-columns-visibility-icon.png)) to open the dropdown menu.
-2. Enable the stats you want to see:
-
-    - **Show message time**
-    - **Show time spent**
-    - **Show tokens spent**
-    - **Show total tokens spent**
 
 ## Voice input
 
@@ -192,3 +174,26 @@ Adjust chat options to make **AI Chat** work the way you prefer.
 Go to **Window -> Preferences -> AI -> Chat Settings**.
 
 > For the full list of AI Chat options, see [Chat Settings](AI-Assistance-settings#chat-settings).
+
+### Customize the AI Chat display
+
+1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/icons/change-scope-button.png) to open the
+   dropdown menu.
+2. Select what to show:
+
+    - **Show profile and model** shows or hides both selectors together. You can't hide only **Model**.
+    - **Show total tokens spent** shows or hides total token-usage statistics.
+
+### Message statistics and token usage
+
+<!-- version 26.0 -->
+
+You can show per-message statistics in **AI Chat**, including message time, time spent, and token usage.
+
+1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/icons/change-scope-button.png) to open the
+   dropdown menu.
+2. Enable the stats you want to see:
+
+    - **Show message time**
+    - **Show time spent**
+    - **Show tokens spent**

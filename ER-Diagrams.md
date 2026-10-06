@@ -105,7 +105,8 @@ Use the diagram toolbar to access common actions, and the context menu to contro
 | ![](images/icons/save-button.png)                                                | **Save**                            | Saves changes and generates an SQL script for execution.                                              |
 | ![](images/icons/revert-button.png)                                              | **Revert**                          | Cancels all unsaved changes made in edit mode.                                                        |
 | ![](images/icons/edit-mode-button.png)                                           | **Edit Mode**                       | Enables or disables edit mode for creating and modifying database objects. [Learn more](Edit-mode) |
-| ![](images/icons/keep-layout-button.png)                                         | **Keep layout**                     | Save diagram layout locally. Otherwise entities layout will be reverted on editor reopen.             |
+| ![](images/icons/keep-layout-button.png)                                         | **Keep layout**                     | Saves the diagram layout locally. Otherwise, the layout is reset when you reopen the editor.           |
+
 | ![](images/icons/zoom-level-dropdown.png)                                        | **Zoom level dropdown**             | Sets the zoom level for the diagram (e.g., 100%).                                                     |
 | ![](images/icons/zoom-in-button.png) ![](images/icons/zoom-out-button.png) | **Zoom In / Zoom Out**              | Adjusts the diagram scale.                                                                            |
 | ![](images/icons/arrange-diagram-button.png)                                     | **Auto-arrange layout**             | Automatically rearranges tables into a compact and readable layout.                                   |
@@ -157,6 +158,7 @@ Use the diagram toolbar to access common actions, and the context menu to contro
 | **Select All**                    | Selects all diagram elements.                                                                                                   |
 
 ## Diagram preferences
+
 
 To customize how diagrams are displayed using global Diagram preferences, navigate to **Window -> Preferences ->
 Editors -> Diagram Editor**.

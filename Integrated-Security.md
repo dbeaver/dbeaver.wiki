@@ -6,9 +6,10 @@
 <!-- END doctoc -->
 
 
-Integrated security uses your operating system's built-in keyring to store passwords securely. The provider generates a
-user-specific 'master' password and saves it in the OS keyring. Only users who can log into the operating system account
-can access the secure storage.
+Integrated security keeps secure-storage data at `DBeaverData/secure/secure_storage`. Your operating system's
+built-in keyring protects the generated, user-specific master password/key that unlocks this encrypted storage. Database
+credentials remain in DBeaver's encrypted storage and aren't stored directly in the OS keyring. Only users who can log
+into the operating system account can access the secure storage.
 
 For more information on setting up integrated security, refer to your operating system's documentation:
 

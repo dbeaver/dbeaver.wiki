@@ -258,7 +258,7 @@ Editing an existing driver can be done through several access points:
 
 - **Driver Manager**: Navigate through **Databases -> Driver Manager** in the main menu to edit any listed driver.
 - **Connections**: Right-click on a database connection to open the context menu, then select **Edit
-  Connection** to open the [**Connection Properties** dialog](Create-Connection#configuring-connection-settings).
+  Connection** to open the [**Connection Properties** dialog](Create-Connection#main-settings).
   This method allows you to modify the driver settings linked specifically to that connection.
 
 ### Change connection driver

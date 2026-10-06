@@ -22,11 +22,17 @@ By default, user names and passwords are stored in the `credentials-config.json`
 However, this key is not secure as it is publicly available in DBeaver source files, making it possible for unauthorized
 third parties to decrypt the file using external software. 
 
-> **Tip**: For more secure options, you can read the [Security in DBeaver PRO](Security-in-DBeaver-PRO) article.
+> For information on DBeaver configuration files, see [Configuration files in DBeaver](Configuration-files-in-DBeaver).
+
+<div></div>
+
+> For more secure options, you can read the [Security in DBeaver PRO](Security-in-DBeaver-PRO) article.
 
 ## Project password management
 
-You can secure your DBeaver project by setting a Project password, which encrypts the project's configuration.
+A Project password takes precedence over the configured secure-storage provider for credentials in that project.
+DBeaver encrypts those credentials with a key derived from the Project password. The **Encrypt project configuration**
+option is separate. Enable it to also encrypt the project's configuration.
 
 ### Setting a Project password
 

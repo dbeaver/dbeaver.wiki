@@ -177,7 +177,6 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **EDB**                                                                              |                                ✓                                |                -                 |
 | **Exasol**                                                                           |                                ✓                                |                -                 |
 | **Firebird**                                                                         |               Not available in Community Edition                |                -                 |
-| **Firebird**                                                                         |                                ✓                                |                -                 |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |                -                 |
 | **GaussDB**                                                                          |                                -                                |                -                 |
 | **GizmoSQL**                                                                         |                                -                                |                -                 |

@@ -2,158 +2,118 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Data Format Profiles](#data-format-profiles)
-- [Changing Data Formats](#changing-data-formats)
-  - [Locale](#locale)
-  - [Disable date/time formatting](#disable-date/time-formatting)
-  - [Data Type Format](#data-type-format)
-    - [Date](#date)
-    - [Time](#time)
-    - [Timestamp](#timestamp)
-    - [Numbers](#numbers)
-- [Restoring Default Data Formats](#restoring-default-data-formats)
-- [Datasource Settings](#datasource-settings)
+- [Open data format settings](#open-data-format-settings)
+  - [Change global settings](#change-global-settings)
+  - [Manage data format profiles](#manage-data-format-profiles)
+  - [Change settings for a connection](#change-settings-for-a-connection)
+    - [Open settings from the data grid](#open-settings-from-the-data-grid)
+- [Configure data formats](#configure-data-formats)
+  - [Locale settings](#locale-settings)
+  - [General settings](#general-settings)
+  - [Numbers settings](#numbers-settings)
+  - [Date and time settings](#date-and-time-settings)
 <!-- END doctoc -->
 
 
-The DBeaver formatting functions allow you to set up database locale and change datasource format settings. This feature can be very useful, for example, for database migration. 
+Use data format settings to control how DBeaver displays locale-specific values, dates, times, timestamps, and
+numbers. You can apply these settings globally or to a specific connection.
 
-To change the data format settings use the option Window -> Preferences in main menu.
+> For information on configuring Data Editor preferences through preference files,
+> see [Data Editor settings](Admin-Manage-Preferences#data-editor-settings).
 
-![](images/ug/DataFormatting_Preferences.png)
+## Open data format settings
 
-In the Preferences dialog box go to Editors -> Data Editor -> Data Formats.
+### Change global settings
 
-![](images/ug/Preferences_DataFormats.png)
+1. Go to **Window -> Preferences -> Editors -> Data Editor -> Data Formats**.
 
-Or, in the [Connections](Database-Navigator) right-click a connection and select **Edit Connection** menu option.
+    ![](images/ug/DataFormatting_Preferences.png)
 
-![](images/ug/Database_Navigator_Edit_Connection_menu_option.png)
+2. Change the [settings](#configure-data-formats), then select **Apply**.
 
-In the right area of the opened **Data formatting preferences** dialog window go to Data editor -> Data Formats and select the **Datasource settings** check box in the left area to customize the data format settings.
+### Manage data format profiles
 
-![](images/ug/DataFormatting_DatasourceSsettings.png)
+Select **Manage Profiles** in the global data format settings to create or delete custom profiles. Select **New Profile**
+and enter a unique name to create a profile. New profiles use formatter defaults instead of copying the **Global**
+settings. Select the new profile from **Profile**, configure its settings, then select **Apply**. To delete a custom
+profile, select it, then select **Delete Profile**.
 
-## Data Format Profiles
+### Change settings for a connection
 
-Data format profiles allow you to apply a set of data format preferences to the whole current project by one click. 
+1. In [Connections](Database-Navigator), right-click a connection and select **Edit Connection**.
+2. Open **Data editor -> Data Formats**.
+3. Select **Datasource "[Connection name]" settings**.
 
-To create a data format profile press the **Manage Profiles** button. In the opened dialog window press button **New Profile**, define the name and press **Create**.
+    ![](images/ug/DataFormatting_DatasourceSsettings_Workflow.png)
 
-![](images/ug/DataFormatting_CreateNewProfile.png)
+    > **Tip**: Select **Global settings** to open the global data format settings.
 
-To delete a data format profile press the **Manage Profiles** button, then in the opened dialog window select the profile you want to delete and press the button **Delete Profile**.
+4. Change the settings, then select **Apply**.
 
-![](images/ug/DataFormatting_DeleteProfile.png)
+#### Open settings from the data grid
 
-## Changing Data Formats
+1. Right-click a cell and select **View/Format -> Data formats**.
+2. Select **Datasource "[Connection name]" settings**.
 
-The following groups of data format settings can be adjusted:
+    > **Tip**: Select **Global settings** to open the global data format settings.
 
-### Locale
+3. Change the [settings](#configure-data-formats), then select **Apply**.
 
-![](images/ug/DataFormatting_LocaleSettings.png)
+> For information on other display options in the data grid, see [Data view and format](Data-View-and-Format).
 
-To define this setting select a language, country and variant if available.
+## Configure data formats
 
+### Locale settings
 
-### Disable date/time formatting
+| Preference   | Description                                                                            |
+|--------------|----------------------------------------------------------------------------------------|
+| **Language** | Selects the locale language                                                            |
+| **Country**  | Selects the locale country or region                                                   |
+| **Variant**  | Selects an optional locale variant                                                     |
+| **Locale**   | Displays the read-only value assembled from **Language**, **Country**, and **Variant** |
 
-![](images/ug/DataFormatting_NativeSettings.png)
+### General settings
 
-Enable **Disable date/time formatting** to use the database's native format for date/time values instead of the
-client-side format configured in DBeaver.
+| Preference                       | Description                                                                                                    |
+|----------------------------------|----------------------------------------------------------------------------------------------------------------|
+| **Disable date/time formatting** | Bypasses DBeaver client-side date and time formatting and uses native database or driver formatting            |
+| **Disable numeric formatting**   | Bypasses DBeaver client-side numeric formatting and uses native database or driver formatting                  |
+| **Use scientific notation**      | Enables scientific notation for numeric formatting; available when **Disable numeric formatting** is selected  |
+| **Type**                         | Selects **Numbers**, **Timestamp**, **Timestamp With Timezone**, **Date**, **Time**, or **Time With Timezone** |
+| **Settings**                     | Provides an editable **Name** and **Value** property table for the selected **Type**                           |
+| **Sample**                       | Previews the result using the current locale, **Type**, and property values                                    |
+| **Manage Profiles**              | Creates or deletes data format profiles; requires the configuration-manager permission                         |
+| **Restore Defaults**             | Restores default settings                                                                                      |
+| **Apply**                        | Saves the changes                                                                                              |
 
-> **Tip**: Native format is database-specific and may not be supported by all database drivers.
+### Numbers settings
 
-You can change the format of the following data types:
+| Preference                                    | Description                                                                                                              |
+|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| **Use grouping**                              | Enables digit grouping                                                                                                   |
+| **Grouping size**                             | Sets the number of digits in each group and is meaningful when grouping is enabled                                       |
+| **Maximum integer digits**                    | Limits the number of digits before the decimal separator                                                                 |
+| **Minimum integer digits**                    | Sets the minimum number of digits before the decimal separator and adds leading zeroes when needed                       |
+| **Maximum fraction digits**                   | Limits the number of digits after the decimal separator; for typed values, the data type scale sets the upper limit      |
+| **Minimum fraction digits**                   | Sets the minimum number of digits after the decimal separator                                                            |
+| **Use data type scale for fraction digits**   | Uses the value's data type scale as the minimum fraction-digit count, capped by DBeaver's formatter limit                |
+| **Rounding mode**                             | Selects how values are rounded when fraction digits are discarded                                                        |
+| **Use native formatting for special values**  | Uses the native string representation for NaN and infinity instead of decimal-format output                              |
+| **Use scientific notation for small numbers** | Uses scientific notation for sufficiently small nonzero decimal values                                                   |
+| **Scientific exponent separator**             | Sets the exponent separator, which cannot contain the locale decimal or grouping separator                               |
+| **Scientific notation pattern**               | Defines the scientific number pattern; it must contain `E`, and an empty value uses DBeaver's default scientific pattern |
+| **Do not format ID columns**                  | Prevents numeric formatting for identifier columns                                                                       |
 
-### Data Type Format
+### Date and time settings
 
-![](images/ug/DataFormatting_FormatSettings.png)
+| Type                        | Preference  | Description                                                                                                             |
+|-----------------------------|-------------|-------------------------------------------------------------------------------------------------------------------------|
+| **Timestamp**               | **Pattern** | Defines the formatting pattern for timestamps; DBeaver checks the pattern when it creates the formatter                 |
+| **Timestamp With Timezone** | **Pattern** | Defines the formatting pattern for timestamps with time zones; DBeaver checks the pattern when it creates the formatter |
+| **Date**                    | **Pattern** | Defines the formatting pattern for dates; DBeaver checks the pattern when it creates the formatter                      |
+| **Time**                    | **Pattern** | Defines the formatting pattern for times; DBeaver checks the pattern when it creates the formatter                      |
+| **Time With Timezone**      | **Pattern** | Defines the formatting pattern for times with time zones; DBeaver checks the pattern when it creates the formatter      |
 
-The format of the following data types can be customized:
-
-* Date
-* Time
-* Timestamp
-* Numbers
-
-#### Date 
-
-The default value for this data type is *yyyy-MM-dd*.
-
-Pattern|Description
--------|-----------
-yyyy or y|Year of era (4 digits)
-yy|Year of era (2 last digits)
-YYYY|Week year
-M|Month in year without leading zeros
-MM|Month in year
-MMM|Short month name in year
-MMMM|Month name in year
-D|Day in year
-d|Day in month without leading zeros
-dd|Day in month
-E|Day name in week
-G|Era designator
-z|General time zone
-Z|RFC 822 time zone
-
-#### Time 
-The default value for this data type is *HH:mm:ss*
-
-Pattern|Description
--------|-----------
-H|Hour in day (0-23) without leading zeros
-h|Hour in day in am/pm (1-12) without leading zeros
-HH|Hour in day (0-23)
-hh|Hour in day in am/pm (1-12)
-a|Am/pm marker
-m|Minute in hour without leading zeros
-mm|Minute in hour
-s|Second in minute without leading zeros
-ss|Second in minute
-S|Millisecond
-ffffff|Microseconds
-
-#### Timestamp 
-The default value for this data type is *yyyy-MM-dd HH:mm:ss*
-
-[Link on Java date pattern documentation](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/text/SimpleDateFormat.html)
-
-#### Numbers
-
-The following parameters can be configured from this type of data:
-
-* **Use Grouping** - Long numbers can be hard to read if they have too many digits. For example, the factorial of 30 is 33 digits long! Select this check-box to enable Grouping mode, in which digits are displayed in clumps of 3 or 4 (depending on the current radix) separated by commas.
-
-* **Maximum integer digits** - Defines the maximum number of digits to the left of the decimal point.
-
-* **Minimum integer digits** - Defines the minimum number of digits to the left of the decimal point.
-
-* **Maximum fraction digits** - Defines the maximum number of digits to the right of the decimal point.
-
-* **Minimum fraction digits** - Defines the minimum number of digits to the right of the decimal point.
-
-* **Use data type scale for fraction digits** - Some numeric columns or parameters may have a predefined scale, that is the maximum number of digits to the right of the decimal point. Select this check-box if you want the predefined precision to be used.
-
-* **Rounding mode** - Specifies a rounding behavior for numerical operations capable of discarding precision. Each rounding mode indicates how the least significant returned digit of a rounded result is to be calculated. To learn more, please refer to [Oracle documentation](https://docs.oracle.com/javase/7/docs/api/java/math/RoundingMode.html).
-
-To change the data type format, change the value displayed in the **Pattern** area,save the changes made by pressing the **Apply** button and observe the expected result in the **Sample** field.
-
-![](images/ug/DataFormatting_PatternChange.png)
-
-## Restoring Default Data Formats
-
-To restore the default data format settings, press the **Restore Defaults** button.
-
-![](images/ug/DataFormatting_RestoreDefaults.png)
-
-## Datasource Settings
-
-Press **Datasource settings** link to change data format settings for a particular datasource, then adjust the settings in the opened dialog box. 
-
-![](images/ug/DataFormatting_DatasourceSsettings_Workflow.png)
-
-To save changes made press **Apply**.
+> **Example**: Use `XXX` to separate the time zone offset with a colon. For example,
+> `yyyy-MM-dd HH:mm:ssXXX` formats a timestamp as `2026-10-05 14:30:00+02:00`, while `XX` formats the offset as
+> `+0200`.

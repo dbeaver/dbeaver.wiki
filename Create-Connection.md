@@ -1,171 +1,144 @@
-<!-- frontmatter client=Desktop -->
+<!-- frontmatter client=Desktop title="Create a connection" description="Create and test a database connection in DBeaver." keywords="dbeaver create connection, database connection" -->
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Creating a new database connection](#creating-a-new-database-connection)
-  - [Use the New Connection Wizard](#use-the-new-connection-wizard)
-  - [Use the Menu Bar](#use-the-menu-bar)
-  - [Use the Connections](#use-the-connections)
-  - [Connection states overview](#connection-states-overview)
-  - [Tips](#tips)
-- [Connection management](#connection-management)
-- [Configuring Connection Settings](#configuring-connection-settings)
-  - [Additional Settings](#additional-settings)
-  - [Testing and Finalizing the Connection](#testing-and-finalizing-the-connection)
-- [Advanced Settings](#advanced-settings)
-  - [Network Settings](#network-settings)
-  - [Connection Details](#connection-details)
-- [Driver Properties](#driver-properties)
+- [Create a connection](#create-a-connection)
+  - [Preconfigure connections](#preconfigure-connections)
+- [Connection settings reference](#connection-settings-reference)
+  - [Main settings](#main-settings)
+  - [Network settings](#network-settings)
+  - [Connection details](#connection-details)
+  - [Driver properties](#driver-properties)
 <!-- END doctoc -->
 
 
-## Creating a new database connection
+Create a database connection from the **Connections** view.
 
-DBeaver provides a wizard that guides you through the steps to create a connection. To create a connection, do
-one of the following:
+A database connection in DBeaver is a saved configuration that links the application to a database. It includes
+a driver, main connection fields such as the host, port, and database name, authentication settings, and optional network
+configuration.
 
-### Use the New Connection Wizard
+> For information on configuring and managing an existing connection, see [Configure connection](Manage-Connections).
 
-- Click the **New Connection Wizard** button ![](images/icons/new-connection-icon.png) in the [**Toolbar**](Application-Window-Overview#toolbar) or in
-  the [**Connections**](Database-Navigator) view toolbar.
+## Create a connection
 
-![](images/ug/Wizard-select-connection.png)
+1. Select the **New Connection Wizard** button ![](images/icons/new-connection-icon.png) in the [toolbar](Application-Window-Overview#toolbar) or the [Connections](Database-Navigator) view toolbar.
 
-> **Tip**: You can start creating a connection through AI with a short request in AI chat. See [View and editor actions](View-and-Editor-Actions) for supported commands.
+    Alternatively, on Windows/Linux or macOS, press <kbd>Ctrl+Shift+N</kbd>.
 
-To quickly find the needed driver for your database connection, you can:
+    ![](images/ug/Wizard-select-connection.png)
 
-- Type a hint in the text field above the list of drivers.
-- Browse the database sections to find the required database.
-- Search for a section using the **Search** field.
-- Sort the options by **Title/Score**.
+2. Select a driver.
 
-After selecting the required driver, click **Next**.
+    To find a driver, browse the database sections, or search for a section using **Search**. You can also sort the list by **Title** or **Score**.
 
-### Use the Menu Bar
+    > For information on managing drivers, see [Driver manager](Driver-Manager).
 
-- Click **Database** -> **New Database Connection** in the menu bar.
-- Press <kbd>Ctrl+N</kbd> -> **DBeaver**. Then, in the wizard, click **Database connection** and then
-  click **Next**.
-- Click **File** -> **New** -> **DBeaver** and then, in the wizard, click **Database connection** and then
-  click **Next**.
+3. Select **Next**.
+4. Enter the main connection and authentication [settings](#connection-settings-reference).
+5. Optionally configure advanced settings.
+6. If needed, select the target project for the connection.
+7. Select **Test Connection** and **Finish**.
 
-### Use the Connections
-
-- Right-click in the **Connections** window area and select **Create** -> **Connection**.
-
-### Connection states overview
-
-Database connections in DBeaver might have the following states, each represented by a unique icon:
-
-| Icon                                     | Description                                                                    |
-|------------------------------------------|--------------------------------------------------------------------------------|
-| ![](images/icons/postgre-sql-icon.png)       | Indicates a non-active connection.                                             |
-| ![](images/icons/db-icon-not-connected.png) | Shows that network settings (like SSH tunnel) are specified but not connected. |
-| ![](images/icons/db-icon-connected.png)     | Marks a successfully established connection.                                   |
-| ![](images/icons/connection-error-icon.png) | Reflects a connection error.                                                   |
-
-### Tips
-
-* If you cannot find a driver for your database, then probably there is no suitable driver, and you need to create one.
-Please see the [Driver manager](Driver-Manager) article.
-* Within the **New Connection Wizard**, you can select the [project](Projects-View) where the database
-will be saved.
-* For additional details on handling multiple connections with MFA authentication,
-see [Disable multiple connections opening for MFA authentication](Separate-Connections).
-* DBeaver supports database connections over IPv6, leveraging its Java-based architecture. 
-  * For insights into DBeaver's Java-based implementation, refer
-    to the [Building from Sources](https://github.com/dbeaver/dbeaver/wiki/Build-from-sources) guide.
-  * For more details on IPv6 support in Java, consult
-    the [Java IPv6 Guide](https://docs.oracle.com/javase/8/docs/technotes/guides/net/ipv6_guide/).
-
-> **Important**: DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
-> purchase a separate Java license to use DBeaver.
-
-## Connection management
-
-In DBeaver, connections are managed within the **Connections** and **Projects** views. Here, you can:
-
-- **Edit Connections**: Refine connection details ([Editing Connections](Edit-Connection)).
-- **Rename/Delete**: Manage connections via context menu ([Connections](Database-Navigator)).
-- **Connect/Disconnect**: Engage or disengage database connections ([Connect to Database](#creating-a-new-database-connection) | [Disconnect from Database](Disconnect-from-Database)).
-
-## Configuring Connection Settings
-
-In the Connection Settings screen, on the **Main** tab, you need to set all primary connection settings. Here's what you
-typically need to configure:
-
-![](images/database/postgresql/postgre-connection-main.png)
-
-| Setting                   | Description                                                                                                                                                                                                                                                                                        |
-|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Host**                  | The address of the database server.                                                                                                                                                                                                                                                                |
-| **Port**                  | The port number for the connection.                                                                                                                                                                                                                                                                |
-| **Database Name**         | The name of the specific database you want to connect to.                                                                                                                                                                                                                                          |
-| **Username and Password** | The credentials required for authentication. This falls under the Authentication section, where different databases may use various types of authorizations. Common types include [username/password](Authentication-Database-Native) and [DBeaver Profile](Authentication-DBeaver-profile). |
-
-However, the number and type of connection properties are very dependent on the driver. For example, embedded drivers 
-(such as SQLite, Derby Embedded, HSQLDB, H2 Embedded), unlike remote ones, require only the path to the database. For
-more detailed information about the settings specific to each driver, you can refer to the driver documentation articles
-available in the DBeaver documentation.
-
-### Additional Settings
-
-If necessary, you can specify advanced settings. See the [Advanced Settings](#advanced-settings) section below for more details.
-
-### Testing and Finalizing the Connection
-
-- **Test the Connection**: Click **Test Connection** to verify if the connection works.
-- **Finish**: Click **Finish**. The connection appears in the connections tree in the **Connections**.
-
-By following these instructions, you can configure and establish a connection to your desired database within DBeaver.
-
-## Advanced Settings
-
-The Advanced Settings tab in the connection configuration process provides additional options to fine-tune your
-connection. Here's what you can configure:
-
-### Network Settings
-
-| Setting                          | Description                                                                                                          |
-|----------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| **SSH Tunnel**                   | Configure an [SSH tunnel](SSH-Configuration) if your database requires a secure connection.                       |
-| **SOCKS Proxy**                  | [Set up a SOCKS proxy](Proxy-configuration) if you need to route the connection through a specific proxy server.  |
-| **SSL Configuration**            | Enable and [configure SSL](SSL-Configuration) if your connection requires encryption.                             |
-| **Kubernetes** ![](images/commercial.png 'Available only in PRO') | [Configure Kubernetes](Kubernetes-configuration) settings if your database is hosted within a Kubernetes cluster. |
-| **AWS SSM** ![](images/commercial.png 'Available only in PRO')    | [Configure AWS SSM](AWS-SSM-Configuration).                                                                       |
+After you save the connection, it appears in **Connections** tree.
 
 <!-- PRO versions: [LE, EE, UE] start -->
 <!--
 
-### Secure Storage with Secret Providers  
+### Create a connection with AI
 
-DBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+1. Enable [Tools and MCP](AI-Tools-and-MCP#enable-ai-tools-and-mcp)
+2. Open [AI Chat](AI-chat).
+3. Enter a request in natural language, such as `connect to a PostgreSQL database at host 1213, database name stage`.
+   The AI assistant opens the **New Connection** wizard and pre-fills the driver, host, port, and database settings.
+4. Review the pre-filled settings, test the connection and save it.
+
 
 -->
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### Connection Details
+### Preconfigure connections
+
+Define connection settings in `data-sources.json` to preconfigure connections instead of creating each one manually.
+
+> For information on configuring connections in `data-sources.json`, see [Data sources JSON reference](Data-Sources-Json-Reference).
+
+## Connection settings reference
+
+Use the connection dialog to configure the fields and options for new and saved connections. The available settings
+depend on the selected driver.
+
+### Main settings
+
+The **Main** tab contains the primary connection and authentication fields.
+
+![](images/ug/create-connection-main.png)
+
+| Field                     | Description                         |
+|---------------------------|-------------------------------------|
+| **Host**                  | Address of the database server      |
+| **Port**                  | Port used by the connection         |
+| **Database name**         | Database to connect to              |
+| **Username and password** | Credentials used for authentication |
+
+> Embedded drivers can use a database path instead of host and port fields. Authentication options depend on the driver.
+
+<div></div>
+
+> For information on authentication methods, see:
+> 
+> - [Database username/password](Authentication-Database-Native)
+> - [Password from shell command](Password-from-Shell-Command)
+> - [DBeaver profile](Authentication-DBeaver-profile)
+> - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID)
+> - [Kerberos](Kerberos-Authentication)
+
+### Network settings
+
+Configure network options in the connection dialog.
+
+![](images/ug/network/ssh/ssh-configuration-select-ssh.png)
+
+> For information on network settings, see [Network configuration](Network-configuration).
+
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
+#### Secret providers
+
+External secret managers provide connection credentials at runtime. For information, see [Secret providers](Secret-Providers).
+
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
+
+### Connection details
+
+Click the **Connection details** button to open the **General** settings, which contain connection details and links to
+additional configuration options.
 
 ![](images/ug/Connection-details.png)
 
-| Setting                                | Description                                                                                                                                                                                                                                                                                                    |
-|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Connection name**                    | Assign a specific name to the connection for easier identification. You can use variables in [SQL Editor](SQL-Editor), all connection parameters and in the driver properties.                                                                                                                              |
-| **Connection type**                    | Use [connection types](Connection-Types) to reflect environments like **Development**, **Test**, or **Production**. **Development** is the default type for new connections. You can also create your own with custom behavior and colors.                                                                  |
-| **Descriptions**                       | Add descriptions for your connection for better understanding.                                                                                                                                                                                                                                                 |
-| **Connections view**                     | Customize the [Connections view settings](Database-Navigator#simple-and-advanced-view).                                                                                                                                                                                                                       |
-| **Connection folder**                  | [Organize](Database-Navigator#group-database-objects-in-folders) your connections by placing them in specific folders.                                                                                                                                                                                      |
-| **Security**                           | Control what the connection is allowed to do. You can make the connection read-only, restrict data edits, block structural changes, disable script execution, and prevent data imports. Useful for production and shared environments. [Learn more](Managing-security-restrictions-for-database-connection) |
-| **Filters**                            | Limit which database objects are visible. You can include or exclude schemas, tables, views, or other objects using name patterns. Filters can be local to one object or global for all objects of the same type. [Learn more](Configure-Filters)                                                           |
-| **Virtual Model Editor**               | Reset virtual model settings, including:<br/> - All virtual constraints and foreign keys.<br/> - All column transformers.<br/> - All table row colorings. [Learn more](Virtual-Keys)                                                                                                                        |
-| **Connection initialization settings** | Define session-level behavior applied on every connect. You can set auto-commit mode, transaction isolation level, default database and schema, keep-alive and idle timeout values, and bootstrap SQL queries. [Learn more](Configure-Connection-Initialization-Settings)                                   |
-| **Shell commands**                     | Automate external actions on connection events. You can run shell commands before or after connect or disconnect, configure execution timing, working directory, wait time, and process handling. [Learn more](Working-with-Shell-Commands-in-DBeaver)                                                      |
+| Setting                                | Description                                                                                                                                                                                                                                         |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Connection name**                    | Identifies the connection. You can use variables in the SQL Editor, connection parameters, and driver properties. For information on variables, see [SQL Editor](SQL-Editor)                                                                     |
+| **Connection type**                    | Classifies the connection as **Development**, **Test**, or **Production**. **Development** is selected by default. For information on connection types, see [Connection types](Connection-Types)                                                 |
+| **Description**                        | Stores a description for the connection                                                                                                                                                                                                             |
+| **Connections view**                   | Selects the simple or advanced view in **Connections**. For information, see [Simple and advanced view](Database-Navigator#simple-and-advanced-view)                                                                                             |
+| **Connection folder**                  | Places the connection in a folder. For information, see [Group database objects in folders](Database-Navigator#group-database-objects-in-folders)                                                                                                |
+| **Security**                           | Restricts read-only access, data editing, structural changes, script execution, and imports. For information, see [Managing security restrictions for a database connection](Managing-security-restrictions-for-database-connection)             |
+| **Filters**                            | Includes or excludes visible objects by name patterns. Filters can have a local or global scope. For information, see [Configure filters](Configure-Filters)                                                                                     |
+| **Virtual model**                      | Defines virtual constraints and foreign keys, column transformers, and row colorings. For information, see [Virtual keys](Virtual-Keys)                                                                                                          |
+| **Connection initialization settings** | Configures auto-commit, transaction isolation, the default database or schema, keep-alive and idle timeout, and bootstrap SQL. For information, see [Configure connection initialization settings](Configure-Connection-Initialization-Settings) |
+| **Shell commands**                     | Runs commands before or after connecting or disconnecting. You can configure timing, the working directory, and wait or process handling. For information, see [Working with shell commands in DBeaver](Working-with-Shell-Commands-in-DBeaver)  |
 
-## Driver Properties
+> **Tip**: You can configure separate connections for metadata reads and SQL editors. For information,
+> see [Separate connections](Separate-Connections).
 
-Each driver has its own set of additional properties. Refer to the driver documentation to get information about
-available properties and their values. Understanding and configuring these properties can help you optimize the
-connection according to the specific requirements and behavior of the database driver you are using.
+### Driver properties
 
-![](images/ug/Driver-properties.png)
+Each driver provides additional properties. Use driver properties to configure driver-specific settings.
+
+![](images/ug/create-connection-driver-properties.png)
+
+> For information on driver-specific settings, see [Database drivers](Database-drivers).

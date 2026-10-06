@@ -58,45 +58,43 @@ Focused on usability, DBeaver offers:
     - [Secure storage](Security)
     - [Master password](Managing-Master-Password) ![](images/commercial.png 'Available only in PRO')
     - [Automation (console) security](Automation-Security) ![](images/commercial.png 'Available only in PRO')
-    - [Integrated security](Integrated-Security)
+  - [Integrated security](Integrated-Security)
   - [Secret Management](Secret-Providers) ![](images/commercial.png 'Available only in PRO')
-- ## Configure connection
-  - ### Connection settings
-    - [Create connection](Create-Connection)
-    - [Edit connection](Edit-Connection)
-    - [Invalidate and reconnect](Invalidate-and-Reconnect-to-Database)
-    - [Disconnect from database](Disconnect-from-Database)
-    - [Change current user password](Change-current-user-password)
+  - [Change current user password](Change-current-user-password)
+  - [Security restrictions for database connection](Managing-security-restrictions-for-database-connection)
+- ## Database connections
+  - [Create connection](Create-Connection)
+  - ### Configure connection
+    - [Configure connection](Manage-Connections)
     - [Shell commands](Working-with-Shell-Commands-in-DBeaver)
     - [Initialization settings](Configure-Connection-Initialization-Settings)
-    - [Security restrictions for database connection](Managing-security-restrictions-for-database-connection)
     - [Connection types](Connection-Types)
     - [Local client configuration](Local-Client-Configuration)
-    - [Multiple datasource connections](Separate-Connections)
-  - ### [Network configuration](Network-configuration)
-    - #### Connection network options
-      - [SSH configuration](SSH-Configuration)
-      - ##### SSL
-        - [SSL configuration](SSL-Configuration)
-        - [Truststore management](Managing-Truststore-Settings) ![](images/commercial.png 'Available only in PRO')
-        - [Import custom certificates](Import-SSL-Certificates)
-        - [Oracle SSL configuration](SSL-Configuration-Oracle)
-      - ##### Proxy
-        - [Proxy configuration](Proxy-configuration)
-        - [Proxy configuration with system files](Proxy-configuration-with-system-files)
-      - [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
-      - [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
-    - [Network profiles](Network-profiles)
-  - ### Transaction mode
-    - [Transaction log](Transaction-Log)
-    - [Pending transactions](Pending-Transactions)
-    - [Auto and manual commit modes](Auto-and-Manual-Commit-Modes)
-  - ### Database authentication models
-    - [Username/password](Authentication-Database-Native)
-    - [Password from shell command](Password-from-Shell-Command)
-    - [DBeaver profile](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')
-    - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png 'Available only in PRO')
-    - [Kerberos](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')
+    - #### [Network configuration](Network-configuration)
+      - ##### Connection network options
+        - [SSH configuration](SSH-Configuration)
+        - SSL
+          - [SSL configuration](SSL-Configuration)
+          - [Truststore management](Managing-Truststore-Settings) ![](images/commercial.png 'Available only in PRO')
+          - [Import custom certificates](Import-SSL-Certificates)
+          - [Oracle SSL configuration](SSL-Configuration-Oracle)
+        - Proxy
+          - [Proxy configuration](Proxy-configuration)
+          - [Proxy configuration with system files](Proxy-configuration-with-system-files)
+        - [Kubernetes configuration](Kubernetes-configuration) ![](images/commercial.png 'Available only in PRO')
+        - [AWS SSM configuration](AWS-SSM-Configuration) ![](images/commercial.png 'Available only in PRO')
+      - [Network profiles](Network-profiles)
+    - #### Transaction mode
+      - [Auto and manual commit modes](Auto-and-Manual-Commit-Modes)
+      - [Pending transactions](Pending-Transactions)
+      - [Transaction log](Transaction-Log)
+    - #### Database authentication models
+      - [Username/password](Authentication-Database-Native)
+      - [Password from shell command](Password-from-Shell-Command)
+      - [DBeaver profile](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')
+      - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png 'Available only in PRO')
+      - [Kerberos](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')
+  - [Multiple datasource connections](Separate-Connections)
   - ### Driver settings
     - [Driver manager](Driver-Manager)
     - [ODBC JDBC driver](ODBC-JDBC-Driver) ![](images/commercial.png 'Available only in PRO')
@@ -259,10 +257,11 @@ Focused on usability, DBeaver offers:
       - [Google Cloud SSO](GCP-SSO) ![](images/commercial.png 'Available only in PRO')
       - [Google Cloud credentials](GCP-Credentials) ![](images/commercial.png 'Available only in PRO')
 - ## AI
-  - [AI Smart Assistance](AI-Smart-Assistance)
-  - [AI Chat](AI-chat)
-  - [AI Command](AI-command)
-  - Settings:
+   - [AI Smart Assistance](AI-Smart-Assistance)
+   - [AI Chat](AI-chat)
+   - [AI Command](AI-command)
+   - [Model Context Protocol server](Model-Context-Protocol-Server) ![](images/commercial.png 'Available only in PRO')
+   - Settings:
     - [AI Assistant settings](AI-Assistance-settings)
     - ### Providers
       - [OpenAI](AI-integration-with-OpenAI)

@@ -15,7 +15,10 @@ DBeaver reads metadata directly from both objects, and highlights structural dif
 1. In the [Connections](Database-Navigator), select two objects or multiple matching objects you want to
    compare
 
-    > You can compare databases, schemas, tables, or other matching containers.
+    > **Note**: Select objects of the same kind, such as two tables or two schemas, from the same database system using
+    > compatible drivers. The objects can belong to different connections.
+
+    For information on schema comparison and migration scripts, see [Schema Compare](Schema-compare).
 
 2. Open the context menu
 3. Choose **Compare/Migrate -> Simple Structure Compare**
