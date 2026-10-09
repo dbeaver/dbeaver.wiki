@@ -283,6 +283,7 @@ Focused on usability, DBeaver offers:
     - [Data transfer external storage](Data-transfer-external-storage)
     - [Data migration](Data-migration)
     - [Data transfer via email](Data-transfer-email) ![](images/commercial.png 'Available only in PRO')
+    - [Data transfer via Slack](Data-Transfer-Slack) ![](images/commercial.png 'Available only in PRO')
   - ### [Compare and migrate tools](Structure-and-Data-Compare)
     - [Schema compare](Schema-compare) ![](images/commercial.png 'Available only in PRO')
     - [Liquibase changelog](Liquibase-Changelog) ![](images/commercial.png 'Available only in PRO')

@@ -306,6 +306,7 @@ nav:
       - Transfer data to external storage: Data-transfer-external-storage.md
       - Data migration: Data-migration.md
       - Data transfer via email: Data-transfer-email.md
+      - Data transfer to Slack: Data-Transfer-Slack.md
   - Structure and data compare:
       - Structure and data compare: Structure-and-Data-Compare.md
       - Data compare: Data-compare.md

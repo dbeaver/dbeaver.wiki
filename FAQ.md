@@ -7,6 +7,7 @@
 - [How to update driver version manually](#how-to-update-driver-version-manually)
 - [Microsoft Store](#microsoft-store)
 - [How to get logs](#how-to-get-logs)
+- [Why application-level access restrictions are not implemented](#why-application-level-access-restrictions-are-not-implemented)
 <!-- END doctoc -->
 
 
@@ -89,3 +90,17 @@ To update a driver version manually:
 To check logs for errors or connection issues navigate to **Window -> Show View -> Error Log**.
 
 > For more info, see [log files guide](Log-files)
+
+## Why application-level access restrictions are not implemented
+
+Database permissions control which databases, schemas, tables, views, and other objects a user can see or change. They
+also control which SQL statements the user can run.
+
+Application restrictions, including [connection-level security
+restrictions](Managing-security-restrictions-for-database-connection#security-restrictions-settings) and centrally
+managed [administrative preferences](Admin-Preference-Restrictions#configuration-options), can broadly limit actions
+such as editing data or structure or executing SQL scripts, but they don't grant, replace, or bypass database
+permissions.
+
+To restrict access to specific objects or operations, configure permissions for the database account used by the
+connection.

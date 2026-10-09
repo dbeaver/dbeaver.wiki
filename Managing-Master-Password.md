@@ -44,6 +44,9 @@ DBeaver requires the Master password in these cases:
 - **Using [Git](Project-team-work)**: To secure your Git credentials with encryption.
 - **Setting up [email profiles](Data-transfer-email) or editing email tasks**: When setting up or changing email
   settings for tasks (like notifications), if those credentials are encrypted.
+- **Using [Slack profiles](Data-Transfer-Slack) and Slack-enabled tasks**: Loading, creating, editing, testing, or
+  saving a Slack profile, or running a task that sends results to Slack, can require the Master Password when encrypted
+  credentials are resolved. Editing or saving task settings alone doesn't access Slack credentials.
 - **Using [Tableau](Tableau-integration-in-DBeaver)**: The Master Password is necessary for connecting or publishing
   data to Tableau.
 - **Using [AI features](AI-Smart-Assistance)**: To store and encrypt your AI access token.

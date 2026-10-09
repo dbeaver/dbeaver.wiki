@@ -205,7 +205,7 @@ scheme in **Window -> Preferences -> User Interface -> Keys** settings.
 | Alt+X                      | ⌥X                 | Execute SQL script                                                                                                                              |
 | Alt+N                      | ⌥N                 | Execute SQL script natively                                                                                                                     |
 | Ctrl+Enter                 | ⌘↩                 | Execute SQL statement                                                                                                                           |
-| Ctrl+                      | ⌃                  | Execute SQL statement in a new tab                                                                                                              |
+| Ctrl+\                     | ⌃\                 | Execute SQL statement in a new tab                                                                                                              |
 | Ctrl+Alt+Shift+X           | ⌃⌥⇧X               | Execute script's statements in separate results tabs                                                                                            |
 | Ctrl+/                     | ⌃/                 | Add or remove single line comment                                                                                                               |
 | Ctrl+Shift+/               | ⌃⇧/                | Add or remove multi line comment                                                                                                                |
