@@ -20,6 +20,8 @@
 DBeaver allows you to export query results, tables, or data in the Data Editor. This guide explains
 the export process using `CSV` as an example. For details on supported formats, see [Data Transfer](Data-transfer#supported-formats).
 
+For information on generating and saving DDL for database objects, see [SQL Generation](SQL-Generation#generate-and-save-ddl).
+
 > **Note**: Each format may have [specific configuration settings](#export-parameters) that can be
 > adjusted to meet your needs.
 

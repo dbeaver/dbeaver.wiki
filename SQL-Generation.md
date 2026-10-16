@@ -4,6 +4,7 @@
 #### Table of contents
 - [Generate SQL in the Data editor](#generate-sql-in-the-data-editor)
 - [Generate SQL in the Connections](#generate-sql-in-the-connections)
+- [Generate and save DDL](#generate-and-save-ddl)
 - [Generate SQL in diagrams](#generate-sql-in-diagrams)
 - [Additional settings](#additional-settings)
 <!-- END doctoc -->
@@ -29,6 +30,13 @@ and the [Connections](Database-Navigator).
 4. The generated statement opens in a new window.
 
 ![](images/ug/Generate-SQL-from-Database-Navigator.png)
+
+## Generate and save DDL
+
+1. In **Connections**, select one or more database objects.
+2. Right-click the selected objects and choose **Generate SQL -> DDL**.
+3. Review the generated script in the SQL preview.
+4. Select **Save to file**, choose a file location, and save the script.
 
 ## Generate SQL in diagrams
 
