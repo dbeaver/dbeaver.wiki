@@ -27,6 +27,7 @@ The execution plan view helps you:
 - [MySQL](Database-driver-MySQL)
 - [PostgreSQL](Database-driver-PostgreSQL)
 - [Greenplum](Database-driver-Greenplum)
+- [Apache Hive](Apache-Hive)
 - [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server) ![](images/commercial.png 'Available only in PRO')
 - [Oracle](Oracle)
 - [DB2 LUW](Database-driver-IBM-Db2)

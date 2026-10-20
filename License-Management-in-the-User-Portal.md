@@ -106,8 +106,6 @@ environment.
 > **Warning**: Usage data is collected only when DBeaver has network access. If DBeaver can't connect to the network (
 > for example, blocked by a firewall), no data is sent. The table will be empty.
 
-<div></div>
-
 > **Tip**: Only license owners and license managers can access license usage data. Regular group license users can't
 > view it.
 

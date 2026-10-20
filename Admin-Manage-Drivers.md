@@ -118,7 +118,5 @@ This file has the same structure as `drivers.xml` file (see above) and it will b
 > </drivers>
 > ```
 
-<div></div>
-
 > **Note**: Add custom drivers under an existing provider such as `generic`. A driver under a new, unregistered provider
 > id is ignored.

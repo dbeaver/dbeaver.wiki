@@ -83,8 +83,6 @@ The **Main** tab contains the primary connection and authentication fields.
 
 > Embedded drivers can use a database path instead of host and port fields. Authentication options depend on the driver.
 
-<div></div>
-
 > For information on authentication methods, see:
 > 
 > - [Database username/password](Authentication-Database-Native)

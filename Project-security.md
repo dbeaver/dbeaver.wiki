@@ -24,8 +24,6 @@ third parties to decrypt the file using external software.
 
 > For information on DBeaver configuration files, see [Configuration files in DBeaver](Configuration-files-in-DBeaver).
 
-<div></div>
-
 > For more secure options, you can read the [Security in DBeaver PRO](Security-in-DBeaver-PRO) article.
 
 ## Project password management

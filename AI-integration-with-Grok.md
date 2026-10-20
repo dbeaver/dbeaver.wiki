@@ -3,7 +3,7 @@
 > **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Engine settings](#engine-settings)
+- [Settings](#settings)
 <!-- END doctoc -->
 
 > Grok supports two login methods: an API token or an xAI account subscription.
@@ -12,15 +12,16 @@ To use Grok as an AI provider in DBeaver, configure it as follows:
 
 1. Sign up on the [xAI Console](https://console.x.ai/).
 2. Open the [API keys page](https://console.x.ai/team/default/api-keys) and generate a new API key.
-3. In DBeaver, go to **Window -> Preferences -> [Model configurations](#engine-settings)** and select **Grok/xAI**.
-4. Select a login method:
+3. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**.
+4. Click **+** and choose **Grok/xAI** as the engine to create a profile.
+5. Select a login method:
     - **API token**: Insert the API key into the **API token** field.
     - **xAI account**: Sign in to your xAI account.
-5. Choose the model.
-6. Click **Test connection** to verify that the key and model work correctly.
-7. Apply the changes.
+6. Choose the model.
+7. Click **Test connection** to verify that the key and model work correctly.
+8. Apply the changes.
 
-## Engine settings
+## Settings
 
 | Setting                           | Description                                                                                                                                                                                                | Default  |
 |-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
@@ -28,5 +29,5 @@ To use Grok as an AI provider in DBeaver, configure it as follows:
 | **Model**                         | Choose the AI model. Models are loaded dynamically and can be refreshed using the **Refresh models** button next to the field. You can also type a model name manually.                                    |          |
 | **Context window size**           | A larger number allows the AI to use more data for better answers but may slow down response time. By default, the size is set dynamically based on the selected model when this information is available. |          |
 | **Temperature**                   | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse). Higher temperature can lead to less predictable results.                                                                        | `0.0`    |
-| **Request timeout (sec)**         | Maximum time DBeaver waits for a response from the AI engine before the request fails.                                                                                                              | `30`     |
+| **Request timeout (sec)**         | Maximum time DBeaver waits for a response from the AI engine before the request fails.                                                                                                            | `30`     |
 | **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                        | disabled |

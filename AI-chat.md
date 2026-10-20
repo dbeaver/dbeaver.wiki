@@ -46,8 +46,6 @@ text to generate SQL queries, get explanations, or ask questions about your data
 
 > **Tip**: To stop response generation, select the **Stop** button next to the input field.
 
-<div></div>
-
 > For information on AI Chat keyboard shortcuts, see [Shortcuts](Shortcuts#ai-chat).
 
 ## AI Chat configuration

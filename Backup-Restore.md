@@ -143,8 +143,6 @@ Each database system has its own backup and restore settings. This section cover
     > skips `-n` flags in the `pg_dump` command to include all database objects. Clear the checkbox to add `-n` for each
     > selected schema and back up only those. For details, see the [`pg_dump` --schema documentation](https://www.postgresql.org/docs/current/app-pgdump.html#APP-PGDUMP-OPTIONS).
 
-    <div></div>
-
     > **Warning**: When you select more than one schema, DBeaver ignores individual table selections and backs
     > up each selected schema in full. To back up specific tables, select a single schema.
 

@@ -73,8 +73,6 @@ Use this option to simplify the tree or show all available objects, depending on
 > - ![](images/icons/advanced-view-icon.png) Advanced
 > - ![](images/icons/custom-view-icon.png) Custom
 
-<div></div>
-
 > For details, see [Simple and advanced view](Simple-and-Advanced-View).
 
 ### Highlight object from editor

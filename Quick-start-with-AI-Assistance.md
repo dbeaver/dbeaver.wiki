@@ -92,8 +92,6 @@ you clicking through menus.
 > - export these results as CSV
 > - import a CSV into stage.Album
 
-<div></div>
-
 > For details, see [AI Tools](AI-Tools-and-MCP).
 
 ## Fix an error when the query fails

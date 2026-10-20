@@ -22,8 +22,6 @@ Before configuring a secret provider in DBeaver, ensure that:
 
 - Secret provider is set up.
 
-<div></div>
-
 > See [step-by-step example](Secret-Provider-Setup-Example) for creating and using a secret.
 
 ## Add a secret provider

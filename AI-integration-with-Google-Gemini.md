@@ -3,7 +3,7 @@
 > **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Engine settings](#engine-settings)
+- [Settings](#settings)
 <!-- END doctoc -->
 
 To use Google Gemini as an AI provider in DBeaver, configure it as follows:
@@ -13,7 +13,7 @@ To use Google Gemini as an AI provider in DBeaver, configure it as follows:
 3. Enable the Gemini API for your project by searching for the Gemini API in the marketplace and clicking **Enable**.
 4. Create credentials for your project by navigating to the **Credentials** page under **APIs & Services**. Choose **Create credentials** and select the appropriate type for your Gemini integration.
 5. Copy the generated credentials.
-6. In DBeaver, go to **Window -> Preferences -> [Model configurations](#engine-settings)**.
+6. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**.
 7. Click **+** and choose **Google Gemini** as the engine to create a profile.
 8. Insert the credentials.
 9. Click **Test connection** to verify that the token and model work correctly.
@@ -21,7 +21,7 @@ To use Google Gemini as an AI provider in DBeaver, configure it as follows:
 
 > **Note**: Google Gemini services are subject to regional availability. Check the list of [available regions](https://ai.google.dev/available_regions) to ensure access in your area.
 
-## Engine settings
+## Settings
 
 | Setting                               | Description                                                                                                                                                             | Default  |
 |---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|

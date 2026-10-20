@@ -76,8 +76,6 @@ Allow inbound access:
 
 > For information on configuring security groups, see [Amazon EC2 security groups for your EC2 instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security-groups.html)
 
-<div></div>
-
 > **Important**: Restrict access to your IP. Don’t allow 0.0.0.0/0.
 
 ### Configure AWS access

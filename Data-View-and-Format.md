@@ -287,8 +287,6 @@ To set up group row striping:
 > **Tip**: You can use multiple columns as a composite key. In that case, the color switches only when the combination
 > of values changes.
 
-<div></div>
-
 > **Note**: Value-based row colors (from **Row colors...**) take priority over group striping. With **Sort rows by
 > grouping columns** enabled, rows re-sort on each refresh. Sorting manually by another column changes the striping order
 > until the next refresh.

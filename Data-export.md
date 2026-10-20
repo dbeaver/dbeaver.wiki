@@ -25,8 +25,6 @@ For information on generating and saving DDL for database objects, see [SQL Gene
 > **Note**: Each format may have [specific configuration settings](#export-parameters) that can be
 > adjusted to meet your needs.
 
-<div></div>
-
 > For database-to-database transfers, see [Data migration](Data-migration).
 
 ## Steps to export data
@@ -73,8 +71,6 @@ For information on generating and saving DDL for database objects, see [SQL Gene
 
     > **Tip**: The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
     the number of threads to match the number of cores in your computer for optimal performance.
-
-    <div></div>
 
     > **Note**: **Use fetched rows**, **Selected rows only**, and **Selected columns only** are available only when
     exporting from query results or the Data Editor. When exporting from the Connections, or SQL script, data is always read

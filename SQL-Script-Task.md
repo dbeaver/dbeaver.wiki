@@ -41,8 +41,6 @@ maintenance or cleanup scripts into a single task and run them together at a sch
 
          > **Tip**: You can add additional connections if the same script must run against multiple environments.
          
-         <div></div>
-
          > **Note**: Scripts run in the order shown in the list.
 
     2. (Optional) Use settings to control how the added scripts are executed within the task:
@@ -64,8 +62,6 @@ maintenance or cleanup scripts into a single task and run them together at a sch
         3. Click **Add** button (![](images/icons/add-new-row-button.png)) and enter the variable name and default value
 
         > **Tip**: Enable **Show variables before run** to enter variable values each time the task runs.
-
-        <div></div>
 
         > **Example**:
         > 

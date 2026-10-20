@@ -50,8 +50,6 @@ Before you start:
 
     > **Tip**: Don't know the path? Find it first in [Find the installation path](#find-the-installation-path) below.
 
-    <div></div>
-
     > **Important**: Point to the installation folder that contains `bin`, not to `bin` itself or to an executable. For
     > example, use `/opt/homebrew/Cellar/mysql-client/9.6.0`, not `/opt/homebrew/Cellar/mysql-client/9.6.0/bin/mysqldump`.
 

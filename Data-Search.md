@@ -41,8 +41,6 @@ Select the up and down arrow icons, or press <kbd>Enter</kbd> and <kbd>Shift+Ent
 
 > If DBeaver can't find a match, the field's text turns red.
 
-<div></div>
-
 > **Tip**: The bar remembers what you've searched for. Select the dropdown arrow next to the field, or press the up and
 > down arrow keys, to reuse an earlier search.
 
@@ -53,8 +51,6 @@ jumping between matches. When enabled, the grid shows only matching rows, and up
 
 > **Note**: While **Show matching only** is enabled, DBeaver stops fetching more rows automatically. Turn it off, or
 > close the bar, to fetch more rows again.
-
-<div></div>
 
 > **Tip**: Open the context menu on the **Show matching only** icon to choose whether it filters as you type or only
 > when you select it.

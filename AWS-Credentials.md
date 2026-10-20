@@ -39,8 +39,6 @@ To use Default credentials:
 
 > For information on individual fields, see the [Credential settings](#credential-settings) section.
 
-<div></div>
-
 > **Tip**: When you use Default credentials, AWS will then try to determine credentials by using the standard credential providers
 > chain:
 > 

@@ -17,8 +17,6 @@ It’s distributed through AWS Marketplace, so you can deploy it in your AWS acc
 
 > **Note**: DBeaver Ultimate for AWS is designed for individual use only.
 
-<div></div>
-
 > When you deploy DBeaver Ultimate for AWS from AWS Marketplace, AWS authentication for the built-in cloud integrations
 > is already configured on the instance. You don’t need to enter access keys manually - you can start working right away
 > after you connect.

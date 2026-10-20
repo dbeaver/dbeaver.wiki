@@ -94,7 +94,6 @@ Amazon Web Services supports the following authentication methods for cloud conn
 
 > For step-by-step connection instructions, see
 > [AWS database connection via Cloud Explorer](AWS-Cloud-Explorer#connection-setup).
-<div></div>
 
 > About permissions, read [AWS managed policies](AWS-Permissions) article. 
 

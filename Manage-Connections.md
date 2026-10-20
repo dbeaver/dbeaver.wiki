@@ -31,8 +31,6 @@ This article describes how to update saved connection settings, manage connectio
 
 > **Note**: If an active connection's saved settings change, reconnect to apply the new settings to the active session.
 
-<div></div>
-
 > **Tip**: You can change the current database user's password. [Learn more](Change-current-user-password).
 
 ## Apply changed settings by reconnecting

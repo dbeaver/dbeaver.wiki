@@ -48,7 +48,5 @@ DBeaver supports several [SQL Plus commands](Client-Side-Scripting#oracle) for O
 > PROMPT 'Enter weekly salary '
 > ```
 
-<div></div>
-
 > For more on configuring SQL Plus, see
 > the [official Oracle documentation](https://docs.oracle.com/database/121/SQPUG/pt_one.htm#sthref33).

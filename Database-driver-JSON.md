@@ -109,8 +109,6 @@ WITH (firstRow = 2, rowCount = 100)
 > **Tip**: You can also set `firstRow` and `rowCount` in the [connection properties](File-based-driver-properties).
 > DDL file settings take priority.
 
-<div></div>
-
 > **Important**: If the DDL file contains errors, DBeaver will ignore it.
 
 ### Folder structure

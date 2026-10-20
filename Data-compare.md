@@ -108,8 +108,6 @@ two queries you've already executed.
 > **Warning**: The comparison uses only the rows already fetched into the grid. If the result set loads lazily and you
 > haven't scrolled to the end, the unfetched rows are left out. Load all rows first when you need a complete comparison.
 
-<div></div>
-
 > **Note**: Data Compare started this way uses the rows already loaded in the grid, not a fresh run of the query. If you
 > save the comparison as a task, the task stores the query itself, so the next run executes it fresh instead of reusing
 > the cached rows.
@@ -122,8 +120,6 @@ Once you start the comparison, the Data Compare wizard opens.
 
 Use the **Compared objects** page to set up what you compare. Here you add and remove pairs, assign **source** and
 **target**, and configure column mapping and key columns for the selected pair.
-
-<div></div>
 
 > **Tip**: The wizard is prefilled based on how you start it. **Data Compare between Selection** prefills the 
 **source** and **target**. **Data Compare** prefills only **source**. You then choose a **target** for each source.
@@ -188,8 +184,6 @@ so keys must uniquely identify each row.
 ![](images/ug/tools/data-compare/keys-configuration.png)
 
 > **Note**: The number of selected key columns must be the same on both sides.
-
-<div></div>
 
 > **Important**: Make sure the selected key columns are unique, or the comparison results may be incorrect.
 
