@@ -17,9 +17,8 @@
 
 This guide provides instructions on how to set up and use Greenplum with DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `Greenplum` option to connect to the Greenplum database. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To create a connection, enter `Greenplum` in the search field on the initial **Connect to a database** page and select the
+`Greenplum` data source. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/greeenplum/greenplum-drivers.png)
 

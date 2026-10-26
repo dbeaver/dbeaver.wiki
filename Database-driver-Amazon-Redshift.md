@@ -21,22 +21,18 @@ datasets. An important aspect of Redshift is that it is based on open standard P
 capabilities similar to PostgreSQL databases. For detailed information about AWS Redshift's features, visit
 the [AWS Redshift documentation](https://aws.amazon.com/redshift/features/).
 
-Before you start, you must create a connection in DBeaver and select Redshift. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
+To connect to AWS Redshift, enter **Redshift** in the search field on the initial **Connect to a database** page, then
+select the **Redshift** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 DBeaver interacts with the AWS Redshift server using a specific driver. It supports all Amazon Redshift versions, including both provisioned clusters and serverless.
 
 ![](images/database/redshift/redshift-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > DBeaver can connect to the AWS Redshift databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 > 
 > ![](images/ug/cloud-explorer/aws-cloud-services.png)
-
--->
-<!-- PRO versions: [UE, TE] end -->
 
 ## Redshift specialty
 

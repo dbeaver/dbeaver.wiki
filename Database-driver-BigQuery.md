@@ -17,13 +17,13 @@ This documentation details the steps for configuring and utilizing BigQuery with
 supports distinctive BigQuery functionalities, accommodating its serverless infrastructure, robust scalability, and
 compatibility with multi-cloud data analytics.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
-
-DBeaver supports two BigQuery drivers. Select the appropriate one in the **Connect to a database** window:
+To connect to BigQuery, enter **BigQuery** in the search field on the initial **Connect to a database** page, then select
+the **BigQuery** data source. On the next page, select one of these drivers:
 
 - **BigQuery** - the official Google JDBC driver for BigQuery and the default choice for new connections.
 - **BigQuery (Legacy)** - the previous Simba-based driver. Use it when you need compatibility with an existing connection.
+
+For information on creating a connection, see [Creating a Connection](Create-Connection).
 
 ![](images/database/bigquery/bigquery-drivers.png)
 

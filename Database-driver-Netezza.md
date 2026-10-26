@@ -17,9 +17,9 @@
 
 This guide provides instructions on how to set up and use Netezza with DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `Netezza` option to connect to the Netezza database. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To connect to Netezza, enter **Netezza** in the search field on the initial **Connect to a database** page, then select
+the **Netezza** data source. For information on creating a connection, see
+[Creating a Connection](Create-Connection).
 
 ![](images/database/netezza/netezza-drivers.png)
 

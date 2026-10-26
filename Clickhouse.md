@@ -15,13 +15,9 @@
 
 This guide provides instructions on how to set up and use ClickHouse with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select ClickHouse. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
-
-DBeaver interacts with the ClickHouse server using a specific driver. It supports all versions of ClickHouse, but the
-correct driver must be selected: use `ClickHouse (Legacy)` for driver version 21.3 and earlier, and `ClickHouse` for
-driver version 21.3 and later. If you have not yet created a connection in DBeaver, please refer to
-our [Creating a Connection](Create-Connection) article for guidance.
+To connect to ClickHouse, enter **ClickHouse** in the search field on the initial **Connect to a database** page, then
+select the **ClickHouse** data source. For information on creating a connection,
+see [Database Connection](Create-Connection).
 
 ![](images/database/clickhouse/clickhouse-drivers.png)
 
@@ -47,7 +43,7 @@ The page of the connection settings requires you to fill in specific fields to e
 | **Host**                  | If you are connecting via Host, enter the host address of your ClickHouse database here.                                                                                                                                                                                                                                                                                                                                       |
 | **Database/Schema**       | Enter the name of the ClickHouse database you want to connect to.                                                                                                                                                                                                                                                                                                                                                              |
 | **Port**                  | Enter the port number for your ClickHouse database. The default ClickHouse port is `8123`.                                                                                                                                                                                                                                                                                                                                     |
-| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>   - [Password from shell command](Password-from-Shell-Command)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO') <br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
+| **Authentication**        | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br>      - [Username/password Authentication](Authentication-Database-Native)<br>   - [Password from shell command](Password-from-Shell-Command)<br>   - [DBeaver Profile Authentication](Authentication-DBeaver-profile) ![](images/commercial.png 'Available only in PRO')<br>   - **ClickHouse Cloud SSO** (available with the `ClickHouse` driver)<br>   - **SSO / OpenID Connect provider** (available with the `ClickHouse` driver)<br><br> You can also read about [security in DBeaver PRO](Security-in-DBeaver-PRO).  |
 | **Connection Details**    | Provide [additional connection details](#connection-details) if necessary.                                                                                                                                                                                                                                                                                                                                                     |
 | **Driver Name**           | This field will be auto-filled based on your selected driver type.                                                                                                                                                                                                                                                                                                                                                             |
 | **Driver Settings**       | If there are any [specific driver settings](#clickhouse-driver-properties), configure them here.                                                                                                                                                                                                                                                                                                                               |

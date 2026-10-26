@@ -25,8 +25,9 @@ You can query data from different sources simultaneously, apply filters and sort
 > **Important**: When using the **Multi Format** driver, all connected files are read-only. To make changes,
 > update the original files outside DBeaver.
 
-Before you start, create a connection in DBeaver and select the **Multi Format** driver. If you haven’t
-done this, see our [Database Connection](Create-Connection) article.
+To work with multiple files of different formats, enter **Multi Format** in the search field on the initial
+**Connect to a database** page, then select the **Multi Format** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 ![](images/database/multi-format/multi-format-drivers.png)
 <!-- PRO versions: [UE, TE] start -->

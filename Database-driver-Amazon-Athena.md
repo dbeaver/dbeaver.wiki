@@ -15,22 +15,16 @@
 
 This documentation outlines the process of configuring and using AWS Athena with DBeaver.
 
-To manage databases using AWS Athena in DBeaver, establishing a connection is essential. This is done by selecting
-the `Athena` option in the database connection settings of DBeaver. For those new to this process,
-our [Creating a Connection](Create-Connection) article provides detailed guidance.
+To create a connection, enter `Athena` in the search field on the initial **Connect to a database** page and select the
+`Athena` data source. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/athena/athena-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 
 > DBeaver can connect to the AWS Athena databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 > 
 > ![](images/ug/cloud-explorer/aws-cloud-services.png)
-
--->
-<!-- PRO versions: [UE, TE] end -->
 
 ## Athena specialty
 

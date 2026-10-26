@@ -16,8 +16,9 @@
 
 This guide provides instructions on how to set up and use Neo4j with DBeaver.
 
-First, you must start creating a connection in DBeaver and select Neo4j. If you haven’t done this yet, see
-our [Database Connection](Create-Connection) article.
+Start creating a connection in DBeaver. On the initial **Connect to a database** page, enter **Neo4j** in the
+search field and select the **Neo4j** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 DBeaver connects to Neo4j using a dedicated JDBC driver. It supports all modern Neo4j versions.
 

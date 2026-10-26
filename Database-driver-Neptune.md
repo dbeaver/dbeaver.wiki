@@ -16,21 +16,15 @@
 
 This documentation outlines the process of configuring and using AWS Neptune with DBeaver.
 
-To manage databases using AWS Neptune in DBeaver, establishing a connection is essential. This is done by selecting
-the `Neptune` option in the database connection settings of DBeaver. For those new to this process,
-our [Creating a Connection](Create-Connection) article provides detailed guidance.
+To create a connection, enter `Neptune` in the search field on the initial **Connect to a database** page and select the
+`Neptune` data source. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/neptune/neptune-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > DBeaver can connect to the AWS Neptune databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 > 
 > ![](images/ug/cloud-explorer/aws-cloud-services.png)
-
--->
-<!-- PRO versions: [UE, TE] end -->
 
 ## Neptune specialty
 

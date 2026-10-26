@@ -16,8 +16,9 @@
 
 This guide provides instructions on how to set up and use Apache Doris with DBeaver.
 
-First of all, start creating a connection in DBeaver and select **Apache Doris**. For information on creating a
-connection, see [Create connection](Create-Connection).
+Start creating a connection in DBeaver. On the initial **Connect to a database** page, enter **Apache Doris** in
+the search field and select the **Apache Doris** data source. For information on creating a connection, see
+[Create connection](Create-Connection).
 
 ![](images/database/doris/doris-driver.png)
 

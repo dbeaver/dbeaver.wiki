@@ -26,21 +26,27 @@ configuration.
 
     Alternatively, on Windows/Linux or macOS, press <kbd>Ctrl+Shift+N</kbd>.
 
-    ![](images/ug/Wizard-select-connection.png)
-
 2. Select a driver.
 
-    To find a driver, browse the database sections, or search for a section using **Search**. You can also sort the list by **Title** or **Score**.
+    Browse the database sections or use **Search** to find a database or driver. Search also finds specific drivers nested
+    under a database entry. You can also sort the list by **Title** or **Score**. Select **Next**.
+
+    ![](images/ug/Wizard-select-connection.png)
 
     > For information on managing drivers, see [Driver manager](Driver-Manager).
+   
+3. (Optional) If an additional driver-selection page opens, select the appropriate driver, and
+   then select **Next**.
 
-3. Select **Next**.
-4. Enter the main connection and authentication [settings](#connection-settings-reference).
+    ![](images/ug/Wizard-select-driver.png)
+
+4. On the connection configuration page, enter the main connection and authentication
+   [settings](#connection-settings-reference).
 5. Optionally configure advanced settings.
 6. If needed, select the target project for the connection.
-7. Select **Test Connection** and **Finish**.
+7. Select **Test Connection**, and then select **Finish**.
 
-After you save the connection, it appears in **Connections** tree.
+After you save the connection, it appears in the **Connections** tree.
 
 <!-- PRO versions: [LE, EE, UE] start -->
 <!--

@@ -16,8 +16,9 @@
 
 This guide provides instructions on how to set up and use Teradata with DBeaver. DBeaver enhances your experience with specialized support for Teradata features, including unique data types like Vargraphic and Long Vargraphic, as well as advanced security options through Roles and Profiles.
 
-Before you start, you must create a connection in DBeaver and select Teradata. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
+To connect to Teradata, enter **Teradata** in the search field on the initial **Connect to a database** page, then select
+the **Teradata** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 DBeaver interacts with the Teradata server using a specific driver, supporting all versions of Teradata.
 

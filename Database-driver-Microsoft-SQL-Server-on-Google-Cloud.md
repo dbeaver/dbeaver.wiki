@@ -20,9 +20,9 @@ by [Google Cloud](https://cloud.google.com/sql/sqlserver?hl=en), offering the ro
 the added benefits of cloud hosting. This guide is designed to assist in the setup and management of Google Cloud SQL for
 SQL Server databases using DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `CloudSQL - SQL Server` option to connect to the Google Cloud SQL service. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To create a connection, enter `CloudSQL - SQL Server` in the search field on the initial **Connect to a database** page and
+select the `CloudSQL - SQL Server` data source. For detailed guidance, see
+[Creating a Connection](Create-Connection).
 
 ![](images/database/gcp_sqlserver/gcp-sql-server-drivers.png)
 

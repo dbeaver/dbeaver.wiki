@@ -64,12 +64,12 @@ Configure your data mapping settings and press **Next** to proceed to the next s
 
 #### Available options
 
-| Icon                                                 | Option            | Description                                                                                                                                                                                                                                                                                |
-|------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/icons/customise-button.png)     | **Customize**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                                                                                                                                                                           |
-| ![](images/icons/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                                                                                                                                                                             |
-| ![](images/icons/smart-mapping-button.png)  | **Smart mapping** | Automatically maps source tables and columns to target names and types using AI. It analyzes sample data and schema structure, then suggests how to name the new tables and columns in the target database. In the [Mapping Rules](#mapping-rules), you can choose how AI matches columns. |
-| ![](images/icons/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section.                                                                                                                                                   |
+| Icon                                       | Option            | Description                                                                                                                              |
+|--------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/icons/customise-button.png)     | **Customize**     | Opens additional settings. For details, see the [Configure](#configure) section.                                                         |
+| ![](images/icons/preview-data-button.png)  | **Preview data**  | Shows a preview of the data to be transferred.                                                                                           |
+| ![](images/icons/smart-mapping-button.png) | **Smart Mapping** | Uses AI to suggest target column data types after standard auto-mapping assigns target names and mappings.                               |
+| ![](images/icons/mapping-rules-button.png) | **Mapping Rules** | Choose how new tables and column names are transformed when transferring data. For details, see [Mapping Rules](#mapping-rules) section. |
 
 > **Note**: **Smart mapping** is available only when AI is enabled. For setup instructions,
 > see [AI Assistant setup](AI-Assistance-settings#ai-assistant-setup).
@@ -181,14 +181,15 @@ By navigating to the **Column mapping**, you can explore detailed mapping betwee
 
 ![](images/dt/dt_migration/configure-metadata-structure.png)
 
-| Element           | Description                                                                                              |
-|-------------------|----------------------------------------------------------------------------------------------------------|
-| **Source Column** | Contains names of columns existing in the selected source table.                                         |
-| **Source Type**   | Lists the data types assigned to the columns in the selected source table.                               |
-| **Target Column** | Contains names of columns in the target table where the data from the source column will be transferred. |
-| **Target Type**   | Lists the data types that will be assigned to the columns in the target table.                           |
-| **Mapping**       | Contains the list of actions to be applied to the data on data transfer.                                 |
-| **Transform**     | Displays transformations for the data in a column during the transfer.                                   |
+| Element           | Description                                                                                                                                                                                                                                                                                                   |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Source Column** | Contains names of columns existing in the selected source table.                                                                                                                                                                                                                                              |
+| **Source Type**   | Lists the data types assigned to the columns in the selected source table.                                                                                                                                                                                                                                    |
+| **Target Column** | Contains names of columns in the target table where the data from the source column will be transferred.                                                                                                                                                                                                      |
+| **Target Type**   | Lists the data types that will be assigned to the columns in the target table.                                                                                                                                                                                                                                |
+| **Collation**     | For [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server) targets, selects the collation for a new target column. Leave it empty to use the target database default. For SQL Server-to-SQL Server transfers, an empty selection preserves a valid source collation when creating the target column. |
+| **Mapping**       | Contains the list of actions to be applied to the data on data transfer.                                                                                                                                                                                                                                      |
+| **Transform**     | Displays transformations for the data in a column during the transfer.                                                                                                                                                                                                                                        |
 
 > **Important**: Data types that are supported in the source database may not be supported in the target, and vice versa.
 > To set a data type for a target column, click the cell in the **Target Type** column and choose from the dropdown list.

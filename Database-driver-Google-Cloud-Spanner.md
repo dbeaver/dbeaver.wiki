@@ -17,19 +17,14 @@
 
 This guide provides step-by-step instructions on how to set up and manage Google Cloud Spanner databases using DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `Google Cloud Spanner` option to connect to your database. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To create a connection, enter `Google Cloud Spanner` in the search field on the initial **Connect to a database** page and
+select the `Google Cloud Spanner` data source. For detailed guidance, see
+[Creating a Connection](Create-Connection).
 
 ![](images/database/spanner/google-cloud-spanner-drivers.png)
 
-<!-- PRO versions: [UE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > **Tip**: You can connect to your databases using the [Cloud Explorer](Cloud-Explorer).
-
--->
-<!-- PRO versions: [UE] end -->
 
 ## Google Spanner specialty
 

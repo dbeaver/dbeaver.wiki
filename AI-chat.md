@@ -10,6 +10,8 @@
   - [Defining the scope](#defining-the-scope)
   - [Active configuration](#active-configuration)
   - [Import files](#import-files)
+    - [Attach images](#attach-images)
+    - [Drag content into AI Chat](#drag-content-into-ai-chat)
 - [Clarifying questions](#clarifying-questions)
 - [Voice input](#voice-input)
 - [AI Chat settings](#ai-chat-settings)
@@ -131,6 +133,9 @@ To add files, do one of the following:
 - drag and drop file(s) into the AI Chat input area
 - click the **Attach a file** button (![](images/icons/attach-a-file-button.png)) in the chat input and select file(s) manually
 
+> **Tip**: You can attach regular files from the local workspace and files from **Connections** that DBeaver can read
+> directly.
+
 File handling in AI Chat is limited to the formats listed below:
 
 | Workflow              | Supported formats / drivers                                                                                                                                                                                                                |
@@ -139,6 +144,32 @@ File handling in AI Chat is limited to the formats listed below:
 | Import data from file | Supports all file [formats](Data-transfer#supported-formats) available for data import.                                                                                                                                                 |
 
 > When importing data, you can upload multiple files of the same format and import them together.
+
+#### Attach images
+
+You can attach `PNG`, `JPEG`, `GIF`, and `WebP` images in any of these ways:
+
+- Click **Attach a file**, then select the images in the **Attach files** dialog.
+- Drag the images into the prompt or chat history area.
+- Paste the images from the clipboard into the prompt.
+
+You can attach up to 10 images with a combined size of `20 MiB` per message. Attached images appear as compact previews.
+Select a preview to open the image in DBeaver. You can also remove a preview.
+
+> **Important**: Image attachments are available only when the selected AI model supports image input.
+
+<!-- PRO versions: [LE, EE, UE] -->
+> **Note**: For signed-in users, Query Manager stores image attachments with AI Chat history and reloads them when you
+> reopen the history.
+
+#### Drag content into AI Chat
+
+The result depends on where you drop the content:
+
+- Drop text into the prompt to insert it at the cursor. Supported files and images are attached. Dragging a database object
+  from **Connections** inserts its name at the cursor.
+- Drop files or images into the chat history area to attach them. Dropping a supported database object from
+  **Connections** runs **Describe database object** and starts a request to describe it.
 
 ## Clarifying questions
 

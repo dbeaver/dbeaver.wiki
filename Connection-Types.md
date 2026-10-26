@@ -107,6 +107,8 @@ and [edit](#edit-connection-type) or [delete](#delete-connection-type) existing 
 > 
 > ![](images/ug/Confirm-query-execution-dialog.png)
 
+> For information on managing other connection confirmations, see [Configurable confirmations](Configure-Confirmations).
+
 ### Connection types preferences
 
 To configure connection type preferences:

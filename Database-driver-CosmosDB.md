@@ -12,8 +12,9 @@
 
 DBeaver offers extensive support for Cosmos DB, a globally distributed, multimodel database service provided by Microsoft Azure.
 
-Before you start, you must create a connection in DBeaver and select Cosmos DB. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
+To connect to Cosmos DB, enter **Cosmos DB** in the search field on the initial **Connect to a database** page, then
+select the **Cosmos DB** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 Cosmos DB is similar to MongoDB in many ways, and DBeaver's support for Cosmos DB includes collections browsing, data
 viewing, and SQL queries execution. For a detailed guide, refer to the [MongoDB article](MongoDB).

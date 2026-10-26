@@ -10,9 +10,6 @@
 Data read actions let you quickly inspect parts of your database. These actions are read-only and safe to use in any
 environment.
 
-> By default, DBeaver sends only table and column names to the AI provider. No other metadata is shared unless
-> you enable the data read actions.
-
 ![](images/ai/ai-functions-metadata-read.png)
 
 To use the actions:
@@ -23,7 +20,7 @@ To use the actions:
     > **Note**: To use an action, open the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools-and-mcp), select
     > **DBeaver Internal** in the tools list, and make sure the **Data read** category is checked.
 
-3. AI reads your request and uses a small sample of rows to better understand the table structure and return a more accurate answer.
+3. DBeaver reads a small sample of rows only when AI invokes the enabled **Read table sample rows** tool.
 
 > **Tip**: Set a [scope](AI-chat#defining-the-scope) if you want AI to focus on a specific object.
 

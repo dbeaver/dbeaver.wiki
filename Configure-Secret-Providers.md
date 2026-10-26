@@ -80,14 +80,9 @@ Before configuring a secret provider in DBeaver, ensure that:
 
 2. Click **OK** and **Apply and Close** to save the configuration.
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > **Tip**: Select **Cloud Integration** to use an [Azure Cloud](Azure-Cloud-Explorer) configuration. Choose an
 > existing configuration or set up a new one, then enter the vault name.
-
--->
-<!-- PRO versions: [UE, TE] end -->
 ### Google Cloud Secret Manager
 
 ![](images/ug/secret-manager/gcp-secrets-example.png)

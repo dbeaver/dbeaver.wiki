@@ -16,14 +16,12 @@
 
 This guide provides instructions on how to set up and use MySQL with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select MySQL. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
+To connect to MySQL, enter **MySQL** in the search field on the initial **Connect to a database** page, then select the
+**MySQL** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
-DBeaver interacts with the MySQL server using a specific driver. It supports all versions of MySQL, but the correct
-driver must be selected: use MySQL (old) for versions 4.x and earlier, MySQL 5 for 5.x versions, and MySQL for version 8
-and later. DBeaver also supports MySQL extensions such as NDB Cluster, OceanBase, and TiDB. For Google Cloud SQL,
-there is a dedicated Google Cloud SQL (MySQL) driver that supports MySQL version 8 and later. You must select the
-appropriate driver in the **Connect to a database** window for these extensions.
+DBeaver also supports MySQL extensions such as NDB Cluster, OceanBase, and TiDB. For Google Cloud SQL, use the
+dedicated **Google Cloud SQL (MySQL)** data source, which supports MySQL version 8 and later.
 
 ![](images/database/mysql/mysql-drivers.png)
 

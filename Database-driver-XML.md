@@ -20,20 +20,16 @@ filters, sorting, and other operations, even combining data from multiple files.
 > **Important**: When using the **XML** driver, all connected **XML** files are read-only. To make changes,
 > you need to update the original files outside DBeaver.
 
-Before you start, you need to create a connection in DBeaver and select the appropriate **XML** driver. If you
-haven’t done this, see our [Database Connection](Create-Connection) article.
+To work with XML files, enter **XML** in the search field on the initial **Connect to a database** page, then select the
+**XML** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 ![](images/database/xml/xml-drivers.png)
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
-<!--
-
+<!-- PRO versions: [LE, EE, UE] -->
 > **Tip**: DBeaver can create a connection directly from [AI Chat](AI-chat#import-files).  
 > 
 > Upload one or more **XML** files in AI Chat and click **Open as table**.
-
--->
-<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 <!-- PRO versions: [UE, TE] start -->
 <!--

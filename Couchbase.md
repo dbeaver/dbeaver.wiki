@@ -20,12 +20,9 @@
 
 This guide provides instructions on how to set up and use Couchbase with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select `Couchbase`. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
-
-DBeaver interacts with the Couchbase server using a specific driver. It supports all versions of Couchbase, but the correct
-driver must be selected: use `Couchbase` for versions 4.x and earlier, and `Couchbase 5+` for version 5
-and later. 
+To connect to Couchbase, enter **Couchbase** in the search field on the initial **Connect to a database** page, then
+select the **Couchbase** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 ![](images/database/couchbase/couchbase-drivers.png)
 

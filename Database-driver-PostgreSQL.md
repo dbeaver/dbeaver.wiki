@@ -20,15 +20,15 @@ DBeaver offers extensive support for PostgreSQL, but it might not cover all poss
 missing a feature you need, please submit a request through our [GitHub page](https://github.com/dbeaver/dbeaver/issues/new/choose).
 If you are a developer, you have the option to  enhance DBeaver's capabilities by contributing your own code. 
 
-Before you start, you must create a connection in DBeaver and select PostgreSQL. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
-
-DBeaver interacts with the PostgreSQL server using a specific driver, it supports all versions of PostgreSQL, but the
-correct driver must be selected: use **PostgreSQL (old)** for versions below 8.x and **PostgreSQL** for newer versions.
-DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL for PostgreSQL** and
-**Fujitsu Enterprise Postgres**. You must select the appropriate driver in the **Connect to a database** window for these extensions.
+To connect to PostgreSQL, enter **PostgreSQL** in the search field on the **Connect to a database** page, then select
+**PostgreSQL** as the data source type. On the next page, select **PostgreSQL (old)** for versions
+below 8.x or **PostgreSQL** for newer versions. For more information, see our
+[Database Connection](Create-Connection) article.
 
 ![](images/database/postgresql/postgre-drivers.png)
+
+DBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud SQL for PostgreSQL** and
+**Fujitsu Enterprise Postgres**.
 
 ## Setting Up
 

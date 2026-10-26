@@ -18,21 +18,15 @@
 This documentation outlines the process of configuring and using AWS Timestream with DBeaver. For more information, visit the
 official [AWS Timestream website](https://aws.amazon.com/timestream/).
 
-To manage databases using AWS Timestream in DBeaver, establishing a connection is essential. This is done by selecting
-the `Timestream` option in the database connection settings of DBeaver. For those new to this process,
-our [Creating a Connection](Create-Connection) article provides detailed guidance.
+To create a connection, enter `Timestream` in the search field on the initial **Connect to a database** page and select the
+`Timestream` data source. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/timestream/timestream-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > DBeaver can connect to the AWS Timestream databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 > 
 > ![](images/ug/cloud-explorer/aws-cloud-services.png)
-
--->
-<!-- PRO versions: [UE, TE] end -->
 
 ## Timestream specialty
 

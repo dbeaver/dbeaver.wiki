@@ -16,12 +16,9 @@
 
 This guide provides instructions on how to set up and use Trino with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select Trino. If you haven’t done this yet, see
-our [Database Connection](Create-Connection) article.
-
-DBeaver connects to Trino using a dedicated JDBC driver. It supports all modern Trino versions. If you’re working with older
-Presto (PrestoSQL) setups, you can also use the **Presto** driver. For newer deployments, use the **Trino** driver for
-better compatibility and feature support.
+To connect to Trino, enter **Trino** in the search field on the initial **Connect to a database** page, then select the
+**Trino** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 ![](images/database/trino/trino-drivers.png)
 

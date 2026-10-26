@@ -102,15 +102,10 @@ them.
 
 2. Click **Proceed** to generate the diff report
 
-<!-- PRO versions: [UE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > **Tip**: You can export the results of a Schema Compare operation to a remote file system
 > via [Cloud Storage](Cloud-Storage) using the **Browser remote file system**
 > button ![](images/icons/browser-remote-file-system-button.png).
-
--->
-<!-- PRO versions: [UE] end -->
 
 ### Results view
 

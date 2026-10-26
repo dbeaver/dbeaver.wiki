@@ -34,6 +34,8 @@ nav:
       - Toolbar customization: Toolbar-Customization.md
       - Database object editor: Database-Object-Editor.md
       - Reset UI settings: Reset-UI-settings.md
+      - Configure confirmations: Configure-Confirmations.md
+      - Pre-configured variables: Pre-configured-Variables.md
       - Shortcuts: Shortcuts.md
   - Security:
       - Security in DBeaver PRO: Security-in-DBeaver-PRO.md
@@ -353,7 +355,6 @@ nav:
         - Connection types reference: Connection-Types-Reference.md
         - Bootstrap settings reference: Bootstrap-Settings-Reference.md
       - Pre-configured database connections: Admin-Manage-Connections.md
-      - Pre-configured variables: Pre-configured-Variables.md
       - How to set a variable if dbeaver.ini is read only: How-to-set-a-variable-if-dbeaver-ini-is-read-only.md
       - Command line: Command-Line.md
       - Error log: Log-files.md

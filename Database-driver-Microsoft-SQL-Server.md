@@ -16,15 +16,14 @@
 
 This guide provides instructions on how to set up and use SQL Server with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select SQL Server. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
-
-DBeaver interacts with the SQL Server using a specific driver, it supports all versions of SQL Server, but the
-correct driver must be selected: use **SQL Server (Old driver, jTDS)** for versions below 2012 and **SQL Server** for newer versions.
-DBeaver also supports SQL Server extensions such as **Azure SQL Server**, **Babelfish via TDS** and **Google Cloud Platform SQL Server**.
-You must select the appropriate driver in the **Connect to a database** window for these extensions. 
+To connect to SQL Server, enter **SQL Server** in the search field on the **Connect to a database** page, then select
+**SQL Server** as the data source type. On the next page, select **SQL Server (Old driver, jTDS)**
+for versions below 2012 or **SQL Server** for newer versions. For more information, see our
+[Database Connection](Create-Connection) article.
 
 ![](images/database/sqlserver/sql-server-drivers.png)
+
+DBeaver also supports SQL Server extensions such as **Azure SQL Server**, **Babelfish via TDS** and **Google Cloud Platform SQL Server**.
 
 ## Setting Up
 

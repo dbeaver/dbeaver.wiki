@@ -17,22 +17,16 @@
 
 This guide shows how to connect Azure Cosmos DB for NoSQL in DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `Azure Cosmos DB for NoSQL` option to connect to the Azure Cosmos DB for NoSQL database. If you have not
-yet created a connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article
-for guidance.
+To create a connection, enter `Azure Cosmos DB for NoSQL` in the search field on the initial **Connect to a database** page
+and select the `Azure Cosmos DB for NoSQL` data source. For detailed guidance, see
+[Creating a Connection](Create-Connection).
 
 ![](images/database/cosmosdb/cosmosdb-for-nosql-driver.png)
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 
 > DBeaver can connect to the Azure Cosmos DB for NoSQL databases using the [Cloud Explorer](AWS-Cloud-Explorer).
 
-
--->
-<!-- PRO versions: [UE, TE] end -->
 
 ## Azure Cosmos DB for NoSQL specialty
 

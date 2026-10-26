@@ -57,6 +57,8 @@ The SQL Editor contains the Script panel, the Toolbar, and the Result panel.
 > **Tip**: You can open the SQL editor preferences by pressing <kbd>Alt+Enter</kbd> or right-click and navigate to
 **Preferences**.
 
+For information on configurable prompts for SQL Editor actions, see [Configurable confirmations](Configure-Confirmations).
+
 ### Script panel
 
 The Script Panel is the primary area where you can write, edit, and manage your SQL scripts. It provides basic text

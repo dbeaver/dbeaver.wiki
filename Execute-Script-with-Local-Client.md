@@ -22,14 +22,9 @@ Make sure the local client is installed and configured. If DBeaver can't find it
 
 DBeaver runs the script against the database and shows the output in the task log.
 
-<!-- PRO versions: [UE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > **Tip**: In the file field, you can pick a file from a local directory or use the **Browser remote file system**
 > button ![](images/icons/browser-remote-file-system-button.png) to select one from a remote file system.
-
--->
-<!-- PRO versions: [UE] end -->
 
 ## Run a script with Oracle SQL Plus
 

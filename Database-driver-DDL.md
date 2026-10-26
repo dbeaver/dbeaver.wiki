@@ -15,8 +15,9 @@
 The **DDL** driver creates a virtual database structure from SQL files. Use it to review a database design and browse its
 structure without connecting to the real database described by the files.
 
-Before you start, create a connection in DBeaver and select the **DDL** driver. If you haven’t done this, see our
-[Database Connection](Create-Connection) article.
+To create a virtual database structure from SQL files, enter **DDL** in the search field on the initial
+**Connect to a database** page, then select the **DDL** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 ![](images/database/ddl/ddl-driver.png)
 

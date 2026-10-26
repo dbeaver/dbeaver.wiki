@@ -20,8 +20,9 @@
 
 This guide provides instructions on how to set up and use SQLite with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select SQLite. If you have not done this, please refer to
-our [Database Connection](Create-Connection) article.
+To connect to SQLite, enter **SQLite** in the search field on the initial **Connect to a database** page, then select the
+**SQLite** data source. For information on creating a connection, see
+[Database Connection](Create-Connection).
 
 DBeaver interacts with the SQLite server using a specific driver, supporting all versions of SQLite. DBeaver also supports
 SQLite extensions such as SQLite Crypt (Cipher).

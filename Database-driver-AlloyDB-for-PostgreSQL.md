@@ -22,9 +22,8 @@ scalability, and high availability, making it an ideal choice for critical busin
 
 For more detailed information, visit [Google AlloyDB](https://cloud.google.com/alloydb?hl=en) webpage.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `AlloyDB` option to connect to the AlloyDB database. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To create a connection, enter `AlloyDB` in the search field on the initial **Connect to a database** page and select the
+`AlloyDB` data source. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/alloydb/alloydb-drivers.png)
 

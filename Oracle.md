@@ -16,13 +16,13 @@
 
 This guide provides instructions for setting up and using Oracle with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select Oracle. If you haven't done this, please refer to
-our [Database Connection](Create-Connection) article.
+To connect to Oracle, enter **Oracle** in the search field on the initial **Connect to a database** page, then select the
+**Oracle** data source. On the next page, select **Oracle (Legacy)** for versions `8.x`,
+`9.x`, and `10.x` or **Oracle** for version `11` and later. For information on creating a connection, see [Database
+Connection](Create-Connection).
 
-DBeaver interacts with the Oracle server using a specific driver. It supports all versions of Oracle, but the correct
-driver must be selected: use 'Oracle (Legacy)' for versions `8.x`, `9.x`, `10.x` and 'Oracle' for version `11` and
-later. It also supports Oracle cloud database extensions such as Oracle Cloud JSON and Oracle NetSuite, both of which
-can be connected through [Cloud Explorer](Cloud-Explorer).
+DBeaver also supports Oracle cloud database extensions such as Oracle Cloud JSON and Oracle NetSuite, both of
+which can be connected through [Cloud Explorer](Cloud-Explorer).
 
 ![](images/database/oracle/oracle-driver.png)
 
@@ -65,7 +65,7 @@ Correctly configuring your connection ensures seamless interaction between DBeav
     | **NLS Timestamp Format**                     | Specify NLS Timestamp format. The default value of the `NLS_TIMESTAMP_FORMAT` parameter is determined by the `TERRITORY` parameter.                                                                                                      |
     | **Length semantics**                         | specify the length semantics for `VARCHAR2` and `CHAR` table columns, user-defined object attributes, and PL/SQL variables in database objects created in the session. The length semantics can be specified as either `BYTE` or `CHAR`. |
     | **Currency symbol**                          | Specify the Currency symbol.You can find out which currency symbol your current session uses by querying the `V$NLS_PARAMETERS` view.                                                                                                    |
-    | **Show only connected user schema**          | Show only a scheme of a connected user in the [Connections](Database-Navigator).                                                                                                                                               |
+    | **Show only connected user schema**          | Show only a scheme of a connected user in the [Connections](Database-Navigator).                                                                                                                                                      |
     | **Hide empty schemas**                       | Check existence of objects within schema and do not show empty schemas in tree. Enabled by default but it may cause performance problems on databases with very big number of objects.                                                   |
     | **Always show `DBA` objects**                | Always shows DBA-related metadata objects in tree even if user do not has `DBA` role.                                                                                                                                                    |
     | **Always use `DBA_*` views**                 | Use `DBA_*` views instead of `ALL_*` views wherever it is possible                                                                                                                                                                       |
@@ -213,4 +213,3 @@ Additional features compatible with Oracle, but not exclusive to it:
 | Schema Management   | [Schema Compare ](Schema-compare)            |
 | Data Visualization  | [GIS Guide](Working-with-Spatial-GIS-data)   |
 |                     | [ERD Guide](ER-Diagrams)                     |
-

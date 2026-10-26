@@ -22,20 +22,15 @@
 This documentation outlines how to configure and use **Aurora DSQL** with DBeaver. For information on the
 service itself, see the official [Amazon Aurora DSQL documentation](https://docs.aws.amazon.com/aurora-dsql/).
 
-To get started, select the `Aurora DSQL` driver when creating a new connection. For step-by-step instructions, see
-[Creating a Connection](Create-Connection).
+To create a connection, enter `Aurora DSQL` in the search field on the initial **Connect to a database** page and select
+the `Aurora DSQL` data source. For step-by-step instructions, see [Creating a Connection](Create-Connection).
 
 ![](images/database/aurora-dsql/aurora-dsql-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > DBeaver can connect to Aurora DSQL using the [Cloud Explorer](AWS-Cloud-Explorer).
 > 
 > ![](images/ug/cloud-explorer/aws-cloud-services.png)
-
--->
-<!-- PRO versions: [UE, TE] end -->
 
 ## Aurora DSQL specifics
 

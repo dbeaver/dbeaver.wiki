@@ -17,8 +17,9 @@
 
 This guide provides instructions on how to set up and use Yellowbrick with DBeaver.
 
-Before you start, you must start creating a connection in DBeaver and select Yellowbrick. If you haven’t done
-this yet, see our [Create Connection](Create-Connection) article.
+To connect to Yellowbrick, enter **Yellowbrick** in the search field on the initial **Connect to a database** page, then
+select the **Yellowbrick** data source. For information on creating a connection,
+see [Create Connection](Create-Connection).
 
 ![](images/database/yellowbrick/yellowbrick-driver.png)
 

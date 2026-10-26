@@ -17,13 +17,10 @@
 
 This guide provides instructions on how to set up and use Apache Hive with DBeaver.
 
-Before you start, you must create a connection in DBeaver and select Hive. If you have not done this, please
-refer to our [Database Connection](Create-Connection) article.
-
-DBeaver interacts with the Hive server using a specific driver. It supports all versions of Hive, but the
-correct driver must be selected: use `Hive 2` for versions 2.x and earlier, and `Hive 4` for version 4 and later. 
-DBeaver also supports Hive extensions such as Kyuubi and Spark, depending on your environment 
-configuration. You must select the appropriate driver in the **Connect to a database** window for these extensions.
+To connect to Hive, enter **Hive** in the search field on the **Connect to a database** page, then select **Hive** as the
+data source type. On the next page, select **Hive 2** for Hive 2.x and earlier or **Hive 4**
+for Hive 4 and later. DBeaver also supports Hive extensions such as Kyuubi and Spark, depending on your
+environment configuration. For more information, see our [Database Connection](Create-Connection) article.
 
 ![](images/database/hive/hive-drivers.png)
 

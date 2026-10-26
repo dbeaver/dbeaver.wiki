@@ -22,20 +22,17 @@ operations, even combining data from multiple files.
 > **Important**: When using the **CSV Pro** driver, all connected CSV files are read-only. To make changes, you need
 > to update the original files outside DBeaver.
 
-Before you start, you need to create a connection in DBeaver and select the **CSV Pro** driver. If you haven’t done
-this, see our [Database Connection](Create-Connection) article.
+To work with CSV files, enter **CSV** in the search field on the initial **Connect to a database** page, then select the
+**CSV** data source. On the next page, select **CSV Pro** as the primary driver. Community
+Edition also provides **CSV Basic**, which supports only simple operations. For information on creating a connection,
+see [Database Connection](Create-Connection).
 
 ![](images/database/csv/csv-drivers.png)
 
-<!-- PRO versions: [LE, EE, UE, TE] start -->
-<!--
-
+<!-- PRO versions: [LE, EE, UE] -->
 > **Tip**: DBeaver can create a connection directly from [AI Chat](AI-chat#import-files).  
 > 
 > Upload one or more **CSV** files in AI Chat and click **Open as table**.
-
--->
-<!-- PRO versions: [LE, EE, UE, TE] end -->
 
 <!-- PRO versions: [UE, TE] start -->
 <!--

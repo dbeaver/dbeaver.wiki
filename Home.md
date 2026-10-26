@@ -51,6 +51,7 @@ Focused on usability, DBeaver offers:
   - [Toolbar customization](Toolbar-Customization)
   - [Database Object Editor](Database-Object-Editor)
   - [Reset UI settings](Reset-UI-settings)
+  - [Configure confirmations](Configure-Confirmations)
   - [Shortcuts](Shortcuts)
 - ## Security
   - [Security in DBeaver PRO](Security-in-DBeaver-PRO) ![](images/commercial.png 'Available only in PRO')

@@ -17,9 +17,8 @@
 
 This guide provides instructions on how to set up and use Databricks with DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `Databricks` option to connect to the Databricks database. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To create a connection, enter `Databricks` in the search field on the initial **Connect to a database** page and select the
+`Databricks` data source. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/databricks/databricks-drivers.png)
 

@@ -8,6 +8,7 @@
   - [Switch workspace](#switch-workspace)
   - [Copy settings](#copy-settings)
 - [Custom location](#custom-location)
+  - [Use environment variables](#use-environment-variables)
 - [Old default workspace location](#old-default-workspace-location)
 - [Ancient default workspace location](#ancient-default-workspace-location)
 - [Migrating workspace](#migrating-workspace)
@@ -57,6 +58,18 @@ When switching, you can copy settings to the new workspace:
 
 You can specify a custom workspace location by passing parameter `-data <path>` in the command line. `<path>` can be an
 absolute or relative directory path.
+
+### Use environment variables
+
+You can use environment variables to set custom locations:
+
+- `DBEAVER_WORKSPACE` sets the workspace path to its non-empty value. If the variable is unset or empty, DBeaver uses the
+  default workspace location.
+- `DBEAVER_DATA` sets the `DBeaverData` folder location. For a non-empty value, DBeaver uses the `DBeaverData` folder at
+  that location. If the variable is unset or empty, DBeaver uses the default location for your operating system.
+
+When both variables are set, `DBEAVER_WORKSPACE` sets the workspace path, and `DBEAVER_DATA` sets the `DBeaverData` folder
+location.
 
 ## Old default workspace location
 

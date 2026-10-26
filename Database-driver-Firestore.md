@@ -18,19 +18,13 @@
 
 This guide provides instructions on how to set up and use Firestore with DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `Firestore` option to connect to the Firestore database. If you have not yet created a
-connection in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To connect to Firestore, enter Firestore in the search field on the **Connect to a database** page, then select Firestore
+as the data source type. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/firestore/firestore-drivers.png)
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > DBeaver can connect to the Firestore databases using the [Cloud Explorer](AWS-Cloud-Explorer).
-
--->
-<!-- PRO versions: [UE, TE] end -->
 
 ## Firestore specialty
 

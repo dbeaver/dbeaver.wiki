@@ -21,9 +21,8 @@ by [Google Cloud](https://cloud.google.com/sql/mysql?hl=en), offering the robust
 benefits of cloud hosting. This guide is designed to assist in the setup and management of Google Cloud SQL for MySQL
 databases using DBeaver.
 
-Before you can start managing your database, it's essential to establish a connection in DBeaver. This involves
-selecting the `CloudSQL - MySQL` option to connect to the Google Cloud SQL service. If you have not yet created a connection
-in DBeaver, please refer to our [Creating a Connection](Create-Connection) article for guidance.
+To create a connection, enter `CloudSQL - MySQL` in the search field on the initial **Connect to a database** page and
+select the `CloudSQL - MySQL` data source. For detailed guidance, see [Creating a Connection](Create-Connection).
 
 ![](images/database/gcp_mysql/gcp-mysql-drivers.png)
 
