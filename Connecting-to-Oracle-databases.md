@@ -2,133 +2,216 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Configuration types](#configuration-types)
-  - [Basic connections](#basic-connections)
-  - [TNS](#tns)
-  - [Custom URL](#custom-url)
-- [Authentication](#authentication)
-  - [Database](#database)
+- [Oracle connection types](#oracle-connection-types)
+  - [Basic connection type](#basic-connection-type)
+  - [TNS connection type](#tns-connection-type)
+  - [Custom connection type](#custom-connection-type)
+    - [Connect to Oracle Autonomous Database with a Custom URL](#connect-to-oracle-autonomous-database-with-a-custom-url)
+- [Choose an authentication method](#choose-an-authentication-method)
+  - [Username/password](#username/password)
   - [OS authentication](#os-authentication)
-- [Oracle Cloud connections](#oracle-cloud-connections)
-  - [Plain URL connection](#plain-url-connection)
-  - [Oracle Wallet connection](#oracle-wallet-connection)
 <!-- END doctoc -->
 
 
-There are several ways to configure a database connection and several ways to perform an authentication.
+Configure an Oracle connection with Basic, Transparent Network Substrate (TNS), or Custom settings. Then choose the
+authentication method required by your environment.
 
-![](images/database/oracle/oracle-connection-main.png)
+![](images/database/oracle/oracle-connection-main.png#generic-only)
+<!--![](images/database/oracle/oracle-connection-main-team-edition-tab.png#team-edition-only)-->
 
-## Configuration types
+## Oracle connection types
 
-### Basic connections
+Use this section to configure how DBeaver connects to Oracle. Follow the procedure for your connection method.
 
-Host/port based configuration
+### Basic connection type
 
- Parameter   | Description                                                                                                       | Example        
--------------|-------------------------------------------------------------------------------------------------------------------|----------------
- Host        | Server host name                                                                                                  | 192.168.1.25   
- Post number | Server listener port                                                                                              | 1521 (default) 
- Database    | Service or SID name                                                                                               | ORCL           
- Service/SID | It depends on the server configuration.<br/>SID must be selected for some servers and the Service Name for others | SID            
+Use **Basic** to connect directly to an Oracle host.
 
-### TNS
+1. Select **Basic** in the connection settings.
+2. Enter **Host**, **Port**, and **Database**, then select **Service/SID**.
 
-TNS configuration is the simplest, but it requires you to have the `tnsnames.ora` file somewhere on your disk.
-tnsnames.ora contains information about all accessible Oracle server connections.
-DBeaver can determine the default location of this file, but sometimes you will need to manually specify it.
+   | Parameter          | Description                                                                                                       | Example        |
+   |--------------------|-------------------------------------------------------------------------------------------------------------------|----------------|
+   | **Host**           | Server host name                                                                                                  | `192.168.1.25` |
+   | **Port**           | Server listener port                                                                                              | `1521`         |
+   | **Database**       | Service or system identifier (SID) name                                                                           | `ORCL`         |
+   | **Service/SID**    | Database identifier type required by the server                                                                   | `SID`          |
+   | **Authentication** | Authentication method for the connection; see [Choose an authentication method](#choose-an-authentication-method) |                |
 
- Parameter      | Description                                                                                                               | Example                 
-----------------|---------------------------------------------------------------------------------------------------------------------------|-------------------------
- Network Alias  | Name of configuration from tnsnames.ora                                                                                   | ORCL1                   
- TNS names path | Path to `tnsnames.ora` file.<br/> By default, it is got from the TNS_ADMIN environment variable or from Windows' registry | c:\oracle\network\admin 
+For a service, DBeaver uses `jdbc:oracle:thin:@//host:port/service`. For a SID, it uses
+`jdbc:oracle:thin:@host:port:SID`.
 
-### Custom URL
+### TNS connection type
 
-For a more sophisticated configuration, you can specify the full JDBC URL manually (
-see [Data Sources and URLs](https://docs.oracle.com/database/121/JJDBC/urls.htm#JJDBC28270)).
+Use **TNS** when you have a `tnsnames.ora` file that defines Oracle network aliases.
 
-Sample URL (Oracle Cloud):  
-`jdbc:oracle:thin:@(description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.us-ashburn-1.oraclecloud.com))(connect_data=(service_name=xxxxxxxxxxxxxxxxx_high.adb.oraclecloud.com))(security=(ssl_server_cert_dn="CN=adwc.uscom-east-1.oraclecloud.com, OU=Oracle BMCS US, O=Oracle Corporation, L=Redwood City, ST=California, C=US")))`
+1. Select **TNS** in the connection settings.
+2. Configure the TNS settings.
 
-## Authentication
+   | Parameter          | Description                                                                                                       |
+   |--------------------|-------------------------------------------------------------------------------------------------------------------|
+   | **TNS names path** | Path to `tnsnames.ora`; DBeaver loads the available aliases from this file                               |
+   | **Network Alias**  | Alias that identifies the database connection                                                                     |
+   | **Authentication** | Authentication method for the connection; see [Choose an authentication method](#choose-an-authentication-method) |
 
-### Database
+DBeaver can detect the default `tnsnames.ora` location. You can also specify the path manually.
 
- Parameter     | Description                                                                                     | Example 
----------------|-------------------------------------------------------------------------------------------------|---------
- User name     | Database user name                                                                              | SYS     
- Password      | Database user password                                                                          |
- Role          | Role for connection.<br/>Roles SYSDBA and SYSOPER are needed for some administrative operations | Normal  
- Save password | Saves the user/password information in the local DBeaver configuration                          | SID     
+### Custom connection type
 
-### OS authentication
+Use **Custom** when you need to provide the complete Java Database Connectivity (JDBC) URL.
 
-The Oracle driver gets user information from the current OS user.  
-You do not need to explicitly specify any credentials.
+1. Select **Custom** in the connection settings.
+2. Configure the Custom settings.
+
+   | Parameter             | Description                                                                                                       |
+   |-----------------------|-------------------------------------------------------------------------------------------------------------------|
+   | **JDBC URL Template** | Complete JDBC URL for the connection                                                                              |
+   | **Authentication**    | Authentication method for the connection; see [Choose an authentication method](#choose-an-authentication-method) |
+
+#### Connect to Oracle Autonomous Database with a Custom URL
+
+Use this workflow to connect to Oracle Autonomous AI Database Serverless with JDBC Thin TLS without a wallet.
+
+1. Configure network access for the database endpoint. You can allow secure access from everywhere, use access control
+   rules for IP addresses or CIDR blocks, configure VCN rules, or use a private endpoint. For information on access
+   control rules, see [Configure access control lists](https://docs.oracle.com/en-us/iaas/autonomous-database-serverless/doc/access-control-rules-autonomous.html).
+2. In the Oracle Cloud console, open **Database connection -> TLS Authentication -> TLS**, and copy the connection
+   string.
+3. In DBeaver, select **Custom**, and enter the complete connection string in **JDBC URL Template**.
+
+For information on this connection method, see
+[Connect JDBC Thin with TLS authentication without a wallet](https://docs.oracle.com/en-us/iaas/autonomous-database-serverless/doc/connect-jdbc-thin-tls.html).
+For an overview of JDBC Thin connection options, see
+[Connect with JDBC Thin](https://docs.oracle.com/en-us/iaas/autonomous-database-serverless/doc/connect-jdbc-thin.html).
+
+> **Example**: 
+> Oracle Cloud URL:
+> 
+> `jdbc:oracle:thin:@(description=(retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.us-ashburn-1.oraclecloud.com))(connect_data=(service_name=xxxxxxxxxxxxxxxxx_high.adb.us-ashburn-1.oraclecloud.com))(security=(ssl_server_cert_dn="CN=adwc.uscom-east-1.oraclecloud.com, OU=Oracle BMCS US, O=Oracle Corporation, L=Redwood City, ST=California, C=US")))`
+
+<div></div>
+
+
+> For information on connections that use the Oracle Call Interface (OCI) driver,
+> see [Connect with the JDBC OCI driver](Connecting-to-Oracle-Database-using-JDBC-OCI-driver).
+
 <!-- PRO versions: [LE, EE, UE] start -->
 <!--
 
-### Oracle Wallet
 
-A more secure way to connect is to use the Oracle Wallet. Wallet is a directory with security keys and some other
-optional connection information.
-Wallets are usually distributed as ZIP archives. You need to extract the ZIP archive to a folder on a disk and specify
-this folder in the `Wallet location` field.
+### LDAP connection type
 
-Wallet may contain information about a database user. This, however, is optional. You will sometimes need to specify the
-user too.
+Use the LDAP connection type to connect to Oracle through a manually configured LDAP directory entry. DBeaver
+uses the entry to retrieve the Oracle connection descriptor.
 
-Wallet may also contain a TNS configuration. If it does, you can use the TNS connection configuration easily by setting
-the `TNS path` to the same value as the `Wallet location`.
+To configure an LDAP connection:
 
- Parameter                 | Description                                         | Example                          
----------------------------|-----------------------------------------------------|----------------------------------
- User name, Password, Role | See <a href="#database">Database authentication</a> |
- Wallet location           | Oracle wallet directory                             | C:\oracle\network\wallet\example 
- Wallet password           | Optional. Some wallets are password-protected       
+1. Select **LDAP** as the connection type.
+2. Enter the directory and authentication settings in the following table:
 
-### Kerberos
+   | Parameter                              | Description                                               |
+   |----------------------------------------|-----------------------------------------------------------|
+   | **LDAP server**                        | Required LDAP server host name                            |
+   | **Port**                               | LDAP server port, default `389`                           |
+   | **Network Service Alias**              | Required Oracle service alias stored in LDAP              |
+   | **Oracle context**                     | Required LDAP context containing the Oracle service entry |
+   | **LDAP principal**                     | Optional LDAP directory principal                         |
+   | **LDAP password**                      | Optional password for the LDAP principal                  |
+   | **Database authentication (optional)** | Optional Oracle database credentials and wallet settings  |
+   | **Username**                           | Optional Oracle database username                         |
+   | **Role**                               | Optional database role: `Normal`, `SYSDBA`, or `SYSOPER`  |
+   | **Password**                           | Optional Oracle database user password                    |
+   | **Save password**                      | Option to save the database password                      |
+   | **Wallet location**                    | Optional Oracle wallet directory                          |
+   | **Wallet password**                    | Optional Oracle wallet password                           |
 
-Kerberos is the most complicated authentication in Oracle.
+3. DBeaver automatically retrieves the Oracle connection details from LDAP.
 
- Parameter     | Description                           | Example              
----------------|---------------------------------------|----------------------
- Username      | Database user name                    | c##testuser          
- Kerberos user | Kerberos / Active directory user name | testuser@THE-REALM   
- Realm         | Kerberos realm                        | THE-REALM            
- KDC server    | KDC server address                    | krb5.your-domain.com 
- Password      | Kerberos user password                |
+#### Authenticate with Microsoft Entra ID
 
-### Microsoft Entra ID
+When the LDAP configuration uses Microsoft Entra ID interactive authentication, DBeaver opens the Entra settings
+and automatically fills **Tenant ID**, **Client ID**, and **Scope**. Review the populated settings, and continue
+authentication.
 
-For Microsoft Entra ID authentication, see [Authentication - Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
+##### Troubleshoot LDAP and Microsoft Entra ID
+
+- **`Can not extract wallet archive`**: The wallet archive is invalid, can't be extracted, or can't be stored. Select a
+  valid wallet archive and verify that DBeaver can write to its credential or certificate storage location.
+- **Can't continue from the Microsoft Entra ID settings**: **Tenant ID** or **Client ID** is empty, or **Client secret**
+  is empty when Client secret authentication is selected. Enter **Tenant ID** and **Client ID**, and also **Client
+  secret** when using Client secret authentication.
 
 
 -->
 <!-- PRO versions: [LE, EE, UE] end -->
 
-## Oracle Cloud connections
+## Choose an authentication method
 
-DBeaver supports Oracle Cloud Autonomous databases connectivity.  
-There are two ways to authenticate:
+### Username/password
 
-### Plain URL connection
+Enter the Oracle database credentials and role.
 
-- To use a plain URL connection you must enable the `Access control list` for the Oracle autonomous database.
-- Then add your IP address to the IP list.
-- Use the Custom connection configuration (<a href="#custom">URL</a>). You can copy the URL from the Oracle Cloud
-  database page (link "DB Connection").
+| Parameter         | Description                                                       | Example  |
+|-------------------|-------------------------------------------------------------------|----------|
+| **User name**     | Database user name                                                | `SYS`    |
+| **Password**      | Database user password                                            |          |
+| **Role**          | Connection role, such as Normal, SYSDBA, or SYSOPER               | `Normal` |
+| **Save password** | Saves the credentials in the local DBeaver configuration |          |
 
-### Oracle Wallet connection
+### OS authentication
 
-It is the default authentication type for the Oracle Cloud.
+Configure Oracle and Oracle Client before selecting OS authentication in DBeaver.
 
-- Download Wallet from the Oracle Cloud website
-- Expand the wallet archive to a folder
-- Set <a href="#tns">TNS</a> configuration type
-- Set the `TNS path` to the wallet location directory
-- Choose the proper `Network Alias` from the drop-down menu
-- Set `Authentication` to the Oracle Wallet
-- Set the database username and password (you can get them from the Oracle Cloud database information page)
-- Set the `Wallet location` to the wallet location directory
+1. Create or map the OS account to an externally identified Oracle database user. Oracle prepends the
+   `OS_AUTHENT_PREFIX` value to the OS username during mapping. For information on configuring users and name mapping,
+   see [Operating System Authentication of Users](https://docs.oracle.com/en/database/oracle/oracle-database/19/dbseg/operating-system-authentication.html).
+2. Install and configure Oracle Client for the passwordless external authentication path through the OCI driver. For
+   information on Oracle JDBC requirements, see
+   [JDBC Client-Side Security Features](https://docs.oracle.com/en/database/oracle/oracle-database/19/jjdbc/client-side-security.html).
+3. Configure the JDBC OCI driver in DBeaver.
+
+    > **Note**: Remote OS authentication over TCP is disabled by default and requires Oracle-side configuration by an
+    > administrator.
+
+    For information on configuring the OCI driver in DBeaver,
+    see [Connect to Oracle Database using the JDBC OCI driver](Connecting-to-Oracle-Database-using-JDBC-OCI-driver).
+
+4. Select **OS authentication** and leave the username and password empty. DBeaver uses the current OS user.
+
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
+
+### Kerberos
+
+For information on Kerberos authentication, see [Kerberos authentication](Kerberos-Authentication).
+
+### Microsoft Entra ID
+
+For information on direct Microsoft Entra ID authentication, see [Authentication with Microsoft Entra ID](Authentication-Microsoft-Entra-ID).
+
+### Oracle Wallet
+
+Oracle Wallet stores security keys and can also contain database credentials or TNS configuration.
+
+1. Extract the wallet archive to a local folder.
+2. Select **Oracle Wallet** as the authentication method.
+3. Enter the folder in **Wallet location**.
+4. Enter **Wallet password** if the wallet is password-protected.
+5. Enter the database user name, password, and role if the wallet doesn't contain database credentials.
+
+#### Connect to Oracle Autonomous Database with a wallet
+
+Use this mutual TLS workflow to connect to Oracle Autonomous AI Database Serverless. TNS reads the connection alias
+from the wallet's `tnsnames.ora` file, while **Wallet location** supplies the wallet files.
+
+1. [Download the wallet from Oracle Cloud](https://docs.oracle.com/en-us/iaas/autonomous-database-serverless/doc/connect-download-wallet.html).
+2. Extract the archive to a local folder.
+3. Select **TNS** as the connection type.
+4. Set **TNS names path** to the `tnsnames.ora` file in the extracted wallet folder.
+5. Select the required **Network Alias**.
+6. Select **Oracle Wallet** as the authentication method, as described in the parent section, and enter the database user name and password.
+7. Set **Wallet location** to the extracted wallet folder.
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->

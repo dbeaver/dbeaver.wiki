@@ -27,6 +27,7 @@ nav:
       - Migrate from Community to PRO: Migration-from-DBeaver-CE-to-DBeaver-PRO.md
       - Application window overview: Application-Window-Overview.md
       - Basic operations: Basic-operations.md
+      - Glossary: Glossary.md
   - DBeaver configuration:
       - User interface: User-Interface-Themes.md
       - Interface language: UI-Language.md
@@ -117,7 +118,7 @@ nav:
           - Oracle:
               - Oracle: Oracle.md
               - Oracle authentication: Connecting-to-Oracle-databases.md
-              - JDBC OCI driver: Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
+              - Oracle JDBC OCI connections: Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
           - PostgreSQL:
               - PostgreSQL: Database-driver-PostgreSQL.md
               - PostgreSQL Authentication:

@@ -8,9 +8,9 @@
   - [Linux](#linux)
   - [macOS](#macos)
 - [Install ODBC drivers](#install-odbc-drivers)
-- [Configure ODBC data sources](#configure-odbc-data-sources)
-- [Create ODBC connections in DBeaver](#create-odbc-connections-in-dbeaver)
-  - [Use a configured data source](#use-a-configured-data-source)
+- [Configure ODBC DSN](#configure-odbc-dsn)
+- [Create ODBC connections](#create-odbc-connections)
+  - [Use a configured DSN](#use-a-configured-dsn)
   - [Use manual configuration](#use-manual-configuration)
 - [Make existing connections use the ODBC driver](#make-existing-connections-use-the-odbc-driver)
 - [Troubleshooting](#troubleshooting)
@@ -94,7 +94,7 @@ Alternatively, download unixODBC from the [official site](https://www.unixodbc.o
 > Additionally, you can configure a data source (DSN) after installing the driver. See the
 > [unixODBC documentation](https://www.unixodbc.org/) for details.
 
-## Configure ODBC data sources
+## Configure ODBC DSN
 
 1. Open the driver manager.
 2. Go to the **User DSN** or **System DSN** tab:
@@ -105,19 +105,22 @@ Alternatively, download unixODBC from the [official site](https://www.unixodbc.o
 3. Click **Add** and choose the appropriate driver.
 4. Configure the data source settings and click **OK**.
 
-## Create ODBC connections in DBeaver
+## Create ODBC connections
 
 Open the **New Database Connection** dialog and select **ODBC**. You can connect in two ways:
 
 | Connection type | When to use                                           |
 |-----------------|-------------------------------------------------------|
-| Data Source     | A DSN is already configured in your OS driver manager |
+| **DSN**         | A DSN is already configured in your OS driver manager |
 | Manual          | Configure the connection only in DBeaver     |
 
-### Use a configured data source
+> The **Properties** table is expanded for a new connection or when it contains entries. Otherwise, it is hidden under the
+> collapsed **Properties** expander.
 
-Use this if you already configured a DSN in your OS driver manager. A DSN (Data Source Name) is a saved configuration
-that stores the driver and connection parameters. Switch to **Data Source** connection type and choose your DSN from the
+### Use a configured DSN
+
+Use this if you already configured a DSN in your OS driver manager. A DSN is a saved configuration
+that stores the driver and connection parameters. Switch to the **DSN** connection type and choose your DSN from the
 drop-down.
 
 ![](images/odbc/odbc-connection-datasource-dropdown.png)

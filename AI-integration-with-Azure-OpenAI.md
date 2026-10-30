@@ -4,6 +4,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Settings](#settings)
+  - [Use environment variables](#use-environment-variables)
 <!-- END doctoc -->
 
 To use Azure OpenAI as an AI provider in DBeaver, configure it as follows:
@@ -27,5 +28,15 @@ To use Azure OpenAI as an AI provider in DBeaver, configure it as follows:
 | **Deployment**                    | Specify the deployment name you assigned when deploying a model in Azure. This is required because Azure identifies models by deployment name, not by raw model ID.                                                                                 |          |
 | **Context window size**           | A larger number allows the AI to use more data for better answers but may slow down response time.                                                                                                                                                  |          |
 | **Temperature**                   | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                                                                  | `0.0`    |
-| **Request timeout (sec)**         | Maximum time DBeaver waits for a response from the AI engine before the request fails.                                                                                                                                                     | `30`     |
-| **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                                                                 | disabled |
+| **Request timeout (sec)**         | Maximum time DBeaver waits for a response from the AI engine before the request fails; available under **Advanced settings**                                                                                                               | `30`     |
+| **Use environment variables**     | Read supported environment variables to override saved settings; available under **Advanced settings**                                                                                                                                              | Off      |
+| **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files); available under **Advanced settings**                                                                                                                           | disabled |
+
+### Use environment variables
+
+| Variable                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| `AZURE_OPENAI_API_KEY`         | API token                                                           |
+| `AZURE_OPENAI_ENDPOINT`        | Azure OpenAI endpoint                                               |
+| `AZURE_OPENAI_DEPLOYMENT_NAME` | Deployment name; used even if `AZURE_OPENAI_DEPLOYMENT` is also set |
+| `AZURE_OPENAI_DEPLOYMENT`      | Deployment name used if `AZURE_OPENAI_DEPLOYMENT_NAME` is not set   |

@@ -20,7 +20,9 @@ To use it:
 
 1. Install and configure the external storage client on your system.
 2. Ensure the storage is available as a local folder.
-3. In the output step, click **Browse** (![](images/icons/browse-button.png)) and select the target directory.
+3. For text-based output formats, on the **Output** page, expand **Advanced settings** and select the character encoding
+   in the **Encoding** field. Then click **Browse** (![](images/icons/browse-button.png)) and select the target
+   directory.
 
 > Files are written locally and synced automatically by the storage client.
 

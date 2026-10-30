@@ -4,6 +4,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Settings](#settings)
+  - [Use environment variables](#use-environment-variables)
 <!-- END doctoc -->
 
 To use Claude as an AI provider in DBeaver, configure it as follows:
@@ -26,5 +27,15 @@ To use Claude as an AI provider in DBeaver, configure it as follows:
 | **Context window size**           | A larger number allows the AI to use more data for better answers but may slow down response time. By default, it’s set dynamically if model provides. |                                 |
 | **Temperature**                   | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.     | `0.0`                           |
 | **API base URL**                  | The address where requests to the AI service are sent. Change it only if you use a custom endpoint or proxy.                                           | `https://api.anthropic.com/v1/` |
-| **Request timeout (sec)**         | Maximum time DBeaver waits for a response from the AI engine before the request fails.                                                        | `30`                            |
-| **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                    | disabled                        |
+| **Request timeout (sec)**         | Maximum time DBeaver waits for a response from the AI engine before the request fails; available under **Advanced settings**                  | `30`                            |
+| **Use environment variables**     | Read supported environment variables to override saved settings; available under **Advanced settings**                                                 | Off                             |
+| **Write AI queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files); available under **Advanced settings**                              | disabled                        |
+
+### Use environment variables
+
+| Variable               | Description                                                |
+|------------------------|------------------------------------------------------------|
+| `ANTHROPIC_API_KEY`    | API token; used even if `ANTHROPIC_AUTH_TOKEN` is also set |
+| `ANTHROPIC_AUTH_TOKEN` | Alternate token used if `ANTHROPIC_API_KEY` is not set     |
+| `ANTHROPIC_BASE_URL`   | API base URL                                               |
+| `ANTHROPIC_MODEL`      | Model name                                                 |

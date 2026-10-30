@@ -4,6 +4,7 @@
 #### Table of contents
 - [AI Assistant setup](#ai-assistant-setup)
   - [Profiles](#profiles)
+  - [Use environment variables](#use-environment-variables)
 - [Chat Settings](#chat-settings)
 - [AI Configuration](#ai-configuration)
   - [General](#general)
@@ -40,6 +41,22 @@ models or keys.
 
 > The profile selected when you apply changes becomes the **default** and appears in bold in the list. AI features
   use the default profile unless you pick another one explicitly.
+
+### Use environment variables
+
+<!-- version 26.3 -->
+
+You can configure AI providers in the DBeaver desktop application with environment variables. Supported variables
+differ by provider and are listed in each [provider article](AI-Smart-Assistance#supported-providers). Environment
+variables override the corresponding profile settings. If a variable is not set, DBeaver uses the saved setting.
+
+1. Set the environment variables before starting DBeaver.
+2. Open **AI -> Settings -> Providers** and select the profile to configure.
+3. Expand **Advanced settings** and select **Use environment variables**. This option is off by default.
+   
+    > **Tip**: Hover over the checkbox to see the variables supported by the selected provider.
+
+4. Apply the changes.
 
 ## Chat Settings
 

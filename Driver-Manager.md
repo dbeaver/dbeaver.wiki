@@ -10,6 +10,7 @@
   - [URL template](#url-template)
   - [Libraries](#libraries)
     - [Maven artifacts](#maven-artifacts)
+  - [Troubleshoot driver downloads](#troubleshoot-driver-downloads)
   - [Driver properties](#driver-properties)
   - [Advanced parameters](#advanced-parameters)
     - [Main parameters](#main-parameters)
@@ -152,6 +153,20 @@ see all driver versions and change the driver version during runtime without rec
 
 > For information on updating or changing the driver version, see [How to update driver version](FAQ#how-to-update-driver-version).
 > For additional information, see [How to add additional artifacts to the driver](How-to-add-additional-artifacts-to-the-driver).
+
+### Troubleshoot driver downloads
+
+If a driver library doesn't download automatically, try these options:
+
+1. In the driver editor, open **Libraries**, select the affected library or artifact, and select **Download/Update**.
+2. If the download requires network configuration, go to **Window -> Preferences -> Connections -> Drivers**. Check
+   **Proxy Host**, **Proxy Port**, **User**, **Password**, and **File repositories**, then retry the download.
+3. To use a local JDBC file:
+   1. Go to **Database -> Driver Manager**, and select the driver.
+   2. Select **Edit...**, and open **Libraries**.
+   3. Select **Add File**, and choose the `.jar` file.
+   4. Select **Find Class**, then select **OK**.
+   5. Verify the driver with **Test Connection** in the connection settings.
 
 ### Driver properties
 

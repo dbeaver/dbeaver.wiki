@@ -101,7 +101,11 @@ These guides detail each driver's properties and how they can be used to optimiz
 
 You can customize the PostgreSQL driver in DBeaver via the **Edit Driver** page, accessible by clicking on the **Driver
 Settings** button on the first page of the driver settings. This page offers a range of settings that can influence your
-PostgreSQL database connections. For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
+PostgreSQL database connections. 
+
+> For a comprehensive guide on these settings, please refer to our [Driver manager](Driver-Manager) article.
+
+> For information on troubleshooting driver download problems, see [Troubleshoot driver downloads](Driver-Manager#troubleshoot-driver-downloads).
 
 <!-- PRO versions: [LE, EE, UE] start -->
 <!--

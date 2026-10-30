@@ -5,6 +5,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Settings](#settings)
+  - [Use environment variables](#use-environment-variables)
 <!-- END doctoc -->
 
 To use Amazon Bedrock as an AI provider in DBeaver, set it up like this:
@@ -32,5 +33,20 @@ To use Amazon Bedrock as an AI provider in DBeaver, set it up like this:
 | **Show available inferences**              | Fetches and displays the models available to your AWS account in the selected region.                                                                                                                                                                                         | false   |
 | **Context size**                           | A larger number allows the AI to use more data for better answers but may slow down response time.                                                                                                                                                                            | `20000` |
 | **Temperature**                            | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                                                                                            | `0.0`   |
-| **Request timeout (sec)**                  | Maximum time DBeaver waits for a response from the AI engine before the request fails.                                                                                                                                                                               | `30`    |
-| **Write AWS Bedrock queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files).                                                                                                                                                                                           | false   |
+| **Request timeout (sec)**                  | Maximum time DBeaver waits for a response from the AI engine before the request fails; available under **Advanced settings**                                                                                                                                                                               | `30`    |
+| **Use environment variables** | Read supported environment variables to override saved settings; available under **Advanced settings** | Off |
+| **Write AWS Bedrock queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files); available under **Advanced settings**                                                                                                                                                                                           | false   |
+
+### Use environment variables
+
+| Variable                           | Description                                                                                                                                              |
+|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `AWS_ACCESS_KEY_ID`                | Access key ID; supply together with `AWS_SECRET_ACCESS_KEY`                                                                                              |
+| `AWS_SECRET_ACCESS_KEY`            | Secret access key; supply together with `AWS_ACCESS_KEY_ID`                                                                                              |
+| `AWS_SESSION_TOKEN`                | Optional session token for the access/secret key pair                                                                                                    |
+| `AWS_PROFILE`                      | Credential profile used if either `AWS_ACCESS_KEY_ID` or `AWS_SECRET_ACCESS_KEY` is not set; saved credentials are used if this variable is also not set |
+| `AWS_REGION`                       | Region override                                                                                                                                          |
+| `DBEAVER_AI_BEDROCK_MODEL`         | Model name                                                                                                                                               |
+| `AWS_ENDPOINT_URL_BEDROCK`         | Metadata client endpoint                                                                                                                                 |
+| `AWS_ENDPOINT_URL_BEDROCK_RUNTIME` | Runtime endpoint                                                                                                                                         |
+| `AWS_ENDPOINT_URL`                 | Endpoint used for either client if its service-specific endpoint variable is not set                                                                     |

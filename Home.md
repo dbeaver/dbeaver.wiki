@@ -44,6 +44,7 @@ Focused on usability, DBeaver offers:
   - [Migrate from CE to PRO](Migration-from-DBeaver-CE-to-DBeaver-PRO)
   - [Application overview](Application-Window-Overview)
   - [Basic operations](Basic-operations)
+- ## [Glossary](Glossary)
 - ## DBeaver configuration
   - [User Interface](User-Interface-Themes)
   - [Languages](UI-Language)
