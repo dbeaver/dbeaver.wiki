@@ -5,6 +5,7 @@
 - [Ultimate Edition for AWS features](#ultimate-edition-for-aws-features)
 - [Subscription model](#subscription-model)
 - [Installation and access](#installation-and-access)
+  - [CData drivers](#cdata-drivers)
 - [Supported databases](#supported-databases)
 <!-- END doctoc -->
 
@@ -41,6 +42,16 @@ Two deployment variants are available:
 - [Linux-based image](https://aws.amazon.com/marketplace/pp/prodview-vkcswkjbpkqp4)
 
 > For information on deployment, see [Set up Ultimate edition in AWS](DBeaver-Ultimate-Deployment-in-AWS).
+
+### CData drivers
+
+Use CData JDBC drivers to connect to business applications such as HubSpot, Salesforce, and QuickBooks from DBeaver.
+Browse the [CData JDBC driver catalog](https://www.cdata.com/jdbc/) for available data sources.
+
+CData drivers are commercial products. You can start a 30-day trial or activate a purchased driver license.
+
+> For information on enabling drivers, setting up connections, and purchasing or activating licenses, see the
+> [CData drivers guide](CData-Drivers).
 
 ## Supported databases
 

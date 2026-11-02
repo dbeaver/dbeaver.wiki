@@ -96,6 +96,7 @@ nav:
           - JDBC tracing: JDBC-Tracing.md
   - Databases support:
       - Database drivers: Database-drivers.md
+      - CData drivers: CData-Drivers.md
       - Multi Source Database: Multi-Source-Database-Driver.md
       - Classic:
           - Apache Doris: Database-driver-Apache-Doris.md

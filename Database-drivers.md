@@ -2,13 +2,11 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Databases support](#databases-support)
-  - [JDBC and ODBC](#jdbc-and-odbc)
-  - [Related articles](#related-articles)
+- [JDBC and ODBC](#jdbc-and-odbc)
+- [CData drivers](#cdata-drivers)
+- [Related articles](#related-articles)
 <!-- END doctoc -->
 
-
-# Databases support
 
 DBeaver uses database drivers to connect to different databases. Drivers are small components that translate
 application requests into database-specific commands. Most drivers are bundled or can be downloaded automatically. If a
@@ -36,6 +34,16 @@ By default, DBeaver uses **JDBC drivers**, which are Java libraries (`.jar` file
 editions also support **ODBC drivers**.
 
 > For details, see [ODBC driver](ODBC-JDBC-Driver).
+
+## CData drivers
+
+Use CData JDBC drivers to connect to business applications such as HubSpot, Salesforce, and Zendesk. For the full list of
+available drivers, see the [CData JDBC driver catalog](https://www.cdata.com/jdbc/).
+
+CData drivers are commercial drivers with a 30-day trial and purchased license activation. 
+
+> For information on enabling drivers, configuring connections, and managing licenses,
+> see [CData drivers](CData-Drivers).
 
 ## Related articles
 

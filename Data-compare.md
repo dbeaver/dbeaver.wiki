@@ -220,14 +220,9 @@ On the final page of the **Data Compare** wizard, configure settings to tailor t
 | **Query rows count**               | Queries row count before performing compare. This lets you track the progress of the comparison but may cause performance faults in some cases.                                                                                 |
 | **Save**                           | Opens the [**Create Task window**](Task-Management) to assist in creating a task during the compare process. This window provides options and settings for creating and configuring a task related to the compare operation. |                                                                                                                                                                                                                               
 
-<!-- PRO versions: [UE, TE] start -->
-<!--
-
+<!-- PRO versions: [UE] -->
 > **Tip**: You can export file to a remote file system via [Cloud Storage](Cloud-Storage) using the
 > **Browser remote file system** button ![](images/icons/browser-remote-file-system-button.png).
-
--->
-<!-- PRO versions: [UE] end -->
 
 ## Execution log
 

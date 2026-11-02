@@ -5,6 +5,7 @@
 - [Lite Edition features](#lite-edition-features)
   - [Subscription model](#subscription-model)
   - [Integrated database drivers](#integrated-database-drivers)
+  - [CData drivers](#cdata-drivers)
   - [Supported databases](#supported-databases)
     - [Relational databases](#relational-databases)
     - [Non-Relational databases](#non-relational-databases)
@@ -62,6 +63,16 @@ compatibility.
 
 > For additional details on utilizing the ODBC driver, please consult the [ODBC-JDBC driver](ODBC-JDBC-Driver)
 > article.
+
+### CData drivers
+
+Use CData JDBC drivers to connect to business applications such as HubSpot, Salesforce, and QuickBooks from DBeaver.
+Browse the [CData JDBC driver catalog](https://www.cdata.com/jdbc/) for available data sources.
+
+CData drivers are commercial products. You can start a 30-day trial or activate a purchased driver license.
+
+> For information on enabling drivers, setting up connections, and purchasing or activating licenses, see the
+> [CData drivers guide](CData-Drivers).
 
 ### Supported databases
 

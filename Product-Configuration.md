@@ -27,6 +27,7 @@ Review the following settings in the wizard:
 
     - [AI integration](AI-Smart-Assistance).
     - [Cloud integration](Cloud-Explorer).
+    - [Commercial drivers (CData)](CData-Drivers).
     - [Database dashboards](Dashboards).
     - [Git version control](Project-team-work).
     - [Procedure debugger](PGDebugger).

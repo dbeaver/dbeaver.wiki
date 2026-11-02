@@ -7,6 +7,7 @@
   - [Subscription model](#subscription-model)
   - [Integrated database drivers](#integrated-database-drivers)
     - [Cloud Explorer databases](#cloud-explorer-databases)
+  - [CData drivers](#cdata-drivers)
   - [Supported databases](#supported-databases)
     - [Relational databases](#relational-databases)
     - [Non-Relational databases](#non-relational-databases)
@@ -130,6 +131,16 @@ and automatic configuration, simplifying the management of cloud database connec
 
 For a list of supported databases, please refer to the [related section](Cloud-Explorer#supported-databases) in the
 Cloud Explorer guide.
+
+### CData drivers
+
+Use CData JDBC drivers to connect to business applications such as HubSpot, Salesforce, and QuickBooks from DBeaver.
+Browse the [CData JDBC driver catalog](https://www.cdata.com/jdbc/) for available data sources.
+
+CData drivers are commercial products. You can start a 30-day trial or activate a purchased driver license.
+
+> For information on enabling drivers, setting up connections, and purchasing or activating licenses, see the
+> [CData drivers guide](CData-Drivers).
 
 ### Supported databases
 

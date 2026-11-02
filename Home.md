@@ -105,8 +105,9 @@ Focused on usability, DBeaver offers:
     - [JDBC time zones](JDBC-Time-Zones)
     - [JDBC tracing](JDBC-Tracing)
     - [Deprecated legacy ODBC driver](Deprecated-legacy-ODBC-driver)
-- ## [Databases support](Database-drivers)
-  - [Multi Source Database](Multi-Source-Database-Driver) ![](images/commercial.png 'Available only in PRO')
+ - ## [Databases support](Database-drivers)
+   - [CData drivers](CData-Drivers)
+   - [Multi Source Database](Multi-Source-Database-Driver) ![](images/commercial.png 'Available only in PRO')
   - ### Classic
     - [Apache Doris](Database-driver-Apache-Doris)
     - [Apache Hive](Apache-Hive)
