@@ -33,7 +33,7 @@ text to generate SQL queries, get explanations, or ask questions about your data
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
-2. In the chat window that opens, select a [connection](#connection-field) and, optionally, a [scope](#defining-the-scope).
+2. In the chat window that opens, select a [connection](#connection-field) and, optionally, an [access scope](#defining-the-scope).
 3. Enter your request in natural language.
 4. Press the **Send** button to get the SQL translation. You can then choose from the following options:
 
@@ -87,23 +87,23 @@ next to that message.
 
 ### Defining the scope
 
-To improve accuracy, especially in databases with large schemas, you can limit what database context AI sees.
+The access scope defines which database objects AI can access and use as context.
 
 1. In the **AI Chat** toolbar, click the **Change scope** button ![](images/icons/change-scope-button.png) to open the context menu.
-2. Under **Applies to**, choose whether the scope below is remembered for the connection or just for this chat:
+2. Under **Applies to**, choose whether the access scope below is remembered for the connection or just for this chat:
 
     | Option                 | Description                                                                    |
     |------------------------|--------------------------------------------------------------------------------|
     | **This connection**    | The scope is saved with the connection and reused across conversations         |
     | **This conversation**  | The scope only applies to the current chat and resets when you start a new one |
 
-3. Under **Metadata sent to AI**, choose how much database context AI sees:
+3. Under **Access scope**, choose which database objects AI can access:
 
-    | Scope option         | Description                                                                         |
+    | Access scope option  | Description                                                                         |
     |----------------------|-------------------------------------------------------------------------------------|
     | **Current schema**   | AI focuses only on the schema you’re currently using                                |
     | **Current database** | AI is limited to the currently selected database                                    |
-    | **All objects**      | AI can access metadata for all schemas and objects in the current connection        |
+    | **All objects**      | AI can access all schemas and objects in the current connection                     |
     | **Custom**           | Lets you define a more specific scope, such as a particular table or set of objects |
 
 ### Active configuration

@@ -11,7 +11,7 @@
 To use Amazon Bedrock as an AI provider in DBeaver, set it up like this:
 
 1. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**
-2. Click **+** and choose **Amazon Bedrock** as the engine to create a profile
+2. Click ![](images/icons/add-button.png) and choose **Amazon Bedrock** as the engine to create a profile
 3. Select **AWS Credentials** as the authorization type
 4. Choose a credentials method:
     - **Access/secret keys**: In the [AWS console](https://console.aws.amazon.com/), create or use an IAM user with permission to use Bedrock. Generate an Access Key ID and Secret Access Key, and enter them in DBeaver. You can also enter an optional session token.

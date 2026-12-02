@@ -13,6 +13,7 @@
 - [Contact CData support](#contact-cdata-support)
 <!-- END doctoc -->
 
+<!-- version 26.3 -->
 
 DBeaver lets you connect to databases, cloud services, and business applications such as Salesforce and HubSpot through
 commercial CData JDBC drivers. You can start a 30-day trial directly in DBeaver or open CData's website to purchase a

@@ -1,11 +1,11 @@
 <!-- frontmatter client=Desktop -->
-<!-- META products: [LE, EE, UE, TE] -->
-> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
+<!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Settings](#settings)
   - [Use environment variables](#use-environment-variables)
 <!-- END doctoc -->
+
 
 To use Ollama as an AI provider in DBeaver, configure it as follows:
 
@@ -14,7 +14,7 @@ For installation instructions, see the [Ollama docs](https://github.com/ollama/o
 You will need the host address where Ollama is installed to proceed.
 
 1. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**
-2. Click **+** and choose **Ollama** as the engine to create a profile
+2. Click ![](images/icons/add-button.png) and choose **Ollama** as the engine to create a profile
 3. Specify the host address of your Ollama server in the **Instance host** field, ensuring it follows the
    format `http://host:port`
 4. Use the refresh control next to the **Model** selector to load the available models from your Ollama server
@@ -34,7 +34,13 @@ You will need the host address where Ollama is installed to proceed.
 | **Use environment variables**         | Read supported environment variables to override saved settings; available under **Advanced settings**                                                                     | Off      |
 | **Write Ollama queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-files); available under **Advanced settings**                                                  | disabled |
 
+<!-- PRO versions: [LE, EE, UE] start -->
+<!--
+
 > **Tip**: If you use Ollama with a model that supports tool calling, [AI tools](AI-Tools-and-MCP) are available.
+
+-->
+<!-- PRO versions: [LE, EE, UE] end -->
 
 ### Use environment variables
 

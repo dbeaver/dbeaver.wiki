@@ -7,8 +7,8 @@
 - [Available actions](#available-actions)
 <!-- END doctoc -->
 
-Data read actions let you quickly inspect parts of your database. These actions are read-only and safe to use in any
-environment.
+Data read actions let you quickly inspect parts of your database. They do not modify your database, but the returned
+rows are sent to your AI provider when you use the action.
 
 ![](images/ai/ai-functions-metadata-read.png)
 
@@ -20,9 +20,10 @@ To use the actions:
     > **Note**: To use an action, open the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools-and-mcp), select
     > **DBeaver Internal** in the tools list, and make sure the **Data read** category is checked.
 
-3. DBeaver reads a small sample of rows only when AI invokes the enabled **Read table sample rows** tool.
+3. DBeaver reads a small sample of rows only when AI invokes the enabled **Read table sample rows** tool. The
+   returned rows are sent to the AI provider as tool context. Disable this tool to prevent sample rows from being sent.
 
-> **Tip**: Set a [scope](AI-chat#defining-the-scope) if you want AI to focus on a specific object.
+> **Tip**: Set an [access scope](AI-chat#defining-the-scope) if you want AI to focus on a specific object.
 
 ## Available actions
 

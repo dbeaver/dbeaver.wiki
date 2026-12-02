@@ -15,7 +15,7 @@ To use OpenAI as an AI provider in DBeaver, configure it as follows:
 1. Sign up on the [OpenAI platform](https://openai.com/api/)
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key
 3. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**
-4. Click **+** and choose **OpenAI** as the engine to create a profile
+4. Click ![](images/icons/add-button.png) and choose **OpenAI** as the engine to create a profile
 5. Select a login method:
     - **API token**: Insert the secret key into the **API token** field.
     - **ChatGPT account**: Sign in to your ChatGPT account.

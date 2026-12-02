@@ -14,7 +14,7 @@ To use Grok as an AI provider in DBeaver, configure it as follows:
 1. Sign up on the [xAI Console](https://console.x.ai/).
 2. Open the [API keys page](https://console.x.ai/team/default/api-keys) and generate a new API key.
 3. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**.
-4. Click **+** and choose **Grok/xAI** as the engine to create a profile.
+4. Click ![](images/icons/add-button.png) and choose **Grok/xAI** as the engine to create a profile.
 5. Select a login method:
     - **API token**: Insert the API key into the **API token** field.
     - **xAI account**: Sign in to your xAI account.

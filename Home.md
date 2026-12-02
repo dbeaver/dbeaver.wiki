@@ -25,6 +25,14 @@ Focused on usability, DBeaver offers:
 # Table of contents
 
 - ## [Getting started](Getting-started)
+  - ### Editions
+    - #### Standalone
+      - [Enterprise edition](Enterprise-Edition)
+      - [Lite edition](Lite-Edition)
+      - [Ultimate edition](Ultimate-Edition)
+      - [Community edition](Community-Edition)
+    - #### Cloud-hosted
+      - [Ultimate edition for AWS](Ultimate-Edition-for-AWS)
   - ### Installation
     - [Standalone installation](Installation)
     - [Install Ultimate edition in AWS](DBeaver-Ultimate-Deployment-in-AWS)
@@ -271,7 +279,7 @@ Focused on usability, DBeaver offers:
       - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
       - [Azure OpenAI](AI-integration-with-Azure-OpenAI) ![](images/commercial.png 'Available only in PRO')
       - [Google Gemini](AI-integration-with-Google-Gemini) ![](images/commercial.png 'Available only in PRO')
-      - [Ollama](AI-integration-with-Ollama) ![](images/commercial.png 'Available only in PRO')
+      - [Ollama](AI-integration-with-Ollama)
       - [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
       - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
       - [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')
@@ -342,17 +350,9 @@ Focused on usability, DBeaver offers:
     - [Troubleshooting task scheduler issues](Troubleshooting-task-scheduler-issues) ![](images/commercial.png 'Available only in PRO')
     - [Making a thread dump](Making-a-thread-dump)
     - [Posting issues](Posting-issues)
-- ## About DBeaver
-  - ### Editions
-    - #### Standalone
-      - [Enterprise edition](Enterprise-Edition)
-      - [Lite edition](Lite-Edition)
-      - [Ultimate edition](Ultimate-Edition)
-    - #### Cloud-hosted
-      - [Ultimate edition for AWS](Ultimate-Edition-for-AWS)
-  - [Release cycles](DBeaver-release-cycles) ![](images/commercial.png 'Available only in PRO')
-  - [Statistics collection](Statistics-Collection)
-  - [Customer technical support](Customer-technical-support-information) ![](images/commercial.png 'Available only in PRO')
+- ## [Release cycles](DBeaver-release-cycles) ![](images/commercial.png 'Available only in PRO')
+- ## [Statistics collection](Statistics-Collection)
+- ## [Customer technical support](Customer-technical-support-information) ![](images/commercial.png 'Available only in PRO')
 - ## [FAQ](FAQ)
 - ## Developer tools
   - [Debug options](Debug-options)

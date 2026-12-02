@@ -120,7 +120,7 @@ Click the **View Menu** button (![](images/icons/view-menu-button.png)) in the u
 | ![](images/icons/collapse-all-icon.png)                 | **Collapse All**            | Collapses all nodes in the tree.                      |
 | ![](images/icons/link-with-editor-icon.png)             | **Link with editor**        | Syncs the selected object with the active editor tab. |
 | ![](images/icons/configure-columns-visibility-icon.png) | **Preferences**             | Opens DBeaver settings.                               |
-| ![](images/icons/refresh-button.png)                    | **Refresh Projects**        | Reloads all projects and folders.                     |
+| ![](images/icons/refresh.png)                    | **Refresh Projects**        | Reloads all projects and folders.                     |
 
 > **Tip**: Use the **View Menu** for project-level actions and layout options - it’s different from the context menu,
 > which changes based on the selected object.

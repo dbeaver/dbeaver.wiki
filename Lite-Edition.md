@@ -91,27 +91,27 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Altibase**                                                                         |                                -                                |
 | **Apache Arrow**                                                                     |               Not available in Community Edition                |
 | **Apache Calcite Avatica**                                                           |                                ✓                                |
-| **Apache Doris**                                                                     |                                -                                |
+| [Apache Doris](Database-driver-Apache-Doris)                                      |                                -                                |
 | **Apache Kylin**                                                                     |                                -                                |
-| **Aurora DSQL**                                                                      |               Not available in Community Edition                |
+| [Aurora DSQL](Database-driver-Aurora-DSQL)                                        |               Not available in Community Edition                |
 | **Azure SQL Server**                                                                 |                                ✓                                |
 | **Babelfish via TDS (beta)**                                                         |                                ✓                                |
 | **CUBRID**                                                                           |                                ✓                                |
 | **Cache**                                                                            |                                -                                |
-| [**ClickHouse**](Clickhouse)                                                      |                                -                                |
+| [ClickHouse](Clickhouse)                                                          |                                -                                |
 | **CloudberryDB**                                                                     |                                -                                |
-| [**ClickHouse (Legacy)**](Clickhouse)                                             |                                ✓                                |
-| [**CloudSQL - MySQL**](Database-driver-MySQL-on-Google-Cloud)                     |               Not available in Community Edition                |
-| [**CloudSQL - PostgreSQL**](Database-driver-PostgreSQL-on-Google-Cloud)           |               Not available in Community Edition                |
-| [**CloudSQL - SQL Server**](Database-driver-Microsoft-SQL-Server-on-Google-Cloud) |               Not available in Community Edition                |
+| [ClickHouse (Legacy)](Clickhouse)                                                 |                                ✓                                |
+| [CloudSQL - MySQL](Database-driver-MySQL-on-Google-Cloud)                         |               Not available in Community Edition                |
+| [CloudSQL - PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud)               |               Not available in Community Edition                |
+| [CloudSQL - SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud)     |               Not available in Community Edition                |
 | **CockroachDB**                                                                      |                                -                                |
 | **CrateDB**                                                                          |                                -                                |
 | **CrateDB (Legacy)**                                                                 |                                -                                |
-| [**Databricks**](Database-driver-Databricks)                                      |                                ✓                                |
+| [Databricks](Database-driver-Databricks)                                          |                                ✓                                |
 | **Dameng**                                                                           |                                -                                |
-| [**Db2 for IBM i**](Database-driver-IBM-Db2)                                      |                                ✓                                |
-| [**Db2 for LUW**](Database-driver-IBM-Db2)                                        |                                -                                |
-| [**Db2 for z/OS**](Database-driver-IBM-Db2)                                       |                                ✓                                |
+| [Db2 for IBM i](Database-driver-IBM-Db2)                                          |                                ✓                                |
+| [Db2 for LUW](Database-driver-IBM-Db2)                                            |                                -                                |
+| [Db2 for z/OS](Database-driver-IBM-Db2)                                           |                                ✓                                |
 | **Denodo 8**                                                                         |                                -                                |
 | **Derby Embedded**                                                                   |                                -                                |
 | **Derby Server**                                                                     |                                -                                |
@@ -121,13 +121,13 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Exasol**                                                                           |                                ✓                                |
 | **FerretDB**                                                                         |               Not available in Community Edition                |
 | **Firebird**                                                                         |                                ✓                                |
-| [**Firestore**](Database-driver-Firestore)                                        |               Not available in Community Edition                |
+| [Firestore](Database-driver-Firestore)                                            |               Not available in Community Edition                |
 | **Fujitsu Enterprise Postgres**                                                      |               Not available in Community Edition                |
 | **GaussDB**                                                                          |                                -                                |
 | **GizmoSQL**                                                                         |                                -                                |
-| [**Google AlloyDB**](Database-driver-AlloyDB-for-PostgreSQL)                      |               Not available in Community Edition                |
-| **Google Cloud Spanner**                                                             |                                ✓                                |
-| [**Greenplum**](Database-driver-Greenplum)                                        |                                ✓                                |
+| [Google AlloyDB](Database-driver-AlloyDB-for-PostgreSQL)                          |               Not available in Community Edition                |
+| [Google Cloud Spanner](Database-driver-Google-Cloud-Spanner)                      |                                ✓                                |
+| [Greenplum](Database-driver-Greenplum)                                            |                                ✓                                |
 | **GreptimeDB**                                                                       |                                -                                |
 | **Greengage**                                                                        |               Not available in Community Edition                |
 | **H2 Embedded**                                                                      |                                ✓                                |
@@ -144,17 +144,17 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **JDBCX**                                                                            |                                -                                |
 | **Jennifer**                                                                         |                                -                                |
 | **MS Access (UCanAccess)**                                                           |                                -                                |
-| [**MariaDB**](Database-driver-MariaDB)                                            |                                ✓                                |
+| [MariaDB](Database-driver-MariaDB)                                                |                                ✓                                |
 | **Materialize**                                                                      |                                -                                |
 | **MaxDB**                                                                            |                                -                                |
 | **Microsoft Fabric**                                                                 |               Not available in Community Edition                |
 | **Mimer SQL**                                                                        |                                -                                |
 | **MonetDB**                                                                          |                                -                                |
-| [**MySQL**](Database-driver-MySQL)                                                |                                ✓                                |
-| [**MySQL 5 (Legacy)**](Database-driver-MySQL)                                     |                                ✓                                |
+| [MySQL](Database-driver-MySQL)                                                    |                                ✓                                |
+| [MySQL 5 (Legacy)](Database-driver-MySQL)                                         |                                ✓                                |
 | **NDB Cluster**                                                                      |                                -                                |
 | **NetSuite**                                                                         |               Not available in Community Edition                |
-| [**Netezza**](Database-driver-Netezza)                                            |                                ✓                                |
+| [Netezza](Database-driver-Netezza)                                                |                                ✓                                |
 | **NuoDB**                                                                            |                                -                                |
 | **ODBC**                                                                             |               Not available in Community Edition                |
 | **OceanBase**                                                                        |                                -                                |
@@ -162,34 +162,34 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **OmniSci (formerly MapD)**                                                          |                                -                                |
 | **OpenEdge**                                                                         |                                -                                |
 | **OpenSearch**                                                                       |                                ✓                                |
-| [**Oracle**](Oracle)                                                              |                                ✓                                |
+| [Oracle](Oracle)                                                                  |                                ✓                                |
 | **Pervasive SQL**                                                                    |                                -                                |
-| [**PostgreSQL**](Database-driver-PostgreSQL)                                      |                                ✓                                |
+| [PostgreSQL](Database-driver-PostgreSQL)                                          |                                ✓                                |
 | **PrestoDB**                                                                         |                                -                                |
 | **PrestoSQL**                                                                        |                                -                                |
 | **Raima**                                                                            |               Not available in Community Edition                |
-| [**Redshift**](Database-driver-Amazon-Redshift)                                   |                                ✓                                |
-| [**Redshift Serverless**](Database-driver-Amazon-Redshift)                        |                                ✓                                |
+| [Redshift](Database-driver-Amazon-Redshift)                                       |                                ✓                                |
+| [Redshift Serverless](Database-driver-Amazon-Redshift)                            |                                ✓                                |
 | **RisingWave**                                                                       |                                -                                |
 | **SAP ASE jConnect**                                                                 |                                -                                |
-| [**SQL Server**](Database-driver-Microsoft-SQL-Server)                            |                                ✓                                |
-| [**SQL Server (Old driver, jTDS)**](Database-driver-Microsoft-SQL-Server)         |                                ✓                                |
-| [**SQLite**](Database-driver-SQLite)                                              |                                ✓                                |
-| [**SQLite Crypt**](Database-driver-SQLite)                                        |               Not available in Community Edition                |
+| [SQL Server](Database-driver-Microsoft-SQL-Server)                                |                                ✓                                |
+| [SQL Server (Old driver, jTDS)](Database-driver-Microsoft-SQL-Server)             |                                ✓                                |
+| [SQLite](Database-driver-SQLite)                                                  |                                ✓                                |
+| [SQLite Crypt](Database-driver-SQLite)                                            |               Not available in Community Edition                |
 | **SQream DB**                                                                        |                                -                                |
-| [**Salesforce**](Database-driver-Salesforce)                                      |               Not available in Community Edition                |
+| [Salesforce](Database-driver-Salesforce)                                          |               Not available in Community Edition                |
 | **Salesforce Data Cloud**                                                            |                                ✓                                |
 | **SingleStore**                                                                      |                                ✓                                |
-| [**Snowflake**](Snowflake)                                                        |                                ✓                                |
+| [Snowflake](Snowflake)                                                            |                                ✓                                |
 | **StarRocks**                                                                        |                                -                                |
 | **Sybase jConnect**                                                                  |                                ✓                                |
 | **Sybase jTDS**                                                                      |                                ✓                                |
-| [**Teradata**](Database-driver-Teradata)                                          |                                ✓                                |
+| [Teradata](Database-driver-Teradata)                                              |                                ✓                                |
 | **TiDB**                                                                             |                                -                                |
-| [**Trino**](Database-driver-Trino)                                                |                                -                                |
+| [Trino](Database-driver-Trino)                                                    |                                -                                |
 | **Vertica**                                                                          |                                ✓                                |
 | **Virtuoso**                                                                         |                                -                                |
-| [**Yellowbrick**](Database-driver-Yellowbrick)                                    |                                -                                |
+| [Yellowbrick](Database-driver-Yellowbrick)                                        |                                -                                |
 | **YugabyteDB**                                                                       |                                -                                |
 
 #### Non-Relational databases
@@ -197,54 +197,54 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | Database name                                                                | Enhanced features<sup>*</sup> compared to the Community Edition |
 |------------------------------------------------------------------------------|:---------------------------------------------------------------:|
 | **Apache Drill**                                                             |                                ✓                                |
-| [**Apache Hive**](Apache-Hive)                                            |                                ✓                                |
+| [Apache Hive](Apache-Hive)                                                |                                ✓                                |
 | **Apache Ignite**                                                            |                                -                                |
 | **Apache IoTDB**                                                             |                                -                                |
 | **Apache Kyuubi**                                                            |                                -                                |
 | **Apache Phoenix**                                                           |                                -                                |
 | **Apache Spark**                                                             |                                -                                |
-| [**Athena**](Database-driver-Amazon-Athena)                               |                                ✓                                |
+| [Athena](Database-driver-Amazon-Athena)                                   |                                ✓                                |
 | **Azure Cosmos DB for Cassandra**                                            |               Not available in Community Edition                |
-| [**Azure Cosmos DB for MongoDB**](Database-driver-CosmosDB)               |               Not available in Community Edition                |
-| [**Azure Cosmos DB for NoSQL**](Database-driver-Azure-CosmosDB-for-NoSQL) |               Not available in Community Edition                |
-| [**Cassandra**](Cassandra)                                                |               Not available in Community Edition                |
+| [Azure Cosmos DB for MongoDB](Database-driver-CosmosDB)                   |               Not available in Community Edition                |
+| [Azure Cosmos DB for NoSQL](Database-driver-Azure-CosmosDB-for-NoSQL)     |               Not available in Community Edition                |
+| [Cassandra](Cassandra)                                                    |               Not available in Community Edition                |
 | **Cloudera Impala**                                                          |                                -                                |
 | **CouchDB**                                                                  |               Not available in Community Edition                |
-| [**Couchbase**](Couchbase)                                                |               Not available in Community Edition                |
-| [**Couchbase 5+**](Couchbase)                                             |               Not available in Community Edition                |
-| [**CSV**](Database-driver-CSV)                                            |                                +                                |
+| [Couchbase](Couchbase)                                                    |               Not available in Community Edition                |
+| [Couchbase 5+](Couchbase)                                                 |               Not available in Community Edition                |
+| [CSV](Database-driver-CSV)                                                |                                +                                |
 | **DDL**                                                                      |                                -                                |
 | **DBF**                                                                      |                                -                                |
-| [**DocumentDB**](AWS-DocumentDB)                                          |               Not available in Community Edition                |
-| [**DynamoDB**](AWS-DynamoDB)                                              |               Not available in Community Edition                |
+| [DocumentDB](AWS-DocumentDB)                                              |               Not available in Community Edition                |
+| [DynamoDB](AWS-DynamoDB)                                                  |               Not available in Community Edition                |
 | **Elasticsearch**                                                            |                                ✓                                |
 | **etcd**                                                                     |               Not available in Community Edition                |
 | **Gemfire XD**                                                               |                                -                                |
-| [**Google BigQuery**](Database-driver-BigQuery)                           |                                ✓                                |
-| [**Google Cloud Bigtable**](Google-Bigtable)                              |               Not available in Community Edition                |
+| [Google BigQuery](Database-driver-BigQuery)                               |                                ✓                                |
+| [Google Cloud Bigtable](Google-Bigtable)                                  |               Not available in Community Edition                |
 | **DolphinDB**                                                                |                                -                                |
-| [**InfluxDB**](InfluxDB)                                                  |               Not available in Community Edition                |
-| [**InfluxDB 2**](InfluxDB)                                                |               Not available in Community Edition                |
+| [InfluxDB](InfluxDB)                                                      |               Not available in Community Edition                |
+| [InfluxDB 2](InfluxDB)                                                    |               Not available in Community Edition                |
 | **TimechoDB**                                                                |                                -                                |
 | **Timeplus**                                                                 |                                -                                |
 | **Timeplus Proton**                                                          |                                -                                |
-| [**InfluxDB 3**](InfluxDB)                                                |               Not available in Community Edition                |
-| [**Keyspaces**](AWS-Keyspaces)                                            |               Not available in Community Edition                |
+| [InfluxDB 3](InfluxDB)                                                    |               Not available in Community Edition                |
+| [Keyspaces](AWS-Keyspaces)                                                |               Not available in Community Edition                |
 | **Machbase**                                                                 |                                -                                |
-| [**MongoDB**](MongoDB)                                                    |               Not available in Community Edition                |
-| [**Neo4j**](Database-driver-Neo4j)                                        |               Not available in Community Edition                |
-| [**Neptune**](Database-driver-Neptune)                                    |               Not available in Community Edition                |
+| [MongoDB](MongoDB)                                                        |               Not available in Community Edition                |
+| [Neo4j](Database-driver-Neo4j)                                            |               Not available in Community Edition                |
+| [Neptune](Database-driver-Neptune)                                        |               Not available in Community Edition                |
 | **Open Distro Elasticsearch**                                                |                                ✓                                |
 | **OrientDB**                                                                 |                                -                                |
-| [**Parquet**](Database-driver-Parquet)                                    |               Not available in Community Edition                |
-| [**Redis**](Redis)                                                        |               Not available in Community Edition                |
+| [Parquet](Database-driver-Parquet)                                        |               Not available in Community Edition                |
+| [Redis](Redis)                                                            |               Not available in Community Edition                |
 | **ScyllaDB**                                                                 |               Not available in Community Edition                |
 | **SnappyData**                                                               |                                -                                |
 | **Solr**                                                                     |                                -                                |
 | **TDengine**                                                                 |                                ✓                                |
 | **TDengine Cloud**                                                           |                                ✓                                |
 | **TimescaleDB**                                                              |                                -                                |
-| [**Timestream**](Database-driver-Amazon-Timestream)                       |               Not available in Community Edition                |
+| [Timestream](Database-driver-Amazon-Timestream)                           |               Not available in Community Edition                |
 | **Valkey**                                                                   |               Not available in Community Edition                |
-| [**XLSX**](Database-driver-XLSX)                                          |               Not available in Community Edition                |
+| [XLSX](Database-driver-XLSX)                                              |               Not available in Community Edition                |
 | **Yugabyte CQL**                                                             |               Not available in Community Edition                |

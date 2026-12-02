@@ -15,7 +15,7 @@ To use Google Gemini as an AI provider in DBeaver, configure it as follows:
 4. Create credentials for your project by navigating to the **Credentials** page under **APIs & Services**. Choose **Create credentials** and select the appropriate type for your Gemini integration.
 5. Copy the generated credentials.
 6. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**.
-7. Click **+** and choose **Google Gemini** as the engine to create a profile.
+7. Click ![](images/icons/add-button.png) and choose **Google Gemini** as the engine to create a profile.
 8. Insert the credentials.
 9. Click **Test connection** to verify that the token and model work correctly.
 10. Apply the changes.

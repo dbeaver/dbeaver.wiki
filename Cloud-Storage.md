@@ -67,7 +67,7 @@ Some functionalities of **Cloud Storage** are accessible through the integration
 | **Schema Compare**      | Compare database schemas and optionally save comparison results to **Cloud Storage**. Further information is found in [Schema Comparison](Schema-compare). |
 
 > **Tip**: To ensure you see the most updated information after performing file-related actions in **Cloud Storage**,
-> it's important to refresh the folder manually. Right-click on the folder and select the refresh option ![](images/icons/refresh-icon.png) from the context
+> it's important to refresh the folder manually. Right-click on the folder and select the refresh option ![](images/icons/refresh.png) from the context
 > menu.
 
 ### Trust cloud provider certificates

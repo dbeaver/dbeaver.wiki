@@ -69,6 +69,11 @@ When encountering an issue with DBeaver, providing log files is essential for di
 
 1. Navigate to **Help -> Collect Diagnostic info**.
 2. Select the folder to save the collected log information.
+3. (Optional) Select **Sanitize logs** to redact sensitive data from `configuration.txt` and the collected logs.
+
+    Sanitization targets connection strings, credentials, authorization headers, local paths, host names, network addresses,
+    domains, and values from environment variables. When **Sanitize logs** is selected, the archive filename contains `sanitized-`.
+
 > **Important**: Diagnostic info may contain sensitive information. You can disable sensitive data in the
 > logs by following the guidelines in [our guide](Admin-Preference-Restrictions#configuration-file-parameters). Be
 > cautious when sharing logs with third parties.

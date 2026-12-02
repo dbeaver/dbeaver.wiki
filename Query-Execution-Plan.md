@@ -79,7 +79,7 @@ query steps. Learn more on how to [analyze the graph](#analyze-the-graph).
 Select a node to view [detailed execution information](#detailed-execution-information).
 
 > **Tip**: Some metrics are available only when specific EXPLAIN options are enabled during plan generation. If required metrics
-> are missing, reevaluate (![](images/icons/refresh-icon.png)) the execution plan with additional EXPLAIN options
+> are missing, reevaluate (![](images/icons/refresh.png)) the execution plan with additional EXPLAIN options
 > enabled.
 
 ### Graph toolbar
@@ -94,7 +94,7 @@ Select a node to view [detailed execution information](#detailed-execution-infor
 | ![](images/icons/expand-light.png)                                         | Collapse all except heavy route | Collapse nodes except the heaviest execution path.                                                                                     |
 | ![](images/icons/zoom-in-button.png) ![](images/icons/zoom-out-button.png) | Zoom In / Zoom Out              | Zooms in or out of the graph.                                                                                                          |
 | ![](images/icons/search-icon.png)                                              | Fit to screen                   | Fits the entire graph into the available space.                                                                                        |
-| ![](images/icons/refresh-icon.png)                                               | Reevaluate                      | Reruns the execution plan using the current query and options.                                                                         |
+| ![](images/icons/refresh.png)                                               | Reevaluate                      | Reruns the execution plan using the current query and options.                                                                         |
 
 ### Analyze the graph
 
@@ -134,14 +134,14 @@ The simple plan view displays the execution plan as a table.
 Select a row to view [detailed execution information](#detailed-execution-information).
 
 > **Tip**: Some metrics are available only when specific EXPLAIN options are enabled during plan generation. If required metrics
-> are missing, reevaluate (![](images/icons/refresh-icon.png)) the execution plan with additional EXPLAIN options
+> are missing, reevaluate (![](images/icons/refresh.png)) the execution plan with additional EXPLAIN options
 > enabled.
 
 ### Simple plan view toolbar
 
 | Button                                   | Action                 | Description                                                    |
 |------------------------------------------|------------------------|----------------------------------------------------------------|
-| ![](images/icons/refresh-icon.png) | Reevaluate the plan    | Reruns the execution plan using the current query and options. |
+| ![](images/icons/refresh.png) | Reevaluate the plan    | Reruns the execution plan using the current query and options. |
 | ![](images/icons/view-source-button.png)    | Open the source query  | Opens the SQL script associated with the execution plan.       |
 
 ## Detailed execution information

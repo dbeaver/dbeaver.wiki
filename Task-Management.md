@@ -54,7 +54,7 @@ The toolbar includes quick-access buttons:
 | Icon                                                          | Name                  | Description                                                       |
 |---------------------------------------------------------------|-----------------------|-------------------------------------------------------------------|
 | ![](images/icons/task-schedule-icon.png)    | **Open scheduler**    | Configure time-based task runs.                                   |
-| ![](images/icons/refresh-button.png)                             | **Refresh**           | Reload the task list.                                             |
+| ![](images/icons/refresh.png)                             | **Refresh**           | Reload the task list.                                             |
 | ![](images/icons/tasks-button.png) | **Group by category** | Toggle grouping by category (Common/Database-specific).           |
 | ![](images/icons/group-tasks-by-type.png)     | **Group by type**     | Toggle grouping by type (Export, Import, etc.).                   |
 | ![](images/icons/run-button.png)         | **Run task**          | Start the selected task manually.                                 |

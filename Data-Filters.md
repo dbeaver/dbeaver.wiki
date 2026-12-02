@@ -142,7 +142,7 @@ You can also quickly manage columns using these toolbar buttons:
 |--------------------------------------------------------|---------------------|
 | ![](images/icons/show-all-button.png)   | Show all columns.   |
 | ![](images/icons/show-none-button.png)  | Hide all columns.   |
-| ![](images/icons/refresh-icon.png)      | Reset to default.   |
+| ![](images/icons/refresh.png)      | Reset to default.   |
 
 ### Ordering data in columns
 
@@ -190,7 +190,7 @@ You can order data in columns three ways:
         | Button                                                          | Action                  |
         |-----------------------------------------------------------------|-------------------------|
         | ![](images/filters/data_filters/Move-up-down-buttons.png)       | Move columns up or down |
-        | ![](images/icons/refresh-icon.png)               | Reset to default        |
+        | ![](images/icons/refresh.png)               | Reset to default        |
 
 ### Sorting columns in data table
 

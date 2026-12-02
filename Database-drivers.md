@@ -21,6 +21,9 @@ DBeaver works with a wide range of databases:
 
 > For details, see the list of supported databases for your edition:
 >
+<!-- PRO versions: [CE] start -->
+> - [Community Edition](Community-Edition)
+<!-- PRO versions: [CE] end -->
 > - [Lite Edition](Lite-Edition)
 > - [Enterprise Edition](Enterprise-Edition)
 > - [Ultimate Edition](Ultimate-Edition)

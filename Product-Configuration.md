@@ -3,6 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Complete the initial configuration](#complete-the-initial-configuration)
+- [Change product configuration](#change-product-configuration)
 - [Configure settings as an administrator](#configure-settings-as-an-administrator)
 <!-- END doctoc -->
 
@@ -42,7 +43,20 @@ Review the following settings in the wizard:
 
 Select **Apply** to save the settings and start using DBeaver.
 
-> **Tip**: You can reopen the wizard at any time from **Help -> Show Product Configuration**.
+## Change product configuration
+
+1. Open **Window -> Preferences -> General -> Product Configuration**.
+2. Select or clear the feature checkboxes. Disabled features hide their actions and preference pages.
+3. Select **Apply** to save feature changes, or **Cancel** to discard unapplied feature changes.
+
+Feature changes take effect after restarting DBeaver. When you save changes that require a restart, DBeaver prompts you
+to restart.
+
+To change other setup settings, such as language and appearance, open the Product Configuration wizard by selecting
+**Open Product Configuration...** on the preference page. Select **Apply** to save all wizard settings, or **Cancel**
+to discard wizard changes.
+
+> **Tip**: You can also open the Product Configuration wizard from **Help -> Show Product Configuration...**.
 
 ## Configure settings as an administrator
 

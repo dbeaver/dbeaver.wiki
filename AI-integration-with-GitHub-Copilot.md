@@ -12,7 +12,7 @@ To use GitHub Copilot as an AI provider in DBeaver, configure it as follows:
 1. Sign in to your [GitHub account](https://github.com/)
 2. Go to the [GitHub Copilot page](https://github.com/features/copilot) and activate a free trial or subscription
 3. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**
-4. Click **+** and choose **GitHub Copilot** as the engine to create a profile
+4. Click ![](images/icons/add-button.png) and choose **GitHub Copilot** as the engine to create a profile
 5. Click **Authorize** to start GitHub device authorization
 6. Open the verification URL shown by DBeaver and enter the displayed code
 7. Complete authorization in GitHub. DBeaver fills in the **Access token** field automatically

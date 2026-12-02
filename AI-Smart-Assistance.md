@@ -23,9 +23,9 @@ AI Assistant in DBeaver works with several AI providers.
 
 - [OpenAI](AI-integration-with-OpenAI)
 - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
+- [Ollama](AI-integration-with-Ollama)
 - [Azure OpenAI](AI-integration-with-Azure-OpenAI) ![](images/commercial.png 'Available only in PRO')
 - [Google Gemini](AI-integration-with-Google-Gemini) ![](images/commercial.png 'Available only in PRO')
-- [Ollama](AI-integration-with-Ollama) ![](images/commercial.png 'Available only in PRO')
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
 - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
 - [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')

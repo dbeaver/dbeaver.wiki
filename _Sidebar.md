@@ -3,6 +3,14 @@
 #### DBeaver Documentation
 
 - [Getting started](Getting-started)
+  - DBeaver Editions
+    - Standalone
+      - [Enterprise edition](Enterprise-Edition)
+      - [Lite edition](Lite-Edition)
+      - [Ultimate edition](Ultimate-Edition)
+      - [Community edition](Community-Edition)
+    - Cloud-hosted
+      - [Ultimate edition for AWS](Ultimate-Edition-for-AWS)
   - [Installation guide](Installation)
   - [How to import license](How-to-Import-License)
   - [Application window overview](Application-Window-Overview)
@@ -114,13 +122,6 @@
   - [Command line](Command-Line)
   - [Error log](Log-files)
   - [Troubleshooting system issues](Troubleshooting-system-issues)
-- DBeaver Editions
-  - Standalone
-    - [Enterprise edition](Enterprise-Edition)
-    - [Lite edition](Lite-Edition)
-    - [Ultimate edition](Ultimate-Edition)
-  - Cloud-hosted
-    - [Ultimate edition for AWS](Ultimate-Edition-for-AWS)
 - [FAQ](FAQ)
 - Development  <!--CMD:SKIP-->
   - [Build from sources](Build-from-sources) <!--CMD:SKIP-->

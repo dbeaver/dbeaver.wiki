@@ -12,7 +12,7 @@ To use Claude as an AI provider in DBeaver, configure it as follows:
 1. As an administrator, sign up on the [Anthropic Console](https://console.anthropic.com/)
 2. Navigate to the [Dashboard](https://console.anthropic.com/dashboard) and generate a new API key
 3. In DBeaver, go to **Window -> Preferences -> AI -> Model configurations**
-4. Click **+** and choose **Anthropic Claude** as the engine to create a profile
+4. Click ![](images/icons/add-button.png) and choose **Anthropic Claude** as the engine to create a profile
 5. Insert this key into the **API token** field
 6. Choose the desired model
 7. Click **Test connection** to verify that the key and model work correctly

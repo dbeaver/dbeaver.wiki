@@ -4,6 +4,8 @@
 #### Table of contents
 - [Properties](#properties)
   - [Query log storage and display settings](#query-log-storage-and-display-settings)
+  - [SQL history database](#sql-history-database)
+    - [Cleanup old records](#cleanup-old-records)
 - [Clearing query history](#clearing-query-history)
 <!-- END doctoc -->
 
@@ -32,8 +34,8 @@ To access the **Query Manager**:
 
 ## Properties
 
-To customize the **Query Manager** view, open the **context menu** in the **Query Manager** view or go to **Window ->
-Preferences -> Connections -> Query Manager**.
+To customize the **Query Manager** view, open the **context menu** in the **Query Manager** view.
+You can also go to **Window -> Preferences -> Connections -> Query Manager**.
 
 ![](images/ug/Query-Manager-properties.png)
 
@@ -49,7 +51,7 @@ Preferences -> Connections -> Query Manager**.
 | **Transactions**          | Display database transactions.                       |
 | **Queries**               | Include executed SQL queries.                        |
 
-> **Tip**: Click the **Refresh** button ![](images/icons/refresh-icon.png) in the toolbar to update the **Query
+> **Tip**: Click the **Refresh** button ![](images/icons/refresh.png) in the toolbar to update the **Query
 Manager** and see the latest queries.
 
 ### Query log storage and display settings
@@ -90,6 +92,8 @@ Once you've selected the filters, use the following buttons:
 - **Apply Filters** – Applies the selected filters and updates the query list.  
 - **Reset Filters** – Clears all selected filters and restores the default view.  
 
+
+-->
 ### SQL history database
 
 By default, DBeaver stores query history in a local database file. You can check its location in **Window ->
@@ -114,8 +118,6 @@ DBeaver provides an option to automatically remove old query history records. To
 > **Tip**: If you set **Days to keep history** to 1, DBeaver will retain only the records from the last day, removing
 > everything older than that during cleanup.
 
-
--->
 <!-- PRO versions: [EE, AWS] end -->
 
 ## Clearing query history

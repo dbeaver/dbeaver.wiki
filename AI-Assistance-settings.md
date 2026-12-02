@@ -5,6 +5,7 @@
 - [AI Assistant setup](#ai-assistant-setup)
   - [Profiles](#profiles)
   - [Use environment variables](#use-environment-variables)
+- [Connection access scope](#connection-access-scope)
 - [Chat Settings](#chat-settings)
 - [AI Configuration](#ai-configuration)
   - [General](#general)
@@ -57,6 +58,14 @@ variables override the corresponding profile settings. If a variable is not set,
     > **Tip**: Hover over the checkbox to see the variables supported by the selected provider.
 
 4. Apply the changes.
+
+## Connection access scope
+
+Open a connection's **AI Settings** page and use **Access scope** to choose which database objects AI can access.
+The default, **Connection**, includes all objects in the connection. To restrict access, select **Current Database**,
+**Current Schema**, or **Custom**. Use the configuration icon beside the selector to choose custom schemas and tables.
+
+> For information on changing access scope in a conversation, see [AI Chat](AI-chat#defining-the-scope).
 
 ## Chat Settings
 

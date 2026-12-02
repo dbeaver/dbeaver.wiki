@@ -1,7 +1,7 @@
 <!-- frontmatter client=Desktop description="Learn about Git operations in DBeaver, such as creating and cloning repositories, committing changes, and pulling updates." keywords="dbeaver git integration,dbeaver github" headline="DBeaver Documentation | Project Teamwork with Git" -->
-<!-- META products: [EE, UE] -->
+<!-- META products: [LE, EE, UE] -->
 
-> **Note**: This feature is available in [Enterprise](Enterprise-Edition) and [Ultimate](Ultimate-Edition) editions only. For Git functionality specific to the Team Edition, please refer to
+> **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only. For Git functionality specific to the Team Edition, please refer to
 [Team Edition Git documentation](https://dbeaver.com/docs/team-edition/Version-control/). For users of the Community
 edition to access **Git** feature, first [install the required extension](#installing-the-git-extension).
 

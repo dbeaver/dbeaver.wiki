@@ -3,12 +3,12 @@
 
 DBeaver has three password provider options:
 
-- **Master password (recommended)** – The most secure option for protecting sensitive
-  data. [Learn more](Managing-Master-Password)  ![](images/commercial.png 'Available only in PRO')
-- **Automation (console)** – Allows automated tasks to run without password
-  prompts. [Learn more](Automation-Security)  ![](images/commercial.png 'Available only in PRO')
+- **Master password** - Protects sensitive data with a master password.
+  [Learn more](Managing-Master-Password)  ![](images/commercial.png 'Available only in PRO')
 - **Integrated security** – Uses your operating system’s security system to store passwords
   securely. [Learn more](Integrated-Security)
+- **Automation (console)** – Allows automated tasks to run without password
+  prompts. [Learn more](Automation-Security)  ![](images/commercial.png 'Available only in PRO')
 
 > **Note**: For the Community Edition, Integrated Security is the only available option.
 
@@ -17,6 +17,17 @@ DBeaver has three password provider options:
 <!-- PRO versions: [LE, EE, UE] start -->
 <!--
 
+
+## Default password provider
+
+<!-- version 26.3 -->
+
+New workspaces in Lite, Enterprise, and Ultimate editions use the available native operating system provider by default.
+On Linux, new workspaces use the Master Password provider if Linux Keyring is unavailable.
+
+Existing workspaces with saved secrets keep their current provider when it's available and supported.
+
+> For information on operating system providers, see [Integrated security](Integrated-Security).
 
 ## Changing the password provider
 

@@ -25,7 +25,7 @@ adjust [preferences](AI-Assistance-settings) to match your workflow.
 
     ![](images/ai/tutorial/pick-connection.png)
 
-    > Optionally set a [scope](AI-chat#defining-the-scope) to improve accuracy on large instances.
+    > Optionally set an [access scope](AI-chat#defining-the-scope) to limit which database objects AI can access.
 
 4. Type what you need in AI chat. 
 5. Execute or refine.

@@ -13,9 +13,9 @@ into the operating system account can access the secure storage.
 
 For more information on setting up integrated security, refer to your operating system's documentation:
 
-- [OS X Keystore](https://support.apple.com/guide/keychain-access/welcome/mac)
+- [macOS Keychain](https://support.apple.com/guide/keychain-access/welcome/mac)
 - [Windows Integration](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
-- Linux Integration (varies by distribution)
+- Linux Keyring (varies by distribution)
 
 ## Deleting the password
 
