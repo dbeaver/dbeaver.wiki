@@ -29,7 +29,7 @@ text to generate SQL queries, get explanations, or ask questions about your data
 
     ![](images/ai/ai-in-toolbar.png)
 
-    - Alternatively, open the [SQL Editor](SQL-Editor) and click on the **AI Assistant** icon ![](images/icons/ai-smart-completion-button.png) located in the left toolbar.
+    - Alternatively, open the [SQL Editor](SQL-Editor) and click on the **AI Assistant** icon ![](images/icons/ai-button.png) located in the left toolbar.
 
     > **Note**: The toolbar is customizable. For further information, refer to [Toolbar Customization](Toolbar-Customization) article.
 
@@ -59,6 +59,14 @@ The selected connection defines which database the AI will use when generating S
 
 ![](images/ai/ai-connection-field.png)
 
+<!-- version 26.2.5 -->
+
+AI Chat selects the connection from the active editor automatically. If no editor is active and the current project has
+only one connection, AI Chat selects that connection.
+
+To select another configured connection, including a disconnected connection, open the connection list and select
+**Choose ...**. Select a connection in the standard connection selector, then confirm your choice.
+
 ### Multiple conversations
 
 You can create multiple chats for different connections.
@@ -68,14 +76,18 @@ You can create multiple chats for different connections.
 The first chat is created automatically when you open **AI Chat**. Each chat is named based on your first prompt.
 Messages related to the same query or object in the same connection are kept together in one conversation.
 
-| Action         | Button/icon                         | How to do it                                                    |
-|----------------|-------------------------------------|-----------------------------------------------------------------|
-| Add a new chat | ![](images/icons/add-button.png)    | Click the button to start a new conversation                    |
-| Switch chats   | *(Dropdown menu)*                   | Use the dropdown menu to switch between existing chats          |
-| Delete a chat  | ![](images/icons/delete-button.png) | Select the chat from the dropdown, then click the delete button |
+| Action         | Button/icon                               | How to do it                                                    |
+|----------------|-------------------------------------------|-----------------------------------------------------------------|
+| Switch chats   | *(Dropdown menu)*                         | Use the dropdown menu to switch between existing chats          |
+| Add a new chat | ![](images/icons/add-button.png)          | Click the button to start a new conversation                    |
+| Delete a chat  | ![](images/icons/delete-conversation.png) | Select the chat from the dropdown, then click the delete button |
 
 > **Important**: Deleted conversations can’t be restored.
 
+<!-- PRO versions: [CE] start -->
+> **Note**: Community Edition keeps AI Chat conversations only for the current DBeaver session. Restart DBeaver to clear
+> all conversations.
+<!-- PRO versions: [CE] end -->
 ### Resetting query context
 
 AI Chat keeps the history of your questions so you can build on them. Sometimes you may want to start fresh. To reset
@@ -108,19 +120,21 @@ The access scope defines which database objects AI can access and use as context
 
 ### Active configuration
 
-<!-- version 26.2 -->
+<!-- version 26.2.5 -->
 
-Each conversation starts with the [default AI profile](AI-Assistance-settings#profiles). To change the active profile
-or model, use the selector row below **AI Chat**:
+Each conversation starts with the [default AI profile](AI-Assistance-settings#profiles). When you select a profile in
+AI Chat, DBeaver saves it as the default for new conversations. To change the active profile or model, use the selector
+row below **AI Chat**:
 
-1. Select **Profile**, then choose a profile. This selection applies only to the current conversation and doesn't change
-   the default profile in **Preferences**.
+1. Select **Profile**, then choose a profile. This selection applies to the current conversation and becomes the default
+   profile for new conversations.
 2. Select **Model**, then choose a model. The first time you open **Model** for a profile, the available models load
-   automatically. Later openings reuse the loaded list.
+    automatically. Later openings reuse the loaded list.
 
     ![](images/ai/active-configuration.png)
 
-> The switch only applies to the current conversation - it doesn’t change the default profile in **Preferences**.
+> **Note**: In Team Edition, users without configuration manager permissions can change the profile for their own
+> conversations. Their selection doesn't change the default profile for other users.
 
 ### Import files
 

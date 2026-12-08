@@ -29,6 +29,7 @@ AI Assistant in DBeaver works with several AI providers.
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
 - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
 - [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')
+- [DeepSeek](AI-integration-with-DeepSeek) ![](images/commercial.png 'Available only in PRO')
 
 DBeaver isn’t affiliated with these providers. Integration with AI
 assistance is achieved through the public APIs. To use AI Assistant, sign up with a provider and [activate it](AI-Assistance-settings#ai-assistant-setup) in DBeaver.

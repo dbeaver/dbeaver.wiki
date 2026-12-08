@@ -21,7 +21,7 @@ viewing, and SQL queries execution. For a detailed guide, refer to the [MongoDB 
 
 ## Setting Up
 
-Setting up Cosmos DB in DBeaver is also similar to setting up MongoDB.
+Setting up Cosmos DB in DBeaver is also similar to setting up [MongoDB](MongoDB).
 
 ### Secure Connection Configurations
 

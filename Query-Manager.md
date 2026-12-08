@@ -6,6 +6,8 @@
   - [Query log storage and display settings](#query-log-storage-and-display-settings)
   - [SQL history database](#sql-history-database)
     - [Cleanup old records](#cleanup-old-records)
+    - [Record task history](#record-task-history)
+    - [Maintain the query history database](#maintain-the-query-history-database)
 - [Clearing query history](#clearing-query-history)
 <!-- END doctoc -->
 
@@ -59,12 +61,13 @@ Manager** and see the latest queries.
 To store query logs in a file and control how many entries appear in the **Query Manager**, configure the settings in 
 **Window -> Preferences -> Connections -> Query Manager**.
 
-| Setting                           | Description                                                                                   |
-|-----------------------------------|-----------------------------------------------------------------------------------------------|
-| **Max number of records to show** | Sets the maximum number of query log entries displayed in the **Query Manager**.              |
-| **Save log to file(s)**           | Enables query log storage. Select this option and specify the folder in **Log files folder**. |
-| **Log files folder**              | Defines the location where query logs are saved.                                              |
-| **Days to store log**             | Specifies how long logs are kept before being deleted.                                        |
+| Setting                                     | Description                                                                                          |
+|---------------------------------------------|------------------------------------------------------------------------------------------------------|
+| **Max number of records to show**           | Sets the maximum number of query log entries displayed in the **Query Manager**.                     |
+| **Save log to file(s)**                     | Enables query log storage. Select this option and specify the folder in **Log files folder**.        |
+| **Log files folder**                        | Defines the location where query logs are saved.                                                     |
+| **Days to store log**                       | Specifies how long logs are kept before being deleted.                                               |
+| **Skip metadata queries** ![](images/commercial.png 'Available only in PRO') | Prevents Query Manager from storing queries that the application executes to read database metadata. |
 
 > **Note**: Changes to storage settings take effect only after restarting the application.
 
@@ -113,10 +116,27 @@ DBeaver provides an option to automatically remove old query history records. To
 2. Select the **Cleanup old records** checkbox. 
 3. Specify the **Days to keep history**. It will retain only the records from the specified number of days and delete
    older entries.
-4. Restart the DBeaver.
+
+When you select **Apply** or **OK**, DBeaver asks for confirmation and starts the cleanup immediately. It then
+runs the cleanup once a day.
 
 > **Tip**: If you set **Days to keep history** to 1, DBeaver will retain only the records from the last day, removing
 > everything older than that during cleanup.
+
+#### Record task history
+
+Select **Record task history** to save task runs in the local task history storage.
+
+#### Maintain the query history database
+
+Use the buttons in the **Maintenance** section to manage the query history database:
+
+| Button                  | Description                                                                                  |
+|-------------------------|----------------------------------------------------------------------------------------------|
+| **Backup database**     | Saves a backup copy of the query history database.                                            |
+| **Repair database**     | Repairs the database. Back up the database first because repair can result in lost query history. |
+| **Compact database**    | Compacts the database. Back up the database first because compaction can result in lost query history. |
+| **Clean database**      | Deletes all SQL queries from the database.                                                    |
 
 <!-- PRO versions: [EE, AWS] end -->
 

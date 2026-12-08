@@ -14,6 +14,7 @@
     - [Transaction isolation level](#transaction-isolation-level)
   - [Default transaction mode](#default-transaction-mode)
 - [Configure default transaction behavior](#configure-default-transaction-behavior)
+  - [DDL changes visibility](#ddl-changes-visibility)
 <!-- END doctoc -->
 
 
@@ -163,11 +164,28 @@ To configure default transaction behavior:
 
 ![](images/ug/transaction-mode/transactions-properties.png)
 
-| Setting                                                | Description                                                                                                                               |
-|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| **Smart commit mode**                                  | Enables safer **Auto-commit** behavior. Before executing a data-modifying statement, DBeaver switches to **Manual commit** mode. |
-| **Return to auto-commit on transaction end**           | Switches back to **Auto-commit** after a transaction ends with **Commit** or **Rollback**. Works only with Smart commit mode enabled.     |
-| **Automatically end long idle transactions (seconds)** | Closes transactions after the specified idle time. No user activity is required before the transaction ends.                              |
-| **Show transaction end notification**                  | Shows a notification when a transaction ends with commit or rollback.                                                                     |
+| Setting                                                | Description                                                                                                                                               |
+|--------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Smart commit mode**                                  | Enables safer **Auto-commit** behavior. Before executing a data-modifying statement, DBeaver switches to **Manual commit** mode.                 |
+| **Return to auto-commit on transaction end**           | Switches back to **Auto-commit** after a transaction ends with **Commit** or **Rollback**. Works only with Smart commit mode enabled.                     |
+| **Automatically end long idle transactions (seconds)** | Closes transactions after the specified idle time. No user activity is required before the transaction ends.                                              |
+| **DDL changes visibility**                             | Controls when DDL changes become visible to other connections and when Navigator metadata can be safely refreshed. [Learn more](#ddl-changes-visibility)  |
+| **Show transaction end notification**                  | Shows a notification when a transaction ends with commit or rollback.                                                                                     |
 
 > If you want different default behavior across multiple connections, configure it using [Connection Types](Connection-Types#connection-types-preferences).
+
+### DDL changes visibility
+
+Use **DDL changes visibility** to control when successful DDL changes become visible outside the SQL Editor connection:
+
+| Option                          | Description                                                                                  |
+|---------------------------------|----------------------------------------------------------------------------------------------|
+| **Detect from JDBC metadata**   | Use the database driver's transaction metadata to determine when DDL changes become visible  |
+| **Immediately after execution** | Make DDL changes visible immediately after successful execution and reload affected metadata |
+| **After transaction commit**    | Wait for **Commit** before making DDL changes visible and reloading affected metadata        |
+| **Ignored inside transactions** | Do not reload metadata for DDL statements inside transactions                                |
+
+When DDL metadata is reloaded before the transaction ends, DBeaver coordinates the reload with the transaction
+state. If you select **Commit**, it keeps the refreshed metadata. If you select **Rollback**, it reloads the affected
+scope to restore the metadata state. A savepoint rollback triggers the same correction for metadata refreshed since that
+savepoint. Overlapping navigator refreshes are queued to prevent conflicting reloads.

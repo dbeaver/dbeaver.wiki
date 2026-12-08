@@ -101,6 +101,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [ClickHouse](Clickhouse)                                                          |                                -                                |
 | **CloudberryDB**                                                                     |                                -                                |
 | [ClickHouse (Legacy)](Clickhouse)                                                 |                                ✓                                |
+| **Cloudflare D1**                                                                    |                                -                                |
 | [CloudSQL - MySQL](Database-driver-MySQL-on-Google-Cloud)                         |               Not available in Community Edition                |
 | [CloudSQL - PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud)               |               Not available in Community Edition                |
 | [CloudSQL - SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud)     |               Not available in Community Edition                |
@@ -164,6 +165,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **OpenSearch**                                                                       |                                ✓                                |
 | [Oracle](Oracle)                                                                  |                                ✓                                |
 | **Pervasive SQL**                                                                    |                                -                                |
+| **PolarDB-X**                                                                        |                                -                                |
 | [PostgreSQL](Database-driver-PostgreSQL)                                          |                                ✓                                |
 | **PrestoDB**                                                                         |                                -                                |
 | **PrestoSQL**                                                                        |                                -                                |
@@ -186,9 +188,12 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Sybase jTDS**                                                                      |                                ✓                                |
 | [Teradata](Database-driver-Teradata)                                              |                                ✓                                |
 | **TiDB**                                                                             |                                -                                |
+| **TiDB Cloud Lake**                                                                  |                                -                                |
 | [Trino](Database-driver-Trino)                                                    |                                -                                |
+| **VeloDB**                                                                           |               Not available in Community Edition                |
 | **Vertica**                                                                          |                                ✓                                |
 | **Virtuoso**                                                                         |                                -                                |
+| **YashanDB**                                                                         |                                -                                |
 | [Yellowbrick](Database-driver-Yellowbrick)                                        |                                -                                |
 | **YugabyteDB**                                                                       |                                -                                |
 
@@ -222,6 +227,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | **Gemfire XD**                                                               |                                -                                |
 | [Google BigQuery](Database-driver-BigQuery)                               |                                ✓                                |
 | [Google Cloud Bigtable](Google-Bigtable)                                  |               Not available in Community Edition                |
+| **Google Sheets**                                                            |               Not available in Community Edition                |
 | **DolphinDB**                                                                |                                -                                |
 | [InfluxDB](InfluxDB)                                                      |               Not available in Community Edition                |
 | [InfluxDB 2](InfluxDB)                                                    |               Not available in Community Edition                |
@@ -231,6 +237,7 @@ specifying whether the Lite Edition offers enhanced features compared to the Com
 | [InfluxDB 3](InfluxDB)                                                    |               Not available in Community Edition                |
 | [Keyspaces](AWS-Keyspaces)                                                |               Not available in Community Edition                |
 | **Machbase**                                                                 |                                -                                |
+| **Manticore Search**                                                         |                                -                                |
 | [MongoDB](MongoDB)                                                        |               Not available in Community Edition                |
 | [Neo4j](Database-driver-Neo4j)                                            |               Not available in Community Edition                |
 | [Neptune](Database-driver-Neptune)                                        |               Not available in Community Edition                |

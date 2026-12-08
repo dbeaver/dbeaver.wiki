@@ -283,6 +283,7 @@ Focused on usability, DBeaver offers:
       - [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
       - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
       - [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')
+      - [DeepSeek](AI-integration-with-DeepSeek) ![](images/commercial.png 'Available only in PRO')
     - [Disable AI Assistant](Disable-AI-assistance)
   - [Quick start with AI](Quick-start-with-AI-Assistance)
   - [Data privacy](AI-Assistance-and-Data-Privacy)

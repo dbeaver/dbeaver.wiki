@@ -9,7 +9,9 @@
 - [RPM Package](#rpm-package)
 - [Snap package](#snap-package)
 - [Eclipse plugin](#eclipse-plugin)
-- [Automatic updates](#automatic-updates)
+- [Update DBeaver](#update-dbeaver)
+  - [Automatic updates](#automatic-updates)
+  - [Manual updates](#manual-updates)
 - [Activate license](#activate-license)
 - [Initial configuration](#initial-configuration)
 <!-- END doctoc -->
@@ -92,15 +94,23 @@ To install the `dbeaver-ce` snap package:
 You can also install DBeaver as a plugin in Eclipse-based IDEs. For information on installation methods,
 see [Install DBeaver as an Eclipse plugin](Install-DBeaver-as-an-Eclipse-Plugin).
 
-## Automatic updates
+## Update DBeaver
 
-This feature is available only on Windows and macOS.
+### Automatic updates
 
-Periodically, DBeaver automatically checks for new versions. If the check is not disabled and a new version is
-available, it will prompt you to decide whether to upgrade. If you choose to upgrade, the installer will be downloaded
-and launched automatically upon completion. 
+Periodically, DBeaver automatically checks for new versions. When a new version is available, the **Update**
+widget appears in the main toolbar.
 
-> **Note**: DBeaver itself will be gracefully closed to avoid data loss.
+### Manual updates
+
+To check for updates manually, select **Help -> Check For Update ...**. When a new version is available, the **Update**
+widget appears in the main toolbar.
+
+On Windows and macOS, select **Update** in the widget to download and install the new version. On Linux, select
+**Update** to open the download page. To view the release notes before updating, open the widget menu and select
+**Release notes**.
+
+> **Note**: On Windows and macOS, DBeaver closes during the update to prevent data loss.
 
 ## Activate license
 

@@ -8,6 +8,7 @@
   - [Specialized handling of CLOB and BLOB data types](#specialized-handling-of-clob-and-blob-data-types)
   - [Setting cell value to NULL](#setting-cell-value-to-null)
   - [Setting cell value to default](#setting-cell-value-to-default)
+- [Undo and redo cell value changes](#undo-and-redo-cell-value-changes)
 - [Rows manipulation](#rows-manipulation)
 - [Copying and pasting cells](#copying-and-pasting-cells)
   - [Basic copy](#basic-copy)
@@ -80,12 +81,26 @@ To set a cell's value to `NULL`, right-click on the cell and choose **Edit -> Ed
 To set a cell's value to its default, right-click on the cell and select **Edit -> Set to default** from the context
 menu. The default value for the field, if predefined, will be displayed in parentheses next to this option.
 
+## Undo and redo cell value changes
+
+Use undo and redo to move through recent cell value changes in the Data Editor. The history includes edits made in the grid
+and in the Cell Editor.
+
+- To undo the most recent cell value change, press <kbd>Ctrl+Z</kbd> on Windows or Linux, or <kbd>Command+Z</kbd> on macOS.
+- To redo a reverted cell value change, press <kbd>Ctrl+Y</kbd> on Windows or Linux, or <kbd>Shift+Command+Z</kbd> on macOS.
+
+The history applies to cell value changes only. It doesn't include adding, copying, or deleting rows. To save the resulting
+values to the database, click the **Save** button ![](images/icons/save-data-editor-button.png).
+
+> **Note**: To change the number of cell value changes kept in the history, open **Window -> Preferences -> Editors -> Data Editor**
+> and adjust **Undo history size**. Set it to `0` to disable the history.
+
 ## Rows manipulation
 
 Refer to the table below for instructions on adding, copying, and deleting rows in DBeaver's Data Editor.
 
-| Action            | Description                                                                                                                                                                             | Button/Image                                                        |
-|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|
+| Action            | Description                                                                                                                                                                             | Button/Image                                                           |
+|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
 | **Adding rows**   | To add a new, empty row, click the **Add row** button in the bottom toolbar. This inserts a row below the focused row. Populate the new row via inline editing or separate cell editor. | ![Add Row Button](images/icons/add-new-row-button.png)                 |
 | **Copying rows**  | To duplicate rows, select the rows and click the **Duplicate row** button. The duplicates will appear below the original rows.                                                          | ![Duplicate Row Button](images/icons/duplicate-current-row-button.png) |
 | **Deleting rows** | For deleting rows, select them and click the **Delete current row** button. Rows marked for deletion turn red and are removed upon saving.                                              | ![Delete Row Button](images/icons/delete-current-row-button.png)       |

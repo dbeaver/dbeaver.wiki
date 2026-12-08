@@ -14,6 +14,7 @@
     - [Common](#common)
     - [Scripts](#scripts)
     - [Delimiters](#delimiters)
+  - [Reload metadata after DDL execution](#reload-metadata-after-ddl-execution)
   - [Variables](#variables)
   - [Dynamic parameters binding](#dynamic-parameters-binding)
 - [Miscellaneous](#miscellaneous)
@@ -167,13 +168,14 @@ through **Window -> Preferences -> Editors -> SQL Editor -> SQL Processing**.
 
 #### Common
 
-| Setting                                       | Description                                                                                                                                                                                                      |
-|-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Invalidate connection before execute**      | Reconnect the session before each execution to clear a stale or dropped connection.                                                                                                                              |
-| **Beep after query finish**                   | Play a short system sound when the current execution finishes.                                                                                                                                                   |
-| **Refresh active schema after SQL execution** | Read active schema contents after each execution. If a query or procedure changes the active schema, the schema objects are updated in the UI. This option doesn’t work if additional metadata read is disabled. |
-| **Clear output log before execution**         | Clear output log before each query/script execution. Suggested if queries produce a very large output log.                                                                                                       |
-| **SQL statement timeout (sec)**               | Maximum execution time for a single query in seconds. `0` means no limit. DBeaver passes this value to the JDBC driver as a query timeout.                                                              |
+| Setting                                       | Description                                                                                                                                                                                                                                                       |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Invalidate connection before execute**      | Reconnect the session before each execution to clear a stale or dropped connection.                                                                                                                                                                               |
+| **Beep after query finish**                   | Play a short system sound when the current execution finishes.                                                                                                                                                                                                    |
+| **Refresh active schema after SQL execution** | Read active schema contents after each execution. If a query or procedure changes the active schema, the schema objects are updated in the UI. This option doesn’t work if additional metadata read is disabled.                                                  |
+| **Reload metadata on DDL execution**          | Choose when to reload metadata after successful DDL execution: **Ask** shows an action to reload the affected metadata, **Always** reloads it automatically without a notification or progress dialog, and **Never** disables the reload. The default is **Ask**. |
+| **Clear output log before execution**         | Clear output log before each query/script execution. Suggested if queries produce a very large output log.                                                                                                                                                        |
+| **SQL statement timeout (sec)**               | Maximum execution time for a single query in seconds. `0` means no limit. DBeaver passes this value to the JDBC driver as a query timeout.                                                                                                               |
 
 #### Scripts
 
@@ -196,6 +198,12 @@ through **Window -> Preferences -> Editors -> SQL Editor -> SQL Processing**.
 | **Ignore native delimiter**           | Ignore native delimiter and use the default delimiter value from **Statements delimiter** above.                                                                                                                                                                                                          |
 | **Blank line is statement delimiter** | Use blank line as delimiter when parsing statements. Options: <br>- **Always** - any blank line is treated as a delimiter. <br>- **Never** - blank lines are not treated as delimiters. <br>- **Smart** - the editor checks the following lines to decide whether a blank line should act as a delimiter. |
 | **Remove trailing query delimiter**   | Remove trailing query delimiter when sending statements to the server.                                                                                                                                                                                                                                    |
+
+### Reload metadata after DDL execution
+
+After successful DDL execution, DBeaver reloads the narrowest affected scope that it can resolve: the database, catalog, or schema. This includes qualified targets and batches with multiple DDL statements. The SQL Editor semantic context is reset so you can validate and open newly created objects without refreshing the whole connection.
+
+The reload runs only for successful DDL statements. Use **Reload metadata on DDL execution** in the SQL Processing preferences to choose whether DBeaver asks before reloading, reloads automatically, or skips the reload.
 
 ### Variables
 

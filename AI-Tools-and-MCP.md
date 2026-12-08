@@ -44,6 +44,7 @@ AI tools are available only with providers that support tool calling:
 - [Ollama](AI-integration-with-Ollama)
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
 - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
+- [DeepSeek](AI-integration-with-DeepSeek)
 
 > If your provider doesn’t support tool calling, AI Assistant will continue to respond with text or SQL
 > suggestions as usual. Make sure the model you select supports tool calling.

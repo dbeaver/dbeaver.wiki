@@ -82,6 +82,7 @@ configure custom JDBC drivers through the Driver Manager or the Generic driver.
 - [ClickHouse](Clickhouse)
 - [ClickHouse (Legacy)](Clickhouse)
 - **Cloudberry**
+- **Cloudflare D1**
 - **CockroachDB**
 - **CrateDB**
 - **CrateDB (Legacy)**
@@ -146,6 +147,7 @@ configure custom JDBC drivers through the Driver Manager or the Generic driver.
 - **OpenSearch**
 - [Oracle](Oracle)
 - **Pervasive SQL**
+- **PolarDB-X**
 - [PostgreSQL](Database-driver-PostgreSQL)
 - **PostgreSQL (Old)**
 - **PrestoDB**
@@ -167,11 +169,13 @@ configure custom JDBC drivers through the Driver Manager or the Generic driver.
 - **Teiid**
 - [Teradata](Database-driver-Teradata)
 - **TiDB**
+- **TiDB Cloud Lake**
 - **Timeplus**
 - **Timeplus Proton**
 - [Trino](Database-driver-Trino)
 - **Vertica**
 - **Virtuoso**
+- **YashanDB**
 - [Yellowbrick](Database-driver-Yellowbrick)
 - **YugabyteDB**
 
@@ -192,6 +196,7 @@ configure custom JDBC drivers through the Driver Manager or the Generic driver.
 - **DBF**
 - **Elasticsearch**
 - **Machbase**
+- **Manticore Search**
 - [MongoDB](MongoDB)
 - [Neo4j](Database-driver-Neo4j)
 - **Open Distro Elasticsearch**

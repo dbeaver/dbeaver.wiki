@@ -301,6 +301,7 @@ nav:
         - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
         - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
         - Grok: AI-integration-with-Grok.md
+        - DeepSeek: AI-integration-with-DeepSeek.md
       - Disable AI Assistant: Disable-AI-assistance.md
   - Data transfer:
       - Data transfer: Data-transfer.md
