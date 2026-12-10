@@ -55,6 +55,7 @@ This section outlines the parameters that can be configured either through the W
 | `policy.data.import.disabled`                  | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to import data to databases.                              |
 | `policy.data.copy.disabled`                    | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to copy data from databases.                              |
 | `policy.data.edit.disabled`                    | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to edit data in databases.                                |
+| `policy.ai.settings.locked`                    | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Locks connection AI permissions, metadata scope, data reading and sample row limits, AI tools and their approval settings, external MCP connections, and local MCP server settings. |
 | `policy.sql.execution.disabled`                | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Restricts ability to execute SQL scripts.                                   |
 | `policy.software.install.disabled`             | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Blocks ability to install new software and access the Eclipse marketplace.  |
 | `policy.software.update.disabled`              | `DWORD`/`Boolean` | `0`/`false`   | `0`/`false`, `1`/`true` | Prevents ability to check for DBeaver updates.                     |

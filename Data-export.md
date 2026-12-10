@@ -3,6 +3,13 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Steps to export data](#steps-to-export-data)
+  - [Start the export](#start-the-export)
+  - [Choose the export format](#choose-the-export-format)
+  - [Set data extraction and format options](#set-data-extraction-and-format-options)
+  - [Configure format settings](#configure-format-settings)
+  - [Set options for output files](#set-options-for-output-files)
+  - [Review export settings](#review-export-settings)
+  - [Finish the export](#finish-the-export)
 - [Export parameters](#export-parameters)
   - [CSV](#csv)
   - [DBUnit](#dbunit)
@@ -29,92 +36,96 @@ For information on generating and saving DDL for database objects, see [SQL Gene
 
 ## Steps to export data
 
-1. Start the export:
+### Start the export
 
-    - Connections - right-click a table and choose **Export Data**
+- Connections - right-click a table and choose **Export Data**
 
-        ![](images/dt/dt-export_menu.png)
+    ![](images/dt/dt-export_menu.png)
 
-    - SQL script - use **Execute -> Export from Query**
+- SQL script - use **Execute -> Export from Query**
 
-        ![](images/dt/data-export-from-sql.png)
+    ![](images/dt/data-export-from-sql.png)
 
-    - query results or Data Editor - right-click the grid and choose **Export data**
+- query results or Data Editor - right-click the grid and choose **Export data**
 
-        ![](images/dt/data-export-from-grid.png)
+    ![](images/dt/data-export-from-grid.png)
 
-    > **Tip**: You can start the export through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
+> **Tip**: You can start the export through AI by sending a short request in AI chat. See [Data transfer actions](Data-Transfer-Actions) for supported commands.
 
-2. In the window that appears, choose `CSV` and click **Next**.
+### Choose the export format
 
-    ![](images/dt/dt-export-format.png)
+![](images/dt/dt-export-format.png)
 
-    Set which columns to export. Click **Columns** to open the column list. Select the checkbox next to the table to
-    export all columns, or select individual columns to export only specific data.
+Set which columns to export. Click **Columns** to open the column list. Select the checkbox next to the table to
+export all columns, or select individual columns to export only specific data.
 
-3. Set the data extraction options (how data will be read during export) and the format options for your chosen format. Extraction options may affect performance:
+### Set data extraction and format options
 
-    ![](images/dt/dt-options-extract.png)
+![](images/dt/dt-options-extract.png)
 
-    | Setting name               | Description                                                                                                                                |
-    |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Query the database**     | Executes a query during export and reads data directly from the database.                                                                  |
-    | **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process. |
-    | **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                              |
-    | **Use fetched rows**       | Exports data already loaded in the result set without executing a new query.                                                               |
-    | **Selected rows only**     | Exports only selected rows from the result set.                                                                                            |
-    | **Selected columns only**  | Exports only selected columns from the result set.                                                                                         |
-    | **Maximum threads**        | Number of threads used for data extraction.                                                                                                |
-    | **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                        |
-    | **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                              |
-    | **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                   |
+| Setting name               | Description                                                                                                                                |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| **Query the database**     | Executes a query during export and reads data directly from the database.                                                                  |
+| **Open new connection(s)** | Opens a new physical connection for data reading, recommended if you plan to continue working with the database during the export process. |
+| **Select row count**       | Queries row count before performing export to track progress, but may cause performance issues in some cases.                              |
+| **Use fetched rows**       | Exports data already loaded in the result set without executing a new query.                                                               |
+| **Selected rows only**     | Exports only selected rows from the result set.                                                                                            |
+| **Selected columns only**  | Exports only selected columns from the result set.                                                                                         |
+| **Maximum threads**        | Number of threads used for data extraction.                                                                                                |
+| **Fetch size**             | Number of rows the driver retrieves in one batch from the database.                                                                        |
+| **Extract type**           | Defines the method of data extraction (`Single query` or `Multiple queries`).                                                              |
+| **Segment size**           | The size of data segments to be extracted at a time (active while Multiple queries are selected as an **Extract type**).                   |
 
-    > **Tip**: The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
-    the number of threads to match the number of cores in your computer for optimal performance.
+> **Tip**: The **Maximum threads** option is active when exporting data from multiple tables. It is recommended to set
+the number of threads to match the number of cores in your computer for optimal performance.
 
-    > **Note**: **Use fetched rows**, **Selected rows only**, and **Selected columns only** are available only when
-    exporting from query results or the Data Editor. When exporting from the Connections, or SQL script, data is always read
-    directly from the database.
+> **Note**: **Use fetched rows**, **Selected rows only**, and **Selected columns only** are available only when
+exporting from query results or the Data Editor. When exporting from the Connections, or SQL script, data is always read
+directly from the database.
 
-4. Configure the format settings.
+### Configure format settings
 
-    At this stage, you configure the format settings for the output file. These settings determine how the data will
-    be presented and encoded in the exported file. For more details on exporter settings,
-    see [Export parameters](#export-parameters).
+At this stage, you configure the format settings for the output file. These settings determine how the data will
+be presented and encoded in the exported file. For more details on exporter settings,
+see [Export parameters](#export-parameters).
 
-    ![](images/dt/dt-format-settings.png)
+![](images/dt/dt-format-settings.png)
 
-    | Setting name             | Description                                                                                                                                                                                                                                                             |
-    |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | **Formatting**           | Selects the formatting settings for the exported data. Reed more in the related [article](Managing-Data-Formats)                                                                                                                                                     |
-    | **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
-    | **Encoding**             | Sets the character encoding for the exported file.                                                                                                                                                                                                                      |
-    | **Value display format** | Chooses the format for displaying values in the export.                                                                                                                                                                                                                 |
+| Setting name             | Description                                                                                                                                                                                                                                                             |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Formatting**           | Selects the formatting settings for the exported data. Reed more in the related [article](Managing-Data-Formats)                                                                                                                                                     |
+| **Binaries**             | Specifies how binary data is represented in the export.                                                                                                                                                                                                                 |
+| **Encoding**             | Sets the character encoding for the exported file.                                                                                                                                                                                                                      |
+| **Value display format** | Chooses the format for displaying values in the export.                                                                                                                                                                                                                 |
 
-    > **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
-    > format selected for export.
+> **Note**: The options within the Exporter settings section will vary and provide specific controls tailored to the
+> format selected for export.
 
-5. Set options for output files.
+### Set options for output files
 
-    ![](images/dt/dt-options-output.png)
+![](images/dt/dt-options-output.png)
 
-    Choose where the exported data will be saved - local files (![](images/icons/browse-button.png)), or external storage.
+Choose where the exported data will be saved - local files (![](images/icons/browse-button.png)), or external storage.
 
-    > For details on exporting data to external storage, see [Data transfer to external storage](Data-transfer-external-storage).
+> For details on exporting data to external storage, see [Data transfer to external storage](Data-transfer-external-storage).
 
-6. Review what you want to format and which format you will export. You can also save all your settings as a
-   task in this step or change the task variables:
+### Review export settings
 
-    ![](images/dt/dt-export-final.png)
+Review what you want to format and which format you will export. You can also save all your settings as a
+task in this step or change the task variables:
 
-    > **Tip**: Use **Save** button to open the [task window](Task-Management) and quickly create or configure a data
-    > transfer task.
+![](images/dt/dt-export-final.png)
 
-7. Click **Finish** to start the export. If the wizard shows **Proceed**, click it to continue through the remaining
-   configuration pages, then click **Finish** on the final page. You can keep working with your database while the export
-   runs in the background.
+> **Tip**: Use **Save** button to open the [task window](Task-Management) and quickly create or configure a data
+> transfer task.
 
-    ![](images/dt/dt_message-success.png)
+### Finish the export
+
+Click **Finish** to start the export. If the wizard shows **Proceed**, click it to continue through the remaining
+configuration pages, then click **Finish** on the final page. You can keep working with your database while the export
+runs in the background.
+
+![](images/dt/dt_message-success.png)
 
 ## Export parameters
 
