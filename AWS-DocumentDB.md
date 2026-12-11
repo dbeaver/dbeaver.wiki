@@ -27,3 +27,6 @@ SELECT queries support WHERE, ORDER BY, GROUP BY and HAVING clauses.
 
 DocumentDB restricts the `eval` function so all JavaScript queries will be parsed on the client's side and then evaluated at a DocDB cluster one by one.
 Most JS functions work exactly like in Mongo Shell.
+
+> For JavaScript sessions and transaction modes, see [Use JavaScript sessions](MongoDB#javascript-sessions) and
+> [Manage MongoDB transactions](MongoDB#mongodb-transactions).

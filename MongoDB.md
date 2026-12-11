@@ -15,6 +15,8 @@
     - [Browsing MongoDB collections](#browsing-mongodb-collections)
   - [Database operations](#database-operations)
     - [Executing JavaScript](#executing-javascript)
+    - [JavaScript sessions](#javascript-sessions)
+    - [MongoDB transactions](#mongodb-transactions)
     - [Executing SQL](#executing-sql)
       - [SELECT queries](#select-queries)
         - [Conditions](#conditions)
@@ -190,6 +192,70 @@ db.test_col.find()
 
 > **Note**: Scripts will be executed in the current database. You can not set an explicit database name in your query. 
 > The current database can be changed on the SQL Editor toolbar or on the [Connections](Database-Navigator).  
+
+#### JavaScript sessions
+
+<!-- version 26.3 -->
+
+Use JavaScript sessions to run operations with a session context:
+
+```js
+try {
+    var session = db.getMongo().startSession();
+    var sessionDb = session.getDatabase("test");
+    print("test_users: " + sessionDb.test_users.count());
+    print("qa_10615_user_hobbies: " + sessionDb.qa_10615_user_hobbies.count());
+} finally {
+    session.endSession();
+}
+```
+
+The session API supports these operations:
+
+| Operation                      | Description                        |
+|--------------------------------|------------------------------------|
+| `db.getMongo().startSession()` | Starts a client session            |
+| `session.startTransaction()`   | Starts a transaction               |
+| `session.getDatabase()`        | Returns a database for the session |
+| `session.commitTransaction()`  | Commits the transaction            |
+| `session.abortTransaction()`   | Discards the transaction changes   |
+| `session.endSession()`         | Ends the session                   |
+
+![](images/database/mongodb/mongodb-javascript-session.png)
+
+#### MongoDB transactions
+
+On a deployment that supports transactions, use the session methods in a `try`/`catch` block:
+
+```js
+try {
+    var session = db.getMongo().startSession();
+    session.startTransaction();
+    var sessionDb = session.getDatabase("test");
+    sessionDb.myCollection.insertOne({ status: "ok" });
+    session.commitTransaction();
+} catch (error) {
+    session.abortTransaction();
+    throw error;
+} finally {
+    session.endSession();
+}
+```
+
+MongoDB transactions use the same transaction modes in the [SQL Editor](SQL-Editor) and [Data Editor](Data-Editor).
+In **Manual commit** mode, changes remain in the open transaction until you select **Commit** or **Rollback** on the
+toolbar. In **Auto-commit** mode, DBeaver commits each change immediately.
+
+> For information on switching transaction modes and configuring their defaults, see
+> [Auto and Manual Commit Modes](Auto-and-Manual-Commit-Modes).
+
+**Reconnect** keeps the current transaction mode. If you disconnect and connect again, DBeaver uses the default
+transaction mode from the connection settings. If MongoDB aborts a transaction on the server, DBeaver starts a
+new transaction for the next operation in **Manual commit** mode. If a commit result is unknown, select **Commit** again
+before running another operation. Switching to **Auto-commit** commits the active transaction before the mode changes.
+
+> **Important**: MongoDB standalone deployments do not support transactions. Use a replica set or a sharded cluster, and
+> set the feature compatibility version to `4.0` or later for a replica set or `4.2` or later for a sharded cluster.
 
 #### Executing SQL
 

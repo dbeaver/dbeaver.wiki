@@ -304,6 +304,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | [InfluxDB 3](InfluxDB)                                                    |               Not available in Community Edition                |                -                 |
 | **Kafka (ksqlDB)**                                                           |               Not available in Community Edition                |                -                 |
 | [Keyspaces](AWS-Keyspaces)                                                |               Not available in Community Edition                |                ✓                 |
+| [LDAP](Database-driver-LDAP)                                              |               Not available in Community Edition                |                -                 |
 | **Machbase**                                                                 |                                -                                |                -                 |
 | **Manticore Search**                                                         |                                -                                |                -                 |
 | [MongoDB](MongoDB)                                                        |               Not available in Community Edition                |                -                 |

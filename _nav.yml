@@ -107,6 +107,7 @@ nav:
           - IBM Db2: Database-driver-IBM-Db2.md
           - Greenplum: Database-driver-Greenplum.md
           - InfluxDB: InfluxDB.md
+          - LDAP: Database-driver-LDAP.md
           - Microsoft SQL Server: Database-driver-Microsoft-SQL-Server.md
           - MariaDB: Database-driver-MariaDB.md
           - MongoDB:

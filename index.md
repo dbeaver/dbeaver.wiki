@@ -47,66 +47,90 @@ DBeaver comes in different editions, each tailored to different users and workfl
 
     </div>
 
-## Download DBeaver
+<div class="dbeaver-download" markdown="block">
 
-<div class="grid cards" id="download-cards" markdown>
+Installers for Windows, macOS, and Linux are available on the official website.
 
-- **DBeaver official website**
-
-    Download DBeaver from [dbeaver.com](https://dbeaver.com/download/)
+[Download](https://dbeaver.com/download/){ .dbeaver-download__button }
 
 </div>
 
 ## Getting started with DBeaver guide
 
-<div class="grid cards" markdown>
+<div class="grid cards dbeaver-home-cards" markdown="block">
 
-  - **Install DBeaver**
+<ul markdown="block">
+<li class="dbeaver-card--install" markdown="block">
 
-    Learn how to install DBeaver on your system.
+**Install DBeaver**
 
-    [Installation guide](Installation)
+Learn how to install DBeaver on your system.
 
-  - **Import your license**
+[Installation guide](Installation)
 
-    Steps to activate your DBeaver license.
+</li>
+<li class="dbeaver-card--license" markdown="block">
 
-    [Activate license](How-to-Import-License)
+**Import your license**
 
- - **Getting started**
+Steps to activate your DBeaver license.
 
-    Learn the basics to get started with DBeaver, including setup steps and key features.
+[Activate license](How-to-Import-License)
 
-    [Quick start](Getting-started)
+</li>
+<li class="dbeaver-card--start" markdown="block">
 
-  - **Application overview**
+**Getting started**
 
-    Navigate the DBeaver interface with ease.
+Learn the basics to get started with DBeaver, including setup steps and key features.
 
-    [Interface basics](Application-Window-Overview)
+[Quick start](Getting-started)
 
-  - **First steps**
+</li>
+<li class="dbeaver-card--overview" markdown="block">
 
-    Start exploring databases and performing basic operations.
+**Application overview**
 
-    [First steps](Basic-operations)
+Navigate the DBeaver interface with ease.
 
-  - **Use AI**
+[Interface basics](Application-Window-Overview)
 
-    Use the built-in AI Assistant to simplify everyday tasks.
+</li>
+<li class="dbeaver-card--steps" markdown="block">
 
-    [How to use AI](AI-Smart-Assistance)
+**First steps**
 
-  - **Transfer data**
+Connect a database, ask AI about it, and fine-tune your data by hand.
 
-    Export, import, or copy data between databases and files.
+[First steps](Basic-operations)
 
-    [Data transfer](Data-transfer)
+</li>
+<li class="dbeaver-card--ai" markdown="block">
 
-  - **Compare schemas**
+**Use AI**
 
-    Compare database structures and generate DDL scripts, diagrams, or Liquibase reports.
+Use the built-in AI Assistant to simplify everyday tasks.
 
-    [Schema compare guide](Schema-compare)
+[How to use AI](AI-Smart-Assistance)
 
+</li>
+<li class="dbeaver-card--transfer" markdown="block">
+
+**Transfer data**
+
+Export, import, or copy data between databases and files.
+
+[Data transfer](Data-transfer)
+
+</li>
+<li class="dbeaver-card--compare" markdown="block">
+
+**Compare schemas**
+
+Compare database structures and generate DDL scripts, diagrams, or Liquibase reports.
+
+[Schema compare guide](Schema-compare)
+
+</li>
+</ul>
 </div>
