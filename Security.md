@@ -39,8 +39,8 @@ Existing workspaces with saved secrets keep their current provider when it's ava
 
 > **Note**: This feature is available in [Lite](Lite-Edition), [Enterprise](Enterprise-Edition), and [Ultimate](Ultimate-Edition) editions only.
 
-By default, only global configuration settings are saved in secure storage. Otherwise, database credentials are kept in
-local [configuration files](Configuration-files-in-DBeaver). To store database connection credentials securely:
+By default, only the global configuration is saved in secure storage. Database connection credentials are kept in local
+[configuration files](Configuration-files-in-DBeaver). To store them securely:
 
 1. In the **Security** tab, find the **Encrypted Data** section.
 2. Check **Database connection credentials**.

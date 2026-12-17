@@ -13,6 +13,7 @@
 - [Datasource](#datasource)
 - [Driver Manager](#driver-manager)
 - [ERD](#erd)
+- [Global configuration](#global-configuration)
 - [Master password](#master-password)
 - [Network profile](#network-profile)
 - [Project](#project)
@@ -84,6 +85,11 @@ hide, or delete drivers. [Learn more](Driver-Manager)
 ## ERD
 
 An entity relationship diagram that visualizes database structure and table relationships. [Learn more](ER-Diagrams)
+
+## Global configuration
+
+Settings and credentials that apply across the DBeaver workspace. Secure storage uses this scope for global network
+profiles, global proxy credentials, Maven repository credentials, and AI profile credentials.
 
 ## Master password
 

@@ -25,17 +25,21 @@ the [Application Window Overview](Application-Window-Overview) article.
 
 Projects in the system are displayed in a tree format and all have the same high-level structure:
 
-| Section         | Description                                                                                                                                                  |
-|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Section         | Description                                                                                                                                    |
+|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Connections** | Repeat the content of the Connections view for this project. Perform the same actions over the objects of the databases as in the Connections. |
-| **Bookmarks**   | Contains [bookmarks](Bookmarks) – shortcuts to database objects.                                                                                          |
-| **Diagrams**    | Contains [Diagrams](ER-Diagrams) that you can drag-and-drop here from other folders.                                                                      |
-| **Scripts**     | Contains [scripts](SQL-Editor) that you can drag-and-drop here from other folders.                                                                        |
+| **Bookmarks**   | Contains [bookmarks](Bookmarks) – shortcuts to database objects.                                                                            |
+| **Diagrams**    | Contains [Diagrams](ER-Diagrams) that you can drag-and-drop here from other folders.                                                        |
+| **Scripts**     | Contains [scripts](SQL-Editor) that you can drag-and-drop here from other folders.                                                          |
 
 ## Toolbar and View Menu
 
 The toolbar is integrated into the title bar at the top of the window and contains buttons that mirror items in the view
 menu.
+
+If DataDam project sharing is available and encryption keys are imported, the toolbar offers **Sync all DataDam projects**
+![](images/icons/datadam-sync-all-projects.png) and, when automatic sync is off, **Import from DataDam**
+![](images/icons/datadam-import-project.png). For steps, see [Shared projects](Shared-Projects).
 
 ### View Menu items
 

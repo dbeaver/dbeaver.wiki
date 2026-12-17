@@ -172,12 +172,12 @@ foreign keys when necessary.
 
 #### Configure
 
-Click **Customize** to open the **Configure metadata structure** window. The available settings are distributed across
+Click **Customise** to open the **Configure metadata structure** window. The available settings are distributed across
 the following tabs:
 
 #### Column mapping
 
-By navigating to the **Column mapping**, you can explore detailed mapping between the source and target columns.
+Select the **Columns mapping** tab to view how source columns map to target columns.
 
 ![](images/dt/dt_migration/configure-metadata-structure.png)
 

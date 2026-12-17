@@ -37,7 +37,7 @@ version is already installed. To install DBeaver, run the installer executable a
 
 > **Note**:
 > 
-> - The installer does not modify any system settings or the Java installation.
+> - The installer can add Microsoft Defender Antivirus exclusions for the installation directory and the workspace plugin directory.
 > - The included JDK is accessible only to DBeaver.
 > - DBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to purchase a separate
     Java license to use DBeaver.

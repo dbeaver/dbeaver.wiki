@@ -6,6 +6,7 @@
 - [Creating a project](#creating-a-project)
 - [Deleting Project](#deleting-project)
 - [Exporting and importing projects](#exporting-and-importing-projects)
+- [Share projects through DataDam](#share-projects-through-datadam)
 - [Managing projects from the command line](#managing-projects-from-the-command-line)
 <!-- END doctoc -->
 
@@ -66,6 +67,12 @@ Transfer projects between environments using the built-in import and export tool
 
 > **Tip**: Exporting and importing items is helpful for sharing or backing up configurations without [migrating the
 > entire workspace](Workspace-Location#migrating-workspace).
+
+## Share projects through DataDam
+
+Share project configurations across DBeaver installations signed in to the same [DataDam](https://account.datadam.com/) account.
+
+> For information on sharing and synchronizing projects, see [Shared projects](Shared-Projects).
 
 ## Managing projects from the command line
 

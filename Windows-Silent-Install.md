@@ -35,6 +35,10 @@ C:\Program Files\DBeaver> [parameters]
 
 > **Note**: To install with the `/allusers` parameter the current user must have the administrator's permission.
 
+> **Important**: Silent mode uses the default component selection, including **Add Microsoft Defender Antivirus Exclusion**.
+> Adding new exclusions can prompt for administrator permissions. To install without this component, use the interactive
+> installer and clear the checkbox, or install from the [ZIP archive](Installation#zip-archive).
+
 ### For uninstall
 To uninstall DBeaver, use the `Uninstaller.exe` from the DBeaver directory with the required parameters:
 

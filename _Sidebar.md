@@ -110,6 +110,7 @@
 - [Task management](Task-Management)
   - [Task scheduler](Task-Scheduler) ![](images/commercial.png 'Available only in PRO')
   - [Composite tasks](Composite-Tasks) ![](images/commercial.png 'Available only in PRO')
+- [DataDam](DataDam)
 - Integrated tools
   - [GIT integration](Project-team-work) ![](images/commercial.png 'Available only in PRO')
   - [Tableau integration](Tableau-integration-in-DBeaver) ![](images/commercial.png 'Available only in PRO')

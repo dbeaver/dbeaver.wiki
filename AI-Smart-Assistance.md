@@ -5,6 +5,11 @@
 - [Supported providers](#supported-providers)
 - [AI Assistant features](#ai-assistant-features)
   - [Chat](#chat)
+  - [Use tools](#use-tools)
+  - [Work with SQL](#work-with-sql)
+  - [Work with objects](#work-with-objects)
+  - [Work with files](#work-with-files)
+  - [Assist data transfer](#assist-data-transfer)
   - [Work with SQL](#work-with-sql)
   - [Customize prompts](#customize-prompts)
   - [Best practices for prompt formulation](#best-practices-for-prompt-formulation)
@@ -43,44 +48,36 @@ assistance is achieved through the public APIs. To use AI Assistant, sign up wit
 
 - [AI Chat](AI-chat). Chat naturally with AI to ask questions and get queries.
 
-<!-- PRO versions: [LE, EE, UE] start -->
-<!--
-
-
 ### Use tools
 
-- [AI tools](AI-Tools-and-MCP). Let AI open tools, launch wizards, and perform guided actions inside DBeaver.
+- [AI tools](AI-Tools-and-MCP) ![](images/commercial.png 'Available only in PRO'). Let AI open tools, launch wizards, and perform guided actions inside DBeaver.
 
 ### Work with SQL
 
-- [AI Auto Complete](AI-query-suggestion). See SQL suggestions as you type in the SQL Editor.
-- [Explain query](AI-query-explanation). Run AI to explain what a query does in plain
+- [AI Auto Complete](AI-query-suggestion) ![](images/commercial.png 'Available only in PRO'). See SQL suggestions as you type in the SQL Editor.
+- [Explain query](AI-query-explanation) ![](images/commercial.png 'Available only in PRO'). Run AI to explain what a query does in plain
   language.
-- [Explain SQL execution plan](Query-Execution-Plan). Use AI to analyze query performance, identify bottlenecks, and get
+- [Explain SQL execution plan](Query-Execution-Plan) ![](images/commercial.png 'Available only in PRO'). Use AI to analyze query performance, identify bottlenecks, and get
   optimization hints.
-- [Fix SQL errors](AI-error-explanation). See what went
+- [Fix SQL errors](AI-error-explanation) ![](images/commercial.png 'Available only in PRO'). See what went
   wrong and how to fix a failed query.
 - [AI command](AI-command). Run AI command directly in the SQL Editor. Type command like  
   `@ai show films in which Grace Mostel starred`, and let AI generate the SQL for you.
 
 ### Work with objects
 
-- [Describe object with AI](AI-smart-metadata-description). Let AI describe the purpose
+- [Describe object with AI](AI-smart-metadata-description) ![](images/commercial.png 'Available only in PRO'). Let AI describe the purpose
   of a table, view, or other object.
 
 ### Work with files
 
-- [Open file as a table with AI](AI-chat#import-files). Upload files in AI Chat to import data into an existing
+- [Open file as a table with AI](AI-chat#import-files) ![](images/commercial.png 'Available only in PRO'). Upload files in AI Chat to import data into an existing
   connection or open the file as a table.
 
 ### Assist data transfer
 
-- [Map with AI](Data-migration#mapping-rules). Automatically map source tables and columns to
+- [Map with AI](Data-migration#mapping-rules) ![](images/commercial.png 'Available only in PRO'). Automatically map source tables and columns to
   target names and types. AI analyzes sample data and schema structure, then suggests mappings.
-
-
--->
-<!-- PRO versions: [LE, EE, UE] end -->
 
 <!-- PRO versions: [CE] start -->
 ### Work with SQL

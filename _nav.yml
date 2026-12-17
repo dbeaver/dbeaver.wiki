@@ -175,6 +175,9 @@ nav:
           - Parquet: Database-driver-Parquet.md
           - XLSX: Database-driver-XLSX.md
           - XML: Database-driver-XML.md
+          - Google Sheets:
+            - Google Sheets: Database-driver-Google-Sheets.md
+            - Google Sheets authentication: Authentication-Google-Sheets.md
       - Graph:
           - Neo4j: Database-driver-Neo4j.md
   - Navigation:
@@ -372,6 +375,12 @@ nav:
       - Troubleshooting missing WebView2: Troubleshooting-Missing-WebView2.md
       - Making a thread dump: Making-a-thread-dump.md
       - Posting issues: Posting-issues.md
+  - DataDam:
+    - DataDam overview: DataDam.md
+    - Connect to DataDam: Connect-to-DataDam.md
+    - DataDam MCP: DataDam-MCP.md
+    - Shared projects: Shared-Projects.md
+    - DataDam tracking: DataDam-Tracking.md
   - Release cycles: DBeaver-release-cycles.md
   - Statistics collection: Statistics-Collection.md
   - Customer technical support: Customer-technical-support-information.md

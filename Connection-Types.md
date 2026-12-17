@@ -51,7 +51,7 @@ custom settings.
 
 ### Create connection type
 
-1. Navigate to **Window -> Preferences -> Connections -> Connections types**
+1. Navigate to **Window -> Preferences -> Connections -> Connection Types**
 
     ![](images/ug/Properties-for-connection-types_window.png)
 
@@ -113,7 +113,7 @@ and [edit](#edit-connection-type) or [delete](#delete-connection-type) existing 
 
 To configure connection type preferences:
 
-1. Navigate to **Window -> Preferences -> Connections -> Connections types**
+1. Navigate to **Window -> Preferences -> Connections -> Connection Types**
 2. Select a connection type from the list or [create a new one](#create-connection-type)
 3. Adjust the settings as needed
 

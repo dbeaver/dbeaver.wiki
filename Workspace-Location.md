@@ -96,6 +96,8 @@ Ancient - means before DBeaver 4.
 To transfer everything, including configurations, projects, scripts, diagrams, and other workspace data, copy the entire
 workspace [folder](#default-location-of-the-workspace) and place it in the corresponding location on the new machine.
 
+You can use DataDam to share project configurations between DBeaver installations. For details, see [Shared projects](Shared-Projects).
+
 
 Alternatively, you can export and import specific items like **Projects**, **Scripts**, or **Preferences** separately,
 or use **Git integration** to manage and sync your work:

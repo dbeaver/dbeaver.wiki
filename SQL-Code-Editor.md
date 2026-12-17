@@ -5,6 +5,9 @@
 - [Configuring SQL Code Editor settings](#configuring-sql-code-editor-settings)
   - [Miscellaneous settings](#miscellaneous-settings)
   - [Query analysis settings](#query-analysis-settings)
+  - [Enable semantic analysis](#enable-semantic-analysis)
+  - [Track database variables](#track-database-variables)
+  - [Read database table/columns for semantic analysis](#read-database-table/columns-for-semantic-analysis)
   - [Auto close settings](#auto-close-settings)
   - [Auto format settings](#auto-format-settings)
 <!-- END doctoc -->
@@ -36,31 +39,53 @@ Further sections provide descriptions of the SQL Script panel settings.
 
 ### Query analysis settings
 
-| Setting                                                | Description                                                                                                                                                                                           |
-|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enable semantic analysis**                           |  Highlight anything treated as table or column name and resolve all the aliases and table names according to `FROM` clauses.                                                                          |
-| **Read database table/columns for semantic analysis**  | May be an expensive operation. Validate all the table and column names with respect to real database objects.<br/><br/> This option is only available when **Enable semantic analysis** is activated. |
+| Setting                                               | Description                                                                                                                                                                                                                               |
+|-------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Enable semantic analysis**                          | Highlight anything treated as table or column name and resolve all the aliases and table names according to `FROM` clauses.                                                                                                               |
+| **Track variables across SQL statements**             | Enabled by default. Recognize variables declared with dialect-specific `DECLARE` statements across SQL statements. Tracked variables are available for syntax highlighting, completion proposals, hover information, and the SQL outline. |
+| **Read database table/columns for semantic analysis** | May be an expensive operation. Validate all the table and column names with respect to real database objects.<br/><br/> This option is only available when **Enable semantic analysis** is activated.                                     |
 
-* The **Enable semantic analysis** feature highlights column names, their aliases, table names, and
-  schema names.
+### Enable semantic analysis
 
-   ![](images/ug/Query-analysis-example.png)
+The **Enable semantic analysis** feature highlights column names, their aliases, table names, and
+schema names.
 
-  In instances where a selection list item is absent from the `FROM` clause, it is indicated with a red highlight. <br><br>
+![](images/ug/Query-analysis-example.png)
 
-  For example, the column `b.id` in the following SQL script will be highlighted, indicating it is missing from
-  the `FROM` clause, thereby pinpointing a potential issue within the script.
-   
-  ![](images/ug/Query-analysis-missing-alias-error-example.png)
-  
-* The **Read database table/columns for semantic analysis** feature extends to verifying the existence of database
-  objects. If an object referenced in the script does not exist or is not recognized in the database metadata, it is
-  marked with a highlight. <br><br>
+In instances where a selection list item is absent from the `FROM` clause, it is indicated with a red
+highlight.
 
-  For example, if a script attempts to query a nonexistent column `Biography` as shown below, it will be highlighted
-  to indicate that the column does not exist in the current database context:
-   
-  ![](images/ug/Query-analysis-non-existing-column-error-example.png)
+> **Example**: The column `b.id` in the following SQL script is highlighted because it is missing from the `FROM`
+> clause.
+>
+> ![](images/ug/Query-analysis-missing-alias-error-example.png)
+
+### Track database variables
+
+Database variables declared with dialect-specific `DECLARE` statements are separate from DBeaver
+parameters and variables. When **Track variables across SQL statements** is enabled, DBeaver tracks these database
+variables for syntax highlighting, completion proposals, hover information, and the SQL outline.
+The option is enabled by default.
+
+The editor follows database-specific visibility rules. Depending on the database, variables can remain visible only
+within one batch or across later statements and the session.
+
+Supported dialect families include SQL Server, Sybase, and Babelfish; BigQuery; MySQL, MariaDB, TiDB, and OceanBase;
+H2 and H2GIS; and Databricks and Spark.
+
+Disable **Track variables across SQL statements** when you work with very large scripts and want to reduce analysis
+overhead.
+
+### Read database table/columns for semantic analysis
+
+The **Read database table/columns for semantic analysis** feature extends to verifying the existence of database
+objects. If an object referenced in the script does not exist or is not recognized in the database metadata, it is
+marked with a highlight.
+
+> **Example**: If a script attempts to query a nonexistent column `Biography` as shown below, it is highlighted because
+> the column does not exist in the current database context.
+>
+> ![](images/ug/Query-analysis-non-existing-column-error-example.png)
 
 ### Auto close settings
 

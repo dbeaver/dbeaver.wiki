@@ -199,6 +199,11 @@ through **Window -> Preferences -> Editors -> SQL Editor -> SQL Processing**.
 | **Blank line is statement delimiter** | Use blank line as delimiter when parsing statements. Options: <br>- **Always** - any blank line is treated as a delimiter. <br>- **Never** - blank lines are not treated as delimiters. <br>- **Smart** - the editor checks the following lines to decide whether a blank line should act as a delimiter. |
 | **Remove trailing query delimiter**   | Remove trailing query delimiter when sending statements to the server.                                                                                                                                                                                                                                    |
 
+> **Tip**: When database variable tracking is enabled, a batch delimiter, such as `GO`, affects variable visibility
+> according to the database-specific rules. Some databases limit variables to one batch, while others keep them visible
+> across later statements or throughout the session. For information on database variable tracking, see
+> [SQL Code Editor](SQL-Code-Editor#track-database-variables).
+
 ### Reload metadata after DDL execution
 
 After successful DDL execution, DBeaver reloads the narrowest affected scope that it can resolve: the database, catalog, or schema. This includes qualified targets and batches with multiple DDL statements. The SQL Editor semantic context is reset so you can validate and open newly created objects without refreshing the whole connection.

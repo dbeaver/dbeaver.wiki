@@ -25,6 +25,8 @@ You can find more information about Model Context Protocol (MCP) [here](https://
 
 > DBeaver can also act as an MCP server. For setup instructions, see [MCP server](Model-Context-Protocol-Server).
 
+> You can use DataDam to provide remote MCP access. For setup instructions, see [DataDam MCP](DataDam-MCP).
+
 ## Enable AI Tools and MCP
 
 1. Open **Window -> Preferences -> AI -> Tools & MCP**

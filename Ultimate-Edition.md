@@ -294,7 +294,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | **Gemfire XD**                                                               |                                -                                |                -                 |
 | [Google BigQuery](Database-driver-BigQuery)                               |                                ✓                                |                ✓                 |
 | [Google Cloud Bigtable](Google-Bigtable)                                  |               Not available in Community Edition                |                ✓                 |
-| **Google Sheets**                                                            |               Not available in Community Edition                |                -                 |
+| [Google Sheets](Database-driver-Google-Sheets)                            |               Not available in Community Edition                |                -                 |
 | **DolphinDB**                                                                |                                -                                |                -                 |
 | [InfluxDB](InfluxDB)                                                      |               Not available in Community Edition                |                -                 |
 | [InfluxDB 2](InfluxDB)                                                    |               Not available in Community Edition                |                -                 |

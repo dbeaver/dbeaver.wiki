@@ -185,6 +185,8 @@ Focused on usability, DBeaver offers:
     - [Parquet](Database-driver-Parquet) ![](images/commercial.png 'Available only in PRO')
     - [XLSX](Database-driver-XLSX) ![](images/commercial.png 'Available only in PRO')
     - [XML](Database-driver-XML) ![](images/commercial.png 'Available only in PRO')
+    - [Google Sheets](Database-driver-Google-Sheets) ![](images/commercial.png 'Available only in PRO')
+      - [Google Sheets authentication](Authentication-Google-Sheets) ![](images/commercial.png 'Available only in PRO')
   - ### Graph
     - [Neo4j](Database-driver-Neo4j) ![](images/commercial.png 'Available only in PRO')
 - ## [Connections](Database-Navigator)
@@ -352,6 +354,12 @@ Focused on usability, DBeaver offers:
     - [Troubleshooting task scheduler issues](Troubleshooting-task-scheduler-issues) ![](images/commercial.png 'Available only in PRO')
     - [Making a thread dump](Making-a-thread-dump)
     - [Posting issues](Posting-issues)
+- ## DataDam
+  - [DataDam overview](DataDam)
+  - [Connect to DataDam](Connect-to-DataDam)
+  - [DataDam MCP](DataDam-MCP)
+  - [DataDam Tracking](DataDam-Tracking)
+  - [Shared projects](Shared-Projects)
 - ## [Release cycles](DBeaver-release-cycles) ![](images/commercial.png 'Available only in PRO')
 - ## [Statistics collection](Statistics-Collection)
 - ## [Customer technical support](Customer-technical-support-information) ![](images/commercial.png 'Available only in PRO')

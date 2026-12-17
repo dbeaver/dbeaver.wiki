@@ -12,6 +12,6 @@ following sequence. Chinook is used as a reference database
 
 ## Simple database
 
-Navigate to **Help -> Create Sample Base** to create a simple database.
+Navigate to **Help -> Create Sample Database** to create a simple database.
 
 ![](images/help_menu.png)

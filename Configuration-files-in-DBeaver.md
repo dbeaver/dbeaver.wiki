@@ -73,6 +73,8 @@ files to transfer configurations between DBeaver installations.
 
 > **Note**: Saved credentials may require re-entry or migration, depending on the selected credential storage provider.
 
+You can use DataDam to share project configurations. For details, see [Shared projects](Shared-Projects).
+
 ### Location of the other configuration files
 
 The `data-sources.json` and `tasks.json` files are stored in project metadata under the `DBeaverData` product data root.

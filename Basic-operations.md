@@ -145,7 +145,7 @@ Dive deeper into specific data management topics with these detailed guides:
     > - **[Spelling](Spelling)**: Improve the accuracy of your SQL scripts with integrated spelling correction.
 
 3. **Execute query**: To execute a query, press <kbd>Ctrl+Enter</kbd> or right-click the query and click **Execute ->
-   Execute SQL Statement** on the context menu.
+   Execute SQL query** on the context menu.
 
     ![](images/tutorial_images/getting_started/Execute-query.png)
 

@@ -8,6 +8,7 @@
 - [Enable MCP for a connection](#enable-mcp-for-a-connection)
 - [Configure an MCP client](#configure-an-mcp-client)
 - [Supported tools](#supported-tools)
+- [Use MCP with DataDam](#use-mcp-with-datadam)
 <!-- END doctoc -->
 
 DBeaver can run as a local Model Context Protocol (MCP) server. This allows an MCP clients such as Claude
@@ -33,18 +34,25 @@ You can find more information about Model Context Protocol (MCP) [here](https://
 
 Enable access separately for each connection that you want to expose:
 
-1. Open **Edit connection -> AI Settings**.
-2. Select **Enable MCP access to this connection**.
-3. Use **Copy** next to **Endpoint** to copy the URL. To change the global server settings, select **Open local MCP server
-   settings...**.
+1. Open **Window -> Preferences -> AI -> Connections configuration**.
+2. If the connection is not listed, click **Add connections** (![](images/icons/add-new-row-button.png)), select it in the picker, and confirm the selection.
+3. Select **Local MCP** for the connection, then click **Apply** or **OK**.
 
-    ![](images/ai/mcp-connection-settings.png)
-    
-    The connection settings show an endpoint in this format:
-    
-    ```
-    http://localhost:8976/mcp/projects/{projectId}/datasources/{datasourceId}
-    ```
+> **Note**: The **Local MCP** column appears when the local server is [enabled](#enable-mcp-server) in a supported product.
+
+In **Edit connection -> AI Settings**, use **Copy** next to **Endpoint** to copy the URL. To change the global server
+settings, select **Open local MCP server settings...**.
+
+The connection settings show an endpoint in this format:
+
+```
+http://localhost:8976/mcp/projects/{projectId}/datasources/{datasourceId}
+```
+
+**Current Schema** and **Current Database** do not narrow Local MCP. Local MCP uses the full connection as its base
+scope and applies any saved **Custom** object restriction separately. Scope does not grant database privileges.
+
+> For information on scope choices, see [Connection access scope](AI-Assistance-settings#connection-access-scope).
 
 ## Configure an MCP client
 
@@ -74,3 +82,8 @@ current connection as its datasource.
 
 > **Note**: These tools are available to external MCP clients. For tools used by AI Assistant inside DBeaver, see
 > [AI Tools and MCP](AI-Tools-and-MCP#supported-tools).
+
+## Use MCP with DataDam
+
+You can also use DataDam MCP to give authorized AI applications remote access to approved DBeaver connections through an
+HTTPS endpoint, even when the AI application and DBeaver run on different computers. [Learn more](DataDam-MCP).
