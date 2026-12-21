@@ -4,6 +4,10 @@
 #### Table of contents
 - [Set up DataDam MCP](#set-up-datadam-mcp)
   - [Configure connections for MCP](#configure-connections-for-mcp)
+  - [Connect an MCP client](#connect-an-mcp-client)
+- [Review MCP requests](#review-mcp-requests)
+- [Manage connected applications](#manage-connected-applications)
+- [Use DataDam MCP](#use-datadam-mcp)
 <!-- END doctoc -->
 
 
@@ -18,7 +22,7 @@ can connect more Dams to the same account and access their approved connections 
 ## Set up DataDam MCP
 
 1. [Sign in to DataDam from DBeaver](Connect-to-DataDam).
-2. In DataDam, set up MCP access:
+2. In [DataDam](https://account.datadam.com/mcp), set up MCP access:
 
     - [Enable MCP for your account](https://docs.datadam.com/DataDam-MCP/#enable-mcp-for-your-account).
     - [Allow MCP for your Dam](https://docs.datadam.com/DataDam-MCP/#configure-your-dam).
@@ -44,3 +48,59 @@ projects shared through DataDam.
 
 > The saved scope determines which database objects DataDam MCP includes in its context. Database privileges still apply.
 > For information on scope choices, see [Connection access scope](AI-Assistance-settings#connection-access-scope).
+
+### Connect an MCP client
+
+Copy your MCP server URL from [**MCP -> Connection**](https://account.datadam.com/mcp) in DataDam. Use it to add the server
+in your AI app, then authorize the app to access your DataDam account.
+
+![](images/datadam/enable-mcp.png)
+
+> For setup instructions, see [Connect an MCP client](https://docs.datadam.com/DataDam-MCP/#connect-an-mcp-client).
+> For app-specific steps, see [Connect from AI apps](https://docs.datadam.com/DataDam-MCP/#connect-from-ai-apps).
+
+## Review MCP requests
+
+In DataDam, open [**MCP -> Request history**](https://account.datadam.com/mcp?tab=history) to check which tools clients
+called, review request statuses, and inspect errors.
+
+> For information on filtering requests and opening their details, see
+> [Review MCP requests](https://docs.datadam.com/DataDam-MCP/#review-mcp-requests).
+
+## Manage connected applications
+
+In DataDam, open [**MCP -> Clients**](https://account.datadam.com/mcp?tab=clients) to see which apps have access to your
+account. Revoke access when an app no longer needs it.
+
+![](images/datadam/mcp-connected-applications.png)
+
+> For information on reviewing and revoking access, see
+> [Manage connected applications](https://docs.datadam.com/DataDam-MCP/#manage-connected-applications).
+
+## Use DataDam MCP
+
+Use approved connections in your conversational AI client and explore the tools available from your Dam.
+
+Once your AI application is connected to DataDam MCP, ask it what you want to do in ordinary language. The application
+selects and calls the tools automatically. Available actions depend on the tools exposed by the connected DBeaver
+installation and the approved database connection. It can help you:
+
+- Find Dams, projects, and approved database connections.
+- Check a connection's datasource and driver information.
+- List catalogs, schemas, tables, and views where supported.
+- Inspect table definitions.
+- Query data or use separate SQL tools to change rows, database objects, or privileges.
+
+> **Important**: To let the AI app read data without changing it, connect to the database in DBeaver as a user with
+> permission to read data only. For DBeaver's connection-level settings, see
+> [Connection security restrictions](Managing-security-restrictions-for-database-connection#security-restrictions-settings).
+
+Access is limited to the connections you've approved for DataDam MCP in DBeaver.
+
+> **Example**:
+>
+> - "Which database connections can I use?"
+> - "Show the tables in this connection and the definition of the orders table."
+> - "Run `SELECT CURRENT_DATE;` on my PostgreSQL connection."
+
+> For tool details, see [Supported tools](https://docs.datadam.com/DataDam-MCP/#supported-tools).

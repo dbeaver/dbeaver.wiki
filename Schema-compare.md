@@ -11,6 +11,7 @@
   - [Results view](#results-view)
     - [Save operation as a task](#save-operation-as-a-task)
 - [Schema Compare global preferences](#schema-compare-global-preferences)
+- [Configure Liquibase extension libraries](#configure-liquibase-extension-libraries)
 - [Troubleshooting](#troubleshooting)
 <!-- END doctoc -->
 
@@ -152,6 +153,31 @@ Go to **Preferences -> Editors -> Schema Compare** to configure global Schema Co
 | **Quote all objects names in the DDL log** | Define how object names are quoted in the generated DDL log. When enabled, all object names are quoted. Otherwise, only reserved words or names with special characters are quoted. |
 | **Log Level**                              | Set how much detail appears in the log: **OFF**, **SEVERE**, **WARNING**, **INFO**, **DEBUG**.                                                                                      |
 | **Import Liquibase Pro Key**               | Import a Liquibase PRO license key. For details, see [Liquibase PRO](Liquibase-PRO).                                                                                             |
+
+## Configure Liquibase extension libraries
+
+Add database-specific Liquibase extensions for schema comparison and changelog generation.
+
+This setting is separate from the Liquibase PRO license key.
+
+1. Go to **Preferences -> Editors -> Schema Compare -> Liquibase Extension Libraries**.
+
+    ![](images/ug/tools/schema_compare/liquibase-extension-libraries.png)
+
+2. Choose one of the following options:
+
+    - Select **Add JARs...** to add local extension libraries.
+    - Select **Add Maven artifact...** to add an extension from Maven.
+
+    DBeaver downloads Maven artifacts and their dependencies when you apply the configuration.
+
+3. Select an extension and choose **Remove** to remove it.
+4. Apply the configuration.
+
+DBeaver validates the selected archives before saving the configuration and reports invalid extension libraries. The
+configured extensions load alongside the bundled Liquibase providers for schema comparison and report generation.
+
+> **Important**: Restart DBeaver after changing the extension libraries to apply the changes.
 
 ## Troubleshooting
 

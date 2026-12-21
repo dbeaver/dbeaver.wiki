@@ -55,6 +55,8 @@ objects. It doesn’t include table data.
     > Liquibase Changelog generation uses the same global settings as Schema Compare. To adjust quoting, case handling, or
     logging, use the [Schema Compare preferences](Schema-compare#schema-compare-global-preferences).
 
+    > For database-specific Liquibase extensions, see [Configure Liquibase extension libraries](Schema-compare#configure-liquibase-extension-libraries).
+
 2. Click **Proceed** to generate the changelog
 
 <!-- PRO versions: [UE] -->
