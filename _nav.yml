@@ -150,6 +150,8 @@ nav:
           - Azure:
               - Cosmos DB: Database-driver-CosmosDB.md
               - Cosmos DB for NoSQL: Database-driver-Azure-CosmosDB-for-NoSQL.md
+          - Cloudflare:
+              - Cloudflare D1: Database-driver-Cloudflare-D1.md
           - Google:
               - AlloyDB for PostgreSQL: Database-driver-AlloyDB-for-PostgreSQL.md
               - BigQuery: Database-driver-BigQuery.md
@@ -296,6 +298,7 @@ nav:
       - Quick start with AI: Quick-start-with-AI-Assistance.md
     - Settings:
       - AI Assistant settings: AI-Assistance-settings.md
+      - Manage databases: Manage-Databases.md
       - Providers:
         - OpenAI: AI-integration-with-OpenAI.md
         - GitHub Copilot: AI-integration-with-GitHub-Copilot.md

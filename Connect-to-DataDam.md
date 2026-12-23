@@ -2,7 +2,7 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Use the DataDam toolbar](#use-the-datadam-toolbar)
+- [Use the toolbar](#use-the-toolbar)
 <!-- END doctoc -->
 
 
@@ -20,7 +20,7 @@ an optional description in **Dam Description**, then press Enter or click elsewh
 
 ![](images/datadam/connect-to-datadam.png)
 
-## Use the DataDam toolbar
+## Use the toolbar
 
 The **DataDam** item in the main toolbar shows the connection status and opens DataDam actions.
 
@@ -34,12 +34,4 @@ The status icon shows whether DBeaver is connected to DataDam:
 | ![Red status](images/icons/bullet-red.png)      | Disconnected                                                          |
 | ![Gray status](images/icons/status-unknown.png) | DBeaver is connecting, the status is unknown, or you aren't signed in |
 
-Click **DataDam** to open the management menu. When you're signed in, the menu includes **Configuration...**, [**DataDam Tracking**](DataDam-Tracking),
-**Enable MCP server**, and **Sign out**. When you aren't signed in, select **Sign in**.
-
-> For information on viewing your connected installations in DataDam,
-> see [View connected Dams](https://docs.datadam.com/Dams/#view-connected-dams).
-
-Select **Enable MCP server** to enable DataDam MCP. For setup instructions, see
-[DataDam MCP](DataDam-MCP). After you enable DataDam MCP,
-**Manage databases** becomes available in the DataDam menu.
+Click **DataDam** to open the management menu.

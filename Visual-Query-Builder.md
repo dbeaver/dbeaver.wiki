@@ -12,6 +12,7 @@
     - [Selecting columns in the canvas](#selecting-columns-in-the-canvas)
     - [Using the Columns tab in the Query settings](#using-the-columns-tab-in-the-query-settings)
       - [Adding and removing columns](#adding-and-removing-columns)
+      - [Edit an expression](#edit-an-expression)
       - [Adjusting column order](#adjusting-column-order)
       - [Aliases](#aliases)
       - [Grouping and aggregation](#grouping-and-aggregation)
@@ -135,6 +136,14 @@ By default, all columns (`*`) from the tables you add are selected. To customize
 
 - **Removing a Column**: To remove a column, click on the row containing its name and press the **Remove**
   button ![](images/icons/remove-condition-button.png).
+
+##### Edit an expression
+
+1. In **Query -> Columns**, click a **Column or Expression** cell, then click **…**. You can also right-click
+   the row and select **Edit Expression**.
+2. Enter an expression such as `ROUND(i.UnitPrice * i.Quantity, 2)`. Use the table aliases from your query.
+   The resizable editor highlights SQL syntax and supports [SQL Assist](SQL-Assist-and-Auto-Complete).
+3. Click **OK** to update the query or **Cancel** to discard your changes. Set the result name in the **Alias** column.
 
 ##### Adjusting column order
 

@@ -2,17 +2,31 @@
 <!-- META products: [CE, LE, EE, UE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Shared Projects](#shared-projects)
 - [DataDam MCP](#datadam-mcp)
+- [Shared Projects](#shared-projects)
 - [View connected Dams](#view-connected-dams)
-- [Connect DBeaver](#connect-dbeaver)
 <!-- END doctoc -->
 
 
-DataDam is a service that connects DBeaver desktop installations through one account.
+DataDam provides one place to access data stored across different systems. You can manage your connected installations,
+called Dams, from one account.
 
-With DataDam, you can give AI apps remote MCP access to your database connections through DBeaver, keep project
-configurations in sync with Shared Projects, and review sessions and traffic across connected installations.
+With DataDam, you can:
+
+- Work with approved database connections from ChatGPT, Claude, or another AI app through [DataDam MCP](#datadam-mcp).
+- Use [Shared Projects](#shared-projects) to sync project configurations across computers.
+- Review sessions and network traffic for your [connected Dams](#view-connected-dams).
+
+> To get started, [create an account in DataDam](https://datadam.com/), then [connect DBeaver](Connect-to-DataDam).
+
+## DataDam MCP
+
+DataDam MCP lets authorized AI applications connect remotely to approved database connections in DBeaver through an
+HTTPS endpoint.
+
+1. [Connect DBeaver to DataDam](Connect-to-DataDam).
+2. [Set up access to your database connections](DataDam-MCP#set-up-datadam-mcp).
+3. [Connect ChatGPT or Claude](DataDam-MCP#connect-an-mcp-client).
 
 ## Shared Projects
 
@@ -20,19 +34,8 @@ Synchronize DBeaver project configurations across installations with [Shared Pro
 
 ![](images/datadam/shared-projects.png)
 
-## DataDam MCP
-
-Use connected DBeaver tools through authorized AI applications with [DataDam MCP](DataDam-MCP).
-
-![](images/datadam/mcp-overview.png)
-
 ## View connected Dams
 
 Review [sessions and traffic](https://docs.datadam.com//Dams/#view-connected-dams) for connected installations.
 
 ![](images/datadam/dams-list.png)
-
-## Connect DBeaver
-
-To get started, [create an account in DataDam](https://datadam.com/), then [connect DBeaver to DataDam](Connect-to-DataDam).
-Each connected installation is called a Dam.

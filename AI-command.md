@@ -29,8 +29,7 @@ execution settings.
 
 By default, `SELECT` queries execute immediately, while modification and schema changes require confirmation.
 
-You can adjust this behavior in **Window -> Preferences -> AI -> 
-Configuration -> [AI query execution](AI-Assistance-settings#ai-query-execution)**.
+Open **Window -> Preferences -> AI -> Settings** and adjust [**AI-generated SQL confirmation**](AI-Assistance-settings#ai-generated-sql-confirmation).
 
 ### Preview and confirm AI command queries
 

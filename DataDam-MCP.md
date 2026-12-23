@@ -14,8 +14,6 @@
 DataDam MCP lets authorized AI applications connect remotely to approved database connections in DBeaver through an HTTPS
 endpoint.
 
-![](images/datadam/mcp-overview.png)
-
 DataDam MCP gives an AI client access to approved connections from one signed-in DBeaver desktop installation (Dam). You
 can connect more Dams to the same account and access their approved connections with the same client.
 
@@ -32,7 +30,7 @@ can connect more Dams to the same account and access their approved connections 
 In DBeaver, enable DataDam MCP for the database connections you want MCP clients to use.
 Set a scope for each connection.
 
-1. In DBeaver, open **Window -> Preferences -> AI -> Manage databases**.
+1. In DBeaver, open **Window -> Preferences -> AI -> [Manage databases](Manage-Databases)**.
 
     ![](images/datadam/datadam-mcp-connection-scope.png)
 
@@ -51,13 +49,11 @@ projects shared through DataDam.
 
 ### Connect an MCP client
 
-Copy your MCP server URL from [**MCP -> Connection**](https://account.datadam.com/mcp) in DataDam. Use it to add the server
-in your AI app, then authorize the app to access your DataDam account.
+After you approve your database connections, connect an AI app that supports remote MCP.
 
-![](images/datadam/enable-mcp.png)
-
-> For setup instructions, see [Connect an MCP client](https://docs.datadam.com/DataDam-MCP/#connect-an-mcp-client).
-> For app-specific steps, see [Connect from AI apps](https://docs.datadam.com/DataDam-MCP/#connect-from-ai-apps).
+- [Connect ChatGPT](https://docs.datadam.com/Connect-AI-Apps/#connect-chatgpt).
+- [Connect Claude](https://docs.datadam.com/Connect-AI-Apps/#connect-claude).
+- [Connect an AI app by URL](https://docs.datadam.com/Connect-AI-Apps/#connect-an-ai-app-by-url).
 
 ## Review MCP requests
 
@@ -82,8 +78,12 @@ account. Revoke access when an app no longer needs it.
 Use approved connections in your conversational AI client and explore the tools available from your Dam.
 
 Once your AI application is connected to DataDam MCP, ask it what you want to do in ordinary language. The application
-selects and calls the tools automatically. Available actions depend on the tools exposed by the connected DBeaver
-installation and the approved database connection. It can help you:
+selects and calls the tools automatically.
+
+![](images/datadam/mcp-overview.png)
+
+Available actions depend on the tools exposed by the connected DBeaver installation and the approved database connection.
+It can help you:
 
 - Find Dams, projects, and approved database connections.
 - Check a connection's datasource and driver information.

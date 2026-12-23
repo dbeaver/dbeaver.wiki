@@ -164,6 +164,8 @@ Focused on usability, DBeaver offers:
       - [Cosmos DB for NoSQL](Database-driver-Azure-CosmosDB-for-NoSQL) ![](images/commercial.png 'Available only in PRO')
       - [Databricks](Database-driver-Databricks)
         - [Databricks authentication](Authentication-Databricks) ![](images/commercial.png 'Available only in PRO')
+    - #### Cloudflare
+      - [Cloudflare D1](Database-driver-Cloudflare-D1)
     - #### Google
       - [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL) ![](images/commercial.png 'Available only in PRO')
       - [BigQuery](Database-driver-BigQuery)
@@ -277,6 +279,7 @@ Focused on usability, DBeaver offers:
    - [Model Context Protocol server](Model-Context-Protocol-Server) ![](images/commercial.png 'Available only in PRO')
    - Settings:
     - [AI Assistant settings](AI-Assistance-settings)
+    - [Manage databases](Manage-Databases)
     - ### Providers
       - [OpenAI](AI-integration-with-OpenAI)
       - [GitHub Copilot](AI-integration-with-GitHub-Copilot)

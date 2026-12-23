@@ -4,6 +4,8 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Enable AI Tools and MCP](#enable-ai-tools-and-mcp)
+  - [Configure an individual connection](#configure-an-individual-connection)
+  - [Configure multiple connections](#configure-multiple-connections)
 - [Supported providers](#supported-providers)
 - [Supported tools](#supported-tools)
 - [External MCP servers](#external-mcp-servers)
@@ -35,6 +37,18 @@ You can find more information about Model Context Protocol (MCP) [here](https://
 Tools work in [AI chat](AI-chat) and through the [ai command](AI-command).
 
 > **Note**: If tools are disabled, the assistant falls back to standard text responses.
+
+Choose which database connections the built-in tools can use. Set access for one connection or manage several together.
+
+### Configure an individual connection
+
+Open the connection's **AI Settings** page to allow AI access and set its **Access scope**.
+
+> For information on scope options, see [Connection access scope](AI-Assistance-settings#connection-access-scope).
+
+### Configure multiple connections
+
+Open [Manage databases](Manage-Databases) to set AI access and scope for multiple connections in one place.
 
 ## Supported providers
 

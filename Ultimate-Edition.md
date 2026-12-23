@@ -169,7 +169,7 @@ specifying whether the Ultimate Edition offers enhanced features compared to the
 | [ClickHouse](Clickhouse)                                                          |                                -                                |                -                 |
 | **CloudberryDB**                                                                     |                                -                                |                -                 |
 | [ClickHouse (Legacy)](Clickhouse)                                                 |                                ✓                                |                -                 |
-| **Cloudflare D1**                                                                    |                                -                                |                -                 |
+| [Cloudflare D1](Database-driver-Cloudflare-D1)                                    |                                -                                |                -                 |
 | [CloudSQL - MySQL](Database-driver-MySQL-on-Google-Cloud)                         |               Not available in Community Edition                |                ✓                 |
 | [CloudSQL - PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud)               |               Not available in Community Edition                |                ✓                 |
 | [CloudSQL - SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud)     |               Not available in Community Edition                |                ✓                 |

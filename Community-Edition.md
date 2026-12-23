@@ -82,7 +82,7 @@ configure custom JDBC drivers through the Driver Manager or the Generic driver.
 - [ClickHouse](Clickhouse)
 - [ClickHouse (Legacy)](Clickhouse)
 - **Cloudberry**
-- **Cloudflare D1**
+- [Cloudflare D1](Database-driver-Cloudflare-D1)
 - **CockroachDB**
 - **CrateDB**
 - **CrateDB (Legacy)**

@@ -6,10 +6,11 @@
   - [Profiles](#profiles)
   - [Use environment variables](#use-environment-variables)
 - [Connection access scope](#connection-access-scope)
+  - [MCP access](#mcp-access)
 - [Chat Settings](#chat-settings)
 - [AI Configuration](#ai-configuration)
   - [General](#general)
-  - [AI query execution](#ai-query-execution)
+  - [AI-generated SQL confirmation](#ai-generated-sql-confirmation)
   - [Send database structure](#send-database-structure)
     - [Automatic prompt reduction](#automatic-prompt-reduction)
 - [Prompts](#prompts)
@@ -61,11 +62,35 @@ variables override the corresponding profile settings. If a variable is not set,
 
 ## Connection access scope
 
-Open a connection's **AI Settings** page and use **Access scope** to choose which database objects AI can access.
-The default, **Connection**, includes all objects in the connection. To restrict access, select **Current Database**,
-**Current Schema**, or **Custom**. Use the configuration icon beside the selector to choose custom schemas and tables.
+Open **Edit connection -> AI Settings** to control AI access for one database connection.
 
-> For information on changing access scope in a conversation, see [AI Chat](AI-chat#defining-the-scope).
+![Connection AI settings with access scope, data reading, and MCP controls.](images/ai/ai-settings-for-connection.png#generic-only)
+<!--![Team Edition connection AI settings with access scope and data reading controls.](images/ai/ai-settings-for-connection-te.png#team-edition-only)-->
+
+| Setting                           | Description                                                                                                                                                                                                                                                                                                               |
+|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Enable AI for this connection** | Allows AI to use the connection, including access to metadata and any MCP access you allow separately                                                                                                                                                                                                                     |
+| **Access scope**                  | Controls which database objects AI can access by default:<br><br>**Connection** (default) - all objects in the connection<br>**Current Database** - objects in the connection's default database<br>**Current Schema** - objects in the connection's default schema<br>**Custom** - only the schemas or tables you select |
+| **Allow data reading with AI**    | Select **Enabled** or **Disabled** to override the [global setting](#table-data-read), or **Default (global setting)** to inherit it                                                                                                                                                                                      |
+
+For **Custom** scope, use the configuration icon beside **Access scope** to choose the schemas and tables to include.
+
+> For information on changing access scope during conversation in the Chat, see [AI Chat](AI-chat#defining-the-scope).
+
+
+### MCP access
+
+- **DataDam MCP** allows apps connected through DataDam to use this connection. Select **Configuration...** to open
+  DataDam settings.
+  
+    > For setup instructions, see [DataDam MCP](DataDam-MCP).
+
+- **Local MCP** allows clients connected to the local MCP server to use this connection. Use **Copy** beside **Endpoint**
+  to copy the connection URL or **MCP configuration snippets** to get setup instructions for a client. Select
+  **Open local MCP server settings...** to configure the server. 
+
+    > For setup instructions, see [MCP server](Model-Context-Protocol-Server).
+
 
 ## Chat Settings
 
@@ -87,7 +112,7 @@ For configuring AI Chat settings, navigate to **Window -> Preferences -> AI ->Co
 
 ## AI Configuration
 
-For configuring specific settings, navigate to **Window -> Preferences -> AI -> Configuration**.
+Open **Window -> Preferences -> AI -> Settings** to configure these options.
 
 ### General
 
@@ -111,7 +136,7 @@ For configuring specific settings, navigate to **Window -> Preferences -> AI -> 
 -->
 <!-- PRO versions: [LE, EE, UE] end -->
 
-### AI query execution
+### AI-generated SQL confirmation
 
 These settings control how AI-generated SQL queries are executed. You can choose to run them immediately, show a
 confirmation prompt, or disable autocommit so changes must be committed manually.
@@ -147,14 +172,16 @@ context size. If the content exceeds this limit, DBeaver automatically shortens 
 <!--
 
 
-### Read sample data
+#### Table data read
 
-| Setting                       | Description                                                                                                         | Default |
-|-------------------------------|---------------------------------------------------------------------------------------------------------------------|---------|
-| **Default sample rows count** | Default number of rows the [Read table sample rows](AI-Tools-and-MCP) tool returns when a row count isn't given. | `10`    |
-| **Max sample rows count**     | Maximum number of rows the [Read table sample rows](AI-Tools-and-MCP) tool can return.                           | `200`   |
+| Setting                                 | Description                                                                                   | Default |
+|-----------------------------------------|-----------------------------------------------------------------------------------------------|---------|
+| **Allow data reading with AI**          | Controls whether SQL tools can return table rows without changing access to database metadata | On      |
+| **Default row count** ![](images/commercial.png 'Available only in PRO') | Number of rows the **Read table data** tool returns when a row count isn't given              | `10`    |
+| **Maximum row count** ![](images/commercial.png 'Available only in PRO') | Maximum number of rows the **Read table data** tool can return                                | `200`   |
 
-> These settings only apply when the **Read table sample rows** tool is enabled. For information on enabling tools, see [AI Tools & MCP](AI-Tools-and-MCP).
+> **Default row count** and **Maximum row count** apply only to the **Read table data** tool. For information on enabling tools, see
+> [AI Tools and MCP](AI-Tools-and-MCP).
 
 ## Tools and MCP
 

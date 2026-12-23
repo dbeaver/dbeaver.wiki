@@ -34,7 +34,7 @@ You can find more information about Model Context Protocol (MCP) [here](https://
 
 Enable access separately for each connection that you want to expose:
 
-1. Open **Window -> Preferences -> AI -> Connections configuration**.
+1. Open **Window -> Preferences -> AI -> [Manage databases](Manage-Databases)**.
 2. If the connection is not listed, click **Add connections** (![](images/icons/add-new-row-button.png)), select it in the picker, and confirm the selection.
 3. Select **Local MCP** for the connection, then click **Apply** or **OK**.
 

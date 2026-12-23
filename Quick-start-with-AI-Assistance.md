@@ -45,7 +45,7 @@ Want to stay focused in the SQL editor? Use `@ai` when you don’t need the full
 
 ![](images/ai/tutorial/quickstart-ai-command.png)
 
-> **Warning**: Depending on your [execution settings](AI-Assistance-settings#ai-query-execution), AI commands may run
+> **Warning**: Depending on your [execution settings](AI-Assistance-settings#ai-generated-sql-confirmation), AI commands may run
 > without preview. Enable confirmations if you prefer to review first.
 
 When the SQL looks right, validate it or quickly understand its intent before you run it on real data. For more,
